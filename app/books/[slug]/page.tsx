@@ -7,9 +7,6 @@ import ReaderExperience from "./reader-experience";
 
 type Props = { params: Promise<{ slug: string }> };
 
-// This reader resolves the selected book from the URL before rendering its content.
-export const instant = false;
-
 export function generateStaticParams() {
   return getBooks().map((book) => ({ slug: book.slug }));
 }
