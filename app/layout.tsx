@@ -6,6 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Darul Kutub — The Digital Islamic Library",
   description: "A quiet place to explore a considered collection of Islamic books.",
+  manifest: "/manifest.webmanifest",
   icons: {
     icon: "/icons/icon-192.png",
     shortcut: "/icons/icon-192.png",
