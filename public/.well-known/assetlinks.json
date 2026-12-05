@@ -1,13 +1,11 @@
 [
   {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
+    "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "com.darulkutub",
       "sha256_cert_fingerprints": [
-        "1E:14:81:6C:ED:3E:4C:0C:CA:44:5A:ED:0E:7C:6C:5E:4E:FA:2A:50:F8:26:CF:0C:C3:DA:51:F3:33:E3:8B:0A"
+        "CB:2E:68:9A:23:31:CA:A0:67:31:61:F2:57:49:43:5E:A3:3F:87:02:57:18:91:4C:B4:B6:D2:7F:8B:D9:CC:8D"
       ]
     }
   }
