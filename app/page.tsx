@@ -21,7 +21,7 @@ export default function Home() {
     <main className="home-main min-h-screen bg-background text-foreground">
       <HomeScreenScrollbar />
       <header className="site-header home-header" style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 20, backgroundColor: "var(--background)" }}>
-        <Link className="brand" href="/" aria-label="Darul Kutub home"><span className="brand-mark">د</span><span>Darul Kutub</span></Link>
+        <Link className="brand" href="/" aria-label="Darul Kutub home"><img className="brand-mark" src="/icon.png" alt="" /><span>Darul Kutub</span></Link>
         <span className="header-note">A quiet place for knowledge</span>
         <a className="header-link" href="#collection">The collection <span>↘</span></a>
       </header>
