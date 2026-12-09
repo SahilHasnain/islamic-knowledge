@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "slug": "irfane-bakhshish",
+  "title": "عرفان بخشش شرح حدائق بخشش",
+  "title_en": "Irfane Bakhshish: Commentary on Hadaiq-e-Bakhshish",
+  "language": "Urdu",
+  "sourceFile": "Irfane Bakhshish (Urdu).pdf",
+  "extractedWith": "UTRNet OCR at 300 DPI; grouped by detected Naat/Manqabat headings",
+  "extractedAt": "2026-12-07T12:00:09+00:00",
+  "pageCount": 574,
+  "frontMatterPdfPages": 105,
+  "backMatterPdfPages": 8,
+  "firstKalamPdfPage": 106,
+  "lastKalamPdfPage": 566,
+  "kalamCount": 38,
+  "kalams": [
+    {
+      "kalamOrder": 1,
+      "type": "naat",
+      "detectedHeading": "نعت(۱)",
+      "title_urdu": "و کرم ہے شِہِبطحا تیرا",
+      "startPdfPage": 106,
+      "endPdfPage": 127,
+      "dataFile": "irfane-bakhshish/kalam-001.json"
+    },
+    {
+      "kalamOrder": 2,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (2)",
+      "title_urdu": "ہم خاک ہیںاور خاک ہی مادی ہے ہمارا",
+      "startPdfPage": 128,
+      "endPdfPage": 134,
+      "dataFile": "irfane-bakhshish/kalam-002.json"
+    },
+    {
+      "kalamOrder": 3,
+      "type": "naat",
+      "detectedHeading": "نعت شریف 3)",
+      "title_urdu": "غم ہوگئےبیشمار آقا",
+      "startPdfPage": 135,
+      "endPdfPage": 145,
+      "dataFile": "irfane-bakhshish/kalam-003.json"
+    },
+    {
+      "kalamOrder": 4,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (4)",
+      "title_urdu": "یہی ہےاصل عالم مادہءایجاد خلقت کا",
+      "startPdfPage": 146,
+      "endPdfPage": 163,
+      "dataFile": "irfane-bakhshish/kalam-004.json"
+    },
+    {
+      "kalamOrder": 5,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (6)",
+      "title_urdu": "جاندیدووعدہءدیدارپر",
+      "startPdfPage": 164,
+      "endPdfPage": 188,
+      "dataFile": "irfane-bakhshish/kalam-005.json"
+    },
+    {
+      "kalamOrder": 6,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (7)",
+      "title_urdu": "نہ آسمان کویوں سرکشیدہ ہونا تھا",
+      "startPdfPage": 189,
+      "endPdfPage": 201,
+      "dataFile": "irfane-bakhshish/kalam-006.json"
+    },
+    {
+      "kalamOrder": 7,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (8)",
+      "title_urdu": "شور مہ نوسن کرتجھ تک میں دواں آٓیا",
+      "startPdfPage": 202,
+      "endPdfPage": 221,
+      "dataFile": "irfane-bakhshish/kalam-007.json"
+    },
+    {
+      "kalamOrder": 8,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (100)",
+      "title_urdu": "بندہ ملنےکوقریبحضرت قادرگیا",
+      "startPdfPage": 222,
+      "endPdfPage": 233,
+      "dataFile": "irfane-bakhshish/kalam-008.json"
+    },
+    {
+      "kalamOrder": 9,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (11)",
+      "title_urdu": "نعمتیں بانٹتاجس سمت وہذیشان گیا",
+      "startPdfPage": 234,
+      "endPdfPage": 239,
+      "dataFile": "irfane-bakhshish/kalam-009.json"
+    },
+    {
+      "kalamOrder": 10,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (20)",
+      "title_urdu": "تابمرآٓبتسحرگردبیابانعرب",
+      "startPdfPage": 240,
+      "endPdfPage": 252,
+      "dataFile": "irfane-bakhshish/kalam-010.json"
+    },
+    {
+      "kalamOrder": 11,
+      "type": "naat",
+      "detectedHeading": "نعت (10)",
+      "title_urdu": "پھراٹھاولولہءیادمغیلانعرب",
+      "startPdfPage": 253,
+      "endPdfPage": 262,
+      "dataFile": "irfane-bakhshish/kalam-011.json"
+    },
+    {
+      "kalamOrder": 12,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (14)",
+      "title_urdu": "جوبنوں پرہےبہار چمن آرائی دوست",
+      "startPdfPage": 263,
+      "endPdfPage": 271,
+      "dataFile": "irfane-bakhshish/kalam-012.json"
+    },
+    {
+      "kalamOrder": 13,
+      "type": "naat",
+      "detectedHeading": "نعت نمبر(5)",
+      "title_urdu": "طوبی' میں جو سب سے اونچی نازک سیدھی نکلی شاخ",
+      "startPdfPage": 272,
+      "endPdfPage": 278,
+      "dataFile": "irfane-bakhshish/kalam-013.json"
+    },
+    {
+      "kalamOrder": 14,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (60)",
+      "title_urdu": "زہےعزتاعتلاےمحمد",
+      "startPdfPage": 279,
+      "endPdfPage": 294,
+      "dataFile": "irfane-bakhshish/kalam-014.json"
+    },
+    {
+      "kalamOrder": 15,
+      "type": "naat",
+      "detectedHeading": "نعت نمبر(11)",
+      "title_urdu": "اے شافع اممشہِذی جاہ لےخبر",
+      "startPdfPage": 295,
+      "endPdfPage": 303,
+      "dataFile": "irfane-bakhshish/kalam-015.json"
+    },
+    {
+      "kalamOrder": 16,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (19)",
+      "title_urdu": "گزرے جس راہ سے وہ سید والاہو کر",
+      "startPdfPage": 304,
+      "endPdfPage": 308,
+      "dataFile": "irfane-bakhshish/kalam-016.json"
+    },
+    {
+      "kalamOrder": 17,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (10)",
+      "title_urdu": "نار دوزخ کوچمن کردے بہار عارض",
+      "startPdfPage": 309,
+      "endPdfPage": 317,
+      "dataFile": "irfane-bakhshish/kalam-017.json"
+    },
+    {
+      "kalamOrder": 18,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (00)",
+      "title_urdu": "تمہارے ذرےکے پر توستارہاےفلک",
+      "startPdfPage": 318,
+      "endPdfPage": 326,
+      "dataFile": "irfane-bakhshish/kalam-018.json"
+    },
+    {
+      "kalamOrder": 19,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (12)",
+      "title_urdu": "کیاٹھیک ہورخ نبوی پر مثال گل",
+      "startPdfPage": 327,
+      "endPdfPage": 341,
+      "dataFile": "irfane-bakhshish/kalam-019.json"
+    },
+    {
+      "kalamOrder": 20,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (22)",
+      "title_urdu": "سرتابقدم ہے تن سلطان زمن پھول",
+      "startPdfPage": 342,
+      "endPdfPage": 353,
+      "dataFile": "irfane-bakhshish/kalam-020.json"
+    },
+    {
+      "kalamOrder": 21,
+      "type": "naat",
+      "detectedHeading": "نعت نمبر (25)",
+      "title_urdu": "ہے کلامِ الہی میں شمس وضحی' ترے چہرہء نور فزا کی قسم",
+      "startPdfPage": 354,
+      "endPdfPage": 360,
+      "dataFile": "irfane-bakhshish/kalam-021.json"
+    },
+    {
+      "kalamOrder": 22,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (44)",
+      "title_urdu": "پاٹ وہکچھ دھاریہکچھ زارہم",
+      "startPdfPage": 361,
+      "endPdfPage": 382,
+      "dataFile": "irfane-bakhshish/kalam-022.json"
+    },
+    {
+      "kalamOrder": 23,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (55)",
+      "title_urdu": "عارض شمس وقمر سے بھی ہیںانور ایڑیاں",
+      "startPdfPage": 383,
+      "endPdfPage": 390,
+      "dataFile": "irfane-bakhshish/kalam-023.json"
+    },
+    {
+      "kalamOrder": 24,
+      "type": "naat",
+      "detectedHeading": "نعت نمبر (60)",
+      "title_urdu": "عشقِِ مولی\"میں ہوخوں بار کنارِ وامن",
+      "startPdfPage": 391,
+      "endPdfPage": 397,
+      "dataFile": "irfane-bakhshish/kalam-024.json"
+    },
+    {
+      "kalamOrder": 25,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (72)",
+      "title_urdu": "رشک قمر ہوں رنگ رخ افتاب ہوں",
+      "startPdfPage": 398,
+      "endPdfPage": 411,
+      "dataFile": "irfane-bakhshish/kalam-025.json"
+    },
+    {
+      "kalamOrder": 26,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (28)",
+      "title_urdu": "پوچھتے کیا ہو عرش پر یوں گئے مصطفی کہ یوں",
+      "startPdfPage": 412,
+      "endPdfPage": 418,
+      "dataFile": "irfane-bakhshish/kalam-026.json"
+    },
+    {
+      "kalamOrder": 27,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (2)",
+      "title_urdu": "پھر کے گلی گلی تباہ ٹھوکریں سب کی کھائے کیوں",
+      "startPdfPage": 419,
+      "endPdfPage": 430,
+      "dataFile": "irfane-bakhshish/kalam-027.json"
+    },
+    {
+      "kalamOrder": 28,
+      "type": "naat",
+      "detectedHeading": "نعت شریف 300",
+      "title_urdu": "یاد وطن ستم کیا دشت حرم سے لائی کیوں",
+      "startPdfPage": 431,
+      "endPdfPage": 439,
+      "dataFile": "irfane-bakhshish/kalam-028.json"
+    },
+    {
+      "kalamOrder": 29,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (12)",
+      "title_urdu": "اہلِ صراط رورح امیںکوخبرکریں",
+      "startPdfPage": 440,
+      "endPdfPage": 445,
+      "dataFile": "irfane-bakhshish/kalam-029.json"
+    },
+    {
+      "kalamOrder": 30,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (23)",
+      "title_urdu": "وہسوئےلالہ زارپھرتےہیں",
+      "startPdfPage": 446,
+      "endPdfPage": 460,
+      "dataFile": "irfane-bakhshish/kalam-030.json"
+    },
+    {
+      "kalamOrder": 31,
+      "type": "naat",
+      "detectedHeading": "نعت شریف 340)",
+      "title_urdu": "اُن کی مہک نے دل کے غنچے کھلا دیئے ہیں",
+      "startPdfPage": 461,
+      "endPdfPage": 469,
+      "dataFile": "irfane-bakhshish/kalam-031.json"
+    },
+    {
+      "kalamOrder": 32,
+      "type": "naat",
+      "detectedHeading": "نعت نمبر(43)",
+      "title_urdu": "ہے لب عیسی سے جاں بخشی نرالی ہاتھ میں",
+      "startPdfPage": 470,
+      "endPdfPage": 479,
+      "dataFile": "irfane-bakhshish/kalam-032.json"
+    },
+    {
+      "kalamOrder": 33,
+      "type": "naat",
+      "detectedHeading": "نعت شریف 335",
+      "title_urdu": "راہ عرفاں سے جوہم نادیدہ رومحرم نہیں",
+      "startPdfPage": 480,
+      "endPdfPage": 489,
+      "dataFile": "irfane-bakhshish/kalam-033.json"
+    },
+    {
+      "kalamOrder": 34,
+      "type": "naat",
+      "detectedHeading": "نعت شریف 36)",
+      "title_urdu": "وہ کمال حسن حضور ہے کہ گمان نقص جہاں نہیں",
+      "startPdfPage": 490,
+      "endPdfPage": 509,
+      "dataFile": "irfane-bakhshish/kalam-034.json"
+    },
+    {
+      "kalamOrder": 35,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (32)",
+      "title_urdu": "رخ دِن ہے یا مہرسمایہ بھی نہیں وہ بھی نہیں",
+      "startPdfPage": 510,
+      "endPdfPage": 522,
+      "dataFile": "irfane-bakhshish/kalam-035.json"
+    },
+    {
+      "kalamOrder": 36,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (38)",
+      "title_urdu": "وصف رخ ان کا کیا کرتے ہیں شرح: والشمس وضحیٰ کرتے ہیں",
+      "startPdfPage": 523,
+      "endPdfPage": 539,
+      "dataFile": "irfane-bakhshish/kalam-036.json"
+    },
+    {
+      "kalamOrder": 37,
+      "type": "naat",
+      "detectedHeading": "نعت شریف (92)",
+      "title_urdu": "زائروپاس ادب رکھوہوس جانے دو",
+      "startPdfPage": 540,
+      "endPdfPage": 547,
+      "dataFile": "irfane-bakhshish/kalam-037.json"
+    },
+    {
+      "kalamOrder": 38,
+      "type": "manqabat",
+      "detectedHeading": "منقبت(0)",
+      "title_urdu": "واہ کیامرتبہاے غوث ہےبالاتیرا",
+      "startPdfPage": 548,
+      "endPdfPage": 566,
+      "dataFile": "irfane-bakhshish/kalam-038.json"
+    }
+  ],
+  "segmentationNote": "PDF pages 1–105 contain cover, contents, and prefatory matter; PDF pages 567–574 contain bibliography/back matter. These are excluded from kalam records. Kalam order follows detected headings from PDF pages 106–566; OCR heading text and numbering may be imperfect. The preface mentions 40 kalams, while OCR heading detection found 38; verify missing or merged boundaries against the source PDF.",
+  "qualityNote": "OCR-derived Urdu text. Text and line segmentation may contain recognition errors; the source PDF remains authoritative."
+}

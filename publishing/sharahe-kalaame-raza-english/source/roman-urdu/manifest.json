@@ -1,0 +1,243 @@
+{
+  "sourceDatabase": "D:\\Projects\\kalam-e-raza\\assets\\sharahe-kalaame-raza-roman-urdu.db",
+  "sourceBook": {
+    "id": 1,
+    "slug": "sharahe-kalaame-raza-roman-urdu",
+    "title": "Sharahe Kalaame Raza",
+    "author": "Al Hafiz Al Qari Ghulam Hasan Qadri",
+    "language": "Roman Urdu",
+    "source_file": "Sharahe Kalaame Raza (Roman Urdu).pdf",
+    "schema_version": 2,
+    "page_count": 259,
+    "front_matter_pdf_pages": 9,
+    "extracted_at": "2026-09-05T07:48:37.233679+00:00"
+  },
+  "sectionCount": 25,
+  "sections": [
+    {
+      "sectionNo": 1,
+      "sectionId": 1,
+      "title": "Peshe Haq Muzda Shafa'at Ka Sunate Jayengey Aap Rote Jayengey Hum Ko Hansaate Jayengey",
+      "startPrintedPage": 1,
+      "endPrintedPage": 11,
+      "blockCount": 99,
+      "file": "section-01.json"
+    },
+    {
+      "sectionNo": 2,
+      "sectionId": 2,
+      "title": "Chamak Tujhse Paate Hain Sab Paane Waale Mera Dil Bhi Chamka De Chamkaane Waale",
+      "startPrintedPage": 12,
+      "endPrintedPage": 18,
+      "blockCount": 56,
+      "file": "section-02.json"
+    },
+    {
+      "sectionNo": 3,
+      "sectionId": 3,
+      "title": "Ne'matien Bant Ta Jis Simt Wo Zeeshan Gaya Saath Hi Munshi E Rehmat Ka Qalamdaan Gaya",
+      "startPrintedPage": 18,
+      "endPrintedPage": 23,
+      "blockCount": 47,
+      "file": "section-03.json"
+    },
+    {
+      "sectionNo": 4,
+      "sectionId": 4,
+      "title": "Sar Ta Ba Qadam Hai Tane Sultane Zaman Phool Lab Phool Dahan Phool Zaqan Phool Badan Phool",
+      "startPrintedPage": 24,
+      "endPrintedPage": 34,
+      "blockCount": 90,
+      "file": "section-04.json"
+    },
+    {
+      "sectionNo": 5,
+      "sectionId": 5,
+      "title": "Phir Ke Gali Gali Tabha Thokarien Sab Ki Khaaye Kyun Dil Ko Jo Aql De Khuda Teri Gali Se Jaaye Kyun",
+      "startPrintedPage": 35,
+      "endPrintedPage": 46,
+      "blockCount": 104,
+      "file": "section-05.json"
+    },
+    {
+      "sectionNo": 6,
+      "sectionId": 6,
+      "title": "Unki Mehak Ne Dil Ke Ghunche Khila Diya Hain Jis Raah Chal Gaye Hain Kooche Basa Diye Hain",
+      "startPrintedPage": 47,
+      "endPrintedPage": 54,
+      "blockCount": 54,
+      "file": "section-06.json"
+    },
+    {
+      "sectionNo": 7,
+      "sectionId": 7,
+      "title": "Pul Se Utaro Rah Guzar Ko Khabar Na Ho Jibreel Par Bichaaye To Par Ko Khabar Na Ho",
+      "startPrintedPage": 55,
+      "endPrintedPage": 61,
+      "blockCount": 57,
+      "file": "section-07.json"
+    },
+    {
+      "sectionNo": 8,
+      "sectionId": 8,
+      "title": "Wo Su'ey Laalah Zaar Phirte Hain Tere Din Aye Bahaar Phirte Hain",
+      "startPrintedPage": 61,
+      "endPrintedPage": 70,
+      "blockCount": 75,
+      "file": "section-08.json"
+    },
+    {
+      "sectionNo": 9,
+      "sectionId": 9,
+      "title": "Sab Se Aula O Aala Hamara Nabi Sab Se Baala O Waala Hamara Nabi",
+      "startPrintedPage": 70,
+      "endPrintedPage": 82,
+      "blockCount": 113,
+      "file": "section-09.json"
+    },
+    {
+      "sectionNo": 10,
+      "sectionId": 10,
+      "title": "Sunte Hain Ki Mehshar Me Sirf Unki Rasaai Hain Gar Unki Rasaai Hai Lo Jab To Ban Aayi Hain",
+      "startPrintedPage": 83,
+      "endPrintedPage": 91,
+      "blockCount": 81,
+      "file": "section-10.json"
+    },
+    {
+      "sectionNo": 11,
+      "sectionId": 11,
+      "title": "Rukh Din Hai Ya Mehr E Sama Ye Bhi Nahi Wo Bhi Nahi Shab Zulf Ya Mushk E Khuta Ye Bhi Nahi Wo Bhi Nahi",
+      "startPrintedPage": 92,
+      "endPrintedPage": 99,
+      "blockCount": 68,
+      "file": "section-11.json"
+    },
+    {
+      "sectionNo": 12,
+      "sectionId": 12,
+      "title": "Wo Kamaal E Husn E Huzoor Hai Ke Gumaan E Naqs Jahaan Nahi Yahi Phool Khaar Se Door Hai Yahi Shama’ Hai Ke Dhuwaan Nahi",
+      "startPrintedPage": 100,
+      "endPrintedPage": 112,
+      "blockCount": 113,
+      "file": "section-12.json"
+    },
+    {
+      "sectionNo": 13,
+      "sectionId": 13,
+      "title": "Wasf E Rukh Unka Kiya Karte Hain Sharah E Wash Shams O Dhuha Karte Hain Unki Hum Madh O Sana Karte Hain Jinko Mehmood Kaha Karte Hain",
+      "startPrintedPage": 113,
+      "endPrintedPage": 125,
+      "blockCount": 120,
+      "file": "section-13.json"
+    },
+    {
+      "sectionNo": 14,
+      "sectionId": 14,
+      "title": "Arsh E Haq Hai Masnad E Rifa’t Rasool Allah Ki Dekhni Hai Hashr Me Izzat Rasool Allah Ki",
+      "startPrintedPage": 126,
+      "endPrintedPage": 135,
+      "blockCount": 87,
+      "file": "section-14.json"
+    },
+    {
+      "sectionNo": 15,
+      "sectionId": 15,
+      "title": "Sarwar Kahun Ke Malik O Maula Kahun Tujhe Baagh E Khaleel Ka Gul E Zaiba Kahun Tujhe",
+      "startPrintedPage": 136,
+      "endPrintedPage": 143,
+      "blockCount": 59,
+      "file": "section-15.json"
+    },
+    {
+      "sectionNo": 16,
+      "sectionId": 16,
+      "title": "Zarre Jhar Kar Teri Paizaaro’n Ke Taj E Sar Bante Hain Saiyyaro’n Ke",
+      "startPrintedPage": 144,
+      "endPrintedPage": 149,
+      "blockCount": 51,
+      "file": "section-16.json"
+    },
+    {
+      "sectionNo": 17,
+      "sectionId": 17,
+      "title": "Zameen O Zamaan Tumhare Liye Makeen O Makaan Tumhare Liye Chuneen O Chunaan Tumhare Liye Bane Do Jahaan Tumhare Liye",
+      "startPrintedPage": 150,
+      "endPrintedPage": 172,
+      "blockCount": 174,
+      "file": "section-17.json"
+    },
+    {
+      "sectionNo": 18,
+      "sectionId": 18,
+      "title": "Lam Yaati Nazeeruka Fee Nazarin Mithle To Na Shud Paida Jaana Jag Raaj Ko Taaj Tore Sarso Hai Tujhko Shahe Do Saraa Jaana",
+      "startPrintedPage": 173,
+      "endPrintedPage": 181,
+      "blockCount": 71,
+      "file": "section-18.json"
+    },
+    {
+      "sectionNo": 19,
+      "sectionId": 19,
+      "title": "Utha Do Parda Dikha Do Chehra Ke Noor E Baari Hijaab Me Hai Zamana Tareek Ho Raha Hai Ke Mehr Kab Se Niqaab Me Hai",
+      "startPrintedPage": 182,
+      "endPrintedPage": 190,
+      "blockCount": 85,
+      "file": "section-19.json"
+    },
+    {
+      "sectionNo": 20,
+      "sectionId": 20,
+      "title": "Wah Kya Jood O Karam Hai Shahe Bat’ha Tera Nahi Sunta Hi Nahi Maangne Waala Tera",
+      "startPrintedPage": 191,
+      "endPrintedPage": 206,
+      "blockCount": 128,
+      "file": "section-20.json"
+    },
+    {
+      "sectionNo": 21,
+      "sectionId": 21,
+      "title": "Wahi Rab Hai Jisne Tujhko Hamatan Karam Banaya Humien Bheek Maangne Ko Tera Aastaan Bataya Tujhe Hamd Hai Khudaya",
+      "startPrintedPage": 206,
+      "endPrintedPage": 218,
+      "blockCount": 115,
+      "file": "section-21.json"
+    },
+    {
+      "sectionNo": 22,
+      "sectionId": 22,
+      "title": "Hai Kalaam E Ilahi Me Shams O Dhuhaa Tere Chehra E Noor Fiza Ki Qasam Qasam E Shab E Taar Me Raaz Ye Tha Ke Habeeb Ke Zulf E Do Taa Ki Qasam",
+      "startPrintedPage": 219,
+      "endPrintedPage": 224,
+      "blockCount": 57,
+      "file": "section-22.json"
+    },
+    {
+      "sectionNo": 23,
+      "sectionId": 23,
+      "title": "Mujda Baad Aay Aa’siyon Shaafi’ Shah E Abraar Hai Tehniyat Aye Mujrimo Zaat E Khuda Ghaffar Hai",
+      "startPrintedPage": 225,
+      "endPrintedPage": 232,
+      "blockCount": 61,
+      "file": "section-23.json"
+    },
+    {
+      "sectionNo": 24,
+      "sectionId": 24,
+      "title": "Dil Ko Unse Khuda Juda Na Kare Bekasi Loot Le Khuda Na Kare",
+      "startPrintedPage": 233,
+      "endPrintedPage": 238,
+      "blockCount": 57,
+      "file": "section-24.json"
+    },
+    {
+      "sectionNo": 25,
+      "sectionId": 25,
+      "title": "Ya Ilahi Har Jagah Teri Ata Ka Saath Ho Jab Pade Mushkil Shahe Mushkil Kusha Ka Saath Ho",
+      "startPrintedPage": 239,
+      "endPrintedPage": 246,
+      "blockCount": 73,
+      "file": "section-25.json"
+    }
+  ]
+}
