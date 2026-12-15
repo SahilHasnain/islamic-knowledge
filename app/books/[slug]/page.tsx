@@ -24,7 +24,13 @@ export default async function BookReader({ params }: Props) {
   const sections = book.sections ?? [];
 
   return (
-    <ReaderExperience slug={book.slug}>
+    <ReaderExperience
+      slug={book.slug}
+      topics={sections.map((section, index) => ({
+        id: `section-${index + 1}`,
+        number: String(index + 1).padStart(2, "0"),
+        title: section.title || `Section ${index + 1}`,
+      }))}>
       <div className="reader-layout">
         <aside className="reader-sidebar">
           <p className="eyebrow">IN THIS BOOK</p>
