@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f2">
+  <title>Book Translation Studio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #202b25;
+      background: #f5f6f2;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      --ink: #202b25;
+      --muted: #68756c;
+      --line: #dce3dc;
+      --paper: #fff;
+      --green: #245c43;
+      --green-soft: #e8f1ea;
+      --gold: #b08a45;
+      --shadow: 0 12px 36px rgba(32, 43, 37, .07);
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 320px; }
+    button, select, textarea { font: inherit; }
+    button, select { color: inherit; }
+    button { cursor: pointer; }
+    button:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible {
+      outline: 3px solid rgba(36, 92, 67, .25);
+      outline-offset: 2px;
+    }
+
+    .app { max-width: 1600px; margin: auto; padding: 28px clamp(16px, 3vw, 44px) 40px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 13px; min-width: 0; }
+    .brand-mark {
+      display: grid; place-items: center; width: 44px; height: 44px; flex: 0 0 auto;
+      color: #fff; background: var(--green); border-radius: 14px; font-size: 21px;
+    }
+    .brand h1 { margin: 0; font-size: clamp(18px, 2vw, 23px); letter-spacing: -.035em; }
+    .brand p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+    .actions { display: flex; align-items: center; justify-content: flex-end; gap: 9px; flex-wrap: wrap; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px;
+      background: var(--paper); font-size: 13px; font-weight: 650; transition: .15s ease;
+    }
+    .button:hover { border-color: #b6c4b8; transform: translateY(-1px); }
+    .button.primary { color: #fff; border-color: var(--green); background: var(--green); }
+    .button.primary:hover { background: #194d36; }
+    .button:disabled { opacity: .48; cursor: not-allowed; transform: none; }
+    .button.icon { width: 38px; min-height: 34px; padding: 0; border-radius: 8px; }
+    .button.small { min-height: 34px; padding: 0 11px; font-size: 12px; }
+    .file-input { display: none; }
+
+    .welcome {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 360px); gap: 28px;
+      align-items: center; margin-bottom: 20px; padding: 24px 28px; border: 1px solid #dfe7dd;
+      border-radius: 16px; background: linear-gradient(115deg, #fff 20%, #edf4ed);
+    }
+    .welcome h2 { margin: 0 0 7px; font-size: 19px; letter-spacing: -.025em; }
+    .welcome p { max-width: 660px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
+    .welcome-tip { padding-left: 20px; border-left: 1px solid #d6e0d5; color: var(--muted); font-size: 12px; line-height: 1.65; }
+    .welcome-tip strong { display: block; margin-bottom: 4px; color: var(--green); }
+
+    .bookbar, .workspace { border: 1px solid var(--line); border-radius: 15px; background: var(--paper); box-shadow: var(--shadow); }
+    .bookbar { display: flex; align-items: center; gap: 22px; min-height: 94px; margin-bottom: 16px; padding: 16px 20px; }
+    .book-info { flex: 1; min-width: 180px; }
+    .eyebrow { color: var(--muted); font-size: 10px; font-weight: 750; letter-spacing: .11em; text-transform: uppercase; }
+    .book-info h2 { overflow: hidden; margin: 4px 0 3px; font-size: 17px; text-overflow: ellipsis; white-space: nowrap; }
+    .book-info p { margin: 0; color: var(--muted); font-size: 12px; }
+    .progress { width: min(280px, 28vw); flex: 0 1 280px; }
+    .progress-head { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 8px; color: var(--muted); font-size: 11px; }
+    .progress-head strong { color: var(--ink); }
+    .progress-track { height: 7px; overflow: hidden; border-radius: 99px; background: #edf0ec; }
+    .progress-fill { width: 0; height: 100%; border-radius: inherit; background: var(--green); transition: width .25s ease; }
+
+    .workspace { overflow: hidden; }
+    .workspace-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 15px 20px; border-bottom: 1px solid var(--line); background: #fcfdfb;
+    }
+    .navigation { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .select-wrap { display: grid; gap: 4px; min-width: 0; }
+    .select-wrap label { color: var(--muted); font-size: 10px; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+    select { width: 100%; min-width: 170px; height: 36px; padding: 0 30px 0 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font-size: 12px; }
+    #sectionSelect { max-width: 350px; }
+    .jump-buttons { display: flex; gap: 5px; padding-top: 15px; }
+    .saved-status { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 11px; white-space: nowrap; }
+    .saved-dot { width: 7px; height: 7px; border-radius: 50%; background: #46a16a; }
+
+    .panes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 590px; }
+    .pane { display: flex; min-width: 0; flex-direction: column; }
+    .pane + .pane { border-left: 1px solid var(--line); }
+    .pane-heading { display: flex; align-items: center; justify-content: space-between; min-height: 54px; padding: 0 19px; border-bottom: 1px solid #edf0ec; }
+    .pane-heading h3 { margin: 0; font-size: 12px; font-weight: 750; }
+    .pane-heading span { color: var(--muted); font-size: 11px; }
+    .source-body { overflow: auto; max-height: 690px; padding: 22px clamp(18px, 2.5vw, 32px); }
+    .source-meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin-bottom: 18px; }
+    .chip { display: inline-flex; padding: 5px 8px; border: 1px solid #e4e9e3; border-radius: 99px; color: #536157; background: #f8faf7; font-size: 10px; }
+    .source-text { color: #303b33; font-family: Georgia, "Times New Roman", serif; font-size: 15px; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .source-empty { color: var(--muted); font-family: inherit; font-size: 13px; }
+
+    .editor-toolbar { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; padding: 9px 13px; border-bottom: 1px solid #edf0ec; }
+    .toolbar-spacer { flex: 1; }
+    .mode-tabs { display: flex; gap: 3px; padding: 3px; border: 1px solid #e6ebe5; border-radius: 9px; background: #f5f7f4; }
+    .mode-tab { padding: 6px 10px; border: 0; border-radius: 6px; color: var(--muted); background: transparent; font-size: 11px; font-weight: 650; }
+    .mode-tab[aria-selected="true"] { color: var(--green); background: #fff; box-shadow: 0 1px 3px rgba(32, 43, 37, .12); }
+    .editor-content { display: flex; flex: 1; min-height: 0; flex-direction: column; }
+    textarea {
+      display: block; width: 100%; min-height: 490px; flex: 1; resize: vertical; padding: 22px 24px;
+      border: 0; border-radius: 0; color: #24352b; background: #fff; font-family: "Cascadia Code", Consolas, monospace;
+      font-size: 13px; line-height: 1.75; tab-size: 2;
+    }
+    textarea::placeholder { color: #a3ada4; }
+    .preview {
+      display: none; overflow: auto; min-height: 490px; flex: 1; padding: 24px clamp(20px, 3vw, 36px);
+      color: #29352d; font-family: Georgia, "Times New Roman", serif; font-size: 15px; line-height: 1.8;
+    }
+    .preview.active { display: block; }
+    .preview h1, .preview h2, .preview h3, .preview h4 { color: #223b2c; font-family: Inter, ui-sans-serif, system-ui, sans-serif; line-height: 1.3; }
+    .preview h1 { font-size: 1.7em; }
+    .preview h2 { font-size: 1.45em; }
+    .preview h3 { font-size: 1.2em; }
+    .preview p { margin: 0 0 1em; }
+    .preview blockquote { margin: 1em 0; padding: 2px 0 2px 16px; border-left: 3px solid var(--gold); color: #58665c; }
+    .preview ul, .preview ol { padding-left: 1.6em; }
+    .preview pre { overflow: auto; padding: 13px; border-radius: 8px; background: #f3f5f2; font-family: Consolas, monospace; font-size: 12px; }
+    .preview code { padding: .12em .3em; border-radius: 4px; background: #f1f3ef; font-family: Consolas, monospace; font-size: .88em; }
+    .preview pre code { padding: 0; background: transparent; }
+    .preview hr { border: 0; border-top: 1px solid var(--line); }
+    .preview table { width: 100%; border-collapse: collapse; font-size: .9em; }
+    .preview th, .preview td { padding: 7px 9px; border: 1px solid var(--line); text-align: left; }
+    .preview th { background: #f4f7f3; }
+    .editor-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 17px; border-top: 1px solid #edf0ec; color: var(--muted); font-size: 10px; }
+    .keyboard-hint kbd { padding: 2px 5px; border: 1px solid var(--line); border-radius: 4px; background: #fafbf9; font: inherit; }
+    .toast { position: fixed; right: 22px; bottom: 22px; z-index: 4; max-width: min(380px, calc(100vw - 32px)); padding: 12px 16px; border-radius: 10px; color: #fff; background: #263d30; box-shadow: var(--shadow); font-size: 13px; opacity: 0; pointer-events: none; transform: translateY(8px); transition: .2s ease; }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .empty-state { display: grid; min-height: 380px; place-content: center; padding: 30px; text-align: center; }
+    .empty-state .icon { display: grid; place-items: center; width: 52px; height: 52px; margin: 0 auto 15px; border-radius: 16px; color: var(--green); background: var(--green-soft); font-size: 23px; }
+    .empty-state h2 { margin: 0 0 7px; font-size: 18px; }
+    .empty-state p { max-width: 450px; margin: 0 auto 18px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 850px) {
+      .welcome { grid-template-columns: 1fr; gap: 16px; }
+      .welcome-tip { padding: 0; border: 0; }
+      .bookbar { flex-wrap: wrap; gap: 14px; }
+      .progress { width: 100%; flex-basis: 100%; }
+      .panes { grid-template-columns: 1fr; }
+      .pane + .pane { border-top: 1px solid var(--line); border-left: 0; }
+      .source-body { max-height: 420px; }
+      textarea, .preview { min-height: 370px; }
+    }
+    @media (max-width: 580px) {
+      .app { padding: 16px 12px 26px; }
+      .topbar { align-items: flex-start; flex-direction: column; }
+      .actions { justify-content: flex-start; }
+      .welcome { padding: 19px; }
+      .bookbar { align-items: flex-start; padding: 15px; }
+      .book-info { width: 100%; }
+      .workspace-head { align-items: flex-start; flex-direction: column; padding: 13px; }
+      .navigation { width: 100%; flex-wrap: wrap; }
+      .select-wrap { flex: 1 1 100%; }
+      #sectionSelect { max-width: none; }
+      .jump-buttons { padding-top: 0; }
+      .saved-status { align-self: flex-end; }
+      .pane-heading { padding: 0 13px; }
+      .editor-toolbar { gap: 4px; padding: 8px; }
+      .button.icon { width: 34px; }
+      .editor-footer { align-items: flex-start; flex-direction: column; padding: 10px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">✎</div>
+        <div>
+          <h1>Book Translation Studio</h1>
+          <p>A focused workspace for translating source books</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="button" id="openBookButton" type="button">Open book JSON</button>
+        <button class="button" id="openDraftButton" type="button" disabled>Import draft</button>
+        <button class="button" id="exportDraftButton" type="button" disabled>Save draft</button>
+        <button class="button" id="exportJsonButton" type="button" disabled>Export JSON</button>
+        <button class="button primary" id="exportMarkdownButton" type="button" disabled>Export Markdown</button>
+        <input class="file-input" id="bookFile" type="file" accept=".json,application/json">
+        <input class="file-input" id="draftFile" type="file" accept=".json,application/json">
+      </div>
+    </header>
+
+    <section class="welcome" id="welcome">
+      <div>
+        <h2>Start with a source book</h2>
+        <p>Open a JSON book from <strong>content/books</strong>. The source stays read-only while you translate one section at a time. Your work is saved in this browser as you write.</p>
+      </div>
+      <div class="welcome-tip">
+        <strong>Markdown, your way</strong>
+        Use headings, lists, quotations, links, tables, and inline formatting. Switch to Preview whenever you want to check the rendered result.
+      </div>
+    </section>
+
+    <section class="bookbar" id="bookbar" hidden aria-label="Book and progress">
+      <div class="book-info">
+        <div class="eyebrow">Current source</div>
+        <h2 id="bookTitle"></h2>
+        <p id="bookDetails"></p>
+      </div>
+      <div class="progress">
+        <div class="progress-head"><span>Translation progress</span><strong id="progressLabel">0 / 0 topics</strong></div>
+        <div class="progress-track" role="progressbar" aria-label="Translated topics" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace" id="workspace" hidden aria-label="Translation workspace">
+      <div class="workspace-head">
+        <div class="navigation">
+          <div class="select-wrap">
+            <label for="sectionSelect">Topic</label>
+            <select id="sectionSelect"></select>
+          </div>
+          <div class="jump-buttons">
+            <button class="button icon" id="previousButton" type="button" title="Previous topic" aria-label="Previous topic">←</button>
+            <button class="button icon" id="nextButton" type="button" title="Next topic" aria-label="Next topic">→</button>
+          </div>
+          <button class="button small" id="mergeTopicsButton" type="button" disabled title="Merge this topic with the next topic">Merge with next topic</button>
+          <button class="button small" id="splitTopicsButton" type="button" hidden>Split topics</button>
+        </div>
+        <div class="saved-status" aria-live="polite"><span class="saved-dot"></span><span id="saveStatus">Saved in this browser</span></div>
+      </div>
+
+      <div class="panes">
+        <section class="pane" aria-label="Source text">
+          <div class="pane-heading">
+            <h3>Topic source</h3>
+            <div class="navigation">
+              <span id="sourceCounter"></span>
+              <button class="button small" id="copySourceButton" type="button" disabled>Copy source</button>
+            </div>
+          </div>
+          <div class="source-body">
+            <div class="source-meta" id="sourceMeta"></div>
+            <div class="source-text" id="sourceText"></div>
+          </div>
+        </section>
+        <section class="pane" aria-label="Translation editor">
+          <div class="pane-heading"><h3>Your translation</h3><span>Markdown supported</span></div>
+          <div class="editor-toolbar" aria-label="Markdown formatting">
+            <button class="button icon small" type="button" data-before="**" data-after="**" title="Bold (Ctrl+B)" aria-label="Bold"><strong>B</strong></button>
+            <button class="button icon small" type="button" data-before="*" data-after="*" title="Italic (Ctrl+I)" aria-label="Italic"><em>I</em></button>
+            <button class="button icon small" type="button" data-before="## " data-after="" data-line="true" title="Heading" aria-label="Heading">H</button>
+            <button class="button icon small" type="button" data-before="> " data-after="" data-line="true" title="Quote" aria-label="Quote">❞</button>
+            <button class="button icon small" type="button" data-before="- " data-after="" data-line="true" title="Bullet list" aria-label="Bullet list">•</button>
+            <button class="button icon small" type="button" data-before="1. " data-after="" data-line="true" title="Numbered list" aria-label="Numbered list">1.</button>
+            <button class="button icon small" type="button" data-before="[" data-after="](https://)" title="Link" aria-label="Insert link">↗</button>
+            <span class="toolbar-spacer"></span>
+            <div class="mode-tabs" role="tablist" aria-label="Editor mode">
+              <button class="mode-tab" id="editTab" role="tab" aria-selected="true" type="button">Write</button>
+              <button class="mode-tab" id="previewTab" role="tab" aria-selected="false" type="button">Preview</button>
+            </div>
+          </div>
+          <div class="editor-content">
+            <textarea id="translationInput" aria-label="Section translation in Markdown" placeholder="Write this section’s translation in Markdown…&#10;&#10;Use ## for a heading, **bold**, *italic*, > for a quotation, or - for a list." spellcheck="true" disabled></textarea>
+            <article class="preview" id="preview" aria-label="Rendered Markdown preview"></article>
+          </div>
+          <div class="editor-footer">
+            <span id="wordCount">0 words · 0 characters</span>
+            <span class="keyboard-hint">Shortcuts: <kbd>Ctrl</kbd> + <kbd>B</kbd> bold · <kbd>Ctrl</kbd> + <kbd>I</kbd> italic</span>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="workspace empty-state" id="emptyState">
+      <div>
+        <div class="icon" aria-hidden="true">▤</div>
+        <h2>Your translation desk is ready</h2>
+        <p>Choose a book JSON to browse its sections and translate each section as a whole. No source files are modified.</p>
+        <button class="button primary" id="emptyOpenButton" type="button">Choose a book</button>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const $ = (id) => document.getElementById(id);
+      const bookFile = $("bookFile");
+      const draftFile = $("draftFile");
+      const input = $("translationInput");
+      const state = { book: null, sections: [], topicGroups: [], currentGroup: 0, entries: {}, mode: "write", saveTimer: null, toastTimer: null };
+      const sourceKey = (group) => group.length === 1 ? String(group[0]) : `merged:${group.join(",")}`;
+
+      function areValidTopicGroups(groups, sectionCount) {
+        if (!Array.isArray(groups) || groups.some((group) => !Array.isArray(group) || !group.length)) return false;
+        const indexes = groups.flat();
+        return indexes.length === sectionCount &&
+          indexes.every((index, position) => Number.isInteger(index) && index === position) &&
+          groups.every((group) => group.every((index, position) => position === 0 || index === group[position - 1] + 1));
+      }
+
+      function topicTitle(group) {
+        return group.map((index) => state.sections[index].title || `Topic ${index + 1}`).join(" + ");
+      }
+
+      function topicLabel(group) {
+        const start = group[0] + 1;
+        const end = group[group.length - 1] + 1;
+        const number = start === end ? String(start).padStart(2, "0") : `${String(start).padStart(2, "0")}–${String(end).padStart(2, "0")}`;
+        const title = `${number} · ${topicTitle(group)}`;
+        return state.entries[sourceKey(group)]?.trim() ? `✓ ${title}` : title;
+      }
+
+      function notify(message) {
+        const toast = $("toast");
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(state.toastTimer);
+        state.toastTimer = setTimeout(() => toast.classList.remove("show"), 2800);
+      }
+
+      function setSaveStatus(message, failed) {
+        $("saveStatus").textContent = message;
+        $("saveStatus").style.color = failed ? "#a64235" : "";
+        document.querySelector(".saved-dot").style.background = failed ? "#c44f42" : "";
+      }
+
+      function safeBookName(value) {
+        return String(value || "book").normalize("NFKD").replace(/[^a-zA-Z0-9_-]+/g, "-").replace(/^-|-$/g, "").toLowerCase() || "book";
+      }
+
+      function isBook(value) {
+        return value && typeof value === "object" && typeof value.title === "string" && Array.isArray(value.sections) &&
+          value.sections.every((section) => section && typeof section === "object" && Array.isArray(section.blocks) &&
+            section.blocks.every((block) => block && typeof block.text === "string"));
+      }
+
+      function bookDraftKey() {
+        return `book-translation-studio:sectionwise:${state.book.slug || safeBookName(state.book.title)}`;
+      }
+
+      function flushDraft() {
+        if (!state.book) return;
+        clearTimeout(state.saveTimer);
+        state.saveTimer = null;
+        try {
+          localStorage.setItem(bookDraftKey(), JSON.stringify({
+            format: "book-translation-studio-draft",
+            version: 3,
+            bookSlug: state.book.slug || safeBookName(state.book.title),
+            bookTitle: state.book.title,
+            updatedAt: new Date().toISOString(),
+            topicGroups: state.topicGroups,
+            entries: state.entries
+          }));
+          setSaveStatus("Saved in this browser", false);
+        } catch (error) {
+          console.error("Could not save the browser draft.", error);
+          setSaveStatus("Browser storage unavailable", true);
+          notify("This browser could not save your draft. Use Save draft to download a backup.");
+        }
+      }
+
+      function loadBook(book, fileName) {
+        if (!isBook(book)) throw new Error("This JSON does not look like a supported source book. It must include a title and sections with text blocks.");
+        if (!book.sections.length || book.sections.some((section) => !section.blocks.length)) {
+          throw new Error("This book has no section content to edit.");
+        }
+        flushDraft();
+        state.book = book;
+        state.sections = book.sections;
+        state.topicGroups = book.sections.map((_, index) => [index]);
+        state.currentGroup = 0;
+        state.entries = {};
+        try {
+          const saved = localStorage.getItem(bookDraftKey());
+          if (saved) {
+            const draft = JSON.parse(saved);
+            if (draft && draft.format === "book-translation-studio-draft" && [2, 3].includes(draft.version) &&
+              draft.bookSlug === (book.slug || safeBookName(book.title)) && draft.entries && typeof draft.entries === "object") {
+              state.entries = draft.entries;
+              if (draft.version === 3 && areValidTopicGroups(draft.topicGroups, book.sections.length)) {
+                state.topicGroups = draft.topicGroups;
+              }
+            }
+          }
+        } catch (error) {
+          console.error("Could not restore the browser draft.", error);
+          notify("Could not restore the saved draft. You can import a draft backup.");
+        }
+
+        $("welcome").hidden = true;
+        $("emptyState").hidden = true;
+        $("bookbar").hidden = false;
+        $("workspace").hidden = false;
+        $("bookTitle").textContent = book.title;
+        $("bookDetails").textContent = [book.author, book.language, fileName].filter(Boolean).join(" · ");
+        $("exportDraftButton").disabled = false;
+        $("exportJsonButton").disabled = false;
+        $("exportMarkdownButton").disabled = false;
+        $("openDraftButton").disabled = false;
+        buildSectionOptions();
+        renderCurrentSection();
+        updateProgress();
+        setSaveStatus("Saved in this browser", false);
+      }
+
+      function buildSectionOptions() {
+        const select = $("sectionSelect");
+        select.replaceChildren();
+        state.topicGroups.forEach((group, index) => {
+          const option = document.createElement("option");
+          option.value = String(index);
+          option.textContent = topicLabel(group);
+          select.append(option);
+        });
+      }
+
+      function updateCurrentTopicOption() {
+        const group = state.topicGroups[state.currentGroup];
+        const option = $("sectionSelect").options[state.currentGroup];
+        if (option) option.textContent = topicLabel(group);
+      }
+
+      function saveCurrentEntry() {
+        if (!state.book) return;
+        const group = state.topicGroups[state.currentGroup];
+        const key = sourceKey(group);
+        const value = input.value;
+        if (value.trim()) state.entries[key] = value;
+        else delete state.entries[key];
+        updateProgress();
+        updateCurrentTopicOption();
+        setSaveStatus("Saving…", false);
+        clearTimeout(state.saveTimer);
+        state.saveTimer = setTimeout(() => {
+          try {
+            localStorage.setItem(bookDraftKey(), JSON.stringify({
+              format: "book-translation-studio-draft",
+              version: 3,
+              bookSlug: state.book.slug || safeBookName(state.book.title),
+              bookTitle: state.book.title,
+              updatedAt: new Date().toISOString(),
+              topicGroups: state.topicGroups,
+              entries: state.entries
+            }));
+            setSaveStatus("Saved in this browser", false);
+          } catch (error) {
+            console.error("Could not save the browser draft.", error);
+            setSaveStatus("Browser storage unavailable", true);
+            notify("This browser could not save your draft. Use Save draft to download a backup.");
+          }
+        }, 250);
+      }
+
+      function renderCurrentSection() {
+        const group = state.topicGroups[state.currentGroup];
+        if (!group) return;
+        const topics = group.map((index) => state.sections[index]);
+        $("sectionSelect").value = String(state.currentGroup);
+        $("sourceCounter").textContent = `${topics.reduce((count, topic) => count + topic.blocks.length, 0)} source excerpts`;
+        $("sourceMeta").replaceChildren();
+        const firstTopic = topics[0];
+        const lastTopic = topics[topics.length - 1];
+        const firstBlock = firstTopic.blocks[0];
+        const lastBlock = lastTopic.blocks[lastTopic.blocks.length - 1];
+        const printedStarts = topics.map((topic) => topic.startPrintedPage ?? topic.blocks[0].printedPage).filter((page) => page != null);
+        const printedEnds = topics.map((topic) => topic.endPrintedPage ?? topic.blocks[topic.blocks.length - 1].printedPage).filter((page) => page != null);
+        const pdfStarts = topics.map((topic) => topic.startPdfPage ?? topic.blocks[0].pdfPage).filter((page) => page != null);
+        const pdfEnds = topics.map((topic) => topic.endPdfPage ?? topic.blocks[topic.blocks.length - 1].pdfPage).filter((page) => page != null);
+        const printedStart = printedStarts.length ? Math.min(...printedStarts) : firstBlock.printedPage;
+        const printedEnd = printedEnds.length ? Math.max(...printedEnds) : lastBlock.printedPage;
+        const pdfStart = pdfStarts.length ? Math.min(...pdfStarts) : firstBlock.pdfPage;
+        const pdfEnd = pdfEnds.length ? Math.max(...pdfEnds) : lastBlock.pdfPage;
+        [
+          group.length > 1 ? `Topics ${group[0] + 1} to ${group[group.length - 1] + 1}` : `Topic ${firstTopic.sectionNo || group[0] + 1}`,
+          printedStart != null ? `Printed pages ${printedStart} to ${printedEnd ?? printedStart}` : null,
+          pdfStart != null ? `PDF pages ${pdfStart} to ${pdfEnd ?? pdfStart}` : null
+        ].filter(Boolean).forEach((label) => {
+          const chip = document.createElement("span");
+          chip.className = "chip";
+          chip.textContent = label;
+          $("sourceMeta").append(chip);
+        });
+        const source = topics.map((topic) => {
+          const text = topic.blocks.map((block) => {
+            const location = [
+              block.printedPage != null ? `Printed page ${block.printedPage}` : null,
+              block.pdfPage != null ? `PDF page ${block.pdfPage}` : null
+            ].filter(Boolean).join(" · ");
+            return `${location ? `[${location}]\n\n` : ""}${block.text}`;
+          }).join("\n\n");
+          return group.length > 1 ? `## ${topic.title || "Untitled topic"}\n\n${text}` : text;
+        }).join("\n\n");
+        $("sourceText").textContent = source;
+        $("sourceText").classList.toggle("source-empty", !source.trim());
+        $("copySourceButton").disabled = !source.trim();
+        input.value = state.entries[sourceKey(group)] || "";
+        $("mergeTopicsButton").disabled = state.currentGroup >= state.topicGroups.length - 1;
+        $("splitTopicsButton").hidden = group.length < 2;
+        input.disabled = false;
+        renderTranslation();
+        updateNavigation();
+      }
+
+      function updateNavigation() {
+        $("previousButton").disabled = state.currentGroup <= 0;
+        $("nextButton").disabled = state.currentGroup >= state.topicGroups.length - 1;
+      }
+
+      function moveSection(offset) {
+        const next = state.currentGroup + offset;
+        if (next < 0 || next >= state.topicGroups.length) return;
+        state.currentGroup = next;
+        renderCurrentSection();
+      }
+
+      function mergeWithNextTopic() {
+        const nextGroupIndex = state.currentGroup + 1;
+        if (nextGroupIndex >= state.topicGroups.length) return;
+        saveCurrentEntry();
+        const groupsToMerge = [state.topicGroups[state.currentGroup], state.topicGroups[nextGroupIndex]];
+        const mergedGroup = groupsToMerge.flat();
+        const mergedKey = sourceKey(mergedGroup);
+        if (!state.entries[mergedKey]) {
+          state.entries[mergedKey] = groupsToMerge.map((group) => {
+            const text = state.entries[sourceKey(group)];
+            return typeof text === "string" && text.trim()
+              ? `## ${topicTitle(group)}\n\n${text.trim()}`
+              : "";
+          }).filter(Boolean).join("\n\n");
+        }
+        state.topicGroups.splice(state.currentGroup, 2, mergedGroup);
+        buildSectionOptions();
+        renderCurrentSection();
+        updateProgress();
+        saveCurrentEntry();
+        notify("Topics merged. Their individual drafts are preserved.");
+      }
+
+      function splitCurrentTopics() {
+        const group = state.topicGroups[state.currentGroup];
+        if (!group || group.length < 2) return;
+        saveCurrentEntry();
+        state.topicGroups.splice(state.currentGroup, 1, ...group.map((index) => [index]));
+        buildSectionOptions();
+        renderCurrentSection();
+        updateProgress();
+        saveCurrentEntry();
+        notify("Topics split. Separate drafts are shown; merged-only edits stay in the merged draft.");
+      }
+
+      async function copySectionSource() {
+        const source = $("sourceText").textContent;
+        if (!source.trim()) {
+          notify("This section has no source text to copy.");
+          return;
+        }
+        try {
+          await navigator.clipboard.writeText(source);
+          notify("Section source copied.");
+        } catch (error) {
+          console.error("Could not copy the section source.", error);
+          notify("Could not copy the source. Check clipboard permissions and try again.");
+        }
+      }
+
+      function updateProgress() {
+        const total = state.sections.length;
+        const completed = state.topicGroups.reduce((count, group) => {
+          const value = state.entries[sourceKey(group)];
+          return count + (typeof value === "string" && value.trim() ? group.length : 0);
+        }, 0);
+        const percent = total ? Math.round((completed / total) * 100) : 0;
+        $("progressLabel").textContent = `${completed} / ${total} topics`;
+        $("progressFill").style.width = `${percent}%`;
+        $("progressTrack").setAttribute("aria-valuenow", String(percent));
+      }
+
+      function renderTranslation() {
+        const value = input.value;
+        const words = value.trim() ? value.trim().split(/\s+/).length : 0;
+        $("wordCount").textContent = `${words.toLocaleString()} ${words === 1 ? "word" : "words"} · ${value.length.toLocaleString()} characters`;
+        $("preview").innerHTML = renderMarkdown(value);
+        $("preview").classList.toggle("active", state.mode === "preview");
+        input.hidden = state.mode === "preview";
+        $("editTab").setAttribute("aria-selected", String(state.mode === "write"));
+        $("previewTab").setAttribute("aria-selected", String(state.mode === "preview"));
+      }
+
+      function escapeHtml(text) {
+        return text.replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
+      }
+
+      function safeLink(raw) {
+        try {
+          const url = new URL(raw, window.location.href);
+          return ["https:", "http:", "mailto:"].includes(url.protocol) ? escapeHtml(url.href) : null;
+        } catch {
+          return null;
+        }
+      }
+
+      function renderInline(text) {
+        let value = escapeHtml(text);
+        const tokens = [];
+        const stash = (html) => {
+          const marker = `\u0000${tokens.length}\u0000`;
+          tokens.push(html);
+          return marker;
+        };
+        value = value.replace(/`([^`]+)`/g, (_, code) => stash(`<code>${code}</code>`));
+        value = value.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (match, label, href) => {
+          const url = safeLink(href.replace(/&amp;/g, "&"));
+          return url ? stash(`<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`) : match;
+        });
+        value = value.replace(/\*\*(.+?)\*\*|__(.+?)__/g, (_, a, b) => `<strong>${a || b}</strong>`);
+        value = value.replace(/~~(.+?)~~/g, "<del>$1</del>");
+        value = value.replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, "$1<em>$2</em>");
+        value = value.replace(/(^|[^_])_([^_\n]+)_(?!_)/g, "$1<em>$2</em>");
+        return value.replace(/\u0000(\d+)\u0000/g, (_, index) => tokens[Number(index)]);
+      }
+
+      function splitTableRow(line) {
+        return line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((cell) => cell.trim());
+      }
+
+      function renderMarkdown(markdown) {
+        if (!markdown.trim()) return '<p class="source-empty">Your live preview will appear here as you write.</p>';
+        const lines = markdown.replace(/\r\n?/g, "\n").split("\n");
+        const output = [];
+        let i = 0;
+        while (i < lines.length) {
+          const line = lines[i];
+          if (!line.trim()) { i++; continue; }
+          if (/^\s*```/.test(line)) {
+            const code = [];
+            i++;
+            while (i < lines.length && !/^\s*```/.test(lines[i])) code.push(lines[i++]);
+            if (i < lines.length) i++;
+            output.push(`<pre><code>${escapeHtml(code.join("\n"))}</code></pre>`);
+            continue;
+          }
+          const heading = line.match(/^\s{0,3}(#{1,6})\s+(.+?)\s*#*\s*$/);
+          if (heading) {
+            const level = heading[1].length;
+            output.push(`<h${level}>${renderInline(heading[2])}</h${level}>`);
+            i++;
+            continue;
+          }
+          if (/^\s{0,3}((\*\s*){3,}|(-\s*){3,}|(_\s*){3,})$/.test(line)) {
+            output.push("<hr>");
+            i++;
+            continue;
+          }
+          if (i + 1 < lines.length && line.includes("|") && /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(lines[i + 1])) {
+            const headers = splitTableRow(line);
+            i += 2;
+            const rows = [];
+            while (i < lines.length && lines[i].includes("|") && lines[i].trim()) rows.push(splitTableRow(lines[i++]));
+            output.push(`<table><thead><tr>${headers.map((cell) => `<th>${renderInline(cell)}</th>`).join("")}</tr></thead><tbody>${rows.map((row) => `<tr>${headers.map((_, col) => `<td>${renderInline(row[col] || "")}</td>`).join("")}</tr>`).join("")}</tbody></table>`);
+            continue;
+          }
+          if (/^\s*>/.test(line)) {
+            const quote = [];
+            while (i < lines.length && /^\s*>/.test(lines[i])) quote.push(lines[i++].replace(/^\s*>\s?/, ""));
+            output.push(`<blockquote><p>${renderInline(quote.join(" "))}</p></blockquote>`);
+            continue;
+          }
+          const list = line.match(/^\s*(?:([-+*])|(\d+)\.)\s+(.+)$/);
+          if (list) {
+            const ordered = Boolean(list[2]);
+            const items = [];
+            while (i < lines.length) {
+              const item = lines[i].match(/^\s*(?:([-+*])|(\d+)\.)\s+(.+)$/);
+              if (!item || Boolean(item[2]) !== ordered) break;
+              items.push(`<li>${renderInline(item[3])}</li>`);
+              i++;
+            }
+            output.push(`<${ordered ? "ol" : "ul"}>${items.join("")}</${ordered ? "ol" : "ul"}>`);
+            continue;
+          }
+          const paragraph = [line.trim()];
+          i++;
+          while (i < lines.length && lines[i].trim() && !/^\s{0,3}(?:#{1,6}\s|>|```|([-+*]|\d+\.)\s)/.test(lines[i])) {
+            paragraph.push(lines[i++].trim());
+          }
+          output.push(`<p>${renderInline(paragraph.join(" "))}</p>`);
+        }
+        return output.join("\n");
+      }
+
+      function exportMarkdown() {
+        const sections = [];
+        state.topicGroups.forEach((group) => {
+          const text = state.entries[sourceKey(group)];
+          if (typeof text !== "string" || !text.trim()) return;
+          const topics = group.map((index) => state.sections[index]);
+          const title = topicTitle(group);
+          const sourcePages = [
+            topics.some((topic) => topic.startPrintedPage != null || topic.endPrintedPage != null)
+              ? `printed pages ${Math.min(...topics.map((topic) => topic.startPrintedPage ?? topic.endPrintedPage).filter((page) => page != null))} to ${Math.max(...topics.map((topic) => topic.endPrintedPage ?? topic.startPrintedPage).filter((page) => page != null))}`
+              : null,
+            topics.some((topic) => topic.startPdfPage != null || topic.endPdfPage != null)
+              ? `PDF pages ${Math.min(...topics.map((topic) => topic.startPdfPage ?? topic.endPdfPage).filter((page) => page != null))} to ${Math.max(...topics.map((topic) => topic.endPdfPage ?? topic.startPdfPage).filter((page) => page != null))}`
+              : null
+          ].filter(Boolean);
+          const sourceNote = sourcePages.length ? `<!-- Source: ${sourcePages.join("; ")} -->\n\n` : "";
+          sections.push(`## ${title}\n\n${sourceNote}${text.trim()}`);
+        });
+        if (!sections.length) {
+          notify("Write a translation before exporting.");
+          return;
+        }
+        const header = [`# ${state.book.title}`, state.book.author ? `\nBy ${state.book.author}` : "", `\n\n> Translation draft · ${state.book.language || "Source language not specified"}`].join("");
+        downloadFile(`${safeBookName(state.book.slug || state.book.title)}-translation.md`, `${header}\n\n${sections.join("\n\n---\n\n")}\n`, "text/markdown;charset=utf-8");
+        notify("Markdown translation exported.");
+      }
+
+      function exportJson() {
+        const translation = {
+          format: "book-translation-studio-translation",
+          version: 1,
+          book: {
+            slug: state.book.slug || safeBookName(state.book.title),
+            title: state.book.title,
+            author: state.book.author || null,
+            sourceLanguage: state.book.language || null
+          },
+          translationFormat: "markdown",
+          updatedAt: new Date().toISOString(),
+          sections: state.topicGroups.map((group) => {
+            const topics = group.map((index) => state.sections[index]);
+            const text = state.entries[sourceKey(group)] || "";
+            const printedStarts = topics.map((topic) => topic.startPrintedPage).filter((page) => page != null);
+            const printedEnds = topics.map((topic) => topic.endPrintedPage).filter((page) => page != null);
+            const pdfStarts = topics.map((topic) => topic.startPdfPage).filter((page) => page != null);
+            const pdfEnds = topics.map((topic) => topic.endPdfPage).filter((page) => page != null);
+            return {
+              sectionNo: topics[0].sectionNo || group[0] + 1,
+              topicNos: topics.map((topic, index) => topic.sectionNo || group[index] + 1),
+              slug: topics.length === 1 ? topics[0].slug || null : null,
+              title: topicTitle(group),
+              topics: topics.map((topic, index) => ({
+                sectionNo: topic.sectionNo || group[index] + 1,
+                slug: topic.slug || null,
+                title: topic.title || `Topic ${group[index] + 1}`
+              })),
+              startPdfPage: pdfStarts.length ? Math.min(...pdfStarts) : null,
+              endPdfPage: pdfEnds.length ? Math.max(...pdfEnds) : null,
+              startPrintedPage: printedStarts.length ? Math.min(...printedStarts) : null,
+              endPrintedPage: printedEnds.length ? Math.max(...printedEnds) : null,
+              translation: text,
+              translated: Boolean(text.trim())
+            };
+          })
+        };
+        downloadFile(
+          `${safeBookName(state.book.slug || state.book.title)}-translation.json`,
+          JSON.stringify(translation, null, 2),
+          "application/json;charset=utf-8"
+        );
+        notify("Section-wise translation JSON exported.");
+      }
+
+      function downloadFile(name, content, type) {
+        const blob = new Blob([content], { type });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = name;
+        document.body.append(link);
+        link.click();
+        link.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      function exportDraft() {
+        const draft = {
+          format: "book-translation-studio-draft",
+          version: 3,
+          bookSlug: state.book.slug || safeBookName(state.book.title),
+          bookTitle: state.book.title,
+          sourceLanguage: state.book.language || null,
+          updatedAt: new Date().toISOString(),
+          topicGroups: state.topicGroups,
+          entries: state.entries
+        };
+        downloadFile(`${safeBookName(state.book.slug || state.book.title)}-translation-draft.json`, JSON.stringify(draft, null, 2), "application/json;charset=utf-8");
+        notify("Draft backup downloaded.");
+      }
+
+      async function readJsonFile(file) {
+        if (!file) return null;
+        try {
+          return JSON.parse(await file.text());
+        } catch (error) {
+          throw new Error(`Could not read ${file.name} as JSON: ${error.message}`);
+        }
+      }
+
+      function insertFormatting(before, after, lineMode) {
+        if (input.disabled) return;
+        const start = input.selectionStart;
+        const end = input.selectionEnd;
+        let selection = input.value.slice(start, end);
+        let prefix = before;
+        if (lineMode) {
+          const lineStart = input.value.lastIndexOf("\n", start - 1) + 1;
+          prefix = input.value.slice(lineStart, start).trim() ? `\n${before}` : before;
+          selection = selection || "Text";
+        } else if (!selection) {
+          selection = "text";
+        }
+        const replacement = `${prefix}${selection}${after}`;
+        input.setRangeText(replacement, start, end, "select");
+        input.focus();
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+      }
+
+      $("openBookButton").addEventListener("click", () => bookFile.click());
+      $("emptyOpenButton").addEventListener("click", () => bookFile.click());
+      bookFile.addEventListener("change", async () => {
+        try {
+          const file = bookFile.files[0];
+          if (file) loadBook(await readJsonFile(file), file.name);
+        } catch (error) {
+          console.error(error);
+          notify(error.message);
+        } finally {
+          bookFile.value = "";
+        }
+      });
+      $("openDraftButton").addEventListener("click", () => draftFile.click());
+      draftFile.addEventListener("change", async () => {
+        try {
+          const file = draftFile.files[0];
+          if (!file) return;
+          const draft = await readJsonFile(file);
+          if (!draft || draft.format !== "book-translation-studio-draft" || ![2, 3].includes(draft.version) || !draft.entries || typeof draft.entries !== "object") {
+            throw new Error("This is not a supported Translation Studio draft backup.");
+          }
+          const expected = state.book.slug || safeBookName(state.book.title);
+          if (draft.bookSlug !== expected) throw new Error(`This draft belongs to "${draft.bookTitle || draft.bookSlug}", not the currently open book.`);
+          state.entries = { ...state.entries, ...draft.entries };
+          state.topicGroups = draft.version === 3 && areValidTopicGroups(draft.topicGroups, state.sections.length)
+            ? draft.topicGroups
+            : state.sections.map((_, index) => [index]);
+          state.currentGroup = 0;
+          buildSectionOptions();
+          renderCurrentSection();
+          updateProgress();
+          saveCurrentEntry();
+          notify("Draft imported.");
+        } catch (error) {
+          console.error(error);
+          notify(error.message);
+        } finally {
+          draftFile.value = "";
+        }
+      });
+      $("exportDraftButton").addEventListener("click", exportDraft);
+      $("exportJsonButton").addEventListener("click", exportJson);
+      $("exportMarkdownButton").addEventListener("click", exportMarkdown);
+      $("sectionSelect").addEventListener("change", (event) => {
+        saveCurrentEntry();
+        state.currentGroup = Number(event.target.value);
+        renderCurrentSection();
+      });
+      $("mergeTopicsButton").addEventListener("click", mergeWithNextTopic);
+      $("splitTopicsButton").addEventListener("click", splitCurrentTopics);
+      $("copySourceButton").addEventListener("click", copySectionSource);
+      $("previousButton").addEventListener("click", () => { saveCurrentEntry(); moveSection(-1); });
+      $("nextButton").addEventListener("click", () => { saveCurrentEntry(); moveSection(1); });
+      input.addEventListener("input", () => {
+        renderTranslation();
+        saveCurrentEntry();
+      });
+      $("editTab").addEventListener("click", () => { state.mode = "write"; renderTranslation(); input.focus(); });
+      $("previewTab").addEventListener("click", () => { state.mode = "preview"; renderTranslation(); });
+      document.querySelectorAll("[data-before]").forEach((button) => {
+        button.addEventListener("click", () => insertFormatting(button.dataset.before, button.dataset.after || "", button.dataset.line === "true"));
+      });
+      input.addEventListener("keydown", (event) => {
+        if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "b") {
+          event.preventDefault();
+          insertFormatting("**", "**", false);
+        } else if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "i") {
+          event.preventDefault();
+          insertFormatting("*", "*", false);
+        } else if (event.key === "Tab") {
+          event.preventDefault();
+          input.setRangeText("  ", input.selectionStart, input.selectionEnd, "end");
+          input.dispatchEvent(new Event("input", { bubbles: true }));
+        }
+      });
+
+      window.addEventListener("beforeunload", () => {
+        flushDraft();
+      });
+    })();
+  </script>
+</body>
+</html>
