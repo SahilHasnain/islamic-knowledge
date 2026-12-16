@@ -1,0 +1,37 @@
+--- seq 1 heading pdf=10 printed=1
+(1)
+
+--- seq 2 poem pdf=10 printed=1
+Peshe Haq Muzda Shafa'at Ka Sunate Jayengey
+
+--- seq 3 poem pdf=10 printed=1
+Aap Rote Jayengey Hum Ko Hansaate Jayengey
+
+--- seq 4 glossary pdf=10 printed=1
+Mushkil Alfaz :-
+
+--- seq 5 glossary_item pdf=10 printed=1
+1) Peshe Haq = Allah Ke Saamne
+2) Muzda = Khushkhabri
+3) Shafa'at = Sifaarish
+
+--- seq 6 explanation pdf=10 printed=1
+Mafhoom :-
+Baroz E Qiyamat Hamare Aaqa ﷺ Khuda Ki
+Bargah Me Humien Shafa'at Ka Muzda E Jaan Fiza
+(Khushkhabri) Sunayengey. Dare Huwe Dilo'n Ko
+Sukoon Aajega Phir Jab Ummat Sooye Jannat Rawaan
+Hogi To Manzar Ye Hoga Ke Hu
+
+--- seq 7 poem pdf=10 printed=1
+Dil Nikal Jaane Ki Ja Hai Aah Kin Aankho'n Se
+
+--- seq 8 poem pdf=10 printed=1
+Woh
+
+--- seq 9 poem pdf=10 printed=1
+Hum Se Pyaaso'n Ke Liye Darya Bahate Jayengey
+
+--- seq 10 glossary pdf=11 printed=2
+Mushkil Alfaz :-
+

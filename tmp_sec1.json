@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "section_id": 1,
+    "sequence_no": 1,
+    "block_type": "heading",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "t": "(1)"
+  },
+  {
+    "id": 2,
+    "section_id": 1,
+    "sequence_no": 2,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "t": "Peshe Haq Muzda Shafa'at Ka Sunate Jayengey"
+  },
+  {
+    "id": 3,
+    "section_id": 1,
+    "sequence_no": 3,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "t": "Aap Rote Jayengey Hum Ko Hansaate Jayengey"
+  },
+  {
+    "id": 4,
+    "section_id": 1,
+    "sequence_no": 4,
+    "block_type": "glossary",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "t": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 5,
+    "section_id": 1,
+    "sequence_no": 5,
+    "block_type": "glossary_item",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "t": "1) Peshe Haq = Allah Ke Saamne\n2) Muzda = Khushkhabri\n3) Shafa'at = Sifaarish"
+  },
+  {
+    "id": 6,
+    "section_id": 1,
+    "sequence_no": 6,
+    "block_type": "explanation",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "t": "Mafhoom :-\nBaroz E Qiyamat Hamare Aaqa ﷺ Khuda Ki\nBargah Me Humien Shafa'at Ka M"
+  },
+  {
+    "id": 7,
+    "section_id": 1,
+    "sequence_no": 7,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "t": "Dil Nikal Jaane Ki Ja Hai Aah Kin Aankho'n Se"
+  },
+  {
+    "id": 8,
+    "section_id": 1,
+    "sequence_no": 8,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "t": "Woh"
+  },
+  {
+    "id": 9,
+    "section_id": 1,
+    "sequence_no": 9,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "t": "Hum Se Pyaaso'n Ke Liye Darya Bahate Jayengey"
+  },
+  {
+    "id": 10,
+    "section_id": 1,
+    "sequence_no": 10,
+    "block_type": "glossary",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "t": "Mushkil Alfaz :-"
+  }
+]

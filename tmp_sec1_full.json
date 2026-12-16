@@ -1,0 +1,794 @@
+[
+  {
+    "id": 1,
+    "sequence_no": 1,
+    "block_type": "heading",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "(1)"
+  },
+  {
+    "id": 2,
+    "sequence_no": 2,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "Peshe Haq Muzda Shafa'at Ka Sunate Jayengey"
+  },
+  {
+    "id": 3,
+    "sequence_no": 3,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "Aap Rote Jayengey Hum Ko Hansaate Jayengey"
+  },
+  {
+    "id": 4,
+    "sequence_no": 4,
+    "block_type": "glossary",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 5,
+    "sequence_no": 5,
+    "block_type": "glossary_item",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "1) Peshe Haq = Allah Ke Saamne\n2) Muzda = Khushkhabri\n3) Shafa'at = Sifaarish"
+  },
+  {
+    "id": 6,
+    "sequence_no": 6,
+    "block_type": "explanation",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "Mafhoom :-\nBaroz E Qiyamat Hamare Aaqa ﷺ Khuda Ki\nBargah Me Humien Shafa'at Ka Muzda E Jaan Fiza\n(Khushkhabri) Sunayengey. Dare Huwe Dilo'n Ko\nSukoon Aajega Phir Jab Ummat Sooye Jannat Rawaan\nHogi To Manzar Ye Hoga Ke Huzoor Khud To Rote\nHongey ( Ummat Ke Liye Allah Ki Bargah Me Rona)\nAur Ummat Ki Bakshish Ki Khushi Me Hansi Huyi\nUmmat Jannat Ki Taraf Rawaan Dawaan Hogi."
+  },
+  {
+    "id": 7,
+    "sequence_no": 7,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "Dil Nikal Jaane Ki Ja Hai Aah Kin Aankho'n Se"
+  },
+  {
+    "id": 8,
+    "sequence_no": 8,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "Woh"
+  },
+  {
+    "id": 9,
+    "sequence_no": 9,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "Hum Se Pyaaso'n Ke Liye Darya Bahate Jayengey"
+  },
+  {
+    "id": 10,
+    "sequence_no": 10,
+    "block_type": "glossary",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 11,
+    "sequence_no": 11,
+    "block_type": "glossary_item",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "text": "1) Ja = Jagah\n2) Hum Se = Humare Jaise\n3) Bahana = Chalana"
+  },
+  {
+    "id": 12,
+    "sequence_no": 12,
+    "block_type": "explanation",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "text": "Mafhoom :-\nHamara Kaleja Phat Kyun Nahi Jaata ( Jab Ye\nManzoor Tasawwur Me Aaye) Ke Hamare Aaqa ﷺ\nHum Jaise Nikammo'n Ke Liye Apni Pyaari Aur\nSarmageen Aankhon Se Aansuon Ka Darya Baha Rahe\nHongey."
+  },
+  {
+    "id": 13,
+    "sequence_no": 13,
+    "block_type": "poem",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "text": "Kusthgaane Garmi E Mehshar Ko Wo Jaan E"
+  },
+  {
+    "id": 14,
+    "sequence_no": 14,
+    "block_type": "poem",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "text": "Maseeh"
+  },
+  {
+    "id": 15,
+    "sequence_no": 15,
+    "block_type": "poem",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "text": "Aaj Daaman Ki Hawaa De Kar Jilaate Jayengey"
+  },
+  {
+    "id": 16,
+    "sequence_no": 16,
+    "block_type": "glossary",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 17,
+    "sequence_no": 17,
+    "block_type": "glossary_item",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "text": "1) Kushtgaane = Maqtool\n2) Garmi E Mehshar = Qiyamat Ki Dhoop Aur Garmi\n3)Jaan E Maseeh = Hazrath E Isa Alaihissalam Ki Jaan"
+  },
+  {
+    "id": 18,
+    "sequence_no": 18,
+    "block_type": "explanation",
+    "pdf_page": 11,
+    "printed_page": 2,
+    "text": "Mafhoom :-\nAllah! Allah! Mehshar Ki Qiyamat Ki Garmi Me\nJab Jism Jhalas Kar Murda Ho Chuke Hongey Wo Jaan\nE Maseeh, Rehmat E Aalam ﷺ Apne Daaman E\nRehmat Ki Hawa De Kar Un Murdo'n Ko Zinda Farma\nRahe Hongey, Yaani Shafa'at Farma Kar Us Museebat\nSe Chuda Rahe Hongey."
+  },
+  {
+    "id": 19,
+    "sequence_no": 19,
+    "block_type": "poem",
+    "pdf_page": 12,
+    "printed_page": 3,
+    "text": "Gul Khile Ga Aaj Ye Un Ki Naseem E Faiz Se"
+  },
+  {
+    "id": 20,
+    "sequence_no": 20,
+    "block_type": "poem",
+    "pdf_page": 12,
+    "printed_page": 3,
+    "text": "Khoon Rote Aayengey Hum Muskurate Jayengey"
+  },
+  {
+    "id": 21,
+    "sequence_no": 21,
+    "block_type": "glossary",
+    "pdf_page": 12,
+    "printed_page": 3,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 22,
+    "sequence_no": 22,
+    "block_type": "glossary_item",
+    "pdf_page": 12,
+    "printed_page": 3,
+    "text": "1) Naseem E Faiz = Bakhshish Ki Khushbudaar Hawa\n2) Khoon Rona = Khoob Gid Gida Kar Rona"
+  },
+  {
+    "id": 23,
+    "sequence_no": 23,
+    "block_type": "explanation",
+    "pdf_page": 12,
+    "printed_page": 3,
+    "text": "Mafhoom :-\nJab Aaqa Kareem ﷺ Ke Faiz O Karam Se\nThandi O Khushbudaar Hawa Chalegi To Murjaye\nHuwe Chehre Phool Ki Tarah Khil Jayengey To Hum\nGunahgar Maidan E Mehshar Me Aaye To Khauf Ke\nMaare Rote Rote Ab Jannat Ki Taraf Khoob\nKhushiyaan Manate Ja Rahe Hain."
+  },
+  {
+    "id": 24,
+    "sequence_no": 24,
+    "block_type": "poem",
+    "pdf_page": 12,
+    "printed_page": 3,
+    "text": "Haan Chalo Hasrat Zado'n Sunte Hain Wo Din Aaj"
+  },
+  {
+    "id": 25,
+    "sequence_no": 25,
+    "block_type": "poem",
+    "pdf_page": 12,
+    "printed_page": 3,
+    "text": "Hai"
+  },
+  {
+    "id": 26,
+    "sequence_no": 26,
+    "block_type": "poem",
+    "pdf_page": 12,
+    "printed_page": 3,
+    "text": "Thi Khabar Jiski Ke Wo Jalwa Dikhate Jayengey"
+  },
+  {
+    "id": 27,
+    "sequence_no": 27,
+    "block_type": "glossary",
+    "pdf_page": 13,
+    "printed_page": 4,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 28,
+    "sequence_no": 28,
+    "block_type": "glossary_item",
+    "pdf_page": 13,
+    "printed_page": 4,
+    "text": "1) Hasrat Zada = Mehroom, Gham Ka Maara\n2) Jalwa Dikhana = Deedar Karwana"
+  },
+  {
+    "id": 29,
+    "sequence_no": 29,
+    "block_type": "explanation",
+    "pdf_page": 13,
+    "printed_page": 4,
+    "text": "Mafhoom :-\nAye Gham Ke Maaro! Aye Be Saharo! Jis Din\nKe Baare Me Hum Ne Padha Aur Tum Ne Suna Tha\nKe Huzoor ﷺ Ka Deedar Hoga, Chalo! Wo Din Aa\nGaya Hai Aur Wo Dekho Mehboob E Khuda Apne\nChehre Anwar Se Parda Hatane Aa Rahe Hain."
+  },
+  {
+    "id": 30,
+    "sequence_no": 30,
+    "block_type": "poem",
+    "pdf_page": 13,
+    "printed_page": 4,
+    "text": "Aaj Eid E Aashiqaan Hain Gar Khuda Chahe Ke"
+  },
+  {
+    "id": 31,
+    "sequence_no": 31,
+    "block_type": "poem",
+    "pdf_page": 13,
+    "printed_page": 4,
+    "text": "Woh"
+  },
+  {
+    "id": 32,
+    "sequence_no": 32,
+    "block_type": "poem",
+    "pdf_page": 13,
+    "printed_page": 4,
+    "text": "Abru E Paywasta Ka Aalam Dikhate Jayengey"
+  },
+  {
+    "id": 33,
+    "sequence_no": 33,
+    "block_type": "glossary",
+    "pdf_page": 13,
+    "printed_page": 4,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 34,
+    "sequence_no": 34,
+    "block_type": "glossary_item",
+    "pdf_page": 13,
+    "printed_page": 4,
+    "text": "1) Eid = Khushi Ka Din\n2) Abru E Paywasta = Mile Huwe Bhavien"
+  },
+  {
+    "id": 35,
+    "sequence_no": 35,
+    "block_type": "explanation",
+    "pdf_page": 13,
+    "printed_page": 4,
+    "text": "Mafhoom :-\nHaan Haan Aaj Hi Aashiqan E Rasool Ki Asal\nEid Hai Ke Duniya Me To Bina Dekhe Un Ki Baatien\nKarte The Aur Sunte The Aaj Zara Apni Aankhon Se\nMehboob E Khuda Ke Mile Huwe Bhanwein Mubarak\nDekho Aur Unki Bargah Me Mohabbat Ke Saath\nDurood O Salam Ke Nazrane Pesh Karo."
+  },
+  {
+    "id": 36,
+    "sequence_no": 36,
+    "block_type": "poem",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "Khaak Uftaado'n Bas Unke Aane Hi Ke Dair Hai"
+  },
+  {
+    "id": 37,
+    "sequence_no": 37,
+    "block_type": "poem",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "Khud Woh Gir Ka Sajda Me Tum Ko Utha Te"
+  },
+  {
+    "id": 38,
+    "sequence_no": 38,
+    "block_type": "poem",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "Jayengey"
+  },
+  {
+    "id": 39,
+    "sequence_no": 39,
+    "block_type": "glossary",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 40,
+    "sequence_no": 40,
+    "block_type": "glossary_item",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "1) Khaak Uftaado'n = Zameen Par Gire Huwe Logon,\nMajboor"
+  },
+  {
+    "id": 41,
+    "sequence_no": 41,
+    "block_type": "explanation",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "Mafhoom :-\nAye Khaak Nasheeno! Ab Tumhien Khaak Se\nUtha Kar Jannat Ke Baghaat Pahunchane Ka Waqt\nAagaya, Bas Unke Aane Hi Ki Dair Hai Ek Sajde\nKarengey, Khud Sajde Me Tashreef Le Jayengey Aur\nTumhien Khaak Se Utha Kar Hamdosh Sara Karengey."
+  },
+  {
+    "id": 42,
+    "sequence_no": 42,
+    "block_type": "poem",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "Kuch Khabar Bhi Hai Faqeero'n Aaj Wo Din Hai"
+  },
+  {
+    "id": 43,
+    "sequence_no": 43,
+    "block_type": "poem",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "Ke Woh"
+  },
+  {
+    "id": 44,
+    "sequence_no": 44,
+    "block_type": "poem",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "Ne'mat E Khuld Apne Sadqe Me Lutate Jayengey"
+  },
+  {
+    "id": 45,
+    "sequence_no": 45,
+    "block_type": "glossary",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 46,
+    "sequence_no": 46,
+    "block_type": "glossary_item",
+    "pdf_page": 14,
+    "printed_page": 5,
+    "text": "1) Ne'mat E Khuld = Jannat Ki Ne'mat"
+  },
+  {
+    "id": 47,
+    "sequence_no": 47,
+    "block_type": "explanation",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "Mafhoom :-\nDuniya Me To Aaqa ﷺ Jannat Ki\nBasharatien Sunate Rahe Lekin Aaj Baroz E Mehshar\nApni Ummat Ko Jannat Ki Nemat Taqseem Farmate\nHuwe Dikhayi Dengey."
+  },
+  {
+    "id": 48,
+    "sequence_no": 48,
+    "block_type": "poem",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "Wusa'tien Dee Hain Khuda Ne Daaman E Mehboob"
+  },
+  {
+    "id": 49,
+    "sequence_no": 49,
+    "block_type": "poem",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "Ko"
+  },
+  {
+    "id": 50,
+    "sequence_no": 50,
+    "block_type": "poem",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "Jurm Khulte Jayengey Aur Woh Chupate Jayengey"
+  },
+  {
+    "id": 51,
+    "sequence_no": 51,
+    "block_type": "glossary",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 52,
+    "sequence_no": 52,
+    "block_type": "glossary_item",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "1) Wusa'tien = Kushaadgi, Gunjaishien"
+  },
+  {
+    "id": 53,
+    "sequence_no": 53,
+    "block_type": "explanation",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "Mafhoom :-\nSarkar E Madina ﷺ Ke Daaman E Karam Ko\nAllah Ne Itna Wasee' Farma Diya Hain Ke Hamare\nJitne Bhi Jurm Maidan E Mehshar Me Pesh Hongey\nSab Us Daaman E Rehmat Me Chup Jayengey."
+  },
+  {
+    "id": 54,
+    "sequence_no": 54,
+    "block_type": "poem",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "Lo Woh Aaye Muskurate Hum Aseero'n Ki Taraf"
+  },
+  {
+    "id": 55,
+    "sequence_no": 55,
+    "block_type": "poem",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "Khirman E I'siyaan Pe Ab Bijli Giraate Jayengey"
+  },
+  {
+    "id": 56,
+    "sequence_no": 56,
+    "block_type": "glossary",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 57,
+    "sequence_no": 57,
+    "block_type": "glossary_item",
+    "pdf_page": 15,
+    "printed_page": 6,
+    "text": "1) Lo Woh Aaye = Kisi Ki Achanak Aamad Par Bola\nJaata Hai\n2) Aseero'n = Qaidiyon\n3) Khirman E I'siyaan = Gunaho'n Ka Dher\n4) Bijli Girana = Barbaad Karna"
+  },
+  {
+    "id": 58,
+    "sequence_no": 58,
+    "block_type": "explanation",
+    "pdf_page": 16,
+    "printed_page": 7,
+    "text": "Mafhoom :-\nAye Ahle Mehshar! Sab Khade Hojao! Wo\nDekho Aaqa ﷺKi Sawari Aagayi Aur Huzoor ﷺ\nApne Gunahgar Ummatiyo'n Ki Taraf Dekh Kar\nMuskura Rahe Hain Aur Haan Tumhien Apne\nGunaho'n Ke Ambaar Nazar Aa Rahe Hain, Us Liye\nPareshan Ho? To Phir Khush Hojao Dekho Mere Aaqa\nKis Tarah Tumhare Gunaho'n Pe Apne Jamal Ki\nBijliyo'n Gira Kar Unko Jala Kar Raakh Kar Rahe\nHain."
+  },
+  {
+    "id": 59,
+    "sequence_no": 59,
+    "block_type": "poem",
+    "pdf_page": 16,
+    "printed_page": 7,
+    "text": "Aankh Kholo Ghamzado'n Dekho Wo Giryaa'n"
+  },
+  {
+    "id": 60,
+    "sequence_no": 60,
+    "block_type": "poem",
+    "pdf_page": 16,
+    "printed_page": 7,
+    "text": "Aaye Hai"
+  },
+  {
+    "id": 61,
+    "sequence_no": 61,
+    "block_type": "poem",
+    "pdf_page": 16,
+    "printed_page": 7,
+    "text": "Loh Dil Se Naqsh E Gham Ke Ab Mitate Jayengey"
+  },
+  {
+    "id": 62,
+    "sequence_no": 62,
+    "block_type": "glossary",
+    "pdf_page": 16,
+    "printed_page": 7,
+    "text": "Mushkil Alfaz:-"
+  },
+  {
+    "id": 63,
+    "sequence_no": 63,
+    "block_type": "glossary_item",
+    "pdf_page": 16,
+    "printed_page": 7,
+    "text": "1) Aankh Kholo = Hosh Me Aajao!\n2) Giryaa'n = Rona\n3) Loh Dil = Dil Ki Takhti\n4) Naqsh = Nishaan"
+  },
+  {
+    "id": 64,
+    "sequence_no": 64,
+    "block_type": "explanation",
+    "pdf_page": 17,
+    "printed_page": 8,
+    "text": "Mafhoom :-\nAye Mujrimo! Hosh Me Aao! Wo Dekho\nHamare Aaqa ﷺ! Allah Ki Bargah Me Ro Ro Kar\nTumhare Gunaho'n Ki Nishaan Tak Tumahre Dil Ki\nTakhti Se Mitaa Rahe Hain."
+  },
+  {
+    "id": 65,
+    "sequence_no": 65,
+    "block_type": "poem",
+    "pdf_page": 17,
+    "printed_page": 8,
+    "text": "Sokhta Jaano'n Pe Wo Pur Josh E Rehmat Aaye"
+  },
+  {
+    "id": 66,
+    "sequence_no": 66,
+    "block_type": "poem",
+    "pdf_page": 17,
+    "printed_page": 8,
+    "text": "Hain"
+  },
+  {
+    "id": 67,
+    "sequence_no": 67,
+    "block_type": "poem",
+    "pdf_page": 17,
+    "printed_page": 8,
+    "text": "Aab E Kausar Se Lagi Dil Ki Mitate Jayengey"
+  },
+  {
+    "id": 68,
+    "sequence_no": 68,
+    "block_type": "glossary",
+    "pdf_page": 17,
+    "printed_page": 8,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 69,
+    "sequence_no": 69,
+    "block_type": "glossary_item",
+    "pdf_page": 17,
+    "printed_page": 8,
+    "text": "1) Sokhta = Jala Huwa\n2) Aab E Kausar = Houz E Kausar Ka Paani"
+  },
+  {
+    "id": 70,
+    "sequence_no": 70,
+    "block_type": "explanation",
+    "pdf_page": 17,
+    "printed_page": 8,
+    "text": "Mafhoom :-\nAye Aasiyo'n! Tumhare Dilon Ko Agar\nGunaho'n Ki Aag Ne Jala Rakha Hai To Dekhte Nahi\nHo Ke Tumhare Aaqa ﷺ Ki Rehmat Ka Darya Bhi\nJosh Me Aaya Huwa Hai, Wo Houz E Kausar Ke\nCheenton Se Tumhare Dilon Ko Lagi Huyi Aag\nBhujalengey."
+  },
+  {
+    "id": 71,
+    "sequence_no": 71,
+    "block_type": "poem",
+    "pdf_page": 17,
+    "printed_page": 8,
+    "text": "Aaftab Unka Hi Chamkega Jab Auron Ke Chiraagh"
+  },
+  {
+    "id": 72,
+    "sequence_no": 72,
+    "block_type": "poem",
+    "pdf_page": 17,
+    "printed_page": 8,
+    "text": "Sar Sar E Josh E Balaa Se Jhilmilate Jayengey"
+  },
+  {
+    "id": 73,
+    "sequence_no": 73,
+    "block_type": "glossary",
+    "pdf_page": 18,
+    "printed_page": 9,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 74,
+    "sequence_no": 74,
+    "block_type": "glossary_item",
+    "pdf_page": 18,
+    "printed_page": 9,
+    "text": "1) Aaftab = Suraj\n2) Sar Sar = Aandhi\n3) Jhilmilana = Chiragh Ka Thodi Thodi Roshni Dena"
+  },
+  {
+    "id": 75,
+    "sequence_no": 75,
+    "block_type": "explanation",
+    "pdf_page": 18,
+    "printed_page": 9,
+    "text": "Mafhoom :-\nDoosre Ambiya Kiram Ki Bhi Roshni Hogi\nMagar Mehshar Ke Toofan Aalam O Masaib Ke\nAandhi Ki Wajah Se Bujhte, Jalte Hongey Lekin\nHamare Aaqa ﷺ Ka Suraj Us Waqt Joban Par Hoga."
+  },
+  {
+    "id": 76,
+    "sequence_no": 76,
+    "block_type": "poem",
+    "pdf_page": 18,
+    "printed_page": 9,
+    "text": "Paaye Kubaan Pul Se Guzrengey Teri Awaaz Par"
+  },
+  {
+    "id": 77,
+    "sequence_no": 77,
+    "block_type": "poem",
+    "pdf_page": 18,
+    "printed_page": 9,
+    "text": "Rabbi Sallim Ki Sada Par Wajd Laate Jayengey"
+  },
+  {
+    "id": 78,
+    "sequence_no": 78,
+    "block_type": "glossary",
+    "pdf_page": 18,
+    "printed_page": 9,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 79,
+    "sequence_no": 79,
+    "block_type": "glossary_item",
+    "pdf_page": 18,
+    "printed_page": 9,
+    "text": "1) Paaye Kubaan = Zor Se Paun Zameer Par Maarte\nHuwe Pul Sirat Per Guzarna\n2) Rabbi Sallim = Aye Allah! Salamati Ke Saath Meri\nUmmat Ko Guzaar\n3) Wajd = Jhoomna"
+  },
+  {
+    "id": 80,
+    "sequence_no": 80,
+    "block_type": "explanation",
+    "pdf_page": 18,
+    "printed_page": 9,
+    "text": "Mafhoom :-\nAye Mere Pyaare Aaqa ﷺ Jab Aap Hum\nGunahgaron Ke Liye Pul Sirat Se Aasani Ke Saath\nGuzarne Ke Kiye Apne Rab Se Dua Karnegey To Aap\nKi Aawaaz Sun Kar Hum Pul Se Zor Zor Se Qadam\nMaarte Huwe Pul Se Guzar Jayengey."
+  },
+  {
+    "id": 81,
+    "sequence_no": 81,
+    "block_type": "poem",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "Sarwar E Deen Lijiye Apne Naatwaano Ki Khabar"
+  },
+  {
+    "id": 82,
+    "sequence_no": 82,
+    "block_type": "poem",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "Nafs O Shaitaan Sayyada Kab Tak Dabaate"
+  },
+  {
+    "id": 83,
+    "sequence_no": 83,
+    "block_type": "poem",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "Jayengey"
+  },
+  {
+    "id": 84,
+    "sequence_no": 84,
+    "block_type": "glossary",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 85,
+    "sequence_no": 85,
+    "block_type": "glossary_item",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "1) Sarwar E Deen = Deen Ke Sardar\n2) Naatwaan = Kamzor\n3) Sayyada = Aye Sardar"
+  },
+  {
+    "id": 86,
+    "sequence_no": 86,
+    "block_type": "explanation",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "Mafhoom :-\nAye Mehboob ﷺ Meherbani Farmaye Aur\nHumien Nafs O Shaitaan Ke Shar Se Bachaye. Aap Ke\nKamzor Ummati Ko Ye Zaalim Kab Tak Apna\nTaabe'dar Bana Kar Hukm Chalate Rahengey."
+  },
+  {
+    "id": 87,
+    "sequence_no": 87,
+    "block_type": "poem",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "Hashr Tak Daalenegey Hum Paidaish E Moula Ki"
+  },
+  {
+    "id": 88,
+    "sequence_no": 88,
+    "block_type": "poem",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "Dhoom"
+  },
+  {
+    "id": 89,
+    "sequence_no": 89,
+    "block_type": "poem",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "Misl E Faaras Najd Ke Qile' Giraate Jayengey"
+  },
+  {
+    "id": 90,
+    "sequence_no": 90,
+    "block_type": "glossary",
+    "pdf_page": 19,
+    "printed_page": 10,
+    "text": "Mushkil Alfaz :-"
+  },
+  {
+    "id": 91,
+    "sequence_no": 91,
+    "block_type": "glossary_item",
+    "pdf_page": 20,
+    "printed_page": 11,
+    "text": "1) Paidaish = Huzoor ﷺ Ka Paida Hona\n2) Dhoom = Charcha\n3) Faaras = Iran"
+  },
+  {
+    "id": 92,
+    "sequence_no": 92,
+    "block_type": "explanation",
+    "pdf_page": 20,
+    "printed_page": 11,
+    "text": "Mafhoom :-\nHum Apne Mehboob E Pak ﷺ Ke Milad Ke\nCharche Karte Rahengey Aur Ye Silsila Qiyamat Tak\nJaari Rahega. Agar Najdi Ko Pasand Nahi Karta To\nJahannum Me Jaaye. Jaise Huzoor ﷺ Ke Paidaish\nHuye Wo Iran Ke Mohallat Me Zalzala Aagaya Usi\nTarah Zikr E Milad Karte Rahengey Aur Najdi Qal'on\nKo Girate Jayengey."
+  },
+  {
+    "id": 93,
+    "sequence_no": 93,
+    "block_type": "poem",
+    "pdf_page": 20,
+    "printed_page": 11,
+    "text": "Khaak Ho jayein A'duu Jal Kar Magar Hum To"
+  },
+  {
+    "id": 94,
+    "sequence_no": 94,
+    "block_type": "poem",
+    "pdf_page": 20,
+    "printed_page": 11,
+    "text": "Raza"
+  },
+  {
+    "id": 95,
+    "sequence_no": 95,
+    "block_type": "poem",
+    "pdf_page": 20,
+    "printed_page": 11,
+    "text": "Dam Me Jab Tak Dam Hai Zikr Unka Sunate"
+  },
+  {
+    "id": 96,
+    "sequence_no": 96,
+    "block_type": "poem",
+    "pdf_page": 20,
+    "printed_page": 11,
+    "text": "Jayengey"
+  },
+  {
+    "id": 97,
+    "sequence_no": 97,
+    "block_type": "glossary",
+    "pdf_page": 20,
+    "printed_page": 11,
+    "text": "Mushkil Alfaz:-"
+  },
+  {
+    "id": 98,
+    "sequence_no": 98,
+    "block_type": "glossary_item",
+    "pdf_page": 20,
+    "printed_page": 11,
+    "text": "1) Khaka Hojayien A'duu = Dushman Hasad Ki\nAag Me Jal Kar Rakh Hojaye\n2) Dam Me Jab Tak Dam Hai = Jab Tak Jism Me\nJaan Hai"
+  },
+  {
+    "id": 99,
+    "sequence_no": 99,
+    "block_type": "explanation",
+    "pdf_page": 20,
+    "printed_page": 11,
+    "text": "Mafhoom :-\nAye Dushmanan E Zikr E Mustafaﷺ Tum Jal\nKar Rakh Hojao Lekin Hamare Jism Me Jab Tak Jaan\nHai Hum Apne Aaqa ﷺ Ka Zikr Karte Hi Rahengey."
+  }
+]

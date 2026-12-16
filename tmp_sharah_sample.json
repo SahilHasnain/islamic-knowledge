@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "section_id": 1,
+    "sequence_no": 1,
+    "block_type": "heading",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "(1)",
+    "section_no": 1
+  },
+  {
+    "id": 2096,
+    "section_id": 26,
+    "sequence_no": 1,
+    "block_type": "heading",
+    "pdf_page": 106,
+    "printed_page": null,
+    "text": "نعت(۱)",
+    "section_no": 1
+  },
+  {
+    "id": 3861,
+    "section_id": 64,
+    "sequence_no": 1,
+    "block_type": "poem",
+    "pdf_page": null,
+    "printed_page": null,
+    "text": "From Allah's Court, Glad-tidings Of Intercession, He Will Be Announcing\nWhile For Us He Will Be Weeping, Through Him We Will Be Smiling",
+    "section_no": 1
+  },
+  {
+    "id": 2,
+    "section_id": 1,
+    "sequence_no": 2,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "Peshe Haq Muzda Shafa'at Ka Sunate Jayengey",
+    "section_no": 1
+  },
+  {
+    "id": 2097,
+    "section_id": 26,
+    "sequence_no": 2,
+    "block_type": "poem",
+    "pdf_page": 106,
+    "printed_page": null,
+    "text": "و کرم ہے شِہِبطحا تیرا\nواہ کیا جود وکرم ہے شِہِبطحا تیرا\nہیں سنتاہی نہیں مانگنے والاتیرا",
+    "section_no": 1
+  },
+  {
+    "id": 3862,
+    "section_id": 64,
+    "sequence_no": 2,
+    "block_type": "poem_ro",
+    "pdf_page": null,
+    "printed_page": null,
+    "text": "Peshe Haq Muzda Shafa'at Ka Sunate Jayengey\nAap Rote Jayengey Hum Ko Hansaate Jayengey",
+    "section_no": 1
+  },
+  {
+    "id": 3,
+    "section_id": 1,
+    "sequence_no": 3,
+    "block_type": "poem",
+    "pdf_page": 10,
+    "printed_page": 1,
+    "text": "Aap Rote Jayengey Hum Ko Hansaate Jayengey",
+    "section_no": 1
+  },
+  {
+    "id": 2098,
+    "section_id": 26,
+    "sequence_no": 3,
+    "block_type": "glossary",
+    "pdf_page": 106,
+    "printed_page": null,
+    "text": "حلِ لغات:\nکلمئہ تحسین وتعجب یعنی کیابات ہے، یاکیاکہنا،\nواہ\nسخاوت ومہربانی،\nجودوکرم۔\nجودوکرم\nشاہ کامخفف ہے بمعنی 'بادشاہ\nشہ-\nشہ\nبطحا-\nمکہ مکرمہ\nبطحا\nدوسرے مصرع میں پہلا 'بنہیں\"بمعنی لاہے اور دوسرافعلِ مضارع کی نفی کے لیے\nہے",
+    "section_no": 1
+  }
+]
