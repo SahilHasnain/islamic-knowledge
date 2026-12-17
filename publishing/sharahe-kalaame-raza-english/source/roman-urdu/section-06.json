@@ -19,59 +19,491 @@
     "pdf_page": 6
   },
   "blocks": [
-    {"id":397,"section_id":6,"sequence_no":1,"block_type":"heading","pdf_page":56,"printed_page":47,"text":"(6)"},
-    {"id":398,"section_id":6,"sequence_no":2,"block_type":"poem","pdf_page":56,"printed_page":47,"text":"Unki Mehak Ne Dil Ke Ghunche Khila Diya Hain"},
-    {"id":399,"section_id":6,"sequence_no":3,"block_type":"poem","pdf_page":56,"printed_page":47,"text":"Jis Raah Chal Gaye Hain Kooche Basa Diye Hain"},
-    {"id":400,"section_id":6,"sequence_no":4,"block_type":"glossary","pdf_page":56,"printed_page":47,"text":"Mushkil Alfaz :-"},
-    {"id":401,"section_id":6,"sequence_no":5,"block_type":"glossary_item","pdf_page":56,"printed_page":47,"text":"Mehak = Bheeni Bheeni Khushboo\nGhunche = Kali, Band Phool\nKhila Diye = Khol Diye Hain\nKooche = Galiyaan\nBasa Diye = Abaad Kardiye"},
-    {"id":402,"section_id":6,"sequence_no":6,"block_type":"explanation","pdf_page":56,"printed_page":47,"text":"Mafhoom :-\nMere Aaqa ﷺ Ki Kaisi Shaan Hai Ke Aap\nJidhar Se Bhi Guzre Hain Aap Ke Jism E Aqdas Ke\nKhushboo Se Dilo Ki Band Kaliyaan Khilti Gayi (\nGham Mit Gaye, Mohabbat Ki Hawaien Chalti Gayi)\nAur Gali Koocho'n Se Weerani Door Hogayi Aur\nAabdai Hogayi."},
-    {"id":403,"section_id":6,"sequence_no":7,"block_type":"poem","pdf_page":57,"printed_page":48,"text":"Jab Aagayi Hai Josh E Rehmat Pe Unki Aankhien"},
-    {"id":404,"section_id":6,"sequence_no":8,"block_type":"poem","pdf_page":57,"printed_page":48,"text":"Jalte Bujha Diye Hain Rote Hansa Diya Hain"},
-    {"id":405,"section_id":6,"sequence_no":9,"block_type":"glossary","pdf_page":57,"printed_page":48,"text":"Mushkil Alfaz :-"},
-    {"id":406,"section_id":6,"sequence_no":10,"block_type":"glossary_item","pdf_page":57,"printed_page":48,"text":"Josh = Ghalba\nJalne = Jo Aag Me Jal Raha Ho"},
-    {"id":407,"section_id":6,"sequence_no":11,"block_type":"explanation","pdf_page":57,"printed_page":48,"text":"Mafhoom :-\nMere Aaqa Ki Rehmat Ka Aalam Ye Hai Ke Jab\nUnki Rehmat Ka Darya Josh Me Aata Hai Yaani\nUmmat Ki Bakhshish Ke Liye Aankhon Se Aansoo\nJaari Huye To Aap Ki Ba Barkat Aansuo'n Ne\nJahannum Ke Jalte Sho'lon Ko Bhuja Diya Hai Aur Un\nSe Darne Waalo Ki Shafa'at Karke Un Rone Waalo Ko\nHansa Diya Hai. Ya Matlab Ye Hai Ke Jis Taraf\nHuzoor ﷺ Ne Nigha E Rehmat Se Dekha Bad Bakhti\nKi Aag Me Jalne Waalo Ko Nek Bakht Bana Kar Unke\nChehron Pe Muskurahat Ke Phool Khila Diye Hain."},
-    {"id":408,"section_id":6,"sequence_no":12,"block_type":"poem","pdf_page":58,"printed_page":49,"text":"Ik Dil Hamara Kya Hain Aazaar Uska Kitna"},
-    {"id":409,"section_id":6,"sequence_no":13,"block_type":"poem","pdf_page":58,"printed_page":49,"text":"Tum Ne To Chalte Phirte Murde Jila Diye Hain"},
-    {"id":410,"section_id":6,"sequence_no":14,"block_type":"glossary","pdf_page":58,"printed_page":49,"text":"Mushkil Alfaz :-"},
-    {"id":411,"section_id":6,"sequence_no":15,"block_type":"glossary_item","pdf_page":58,"printed_page":49,"text":"Aazaar = Takleef\nJila Dena = Zinda Karna"},
-    {"id":412,"section_id":6,"sequence_no":16,"block_type":"explanation","pdf_page":58,"printed_page":49,"text":"Mafhoom :-\nAye Mere Aaqa Hamare Dil Ki Beemari Takleef\nTo Aap Ke Liye Mamooli Baat Hai Aap Ne To Chalte\nPhirte Murdo'n ( Kaafir, Mushrik,'Darakht, Patthar) Ko\nKalma Padha Kar Imaan Ki Daulat De Kar Zinda\nFarma Diya Hain."},
-    {"id":413,"section_id":6,"sequence_no":17,"block_type":"poem","pdf_page":58,"printed_page":49,"text":"Unke Nisaar Koi Kaise Hi Ranj Me Ho"},
-    {"id":414,"section_id":6,"sequence_no":18,"block_type":"poem","pdf_page":58,"printed_page":49,"text":"Jab Yaad Aagaye Sab Gham Bhula Diye Hain"},
-    {"id":415,"section_id":6,"sequence_no":19,"block_type":"glossary","pdf_page":58,"printed_page":49,"text":"Mushkil Alfaz :-"},
-    {"id":416,"section_id":6,"sequence_no":20,"block_type":"glossary_item","pdf_page":58,"printed_page":49,"text":"Ranj = Takleef"},
-    {"id":417,"section_id":6,"sequence_no":21,"block_type":"explanation","pdf_page":58,"printed_page":49,"text":"Mafhoom :-\nMere Aaqa Aap Ke Zikr Par Hum Kyun Na\nQurban Ho Jaaye Ki Jitni Bhi Pareshaaniyan Kyun Na\nHo Jab Yaad Aajaye To Sab Takleefain Door Aur Sab\nGham Kafoor Hojate Hain Aur Dil Pur Noor Hojaate\nHain."},
-    {"id":418,"section_id":6,"sequence_no":22,"block_type":"poem","pdf_page":59,"printed_page":50,"text":"Hum Se Faqeer Bhi Ab Pheri Ko Ut the Hongey"},
-    {"id":419,"section_id":6,"sequence_no":23,"block_type":"poem","pdf_page":59,"printed_page":50,"text":"Ab To Ghani Pe Dar Par Bistar Jama Diye Hain"},
-    {"id":420,"section_id":6,"sequence_no":24,"block_type":"glossary","pdf_page":59,"printed_page":50,"text":"Mushkil Alfaz :-"},
-    {"id":421,"section_id":6,"sequence_no":25,"block_type":"glossary_item","pdf_page":59,"printed_page":50,"text":"Pheri = Chakkar Lagana\nGhani = Maaldar\nJama Dena = Jam Kar Baith Jaana"},
-    {"id":422,"section_id":6,"sequence_no":26,"block_type":"explanation","pdf_page":59,"printed_page":50,"text":"Mafhoom :-\nHum Jaise Bhi Gaye Guzre Mangte Aur Bhikaari\nAb Kisi Aur Dar Pe Bheek Ke Liye Kyun Phere Aur\nChakkar Lagayein Bas Ab Pheri Aur Chakkar Khatam,\nKyun Ke Aise Sakhi Ka Darwaza Mil Gaya Hai."},
-    {"id":423,"section_id":6,"sequence_no":27,"block_type":"poem","pdf_page":59,"printed_page":50,"text":"Asra Me Guzre Jis Dam Berey Pe Qudsiyon Ke"},
-    {"id":424,"section_id":6,"sequence_no":28,"block_type":"poem","pdf_page":59,"printed_page":50,"text":"Hone Lagi Salami Parcham Jhuka Diye Hain"},
-    {"id":425,"section_id":6,"sequence_no":29,"block_type":"glossary","pdf_page":59,"printed_page":50,"text":"Mushkil Alfaz :-"},
-    {"id":426,"section_id":6,"sequence_no":30,"block_type":"glossary_item","pdf_page":59,"printed_page":50,"text":"Asra = Safar E Meraj\nBera = Jama'at\nQudsi = Farishte\nParcham = Jhanda"},
-    {"id":427,"section_id":6,"sequence_no":31,"block_type":"explanation","pdf_page":60,"printed_page":51,"text":"Mafhoom :-\nShab E Asra Ke Dulha Shab E Meraj Jab\nAasmaniyo Ki Bulandi Par Farishton Ke Jamme\nGhafoor ( Jo Aap Ke Isteqbal Ke Liye Sidrtaul\nMuntaha Ke Paas Jama' The Ta Ke Huzoor Ka Isteqbal\nBhi Karien Bhi Aur Jo Aaj Tak Ziyarath Se Musharraf\nNahi Ho Sake Wo Ziyarath Bhi Karlien."},
-    {"id":428,"section_id":6,"sequence_no":32,"block_type":"poem","pdf_page":60,"printed_page":51,"text":"Aane Do Ya Duboo Do Ab To Tumhari Jaanib"},
-    {"id":429,"section_id":6,"sequence_no":33,"block_type":"poem","pdf_page":60,"printed_page":51,"text":"Kashti Tumhi Pe Chori Langar Utha Diye Hain"},
-    {"id":430,"section_id":6,"sequence_no":34,"block_type":"glossary","pdf_page":60,"printed_page":51,"text":"Mushkil Alfaz :-"},
-    {"id":431,"section_id":6,"sequence_no":35,"block_type":"glossary_item","pdf_page":60,"printed_page":51,"text":"Duboo = Garq Kardo\nJaanib = Taraf\nLangar = Wo Rassi Jisse Kashti Baandhi Jaati Hai"},
-    {"id":432,"section_id":6,"sequence_no":36,"block_type":"explanation","pdf_page":60,"printed_page":51,"text":"Mafhoom :-\nAye Mere Aaqa Madina Shareef Ke Liye Hum\nBehri Jahaaz Pe Suwaar Ho Chuke Hain Aur Jahaz\nChal Pada Hai Rassi Khol Diye Gaye Hain Ab Aap Ki\nMarzi Hai Humien Samadar Me Dubok Dein Ya Apni\nBargah Me Aane De.\nYa Phir Aye Mere Aaqa Hum Ne Apni Zindagi\nKi Kashti Aap Ke Bharose Par Duniya Ke Samundar\nMe Chala Di Hai Aur Rassi Khol Diye Hain Ab Aap\nKi Marzi Humien Raaste Me Rakhien Yaani Na Kaami\nKi Taraf Isharah Hai Ya Qiyamat Kar Ke Apne Saath\nJannat Me Le Jaaye."},
-    {"id":433,"section_id":6,"sequence_no":37,"block_type":"poem","pdf_page":61,"printed_page":52,"text":"Dulha Se Itna Keh Do Pyaare Suwaari Roko"},
-    {"id":434,"section_id":6,"sequence_no":38,"block_type":"poem","pdf_page":61,"printed_page":52,"text":"Mushkil Me Hai Baraati Pur Khaar Baadiye Hain"},
-    {"id":435,"section_id":6,"sequence_no":39,"block_type":"glossary","pdf_page":61,"printed_page":52,"text":"Mushkil Alfaz :-"},
-    {"id":436,"section_id":6,"sequence_no":40,"block_type":"glossary_item","pdf_page":61,"printed_page":52,"text":"Pur Khaar = Kaanto Se Bhare Huwe\nBaadiye = Jangal"},
-    {"id":437,"section_id":6,"sequence_no":41,"block_type":"explanation","pdf_page":61,"printed_page":52,"text":"Mafhoom :-\nAye Farishto! Aaqa Shab E Asra Ke Dulha Tak\nMeri Ye Darkhwast Pahuncha Do Ke Ya Rasool Allah\nﷺ Maidan E Mehshar Me Zara Sawaari Rok Rok Kar\nChalna Ke Aap Ke Ummati Un Pur Khaar Baadiyo (\nMehshar Ke Mushkilat) Me Phanse Huwe Hain Un Ko\nSaath Le Kar Jaaye."},
-    {"id":438,"section_id":6,"sequence_no":42,"block_type":"poem","pdf_page":61,"printed_page":52,"text":"Allah Kya Jahannum Ab Bhi Na Sard Hoga"},
-    {"id":439,"section_id":6,"sequence_no":43,"block_type":"poem","pdf_page":61,"printed_page":52,"text":"Ro Ro Ke Mustafa Ne Darya Baha Diye Hain"},
-    {"id":440,"section_id":6,"sequence_no":44,"block_type":"explanation","pdf_page":62,"printed_page":53,"text":"Mafhoom :-\nAye Mere Allah! Kya Tera Jahannum Tere\nMehboob Ke Ummat Ke Liye Abhi Thanda Nahi\nHuwa ? Halanke Tu Janta Hai Tere Mehboob Ne Apni\nUmmat Ki Bakshish Ki Khaatir Teri Bargah Me Ro Ro\nKar Itni Duaayien Maangi Ke Goya Aap Ne Aanso\nDarya Ban Kar Bah Rahe Hain."},
-    {"id":441,"section_id":6,"sequence_no":45,"block_type":"poem","pdf_page":62,"printed_page":53,"text":"Mere Kareem Se Agar Qatra Kisi Ne Maanga"},
-    {"id":442,"section_id":6,"sequence_no":46,"block_type":"poem","pdf_page":62,"printed_page":53,"text":"Darya Baha Diye Hain Durbe Baha Diye Hain"},
-    {"id":443,"section_id":6,"sequence_no":47,"block_type":"glossary","pdf_page":62,"printed_page":53,"text":"Mushkil Alfaz :-"},
-    {"id":444,"section_id":6,"sequence_no":48,"block_type":"glossary_item","pdf_page":62,"printed_page":53,"text":"Dur = Mo'ti\nBe Baha = Bohat Zyada"},
-    {"id":445,"section_id":6,"sequence_no":49,"block_type":"explanation","pdf_page":62,"printed_page":53,"text":"Mafhoom :-\nMere Kareem Aaqaﷺ Wo Hain Ke Agar Un Se\nKisi Ne Qatra Ka Sawal Kiya Karne Waale Ne To\nApni Zaroorat Ke Mutabiq Sawal Kiya Magar Aaqa\nﷺ Ne Us Ki Zaroorat Ke Mutabiq Nahi Apni Shaan\nKe Mutabiq Ata Farmaya Hain. Lihaza Kisi Ne Ek\nQatra Ka Sawal Kiya Hai To Aap Ne Darya Ata Kar\nDiya Yaani Pesh Qeemti Heere Jawahirat Se Nawaz\nDiya Hain."},
-    {"id":446,"section_id":6,"sequence_no":50,"block_type":"poem","pdf_page":63,"printed_page":54,"text":"Mulk E Sukhan Ki Shaahi Tum Ko Raza Musallam"},
-    {"id":447,"section_id":6,"sequence_no":51,"block_type":"poem","pdf_page":63,"printed_page":54,"text":"Jis Simt Aagaye Ho Sikke Bitha Diye Hain"},
-    {"id":448,"section_id":6,"sequence_no":52,"block_type":"glossary","pdf_page":63,"printed_page":54,"text":"Mushkil Alfaz :-"},
-    {"id":449,"section_id":6,"sequence_no":53,"block_type":"glossary_item","pdf_page":63,"printed_page":54,"text":"Mulk E Sukhan = Kalam Ka Mulk\nShaahi = Hukoomat\nMusallma = Supurd\nSimt = Taraf\nSikke Bitha Dena = Danke Baja Dena"},
-    {"id":450,"section_id":6,"sequence_no":54,"block_type":"explanation","pdf_page":63,"printed_page":54,"text":"Mafhoom :-\nTehdees E Nemat Ke Taur Par Ke Aye Ahmed\nRaza To Tehreer Aur Fasahat O Balaghat Ka Baadshah\nHai Aur Haqeeqat Pasand Logon Ne Is Maidan Me\nTeri Badshahi Tasleem Karliya Hai Jis Mauzu Par Tu\nNe Qalam Uthaya Hai Haq Ada Kar Diya Hain."}
+    {
+      "id": 397,
+      "section_id": 6,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 56,
+      "printed_page": 47,
+      "text": "(6)"
+    },
+    {
+      "id": 398,
+      "section_id": 6,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 56,
+      "printed_page": 47,
+      "text": "Unki Mehak Ne Dil Ke Ghunche Khila Diya Hain"
+    },
+    {
+      "id": 399,
+      "section_id": 6,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 56,
+      "printed_page": 47,
+      "text": "Jis Raah Chal Gaye Hain Kooche Basa Diye Hain"
+    },
+    {
+      "id": 400,
+      "section_id": 6,
+      "sequence_no": 4,
+      "block_type": "glossary",
+      "pdf_page": 56,
+      "printed_page": 47,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 401,
+      "section_id": 6,
+      "sequence_no": 5,
+      "block_type": "glossary_item",
+      "pdf_page": 56,
+      "printed_page": 47,
+      "text": "Mehak = Bheeni Bheeni Khushboo\nGhunche = Kali, Band Phool\nKhila Diye = Khol Diye Hain\nKooche = Galiyaan\nBasa Diye = Abaad Kardiye"
+    },
+    {
+      "id": 402,
+      "section_id": 6,
+      "sequence_no": 6,
+      "block_type": "explanation",
+      "pdf_page": 56,
+      "printed_page": 47,
+      "text": "Mafhoom :-\nMere Aaqa ﷺ Ki Kaisi Shaan Hai Ke Aap\nJidhar Se Bhi Guzre Hain Aap Ke Jism E Aqdas Ke\nKhushboo Se Dilo Ki Band Kaliyaan Khilti Gayi (\nGham Mit Gaye, Mohabbat Ki Hawaien Chalti Gayi)\nAur Gali Koocho'n Se Weerani Door Hogayi Aur\nAabdai Hogayi."
+    },
+    {
+      "id": 403,
+      "section_id": 6,
+      "sequence_no": 7,
+      "block_type": "poem",
+      "pdf_page": 57,
+      "printed_page": 48,
+      "text": "Jab Aagayi Hai Josh E Rehmat Pe Unki Aankhien"
+    },
+    {
+      "id": 404,
+      "section_id": 6,
+      "sequence_no": 8,
+      "block_type": "poem",
+      "pdf_page": 57,
+      "printed_page": 48,
+      "text": "Jalte Bujha Diye Hain Rote Hansa Diya Hain"
+    },
+    {
+      "id": 405,
+      "section_id": 6,
+      "sequence_no": 9,
+      "block_type": "glossary",
+      "pdf_page": 57,
+      "printed_page": 48,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 406,
+      "section_id": 6,
+      "sequence_no": 10,
+      "block_type": "glossary_item",
+      "pdf_page": 57,
+      "printed_page": 48,
+      "text": "Josh = Ghalba\nJalne = Jo Aag Me Jal Raha Ho"
+    },
+    {
+      "id": 407,
+      "section_id": 6,
+      "sequence_no": 11,
+      "block_type": "explanation",
+      "pdf_page": 57,
+      "printed_page": 48,
+      "text": "Mafhoom :-\nMere Aaqa Ki Rehmat Ka Aalam Ye Hai Ke Jab\nUnki Rehmat Ka Darya Josh Me Aata Hai Yaani\nUmmat Ki Bakhshish Ke Liye Aankhon Se Aansoo\nJaari Huye To Aap Ki Ba Barkat Aansuo'n Ne\nJahannum Ke Jalte Sho'lon Ko Bhuja Diya Hai Aur Un\nSe Darne Waalo Ki Shafa'at Karke Un Rone Waalo Ko\nHansa Diya Hai. Ya Matlab Ye Hai Ke Jis Taraf\nHuzoor ﷺ Ne Nigha E Rehmat Se Dekha Bad Bakhti\nKi Aag Me Jalne Waalo Ko Nek Bakht Bana Kar Unke\nChehron Pe Muskurahat Ke Phool Khila Diye Hain."
+    },
+    {
+      "id": 408,
+      "section_id": 6,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Ik Dil Hamara Kya Hain Aazaar Uska Kitna"
+    },
+    {
+      "id": 409,
+      "section_id": 6,
+      "sequence_no": 13,
+      "block_type": "poem",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Tum Ne To Chalte Phirte Murde Jila Diye Hain"
+    },
+    {
+      "id": 410,
+      "section_id": 6,
+      "sequence_no": 14,
+      "block_type": "glossary",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 411,
+      "section_id": 6,
+      "sequence_no": 15,
+      "block_type": "glossary_item",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Aazaar = Takleef\nJila Dena = Zinda Karna"
+    },
+    {
+      "id": 412,
+      "section_id": 6,
+      "sequence_no": 16,
+      "block_type": "explanation",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Mafhoom :-\nAye Mere Aaqa Hamare Dil Ki Beemari Takleef\nTo Aap Ke Liye Mamooli Baat Hai Aap Ne To Chalte\nPhirte Murdo'n ( Kaafir, Mushrik,'Darakht, Patthar) Ko\nKalma Padha Kar Imaan Ki Daulat De Kar Zinda\nFarma Diya Hain."
+    },
+    {
+      "id": 413,
+      "section_id": 6,
+      "sequence_no": 17,
+      "block_type": "poem",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Unke Nisaar Koi Kaise Hi Ranj Me Ho"
+    },
+    {
+      "id": 414,
+      "section_id": 6,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Jab Yaad Aagaye Sab Gham Bhula Diye Hain"
+    },
+    {
+      "id": 415,
+      "section_id": 6,
+      "sequence_no": 19,
+      "block_type": "glossary",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 416,
+      "section_id": 6,
+      "sequence_no": 20,
+      "block_type": "glossary_item",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Ranj = Takleef"
+    },
+    {
+      "id": 417,
+      "section_id": 6,
+      "sequence_no": 21,
+      "block_type": "explanation",
+      "pdf_page": 58,
+      "printed_page": 49,
+      "text": "Mafhoom :-\nMere Aaqa Aap Ke Zikr Par Hum Kyun Na\nQurban Ho Jaaye Ki Jitni Bhi Pareshaaniyan Kyun Na\nHo Jab Yaad Aajaye To Sab Takleefain Door Aur Sab\nGham Kafoor Hojate Hain Aur Dil Pur Noor Hojaate\nHain."
+    },
+    {
+      "id": 418,
+      "section_id": 6,
+      "sequence_no": 22,
+      "block_type": "poem",
+      "pdf_page": 59,
+      "printed_page": 50,
+      "text": "Hum Se Faqeer Bhi Ab Pheri Ko Ut the Hongey"
+    },
+    {
+      "id": 419,
+      "section_id": 6,
+      "sequence_no": 23,
+      "block_type": "poem",
+      "pdf_page": 59,
+      "printed_page": 50,
+      "text": "Ab To Ghani Pe Dar Par Bistar Jama Diye Hain"
+    },
+    {
+      "id": 420,
+      "section_id": 6,
+      "sequence_no": 24,
+      "block_type": "glossary",
+      "pdf_page": 59,
+      "printed_page": 50,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 421,
+      "section_id": 6,
+      "sequence_no": 25,
+      "block_type": "glossary_item",
+      "pdf_page": 59,
+      "printed_page": 50,
+      "text": "Pheri = Chakkar Lagana\nGhani = Maaldar\nJama Dena = Jam Kar Baith Jaana"
+    },
+    {
+      "id": 422,
+      "section_id": 6,
+      "sequence_no": 26,
+      "block_type": "explanation",
+      "pdf_page": 59,
+      "printed_page": 50,
+      "text": "Mafhoom :-\nHum Jaise Bhi Gaye Guzre Mangte Aur Bhikaari\nAb Kisi Aur Dar Pe Bheek Ke Liye Kyun Phere Aur\nChakkar Lagayein Bas Ab Pheri Aur Chakkar Khatam,\nKyun Ke Aise Sakhi Ka Darwaza Mil Gaya Hai."
+    },
+    {
+      "id": 423,
+      "section_id": 6,
+      "sequence_no": 27,
+      "block_type": "poem",
+      "pdf_page": 59,
+      "printed_page": 50,
+      "text": "Asra Me Guzre Jis Dam Berey Pe Qudsiyon Ke"
+    },
+    {
+      "id": 424,
+      "section_id": 6,
+      "sequence_no": 28,
+      "block_type": "poem",
+      "pdf_page": 59,
+      "printed_page": 50,
+      "text": "Hone Lagi Salami Parcham Jhuka Diye Hain"
+    },
+    {
+      "id": 425,
+      "section_id": 6,
+      "sequence_no": 29,
+      "block_type": "glossary",
+      "pdf_page": 59,
+      "printed_page": 50,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 426,
+      "section_id": 6,
+      "sequence_no": 30,
+      "block_type": "glossary_item",
+      "pdf_page": 59,
+      "printed_page": 50,
+      "text": "Asra = Safar E Meraj\nBera = Jama'at\nQudsi = Farishte\nParcham = Jhanda"
+    },
+    {
+      "id": 427,
+      "section_id": 6,
+      "sequence_no": 31,
+      "block_type": "explanation",
+      "pdf_page": 60,
+      "printed_page": 51,
+      "text": "Mafhoom :-\nShab E Asra Ke Dulha Shab E Meraj Jab\nAasmaniyo Ki Bulandi Par Farishton Ke Jamme\nGhafoor ( Jo Aap Ke Isteqbal Ke Liye Sidrtaul\nMuntaha Ke Paas Jama' The Ta Ke Huzoor Ka Isteqbal\nBhi Karien Bhi Aur Jo Aaj Tak Ziyarath Se Musharraf\nNahi Ho Sake Wo Ziyarath Bhi Karlien."
+    },
+    {
+      "id": 428,
+      "section_id": 6,
+      "sequence_no": 32,
+      "block_type": "poem",
+      "pdf_page": 60,
+      "printed_page": 51,
+      "text": "Aane Do Ya Duboo Do Ab To Tumhari Jaanib"
+    },
+    {
+      "id": 429,
+      "section_id": 6,
+      "sequence_no": 33,
+      "block_type": "poem",
+      "pdf_page": 60,
+      "printed_page": 51,
+      "text": "Kashti Tumhi Pe Chori Langar Utha Diye Hain"
+    },
+    {
+      "id": 430,
+      "section_id": 6,
+      "sequence_no": 34,
+      "block_type": "glossary",
+      "pdf_page": 60,
+      "printed_page": 51,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 431,
+      "section_id": 6,
+      "sequence_no": 35,
+      "block_type": "glossary_item",
+      "pdf_page": 60,
+      "printed_page": 51,
+      "text": "Duboo = Garq Kardo\nJaanib = Taraf\nLangar = Wo Rassi Jisse Kashti Baandhi Jaati Hai"
+    },
+    {
+      "id": 432,
+      "section_id": 6,
+      "sequence_no": 36,
+      "block_type": "explanation",
+      "pdf_page": 60,
+      "printed_page": 51,
+      "text": "Mafhoom :-\nAye Mere Aaqa Madina Shareef Ke Liye Hum\nBehri Jahaaz Pe Suwaar Ho Chuke Hain Aur Jahaz\nChal Pada Hai Rassi Khol Diye Gaye Hain Ab Aap Ki\nMarzi Hai Humien Samadar Me Dubok Dein Ya Apni\nBargah Me Aane De.\nYa Phir Aye Mere Aaqa Hum Ne Apni Zindagi\nKi Kashti Aap Ke Bharose Par Duniya Ke Samundar\nMe Chala Di Hai Aur Rassi Khol Diye Hain Ab Aap\nKi Marzi Humien Raaste Me Rakhien Yaani Na Kaami\nKi Taraf Isharah Hai Ya Qiyamat Kar Ke Apne Saath\nJannat Me Le Jaaye."
+    },
+    {
+      "id": 433,
+      "section_id": 6,
+      "sequence_no": 37,
+      "block_type": "poem",
+      "pdf_page": 61,
+      "printed_page": 52,
+      "text": "Dulha Se Itna Keh Do Pyaare Suwaari Roko"
+    },
+    {
+      "id": 434,
+      "section_id": 6,
+      "sequence_no": 38,
+      "block_type": "poem",
+      "pdf_page": 61,
+      "printed_page": 52,
+      "text": "Mushkil Me Hai Baraati Pur Khaar Baadiye Hain"
+    },
+    {
+      "id": 435,
+      "section_id": 6,
+      "sequence_no": 39,
+      "block_type": "glossary",
+      "pdf_page": 61,
+      "printed_page": 52,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 436,
+      "section_id": 6,
+      "sequence_no": 40,
+      "block_type": "glossary_item",
+      "pdf_page": 61,
+      "printed_page": 52,
+      "text": "Pur Khaar = Kaanto Se Bhare Huwe\nBaadiye = Jangal"
+    },
+    {
+      "id": 437,
+      "section_id": 6,
+      "sequence_no": 41,
+      "block_type": "explanation",
+      "pdf_page": 61,
+      "printed_page": 52,
+      "text": "Mafhoom :-\nAye Farishto! Aaqa Shab E Asra Ke Dulha Tak\nMeri Ye Darkhwast Pahuncha Do Ke Ya Rasool Allah\nﷺ Maidan E Mehshar Me Zara Sawaari Rok Rok Kar\nChalna Ke Aap Ke Ummati Un Pur Khaar Baadiyo (\nMehshar Ke Mushkilat) Me Phanse Huwe Hain Un Ko\nSaath Le Kar Jaaye."
+    },
+    {
+      "id": 438,
+      "section_id": 6,
+      "sequence_no": 42,
+      "block_type": "poem",
+      "pdf_page": 61,
+      "printed_page": 52,
+      "text": "Allah Kya Jahannum Ab Bhi Na Sard Hoga"
+    },
+    {
+      "id": 439,
+      "section_id": 6,
+      "sequence_no": 43,
+      "block_type": "poem",
+      "pdf_page": 61,
+      "printed_page": 52,
+      "text": "Ro Ro Ke Mustafa Ne Darya Baha Diye Hain"
+    },
+    {
+      "id": 440,
+      "section_id": 6,
+      "sequence_no": 44,
+      "block_type": "explanation",
+      "pdf_page": 62,
+      "printed_page": 53,
+      "text": "Mafhoom :-\nAye Mere Allah! Kya Tera Jahannum Tere\nMehboob Ke Ummat Ke Liye Abhi Thanda Nahi\nHuwa ? Halanke Tu Janta Hai Tere Mehboob Ne Apni\nUmmat Ki Bakshish Ki Khaatir Teri Bargah Me Ro Ro\nKar Itni Duaayien Maangi Ke Goya Aap Ne Aanso\nDarya Ban Kar Bah Rahe Hain."
+    },
+    {
+      "id": 441,
+      "section_id": 6,
+      "sequence_no": 45,
+      "block_type": "poem",
+      "pdf_page": 62,
+      "printed_page": 53,
+      "text": "Mere Kareem Se Agar Qatra Kisi Ne Maanga"
+    },
+    {
+      "id": 442,
+      "section_id": 6,
+      "sequence_no": 46,
+      "block_type": "poem",
+      "pdf_page": 62,
+      "printed_page": 53,
+      "text": "Darya Baha Diye Hain Durbe Baha Diye Hain"
+    },
+    {
+      "id": 443,
+      "section_id": 6,
+      "sequence_no": 47,
+      "block_type": "glossary",
+      "pdf_page": 62,
+      "printed_page": 53,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 444,
+      "section_id": 6,
+      "sequence_no": 48,
+      "block_type": "glossary_item",
+      "pdf_page": 62,
+      "printed_page": 53,
+      "text": "Dur = Mo'ti\nBe Baha = Bohat Zyada"
+    },
+    {
+      "id": 445,
+      "section_id": 6,
+      "sequence_no": 49,
+      "block_type": "explanation",
+      "pdf_page": 62,
+      "printed_page": 53,
+      "text": "Mafhoom :-\nMere Kareem Aaqaﷺ Wo Hain Ke Agar Un Se\nKisi Ne Qatra Ka Sawal Kiya Karne Waale Ne To\nApni Zaroorat Ke Mutabiq Sawal Kiya Magar Aaqa\nﷺ Ne Us Ki Zaroorat Ke Mutabiq Nahi Apni Shaan\nKe Mutabiq Ata Farmaya Hain. Lihaza Kisi Ne Ek\nQatra Ka Sawal Kiya Hai To Aap Ne Darya Ata Kar\nDiya Yaani Pesh Qeemti Heere Jawahirat Se Nawaz\nDiya Hain."
+    },
+    {
+      "id": 446,
+      "section_id": 6,
+      "sequence_no": 50,
+      "block_type": "poem",
+      "pdf_page": 63,
+      "printed_page": 54,
+      "text": "Mulk E Sukhan Ki Shaahi Tum Ko Raza Musallam"
+    },
+    {
+      "id": 447,
+      "section_id": 6,
+      "sequence_no": 51,
+      "block_type": "poem",
+      "pdf_page": 63,
+      "printed_page": 54,
+      "text": "Jis Simt Aagaye Ho Sikke Bitha Diye Hain"
+    },
+    {
+      "id": 448,
+      "section_id": 6,
+      "sequence_no": 52,
+      "block_type": "glossary",
+      "pdf_page": 63,
+      "printed_page": 54,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 449,
+      "section_id": 6,
+      "sequence_no": 53,
+      "block_type": "glossary_item",
+      "pdf_page": 63,
+      "printed_page": 54,
+      "text": "Mulk E Sukhan = Kalam Ka Mulk\nShaahi = Hukoomat\nMusallma = Supurd\nSimt = Taraf\nSikke Bitha Dena = Danke Baja Dena"
+    },
+    {
+      "id": 450,
+      "section_id": 6,
+      "sequence_no": 54,
+      "block_type": "explanation",
+      "pdf_page": 63,
+      "printed_page": 54,
+      "text": "Mafhoom :-\nTehdees E Nemat Ke Taur Par Ke Aye Ahmed\nRaza To Tehreer Aur Fasahat O Balaghat Ka Baadshah\nHai Aur Haqeeqat Pasand Logon Ne Is Maidan Me\nTeri Badshahi Tasleem Karliya Hai Jis Mauzu Par Tu\nNe Qalam Uthaya Hai Haq Ada Kar Diya Hain."
+    }
   ]
 }

@@ -19,64 +19,536 @@
     "pdf_page": 7
   },
   "blocks": [
-    {"id":1165,"section_id":15,"sequence_no":1,"block_type":"heading","pdf_page":145,"printed_page":136,"text":"(15)"},
-    {"id":1166,"section_id":15,"sequence_no":2,"block_type":"poem","pdf_page":145,"printed_page":136,"text":"Sarwar Kahun Ke Malik O Maula Kahun Tujhe"},
-    {"id":1167,"section_id":15,"sequence_no":3,"block_type":"poem","pdf_page":145,"printed_page":136,"text":"Baagh E Khaleel Ka Gul E Zaiba Kahun Tujhe"},
-    {"id":1168,"section_id":15,"sequence_no":4,"block_type":"glossary","pdf_page":145,"printed_page":136,"text":"Mushkil Alfaz :-"},
-    {"id":1169,"section_id":15,"sequence_no":5,"block_type":"glossary_item","pdf_page":145,"printed_page":136,"text":"Sarwar = Sardar\nKhaleel = Ibrahim Alaihissalam\nGul E Zaiba = Khubsoorat Phool"},
-    {"id":1170,"section_id":15,"sequence_no":6,"block_type":"explanation","pdf_page":145,"printed_page":136,"text":"Mafhoom :-\nAye Mere Pyare Nabi! ﷺ Mai\nAap Ko Sardaar Kahun,Apna Aaqa O Maula\nKahun,Hazrath E Ibrahim Alaihissalam Ke Gulistaan\nKa Gul ( Khubsoorat Phool) Kahun Ya Kya Kahun?\nKyun Ke Aap Me Ye Tamaam Sifa’at Bhi Hai Aur\nIske Ilawa Bhi Beshumaar Sifa’at Allah Ta’ala Ne Aap\nKo Ata Farmayi Hai."},
-    {"id":1171,"section_id":15,"sequence_no":7,"block_type":"poem","pdf_page":145,"printed_page":136,"text":"Hirmaan Naseeb Hun Tujhe Ummed Gah Kahun"},
-    {"id":1172,"section_id":15,"sequence_no":8,"block_type":"poem","pdf_page":145,"printed_page":136,"text":"Jaan E Muraad O Kaan E Tamanna Kahun Tujhe"},
-    {"id":1173,"section_id":15,"sequence_no":9,"block_type":"glossary","pdf_page":145,"printed_page":136,"text":"Mushkil Alfaz :-"},
-    {"id":1174,"section_id":15,"sequence_no":10,"block_type":"glossary_item","pdf_page":145,"printed_page":136,"text":"Hirmaan Naseeb = Mehroom O Badnaseeb\nUmmed Gah = Umeed Poori Hone Ki Jagah\nJaan E Murad = Maqsad Ke Husool Hone Ki Jaan\nKaan E Tamanna = Ummedo’n Ka Zakheera"},
-    {"id":1175,"section_id":15,"sequence_no":11,"block_type":"explanation","pdf_page":146,"printed_page":137,"text":"Mafhoom :-\nAye Mere Pyare Aaqa ﷺ ! Agarche Main\nBadnaseeb Mehroom Ul Qismat Sahi Lekin,Jab Aap\nMeri Ummedo’n Ka Markaz Murado’n Ki Jaan O\nTamannaao’n Ka Zakheera Hai To Phir Mehroomi\nKaisi ? Aap ﷺ Ki Nigahe Inayat Se Badqismati Nek\nBakhti Me Badal Hi Jayegi."},
-    {"id":1176,"section_id":15,"sequence_no":12,"block_type":"poem","pdf_page":146,"printed_page":137,"text":"Gulzaar E Quds Ka Gul E Rangeen Ada Kahun"},
-    {"id":1177,"section_id":15,"sequence_no":13,"block_type":"poem","pdf_page":146,"printed_page":137,"text":"Darmaan E Dard E Bulbul E Shayda Kahun Tujhe"},
-    {"id":1178,"section_id":15,"sequence_no":14,"block_type":"glossary","pdf_page":146,"printed_page":137,"text":"Mushkil Alfaz :-"},
-    {"id":1179,"section_id":15,"sequence_no":15,"block_type":"glossary_item","pdf_page":146,"printed_page":137,"text":"Gulzaar E Quds = Pakeezgi Ka Baagh\nGul E Rangeen Ada = Rangdaar Phool\nDarmaan = Ilaaj\nDard = Beemari\nBulbul E Shayda = Aashiq E Zaar Murad"},
-    {"id":1180,"section_id":15,"sequence_no":16,"block_type":"explanation","pdf_page":146,"printed_page":137,"text":"Mafhoom :-\nAye Mere Azmat O Kamal Waale\nNabi ﷺ ! Aap Ko Jannat Ke Muqaddas O Pakeeza\nBaagh Ka Khubsoorat Tareen,Naazmeen Phool Kaha\nJaaye,Ya Dard E Ishq Me Tadapne Waali Bulbul Ka\nIlaaj Kahun ."},
-    {"id":1181,"section_id":15,"sequence_no":17,"block_type":"poem","pdf_page":147,"printed_page":138,"text":"Subh E Watan Pe Shaam E Gharibaan Ko Doon"},
-    {"id":1182,"section_id":15,"sequence_no":18,"block_type":"poem","pdf_page":147,"printed_page":138,"text":"Sharaf"},
-    {"id":1183,"section_id":15,"sequence_no":19,"block_type":"poem","pdf_page":147,"printed_page":138,"text":"Bekas Nawaz Gesuo’n Waala Kahun Tujhe"},
-    {"id":1184,"section_id":15,"sequence_no":20,"block_type":"glossary","pdf_page":147,"printed_page":138,"text":"Mushkil Alfaz :-"},
-    {"id":1185,"section_id":15,"sequence_no":21,"block_type":"glossary_item","pdf_page":147,"printed_page":138,"text":"Subh E Watan = Apne Desh Ki Subah\nShaam E Gharibaan = Musaafiro’n Ki Shaam Jo\nMashaqqat Waali Hoti Hai\nSharaf = Fazeelat\nBekasnawaz = Majbooro’n Ko Nawazne Waala\nGesuo’n Waala = Zulfo’n Waala"},
-    {"id":1186,"section_id":15,"sequence_no":22,"block_type":"explanation","pdf_page":147,"printed_page":138,"text":"Mafhoom :-\nMain Apne Desh Ki Subah Ko Aye Mere Pyare\nAaqa ﷺ Aap Ke Madina Shareef Ki Musafirat Aur\nGhareeb Ul Watan Waali Shaam Par Fazilat Deta\nHoon,Aap To Ghareeb Nawaz Hai Aur Aisi Pyaari\nZulfo’n Waale Hai Ke Saare Jahaan Aap Ke Zulf Ke\nQaidi Hai Aur Aap Ke Zulf Ke Har Baal Ke Saath\nHazaar Gunahgaaro’n Ka Muqaddar Bana Huwa Hai."},
-    {"id":1187,"section_id":15,"sequence_no":23,"block_type":"poem","pdf_page":147,"printed_page":138,"text":"Allah Re Tere Jism E Munawwar Ki Taabishien"},
-    {"id":1188,"section_id":15,"sequence_no":24,"block_type":"poem","pdf_page":147,"printed_page":138,"text":"Aye Jaan E Jaan Main Jaan E Tajallaa Kahun"},
-    {"id":1189,"section_id":15,"sequence_no":25,"block_type":"poem","pdf_page":147,"printed_page":138,"text":"Tujhe"},
-    {"id":1190,"section_id":15,"sequence_no":26,"block_type":"glossary","pdf_page":148,"printed_page":139,"text":"Mushkil Alfaz :-"},
-    {"id":1191,"section_id":15,"sequence_no":27,"block_type":"glossary_item","pdf_page":148,"printed_page":139,"text":"Allah Re = Wah Wah\nMunawar = Noorani\nTaabishien = Chamak\nJaan E Jaan = Jaan Ki Bhi Jaan\nJaan E Tajalla = Roshni O Noor Ki Jaan"},
-    {"id":1192,"section_id":15,"sequence_no":28,"block_type":"explanation","pdf_page":148,"printed_page":139,"text":"Mafhoom :-\nSubhan Allah! Aap ﷺ Ke Noorani Jism Me\nTajalliyan Aisi Bhar Di Gayi Hai Ke Aye Meri Jaan Ki\nBhi Jaan Mera Dil To Chah Raha Hai Ke Mai Aap Ko\nNoor Ki Bhi Jaan Kahun."},
-    {"id":1193,"section_id":15,"sequence_no":29,"block_type":"poem","pdf_page":148,"printed_page":139,"text":"Be Daagh Laalah Ya Qamar E Bey Kalaf Kahoon"},
-    {"id":1194,"section_id":15,"sequence_no":30,"block_type":"poem","pdf_page":148,"printed_page":139,"text":"Be Khaar Gulban E Chaman Aaraa Kahun Tujhe"},
-    {"id":1195,"section_id":15,"sequence_no":31,"block_type":"glossary","pdf_page":148,"printed_page":139,"text":"Mushkil Alfaz :-"},
-    {"id":1196,"section_id":15,"sequence_no":32,"block_type":"glossary_item","pdf_page":148,"printed_page":139,"text":"Be Daagh Laalah = Ek Khaas Phool Magar Usme\nDaagh Na Ho\nBe Kalaf = Be Daagh\nBe Khaar = Beghair Kaanto’n Ke\nGulban = Surkh Gulab\nChaman Aaraa = Baagh Ko Zeenat Bakhsne Waala"},
-    {"id":1197,"section_id":15,"sequence_no":33,"block_type":"explanation","pdf_page":149,"printed_page":140,"text":"Mafhoom :-\nAye Mere Pyare Aaqa ﷺ ! Agar Aap Ko Gul E\nLaalah Kahun To Khoobsurat To Hota Hai Magar\nUsme Bhi Siyaah Daagh Hota Hai ,To Phir Mai Aap\nKo Wo Gul E Laalah Kehta Hoon Jisme Daagh Na Ho,\nPhir Mai Aap Ko Aisa Phool Bhi Kahunga Jiske Sath\nKaanta Na Ho,Aur Wo Phool Poore Baagh Ka Husn O\nJamaal O Zeb O Zeenat Ho."},
-    {"id":1198,"section_id":15,"sequence_no":34,"block_type":"poem","pdf_page":149,"printed_page":140,"text":"Mujrim Hoon Apne ‘Afw Ka Saamaan Karun"},
-    {"id":1199,"section_id":15,"sequence_no":35,"block_type":"poem","pdf_page":149,"printed_page":140,"text":"Shaha"},
-    {"id":1200,"section_id":15,"sequence_no":36,"block_type":"poem","pdf_page":149,"printed_page":140,"text":"Yaani Shafi’ E Roz E Jazaa Ka Kahun Tujhe"},
-    {"id":1201,"section_id":15,"sequence_no":37,"block_type":"glossary","pdf_page":149,"printed_page":140,"text":"Mushkil Alfaz :-"},
-    {"id":1202,"section_id":15,"sequence_no":38,"block_type":"glossary_item","pdf_page":149,"printed_page":140,"text":"Afw = Muafi\nSaamaan = Tayyari\nShafi’ E Roz E Jaza = Qiyamat Ke Din Shfa’at\nFarmane Waale"},
-    {"id":1203,"section_id":15,"sequence_no":39,"block_type":"explanation","pdf_page":149,"printed_page":140,"text":"Mafhoom :-\nTo Haan Mujhe Yaad Aaya Ke\nMain To Khud Mujrim O Khatakaar Hoon Aur Aap\nShafi’ E Roz E Shumaar Hai To Kyun Ka Koi Aisa\nWasf Aap Ke Liye Kahun Ke Aap Ki Tareef Hojaye\nAur Mera Bhi Kaam Banjaaye."},
-    {"id":1204,"section_id":15,"sequence_no":40,"block_type":"poem","pdf_page":150,"printed_page":141,"text":"Is Murda Dil Ko Muzdah Hayaat E Abd Ka Kahun"},
-    {"id":1205,"section_id":15,"sequence_no":41,"block_type":"poem","pdf_page":150,"printed_page":141,"text":"Taab O Tawaan E Jaan E Masiha Kahun Tujhe"},
-    {"id":1206,"section_id":15,"sequence_no":42,"block_type":"glossary","pdf_page":150,"printed_page":141,"text":"Mushkil Alfaz :-"},
-    {"id":1207,"section_id":15,"sequence_no":43,"block_type":"glossary_item","pdf_page":150,"printed_page":141,"text":"Muzdah = Khushkhabri\nHayaat E Abd = Hamesha Ki Zindagi\nTaab O Tawaan = Taqat O Quwwat\nJaan E Masiha = Murdo’n Ko Zinda Karne Waale Isa\nAlaihissalam Ki Bhi Jaan"},
-    {"id":1208,"section_id":15,"sequence_no":44,"block_type":"explanation","pdf_page":150,"printed_page":141,"text":"Mafhoom :-\nYa Rasool Allah ﷺ ! Mai Apne Is Murda Dl Ko\nHamesha Ki Zindagi Ki Khushkhabri Sunata Huwa\nAap Ko Isa Alaihisssalam Ki Jaan Me Murda Zinda\nKarne Ki Jo Taqat Hai Wo Qarar Deta Hoon."},
-    {"id":1209,"section_id":15,"sequence_no":45,"block_type":"poem","pdf_page":150,"printed_page":141,"text":"Tere To Wasf E A’ib E Tanaahi Se Hai Baree"},
-    {"id":1210,"section_id":15,"sequence_no":46,"block_type":"poem","pdf_page":150,"printed_page":141,"text":"Hairan Hoon Mere Shah Mai Kya Kahun Tujhe"},
-    {"id":1211,"section_id":15,"sequence_no":47,"block_type":"glossary","pdf_page":150,"printed_page":141,"text":"Mushkil Alfaz :-"},
-    {"id":1212,"section_id":15,"sequence_no":48,"block_type":"glossary_item","pdf_page":150,"printed_page":141,"text":"Wasf = Khoobi\nA’ib = Khaami\nTanaahi = Inteha Hona,Khatam Hona\nBari = Paak"},
-    {"id":1213,"section_id":15,"sequence_no":49,"block_type":"explanation","pdf_page":151,"printed_page":142,"text":"Mafhoom :-\nYa Rasool Allah ﷺ ! Aap Ke Ausaf O Kamalat\nKi Koi Had Hi Nahi Kyun Ke Aap Ke Ausaaf Itne Hain\nKe Khatam Hone Waale Ai’b Se Bhi Paak\nHain.Yahan Par Kisi Ke Khoobiyan Khatam Hojana\nYe Bhi Ai’b Hai Aur Aap ﷺ To Is Se Bhi Pak Hai\nAur Aap Ke Kamalao O Ausaaf Khatam Hi Nahi Hota."},
-    {"id":1214,"section_id":15,"sequence_no":50,"block_type":"poem","pdf_page":151,"printed_page":142,"text":"Keh Legi Sab Kuch Unke Sanakhwaan Ki"},
-    {"id":1215,"section_id":15,"sequence_no":51,"block_type":"poem","pdf_page":151,"printed_page":142,"text":"Khamoshi"},
-    {"id":1216,"section_id":15,"sequence_no":52,"block_type":"poem","pdf_page":151,"printed_page":142,"text":"Chup Ho Raha Ye Keh Ke Main Kya Kya Kahun"},
-    {"id":1217,"section_id":15,"sequence_no":53,"block_type":"poem","pdf_page":151,"printed_page":142,"text":"Tujhe\nMuushkil Alfaz :-\nSanakhwaan = Tareef Karne Waala"},
-    {"id":1218,"section_id":15,"sequence_no":54,"block_type":"explanation","pdf_page":151,"printed_page":142,"text":"Mafhoom :-\nAap Ka Sanakhwaan Aap Ki Azmat O Shaan Ke\nSaamne Hairan Ho Kar Khamosh Hojata Hai Ke Itni\nTareef Ki Lekin Tareef Khatam Nahi Ho Rahi Aur Kya\nKya Kaha Jaaye."},
-    {"id":1219,"section_id":15,"sequence_no":55,"block_type":"poem","pdf_page":151,"printed_page":142,"text":"Lekin Raza Ne Khatm E Sukhan Is Pe Kardiya"},
-    {"id":1220,"section_id":15,"sequence_no":56,"block_type":"poem","pdf_page":151,"printed_page":142,"text":"Khaliq Ka Banda Khalq Ka Aaqa Kahun Tujhe"},
-    {"id":1221,"section_id":15,"sequence_no":57,"block_type":"glossary","pdf_page":152,"printed_page":143,"text":"Mushkil Alfaz :-"},
-    {"id":1222,"section_id":15,"sequence_no":58,"block_type":"glossary_item","pdf_page":152,"printed_page":143,"text":"Sukhan = Baat,Kalam\nKhaliq = Paida Karne Waala ,Allah Azzawajjal\nKhalq = Makhlooq"},
-    {"id":1223,"section_id":15,"sequence_no":59,"block_type":"explanation","pdf_page":152,"printed_page":143,"text":"Mafhoom :-\nAur Aye Mere Pyaare Aaqa ﷺ ! Raza Ne Baat\nYahan Khatam Kardi Ke Aap Ko Allah Ka Banda E\nKhaas Kahunga Aur Allah Ki Saari Makhlooq Ka\nAaqa O Maula Kahunga."}
+    {
+      "id": 1165,
+      "section_id": 15,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "(15)"
+    },
+    {
+      "id": 1166,
+      "section_id": 15,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "Sarwar Kahun Ke Malik O Maula Kahun Tujhe"
+    },
+    {
+      "id": 1167,
+      "section_id": 15,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "Baagh E Khaleel Ka Gul E Zaiba Kahun Tujhe"
+    },
+    {
+      "id": 1168,
+      "section_id": 15,
+      "sequence_no": 4,
+      "block_type": "glossary",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1169,
+      "section_id": 15,
+      "sequence_no": 5,
+      "block_type": "glossary_item",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "Sarwar = Sardar\nKhaleel = Ibrahim Alaihissalam\nGul E Zaiba = Khubsoorat Phool"
+    },
+    {
+      "id": 1170,
+      "section_id": 15,
+      "sequence_no": 6,
+      "block_type": "explanation",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "Mafhoom :-\nAye Mere Pyare Nabi! ﷺ Mai\nAap Ko Sardaar Kahun,Apna Aaqa O Maula\nKahun,Hazrath E Ibrahim Alaihissalam Ke Gulistaan\nKa Gul ( Khubsoorat Phool) Kahun Ya Kya Kahun?\nKyun Ke Aap Me Ye Tamaam Sifa’at Bhi Hai Aur\nIske Ilawa Bhi Beshumaar Sifa’at Allah Ta’ala Ne Aap\nKo Ata Farmayi Hai."
+    },
+    {
+      "id": 1171,
+      "section_id": 15,
+      "sequence_no": 7,
+      "block_type": "poem",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "Hirmaan Naseeb Hun Tujhe Ummed Gah Kahun"
+    },
+    {
+      "id": 1172,
+      "section_id": 15,
+      "sequence_no": 8,
+      "block_type": "poem",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "Jaan E Muraad O Kaan E Tamanna Kahun Tujhe"
+    },
+    {
+      "id": 1173,
+      "section_id": 15,
+      "sequence_no": 9,
+      "block_type": "glossary",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1174,
+      "section_id": 15,
+      "sequence_no": 10,
+      "block_type": "glossary_item",
+      "pdf_page": 145,
+      "printed_page": 136,
+      "text": "Hirmaan Naseeb = Mehroom O Badnaseeb\nUmmed Gah = Umeed Poori Hone Ki Jagah\nJaan E Murad = Maqsad Ke Husool Hone Ki Jaan\nKaan E Tamanna = Ummedo’n Ka Zakheera"
+    },
+    {
+      "id": 1175,
+      "section_id": 15,
+      "sequence_no": 11,
+      "block_type": "explanation",
+      "pdf_page": 146,
+      "printed_page": 137,
+      "text": "Mafhoom :-\nAye Mere Pyare Aaqa ﷺ ! Agarche Main\nBadnaseeb Mehroom Ul Qismat Sahi Lekin,Jab Aap\nMeri Ummedo’n Ka Markaz Murado’n Ki Jaan O\nTamannaao’n Ka Zakheera Hai To Phir Mehroomi\nKaisi ? Aap ﷺ Ki Nigahe Inayat Se Badqismati Nek\nBakhti Me Badal Hi Jayegi."
+    },
+    {
+      "id": 1176,
+      "section_id": 15,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 146,
+      "printed_page": 137,
+      "text": "Gulzaar E Quds Ka Gul E Rangeen Ada Kahun"
+    },
+    {
+      "id": 1177,
+      "section_id": 15,
+      "sequence_no": 13,
+      "block_type": "poem",
+      "pdf_page": 146,
+      "printed_page": 137,
+      "text": "Darmaan E Dard E Bulbul E Shayda Kahun Tujhe"
+    },
+    {
+      "id": 1178,
+      "section_id": 15,
+      "sequence_no": 14,
+      "block_type": "glossary",
+      "pdf_page": 146,
+      "printed_page": 137,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1179,
+      "section_id": 15,
+      "sequence_no": 15,
+      "block_type": "glossary_item",
+      "pdf_page": 146,
+      "printed_page": 137,
+      "text": "Gulzaar E Quds = Pakeezgi Ka Baagh\nGul E Rangeen Ada = Rangdaar Phool\nDarmaan = Ilaaj\nDard = Beemari\nBulbul E Shayda = Aashiq E Zaar Murad"
+    },
+    {
+      "id": 1180,
+      "section_id": 15,
+      "sequence_no": 16,
+      "block_type": "explanation",
+      "pdf_page": 146,
+      "printed_page": 137,
+      "text": "Mafhoom :-\nAye Mere Azmat O Kamal Waale\nNabi ﷺ ! Aap Ko Jannat Ke Muqaddas O Pakeeza\nBaagh Ka Khubsoorat Tareen,Naazmeen Phool Kaha\nJaaye,Ya Dard E Ishq Me Tadapne Waali Bulbul Ka\nIlaaj Kahun ."
+    },
+    {
+      "id": 1181,
+      "section_id": 15,
+      "sequence_no": 17,
+      "block_type": "poem",
+      "pdf_page": 147,
+      "printed_page": 138,
+      "text": "Subh E Watan Pe Shaam E Gharibaan Ko Doon"
+    },
+    {
+      "id": 1182,
+      "section_id": 15,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 147,
+      "printed_page": 138,
+      "text": "Sharaf"
+    },
+    {
+      "id": 1183,
+      "section_id": 15,
+      "sequence_no": 19,
+      "block_type": "poem",
+      "pdf_page": 147,
+      "printed_page": 138,
+      "text": "Bekas Nawaz Gesuo’n Waala Kahun Tujhe"
+    },
+    {
+      "id": 1184,
+      "section_id": 15,
+      "sequence_no": 20,
+      "block_type": "glossary",
+      "pdf_page": 147,
+      "printed_page": 138,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1185,
+      "section_id": 15,
+      "sequence_no": 21,
+      "block_type": "glossary_item",
+      "pdf_page": 147,
+      "printed_page": 138,
+      "text": "Subh E Watan = Apne Desh Ki Subah\nShaam E Gharibaan = Musaafiro’n Ki Shaam Jo\nMashaqqat Waali Hoti Hai\nSharaf = Fazeelat\nBekasnawaz = Majbooro’n Ko Nawazne Waala\nGesuo’n Waala = Zulfo’n Waala"
+    },
+    {
+      "id": 1186,
+      "section_id": 15,
+      "sequence_no": 22,
+      "block_type": "explanation",
+      "pdf_page": 147,
+      "printed_page": 138,
+      "text": "Mafhoom :-\nMain Apne Desh Ki Subah Ko Aye Mere Pyare\nAaqa ﷺ Aap Ke Madina Shareef Ki Musafirat Aur\nGhareeb Ul Watan Waali Shaam Par Fazilat Deta\nHoon,Aap To Ghareeb Nawaz Hai Aur Aisi Pyaari\nZulfo’n Waale Hai Ke Saare Jahaan Aap Ke Zulf Ke\nQaidi Hai Aur Aap Ke Zulf Ke Har Baal Ke Saath\nHazaar Gunahgaaro’n Ka Muqaddar Bana Huwa Hai."
+    },
+    {
+      "id": 1187,
+      "section_id": 15,
+      "sequence_no": 23,
+      "block_type": "poem",
+      "pdf_page": 147,
+      "printed_page": 138,
+      "text": "Allah Re Tere Jism E Munawwar Ki Taabishien"
+    },
+    {
+      "id": 1188,
+      "section_id": 15,
+      "sequence_no": 24,
+      "block_type": "poem",
+      "pdf_page": 147,
+      "printed_page": 138,
+      "text": "Aye Jaan E Jaan Main Jaan E Tajallaa Kahun"
+    },
+    {
+      "id": 1189,
+      "section_id": 15,
+      "sequence_no": 25,
+      "block_type": "poem",
+      "pdf_page": 147,
+      "printed_page": 138,
+      "text": "Tujhe"
+    },
+    {
+      "id": 1190,
+      "section_id": 15,
+      "sequence_no": 26,
+      "block_type": "glossary",
+      "pdf_page": 148,
+      "printed_page": 139,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1191,
+      "section_id": 15,
+      "sequence_no": 27,
+      "block_type": "glossary_item",
+      "pdf_page": 148,
+      "printed_page": 139,
+      "text": "Allah Re = Wah Wah\nMunawar = Noorani\nTaabishien = Chamak\nJaan E Jaan = Jaan Ki Bhi Jaan\nJaan E Tajalla = Roshni O Noor Ki Jaan"
+    },
+    {
+      "id": 1192,
+      "section_id": 15,
+      "sequence_no": 28,
+      "block_type": "explanation",
+      "pdf_page": 148,
+      "printed_page": 139,
+      "text": "Mafhoom :-\nSubhan Allah! Aap ﷺ Ke Noorani Jism Me\nTajalliyan Aisi Bhar Di Gayi Hai Ke Aye Meri Jaan Ki\nBhi Jaan Mera Dil To Chah Raha Hai Ke Mai Aap Ko\nNoor Ki Bhi Jaan Kahun."
+    },
+    {
+      "id": 1193,
+      "section_id": 15,
+      "sequence_no": 29,
+      "block_type": "poem",
+      "pdf_page": 148,
+      "printed_page": 139,
+      "text": "Be Daagh Laalah Ya Qamar E Bey Kalaf Kahoon"
+    },
+    {
+      "id": 1194,
+      "section_id": 15,
+      "sequence_no": 30,
+      "block_type": "poem",
+      "pdf_page": 148,
+      "printed_page": 139,
+      "text": "Be Khaar Gulban E Chaman Aaraa Kahun Tujhe"
+    },
+    {
+      "id": 1195,
+      "section_id": 15,
+      "sequence_no": 31,
+      "block_type": "glossary",
+      "pdf_page": 148,
+      "printed_page": 139,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1196,
+      "section_id": 15,
+      "sequence_no": 32,
+      "block_type": "glossary_item",
+      "pdf_page": 148,
+      "printed_page": 139,
+      "text": "Be Daagh Laalah = Ek Khaas Phool Magar Usme\nDaagh Na Ho\nBe Kalaf = Be Daagh\nBe Khaar = Beghair Kaanto’n Ke\nGulban = Surkh Gulab\nChaman Aaraa = Baagh Ko Zeenat Bakhsne Waala"
+    },
+    {
+      "id": 1197,
+      "section_id": 15,
+      "sequence_no": 33,
+      "block_type": "explanation",
+      "pdf_page": 149,
+      "printed_page": 140,
+      "text": "Mafhoom :-\nAye Mere Pyare Aaqa ﷺ ! Agar Aap Ko Gul E\nLaalah Kahun To Khoobsurat To Hota Hai Magar\nUsme Bhi Siyaah Daagh Hota Hai ,To Phir Mai Aap\nKo Wo Gul E Laalah Kehta Hoon Jisme Daagh Na Ho,\nPhir Mai Aap Ko Aisa Phool Bhi Kahunga Jiske Sath\nKaanta Na Ho,Aur Wo Phool Poore Baagh Ka Husn O\nJamaal O Zeb O Zeenat Ho."
+    },
+    {
+      "id": 1198,
+      "section_id": 15,
+      "sequence_no": 34,
+      "block_type": "poem",
+      "pdf_page": 149,
+      "printed_page": 140,
+      "text": "Mujrim Hoon Apne ‘Afw Ka Saamaan Karun"
+    },
+    {
+      "id": 1199,
+      "section_id": 15,
+      "sequence_no": 35,
+      "block_type": "poem",
+      "pdf_page": 149,
+      "printed_page": 140,
+      "text": "Shaha"
+    },
+    {
+      "id": 1200,
+      "section_id": 15,
+      "sequence_no": 36,
+      "block_type": "poem",
+      "pdf_page": 149,
+      "printed_page": 140,
+      "text": "Yaani Shafi’ E Roz E Jazaa Ka Kahun Tujhe"
+    },
+    {
+      "id": 1201,
+      "section_id": 15,
+      "sequence_no": 37,
+      "block_type": "glossary",
+      "pdf_page": 149,
+      "printed_page": 140,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1202,
+      "section_id": 15,
+      "sequence_no": 38,
+      "block_type": "glossary_item",
+      "pdf_page": 149,
+      "printed_page": 140,
+      "text": "Afw = Muafi\nSaamaan = Tayyari\nShafi’ E Roz E Jaza = Qiyamat Ke Din Shfa’at\nFarmane Waale"
+    },
+    {
+      "id": 1203,
+      "section_id": 15,
+      "sequence_no": 39,
+      "block_type": "explanation",
+      "pdf_page": 149,
+      "printed_page": 140,
+      "text": "Mafhoom :-\nTo Haan Mujhe Yaad Aaya Ke\nMain To Khud Mujrim O Khatakaar Hoon Aur Aap\nShafi’ E Roz E Shumaar Hai To Kyun Ka Koi Aisa\nWasf Aap Ke Liye Kahun Ke Aap Ki Tareef Hojaye\nAur Mera Bhi Kaam Banjaaye."
+    },
+    {
+      "id": 1204,
+      "section_id": 15,
+      "sequence_no": 40,
+      "block_type": "poem",
+      "pdf_page": 150,
+      "printed_page": 141,
+      "text": "Is Murda Dil Ko Muzdah Hayaat E Abd Ka Kahun"
+    },
+    {
+      "id": 1205,
+      "section_id": 15,
+      "sequence_no": 41,
+      "block_type": "poem",
+      "pdf_page": 150,
+      "printed_page": 141,
+      "text": "Taab O Tawaan E Jaan E Masiha Kahun Tujhe"
+    },
+    {
+      "id": 1206,
+      "section_id": 15,
+      "sequence_no": 42,
+      "block_type": "glossary",
+      "pdf_page": 150,
+      "printed_page": 141,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1207,
+      "section_id": 15,
+      "sequence_no": 43,
+      "block_type": "glossary_item",
+      "pdf_page": 150,
+      "printed_page": 141,
+      "text": "Muzdah = Khushkhabri\nHayaat E Abd = Hamesha Ki Zindagi\nTaab O Tawaan = Taqat O Quwwat\nJaan E Masiha = Murdo’n Ko Zinda Karne Waale Isa\nAlaihissalam Ki Bhi Jaan"
+    },
+    {
+      "id": 1208,
+      "section_id": 15,
+      "sequence_no": 44,
+      "block_type": "explanation",
+      "pdf_page": 150,
+      "printed_page": 141,
+      "text": "Mafhoom :-\nYa Rasool Allah ﷺ ! Mai Apne Is Murda Dl Ko\nHamesha Ki Zindagi Ki Khushkhabri Sunata Huwa\nAap Ko Isa Alaihisssalam Ki Jaan Me Murda Zinda\nKarne Ki Jo Taqat Hai Wo Qarar Deta Hoon."
+    },
+    {
+      "id": 1209,
+      "section_id": 15,
+      "sequence_no": 45,
+      "block_type": "poem",
+      "pdf_page": 150,
+      "printed_page": 141,
+      "text": "Tere To Wasf E A’ib E Tanaahi Se Hai Baree"
+    },
+    {
+      "id": 1210,
+      "section_id": 15,
+      "sequence_no": 46,
+      "block_type": "poem",
+      "pdf_page": 150,
+      "printed_page": 141,
+      "text": "Hairan Hoon Mere Shah Mai Kya Kahun Tujhe"
+    },
+    {
+      "id": 1211,
+      "section_id": 15,
+      "sequence_no": 47,
+      "block_type": "glossary",
+      "pdf_page": 150,
+      "printed_page": 141,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1212,
+      "section_id": 15,
+      "sequence_no": 48,
+      "block_type": "glossary_item",
+      "pdf_page": 150,
+      "printed_page": 141,
+      "text": "Wasf = Khoobi\nA’ib = Khaami\nTanaahi = Inteha Hona,Khatam Hona\nBari = Paak"
+    },
+    {
+      "id": 1213,
+      "section_id": 15,
+      "sequence_no": 49,
+      "block_type": "explanation",
+      "pdf_page": 151,
+      "printed_page": 142,
+      "text": "Mafhoom :-\nYa Rasool Allah ﷺ ! Aap Ke Ausaf O Kamalat\nKi Koi Had Hi Nahi Kyun Ke Aap Ke Ausaaf Itne Hain\nKe Khatam Hone Waale Ai’b Se Bhi Paak\nHain.Yahan Par Kisi Ke Khoobiyan Khatam Hojana\nYe Bhi Ai’b Hai Aur Aap ﷺ To Is Se Bhi Pak Hai\nAur Aap Ke Kamalao O Ausaaf Khatam Hi Nahi Hota."
+    },
+    {
+      "id": 1214,
+      "section_id": 15,
+      "sequence_no": 50,
+      "block_type": "poem",
+      "pdf_page": 151,
+      "printed_page": 142,
+      "text": "Keh Legi Sab Kuch Unke Sanakhwaan Ki"
+    },
+    {
+      "id": 1215,
+      "section_id": 15,
+      "sequence_no": 51,
+      "block_type": "poem",
+      "pdf_page": 151,
+      "printed_page": 142,
+      "text": "Khamoshi"
+    },
+    {
+      "id": 1216,
+      "section_id": 15,
+      "sequence_no": 52,
+      "block_type": "poem",
+      "pdf_page": 151,
+      "printed_page": 142,
+      "text": "Chup Ho Raha Ye Keh Ke Main Kya Kya Kahun"
+    },
+    {
+      "id": 1217,
+      "section_id": 15,
+      "sequence_no": 53,
+      "block_type": "poem",
+      "pdf_page": 151,
+      "printed_page": 142,
+      "text": "Tujhe\nMuushkil Alfaz :-\nSanakhwaan = Tareef Karne Waala"
+    },
+    {
+      "id": 1218,
+      "section_id": 15,
+      "sequence_no": 54,
+      "block_type": "explanation",
+      "pdf_page": 151,
+      "printed_page": 142,
+      "text": "Mafhoom :-\nAap Ka Sanakhwaan Aap Ki Azmat O Shaan Ke\nSaamne Hairan Ho Kar Khamosh Hojata Hai Ke Itni\nTareef Ki Lekin Tareef Khatam Nahi Ho Rahi Aur Kya\nKya Kaha Jaaye."
+    },
+    {
+      "id": 1219,
+      "section_id": 15,
+      "sequence_no": 55,
+      "block_type": "poem",
+      "pdf_page": 151,
+      "printed_page": 142,
+      "text": "Lekin Raza Ne Khatm E Sukhan Is Pe Kardiya"
+    },
+    {
+      "id": 1220,
+      "section_id": 15,
+      "sequence_no": 56,
+      "block_type": "poem",
+      "pdf_page": 151,
+      "printed_page": 142,
+      "text": "Khaliq Ka Banda Khalq Ka Aaqa Kahun Tujhe"
+    },
+    {
+      "id": 1221,
+      "section_id": 15,
+      "sequence_no": 57,
+      "block_type": "glossary",
+      "pdf_page": 152,
+      "printed_page": 143,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1222,
+      "section_id": 15,
+      "sequence_no": 58,
+      "block_type": "glossary_item",
+      "pdf_page": 152,
+      "printed_page": 143,
+      "text": "Sukhan = Baat,Kalam\nKhaliq = Paida Karne Waala ,Allah Azzawajjal\nKhalq = Makhlooq"
+    },
+    {
+      "id": 1223,
+      "section_id": 15,
+      "sequence_no": 59,
+      "block_type": "explanation",
+      "pdf_page": 152,
+      "printed_page": 143,
+      "text": "Mafhoom :-\nAur Aye Mere Pyaare Aaqa ﷺ ! Raza Ne Baat\nYahan Khatam Kardi Ke Aap Ko Allah Ka Banda E\nKhaas Kahunga Aur Allah Ki Saari Makhlooq Ka\nAaqa O Maula Kahunga."
+    }
   ]
 }

@@ -19,61 +19,509 @@
     "pdf_page": 6
   },
   "blocks": [
-    {"id":100,"section_id":2,"sequence_no":1,"block_type":"heading","pdf_page":21,"printed_page":12,"text":"(2)"},
-    {"id":101,"section_id":2,"sequence_no":2,"block_type":"poem","pdf_page":21,"printed_page":12,"text":"Chamak Tujhse Paate Hain Sab Paane Waale"},
-    {"id":102,"section_id":2,"sequence_no":3,"block_type":"poem","pdf_page":21,"printed_page":12,"text":"Mera Dil Bhi Chamka De Chamkaane Waale"},
-    {"id":103,"section_id":2,"sequence_no":4,"block_type":"glossary","pdf_page":21,"printed_page":12,"text":"Mushkil Alfaz :-"},
-    {"id":104,"section_id":2,"sequence_no":5,"block_type":"glossary_item","pdf_page":21,"printed_page":12,"text":"1) Chamak = Roshni, Nooraniyat"},
-    {"id":105,"section_id":2,"sequence_no":6,"block_type":"explanation","pdf_page":21,"printed_page":12,"text":"Mafhoom :-\nYa Rasoolallah ﷺ Jo Bhi Zamane Me Chamka\nHai Aap Hi Ke Noor Se Chamka Hai Kyun Ki Asl E\nKaayenat Aur Wajh E Takhleeq E Kaayenath Aap Hi\nHain, To Mere Aaqa ﷺ Mera Dil Bhi Gunaho'n Se\nSiyah Ho Chuka Hain Is Par Bhi Noor Ki Ek Kiran\nDaalde Taa Ke Ye Bhi Chamak Jaaye."},
-    {"id":106,"section_id":2,"sequence_no":7,"block_type":"poem","pdf_page":21,"printed_page":12,"text":"Barasta Nahi Dekh Kar Abre Rehmat"},
-    {"id":107,"section_id":2,"sequence_no":8,"block_type":"poem","pdf_page":21,"printed_page":12,"text":"Bado'n Par Bhi Barsaade Barsaane Waale"},
-    {"id":108,"section_id":2,"sequence_no":9,"block_type":"glossary","pdf_page":22,"printed_page":13,"text":"Mushkil Alfaz :-"},
-    {"id":109,"section_id":2,"sequence_no":10,"block_type":"glossary_item","pdf_page":22,"printed_page":13,"text":"1) Barasta = Utarna, Naazil Hona\n2) Abre Rehmat = Rehmat Ka Badal\n3) Bado'n = Buro'n"},
-    {"id":110,"section_id":2,"sequence_no":11,"block_type":"explanation","pdf_page":22,"printed_page":13,"text":"Mafhoom :-\nAye Mere Aaqa ﷺ Agarche Hamare Aamaal\nBohat Bure Sahin Shayad Unhe Dekh Kar Hi Rehmat\nKa Badal Hum Par Nahi Barasta To Aye Pyaare Nabi\nﷺ Aap Meherbaani Farmaye Aur Rehmat Ka Badal\nKo Hukm Dein Ke Hum Par Bhi Barse."},
-    {"id":111,"section_id":2,"sequence_no":12,"block_type":"poem","pdf_page":22,"printed_page":13,"text":"Madine Ki Khitte Khuda Tujhko Rakkhe"},
-    {"id":112,"section_id":2,"sequence_no":13,"block_type":"poem","pdf_page":22,"printed_page":13,"text":"Ghareebo Faqeero'n Ke Tehraane Waale"},
-    {"id":113,"section_id":2,"sequence_no":14,"block_type":"glossary","pdf_page":22,"printed_page":13,"text":"Mushkil Alfaz :-"},
-    {"id":114,"section_id":2,"sequence_no":15,"block_type":"glossary_item","pdf_page":22,"printed_page":13,"text":"1) Khitte = Tukde"},
-    {"id":115,"section_id":2,"sequence_no":16,"block_type":"explanation","pdf_page":22,"printed_page":13,"text":"Mafhoom :-\nAye Hamare Aaqa ﷺ Ke Madine! Khuda Ta'ala\nTujhe Salamat Ta Qiyamat Rakhe Ke Hum Jaise\nGhareebo Faqeero'n Ko Tu Apna Thikana Ata Karne\nWala Hain."},
-    {"id":116,"section_id":2,"sequence_no":17,"block_type":"poem","pdf_page":23,"printed_page":14,"text":"Tu Zinda Hai Wallah Tu Zinda Hai Wallah"},
-    {"id":117,"section_id":2,"sequence_no":18,"block_type":"poem","pdf_page":23,"printed_page":14,"text":"Mere Chashme Aalam Se Chhup Jaane Waale"},
-    {"id":118,"section_id":2,"sequence_no":19,"block_type":"glossary","pdf_page":23,"printed_page":14,"text":"Mushkil Alfaz :-"},
-    {"id":119,"section_id":2,"sequence_no":20,"block_type":"glossary_item","pdf_page":23,"printed_page":14,"text":"1) Wallah = Allah Ki Qasam\n2) Chashme Aalam = Zaahiri Nazar"},
-    {"id":120,"section_id":2,"sequence_no":21,"block_type":"explanation","pdf_page":23,"printed_page":14,"text":"Mafhoom :-\nYa Rasoolallah ﷺ ! Allah Ki Qasam Aap Zinda\nHain Aur Hamari Zaahiri Nazar Se Poshida Hain."},
-    {"id":121,"section_id":2,"sequence_no":22,"block_type":"poem","pdf_page":23,"printed_page":14,"text":"Main Mujrim Hoon Aaqa Mujhe Saath Lelo"},
-    {"id":122,"section_id":2,"sequence_no":23,"block_type":"poem","pdf_page":23,"printed_page":14,"text":"Ki Raaste Me Hain Ja Ba Ja Thaane Waale"},
-    {"id":123,"section_id":2,"sequence_no":24,"block_type":"glossary","pdf_page":23,"printed_page":14,"text":"Mushkil Alfaz :-"},
-    {"id":124,"section_id":2,"sequence_no":25,"block_type":"glossary_item","pdf_page":23,"printed_page":14,"text":"1) Mujrim = Gunhagar\n2) Raaste = Raasta\n3) Ja Ba Ja = Har Jagah\n4) Thaane Waale = Thanvi Ke Maanne Waale, Chowk\nPolice Waale Yaani Allah Ke Firishtey"},
-    {"id":125,"section_id":2,"sequence_no":26,"block_type":"explanation","pdf_page":23,"printed_page":14,"text":"Mafhoom :-\nMain Mujrim O Qusoorwaar Hoon Aur\nMujrimo'n Ke Peeche Har Waqt Police Waale Lage\nRehte Hain Usi Tarah Mere Peeche Allah Ke Firishtey\nLage Huwe Hain Mujhe Apni Panah Dijiye."},
-    {"id":126,"section_id":2,"sequence_no":27,"block_type":"poem","pdf_page":24,"printed_page":15,"text":"Haram Ki Zameen Aur Qadam Rakh Ke Chalna"},
-    {"id":127,"section_id":2,"sequence_no":28,"block_type":"poem","pdf_page":24,"printed_page":15,"text":"Are Sar Ka Mauqa Hai O Jaane Waale"},
-    {"id":128,"section_id":2,"sequence_no":29,"block_type":"glossary","pdf_page":24,"printed_page":15,"text":"Mushkil Alfaz :-"},
-    {"id":129,"section_id":2,"sequence_no":30,"block_type":"glossary_item","pdf_page":24,"printed_page":15,"text":"1) Haram = Makka O Madina\n2) Are = Nida Ke Liye Pukarna\n3) Mauqa = Jaga"},
-    {"id":130,"section_id":2,"sequence_no":31,"block_type":"explanation","pdf_page":24,"printed_page":15,"text":"Mafhoom :-\nHarmain Shareefain Ki Sarzameen To Itni\nMuqaddas Hain Ke Bas Chale To Is Par Qadam Rakh\nKar Chalne Ki Bajaye Sar Ke Bal Chala Jaaye."},
-    {"id":131,"section_id":2,"sequence_no":32,"block_type":"poem","pdf_page":24,"printed_page":15,"text":"Chal Uth Jabah Farsa Ho Saaqi Ke Dar Per"},
-    {"id":132,"section_id":2,"sequence_no":33,"block_type":"poem","pdf_page":24,"printed_page":15,"text":"Dar E Jood Aye Mere Mastaane Waale"},
-    {"id":133,"section_id":2,"sequence_no":34,"block_type":"glossary","pdf_page":24,"printed_page":15,"text":"Mushkil Alfaz:-"},
-    {"id":134,"section_id":2,"sequence_no":35,"block_type":"glossary_item","pdf_page":24,"printed_page":15,"text":"1) Jabah Farsa = Peshani Ragadne Waala\n2) Saaqi = Pilane Waale\n3) Jood = Sakhawat\n4) Mastaane Waale = Ishq E Rasool ﷺ Me Mast\nRahne Waale"},
-    {"id":135,"section_id":2,"sequence_no":36,"block_type":"explanation","pdf_page":25,"printed_page":16,"text":"Mafhoom :-\nAye Mere Aaqa ﷺ Ka Ishq Dil Me Rakhne\nWaale! Chal Ja Sarkar Ki Bargah Me Dar E Rehmat\nKhul Gaya Hai Aur Saaqi E Kausar Ka Faiz Jaari O\nSaari Hai, Wahan Ja Kar Maatha Ragad Yaani Saare\nAdab Bajaa La. Ya Matlab Ye Hain Ke Allah Ki\nBargah Me Sajda Shukrane Ke Nawafil Ada Kar Kyun\nKe Us Ne Tujhe Dar E Mustafa ﷺ Ki Haazri Se\nNawaza Aur Phir Sarkar Ki Bargha Me Aakar Qadmon\nMe Gir Kar Faiz Maanga."},
-    {"id":136,"section_id":2,"sequence_no":37,"block_type":"poem","pdf_page":25,"printed_page":16,"text":"Tera Khaaye Tere Ghulamo'n Se Uljhe"},
-    {"id":137,"section_id":2,"sequence_no":38,"block_type":"poem","pdf_page":25,"printed_page":16,"text":"Hain Munkir Ajab Khaane Ghurraane Waale"},
-    {"id":138,"section_id":2,"sequence_no":39,"block_type":"glossary","pdf_page":25,"printed_page":16,"text":"Mushkil Alfaz :-"},
-    {"id":139,"section_id":2,"sequence_no":40,"block_type":"glossary_item","pdf_page":25,"printed_page":16,"text":"1) Uljhein = Jhagdna\n2) Munkir Ajab = Ajeeb Inkari\n3) Ghurrana = Bila Waja Gusse Me Shor Karna"},
-    {"id":140,"section_id":2,"sequence_no":41,"block_type":"explanation","pdf_page":25,"printed_page":16,"text":"Mafhoom :-\nAye Mere Aaqa ﷺ! Ye Aap Ki\nAzmat Ke Munkireen Bhi Ajeeb Nasl Ke Log Hain Ke\nAap Ka Sadqa Khaate Hain Aur Aap Ke Hi Ghulamo'n\nSe Ulajhte Hain."},
-    {"id":141,"section_id":2,"sequence_no":42,"block_type":"poem","pdf_page":26,"printed_page":17,"text":"Rahega Yunhi Unka Charcha Rahega"},
-    {"id":142,"section_id":2,"sequence_no":43,"block_type":"poem","pdf_page":26,"printed_page":17,"text":"Pade Khaak Hojaaye Jal Jaane Waale"},
-    {"id":143,"section_id":2,"sequence_no":44,"block_type":"glossary","pdf_page":26,"printed_page":17,"text":"Mushkil Alfaz :-"},
-    {"id":144,"section_id":2,"sequence_no":45,"block_type":"glossary_item","pdf_page":26,"printed_page":17,"text":"1) Charcha = Shor, Dhoom, Zikr\n2) Khaak Hojaaye = Mar Jaayien"},
-    {"id":145,"section_id":2,"sequence_no":46,"block_type":"explanation","pdf_page":26,"printed_page":17,"text":"Mafhoom :-\nAye Munkiron Tum Sarkar Ka Zikr Sun Kar Jalo\nYa Jal Jal Kar Maro Kyun Ke Huzoor ﷺ Ki Azmat\nKe Danke Bajte Hi Rahengey."},
-    {"id":146,"section_id":2,"sequence_no":47,"block_type":"poem","pdf_page":26,"printed_page":17,"text":"Ab Aayi Shafa'at Ki Saa'at Ab Aayi"},
-    {"id":147,"section_id":2,"sequence_no":48,"block_type":"poem","pdf_page":26,"printed_page":17,"text":"Zara Chain Le Mere Ghabraane Waale"},
-    {"id":148,"section_id":2,"sequence_no":49,"block_type":"glossary","pdf_page":26,"printed_page":17,"text":"Mushkil Alfaz :-"},
-    {"id":149,"section_id":2,"sequence_no":50,"block_type":"glossary_item","pdf_page":26,"printed_page":17,"text":"1) Saa'at = Ghadi, Waqt\n2) Chain = Aaram"},
-    {"id":150,"section_id":2,"sequence_no":51,"block_type":"explanation","pdf_page":26,"printed_page":17,"text":"Mafhoom :-\nAye Mere Dil! Kyun Ghabraate Ho\nAbhi Tumhari Shafa'at Ki Baari Ab Aane Hi Waali\nHai."},
-    {"id":151,"section_id":2,"sequence_no":52,"block_type":"poem","pdf_page":27,"printed_page":18,"text":"Raza Nafs Dushman Hai Dam Me Na Aana"},
-    {"id":152,"section_id":2,"sequence_no":53,"block_type":"poem","pdf_page":27,"printed_page":18,"text":"Kahan Tumne Dekhe Hain Chandraane Waale"},
-    {"id":153,"section_id":2,"sequence_no":54,"block_type":"glossary","pdf_page":27,"printed_page":18,"text":"Mushkil Alfaz :-"},
-    {"id":154,"section_id":2,"sequence_no":55,"block_type":"glossary_item","pdf_page":27,"printed_page":18,"text":"1) Dam Me = Dhoke Me\n2) Chandraane Waale = Jhutlana"},
-    {"id":155,"section_id":2,"sequence_no":56,"block_type":"explanation","pdf_page":27,"printed_page":18,"text":"Mafhoom :-\nAye Ahmed Raza! Nafs Ke Dhoke Aur Fareb Me\nNa Aana Tu Ne Abhi Behkane Waale Aur Phislaane\nWaale Dekhe Hi Kahan Hai Aur Tu Kya Jaane Ke Wo\nKis Tarah Tere Imaan Par Hamla Aawar Hokar Tera\nKitna Nuqsaan Kar Jaate Hain."}
+    {
+      "id": 100,
+      "section_id": 2,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 21,
+      "printed_page": 12,
+      "text": "(2)"
+    },
+    {
+      "id": 101,
+      "section_id": 2,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 21,
+      "printed_page": 12,
+      "text": "Chamak Tujhse Paate Hain Sab Paane Waale"
+    },
+    {
+      "id": 102,
+      "section_id": 2,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 21,
+      "printed_page": 12,
+      "text": "Mera Dil Bhi Chamka De Chamkaane Waale"
+    },
+    {
+      "id": 103,
+      "section_id": 2,
+      "sequence_no": 4,
+      "block_type": "glossary",
+      "pdf_page": 21,
+      "printed_page": 12,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 104,
+      "section_id": 2,
+      "sequence_no": 5,
+      "block_type": "glossary_item",
+      "pdf_page": 21,
+      "printed_page": 12,
+      "text": "1) Chamak = Roshni, Nooraniyat"
+    },
+    {
+      "id": 105,
+      "section_id": 2,
+      "sequence_no": 6,
+      "block_type": "explanation",
+      "pdf_page": 21,
+      "printed_page": 12,
+      "text": "Mafhoom :-\nYa Rasoolallah ﷺ Jo Bhi Zamane Me Chamka\nHai Aap Hi Ke Noor Se Chamka Hai Kyun Ki Asl E\nKaayenat Aur Wajh E Takhleeq E Kaayenath Aap Hi\nHain, To Mere Aaqa ﷺ Mera Dil Bhi Gunaho'n Se\nSiyah Ho Chuka Hain Is Par Bhi Noor Ki Ek Kiran\nDaalde Taa Ke Ye Bhi Chamak Jaaye."
+    },
+    {
+      "id": 106,
+      "section_id": 2,
+      "sequence_no": 7,
+      "block_type": "poem",
+      "pdf_page": 21,
+      "printed_page": 12,
+      "text": "Barasta Nahi Dekh Kar Abre Rehmat"
+    },
+    {
+      "id": 107,
+      "section_id": 2,
+      "sequence_no": 8,
+      "block_type": "poem",
+      "pdf_page": 21,
+      "printed_page": 12,
+      "text": "Bado'n Par Bhi Barsaade Barsaane Waale"
+    },
+    {
+      "id": 108,
+      "section_id": 2,
+      "sequence_no": 9,
+      "block_type": "glossary",
+      "pdf_page": 22,
+      "printed_page": 13,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 109,
+      "section_id": 2,
+      "sequence_no": 10,
+      "block_type": "glossary_item",
+      "pdf_page": 22,
+      "printed_page": 13,
+      "text": "1) Barasta = Utarna, Naazil Hona\n2) Abre Rehmat = Rehmat Ka Badal\n3) Bado'n = Buro'n"
+    },
+    {
+      "id": 110,
+      "section_id": 2,
+      "sequence_no": 11,
+      "block_type": "explanation",
+      "pdf_page": 22,
+      "printed_page": 13,
+      "text": "Mafhoom :-\nAye Mere Aaqa ﷺ Agarche Hamare Aamaal\nBohat Bure Sahin Shayad Unhe Dekh Kar Hi Rehmat\nKa Badal Hum Par Nahi Barasta To Aye Pyaare Nabi\nﷺ Aap Meherbaani Farmaye Aur Rehmat Ka Badal\nKo Hukm Dein Ke Hum Par Bhi Barse."
+    },
+    {
+      "id": 111,
+      "section_id": 2,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 22,
+      "printed_page": 13,
+      "text": "Madine Ki Khitte Khuda Tujhko Rakkhe"
+    },
+    {
+      "id": 112,
+      "section_id": 2,
+      "sequence_no": 13,
+      "block_type": "poem",
+      "pdf_page": 22,
+      "printed_page": 13,
+      "text": "Ghareebo Faqeero'n Ke Tehraane Waale"
+    },
+    {
+      "id": 113,
+      "section_id": 2,
+      "sequence_no": 14,
+      "block_type": "glossary",
+      "pdf_page": 22,
+      "printed_page": 13,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 114,
+      "section_id": 2,
+      "sequence_no": 15,
+      "block_type": "glossary_item",
+      "pdf_page": 22,
+      "printed_page": 13,
+      "text": "1) Khitte = Tukde"
+    },
+    {
+      "id": 115,
+      "section_id": 2,
+      "sequence_no": 16,
+      "block_type": "explanation",
+      "pdf_page": 22,
+      "printed_page": 13,
+      "text": "Mafhoom :-\nAye Hamare Aaqa ﷺ Ke Madine! Khuda Ta'ala\nTujhe Salamat Ta Qiyamat Rakhe Ke Hum Jaise\nGhareebo Faqeero'n Ko Tu Apna Thikana Ata Karne\nWala Hain."
+    },
+    {
+      "id": 116,
+      "section_id": 2,
+      "sequence_no": 17,
+      "block_type": "poem",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "Tu Zinda Hai Wallah Tu Zinda Hai Wallah"
+    },
+    {
+      "id": 117,
+      "section_id": 2,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "Mere Chashme Aalam Se Chhup Jaane Waale"
+    },
+    {
+      "id": 118,
+      "section_id": 2,
+      "sequence_no": 19,
+      "block_type": "glossary",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 119,
+      "section_id": 2,
+      "sequence_no": 20,
+      "block_type": "glossary_item",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "1) Wallah = Allah Ki Qasam\n2) Chashme Aalam = Zaahiri Nazar"
+    },
+    {
+      "id": 120,
+      "section_id": 2,
+      "sequence_no": 21,
+      "block_type": "explanation",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "Mafhoom :-\nYa Rasoolallah ﷺ ! Allah Ki Qasam Aap Zinda\nHain Aur Hamari Zaahiri Nazar Se Poshida Hain."
+    },
+    {
+      "id": 121,
+      "section_id": 2,
+      "sequence_no": 22,
+      "block_type": "poem",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "Main Mujrim Hoon Aaqa Mujhe Saath Lelo"
+    },
+    {
+      "id": 122,
+      "section_id": 2,
+      "sequence_no": 23,
+      "block_type": "poem",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "Ki Raaste Me Hain Ja Ba Ja Thaane Waale"
+    },
+    {
+      "id": 123,
+      "section_id": 2,
+      "sequence_no": 24,
+      "block_type": "glossary",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 124,
+      "section_id": 2,
+      "sequence_no": 25,
+      "block_type": "glossary_item",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "1) Mujrim = Gunhagar\n2) Raaste = Raasta\n3) Ja Ba Ja = Har Jagah\n4) Thaane Waale = Thanvi Ke Maanne Waale, Chowk\nPolice Waale Yaani Allah Ke Firishtey"
+    },
+    {
+      "id": 125,
+      "section_id": 2,
+      "sequence_no": 26,
+      "block_type": "explanation",
+      "pdf_page": 23,
+      "printed_page": 14,
+      "text": "Mafhoom :-\nMain Mujrim O Qusoorwaar Hoon Aur\nMujrimo'n Ke Peeche Har Waqt Police Waale Lage\nRehte Hain Usi Tarah Mere Peeche Allah Ke Firishtey\nLage Huwe Hain Mujhe Apni Panah Dijiye."
+    },
+    {
+      "id": 126,
+      "section_id": 2,
+      "sequence_no": 27,
+      "block_type": "poem",
+      "pdf_page": 24,
+      "printed_page": 15,
+      "text": "Haram Ki Zameen Aur Qadam Rakh Ke Chalna"
+    },
+    {
+      "id": 127,
+      "section_id": 2,
+      "sequence_no": 28,
+      "block_type": "poem",
+      "pdf_page": 24,
+      "printed_page": 15,
+      "text": "Are Sar Ka Mauqa Hai O Jaane Waale"
+    },
+    {
+      "id": 128,
+      "section_id": 2,
+      "sequence_no": 29,
+      "block_type": "glossary",
+      "pdf_page": 24,
+      "printed_page": 15,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 129,
+      "section_id": 2,
+      "sequence_no": 30,
+      "block_type": "glossary_item",
+      "pdf_page": 24,
+      "printed_page": 15,
+      "text": "1) Haram = Makka O Madina\n2) Are = Nida Ke Liye Pukarna\n3) Mauqa = Jaga"
+    },
+    {
+      "id": 130,
+      "section_id": 2,
+      "sequence_no": 31,
+      "block_type": "explanation",
+      "pdf_page": 24,
+      "printed_page": 15,
+      "text": "Mafhoom :-\nHarmain Shareefain Ki Sarzameen To Itni\nMuqaddas Hain Ke Bas Chale To Is Par Qadam Rakh\nKar Chalne Ki Bajaye Sar Ke Bal Chala Jaaye."
+    },
+    {
+      "id": 131,
+      "section_id": 2,
+      "sequence_no": 32,
+      "block_type": "poem",
+      "pdf_page": 24,
+      "printed_page": 15,
+      "text": "Chal Uth Jabah Farsa Ho Saaqi Ke Dar Per"
+    },
+    {
+      "id": 132,
+      "section_id": 2,
+      "sequence_no": 33,
+      "block_type": "poem",
+      "pdf_page": 24,
+      "printed_page": 15,
+      "text": "Dar E Jood Aye Mere Mastaane Waale"
+    },
+    {
+      "id": 133,
+      "section_id": 2,
+      "sequence_no": 34,
+      "block_type": "glossary",
+      "pdf_page": 24,
+      "printed_page": 15,
+      "text": "Mushkil Alfaz:-"
+    },
+    {
+      "id": 134,
+      "section_id": 2,
+      "sequence_no": 35,
+      "block_type": "glossary_item",
+      "pdf_page": 24,
+      "printed_page": 15,
+      "text": "1) Jabah Farsa = Peshani Ragadne Waala\n2) Saaqi = Pilane Waale\n3) Jood = Sakhawat\n4) Mastaane Waale = Ishq E Rasool ﷺ Me Mast\nRahne Waale"
+    },
+    {
+      "id": 135,
+      "section_id": 2,
+      "sequence_no": 36,
+      "block_type": "explanation",
+      "pdf_page": 25,
+      "printed_page": 16,
+      "text": "Mafhoom :-\nAye Mere Aaqa ﷺ Ka Ishq Dil Me Rakhne\nWaale! Chal Ja Sarkar Ki Bargah Me Dar E Rehmat\nKhul Gaya Hai Aur Saaqi E Kausar Ka Faiz Jaari O\nSaari Hai, Wahan Ja Kar Maatha Ragad Yaani Saare\nAdab Bajaa La. Ya Matlab Ye Hain Ke Allah Ki\nBargah Me Sajda Shukrane Ke Nawafil Ada Kar Kyun\nKe Us Ne Tujhe Dar E Mustafa ﷺ Ki Haazri Se\nNawaza Aur Phir Sarkar Ki Bargha Me Aakar Qadmon\nMe Gir Kar Faiz Maanga."
+    },
+    {
+      "id": 136,
+      "section_id": 2,
+      "sequence_no": 37,
+      "block_type": "poem",
+      "pdf_page": 25,
+      "printed_page": 16,
+      "text": "Tera Khaaye Tere Ghulamo'n Se Uljhe"
+    },
+    {
+      "id": 137,
+      "section_id": 2,
+      "sequence_no": 38,
+      "block_type": "poem",
+      "pdf_page": 25,
+      "printed_page": 16,
+      "text": "Hain Munkir Ajab Khaane Ghurraane Waale"
+    },
+    {
+      "id": 138,
+      "section_id": 2,
+      "sequence_no": 39,
+      "block_type": "glossary",
+      "pdf_page": 25,
+      "printed_page": 16,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 139,
+      "section_id": 2,
+      "sequence_no": 40,
+      "block_type": "glossary_item",
+      "pdf_page": 25,
+      "printed_page": 16,
+      "text": "1) Uljhein = Jhagdna\n2) Munkir Ajab = Ajeeb Inkari\n3) Ghurrana = Bila Waja Gusse Me Shor Karna"
+    },
+    {
+      "id": 140,
+      "section_id": 2,
+      "sequence_no": 41,
+      "block_type": "explanation",
+      "pdf_page": 25,
+      "printed_page": 16,
+      "text": "Mafhoom :-\nAye Mere Aaqa ﷺ! Ye Aap Ki\nAzmat Ke Munkireen Bhi Ajeeb Nasl Ke Log Hain Ke\nAap Ka Sadqa Khaate Hain Aur Aap Ke Hi Ghulamo'n\nSe Ulajhte Hain."
+    },
+    {
+      "id": 141,
+      "section_id": 2,
+      "sequence_no": 42,
+      "block_type": "poem",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "Rahega Yunhi Unka Charcha Rahega"
+    },
+    {
+      "id": 142,
+      "section_id": 2,
+      "sequence_no": 43,
+      "block_type": "poem",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "Pade Khaak Hojaaye Jal Jaane Waale"
+    },
+    {
+      "id": 143,
+      "section_id": 2,
+      "sequence_no": 44,
+      "block_type": "glossary",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 144,
+      "section_id": 2,
+      "sequence_no": 45,
+      "block_type": "glossary_item",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "1) Charcha = Shor, Dhoom, Zikr\n2) Khaak Hojaaye = Mar Jaayien"
+    },
+    {
+      "id": 145,
+      "section_id": 2,
+      "sequence_no": 46,
+      "block_type": "explanation",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "Mafhoom :-\nAye Munkiron Tum Sarkar Ka Zikr Sun Kar Jalo\nYa Jal Jal Kar Maro Kyun Ke Huzoor ﷺ Ki Azmat\nKe Danke Bajte Hi Rahengey."
+    },
+    {
+      "id": 146,
+      "section_id": 2,
+      "sequence_no": 47,
+      "block_type": "poem",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "Ab Aayi Shafa'at Ki Saa'at Ab Aayi"
+    },
+    {
+      "id": 147,
+      "section_id": 2,
+      "sequence_no": 48,
+      "block_type": "poem",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "Zara Chain Le Mere Ghabraane Waale"
+    },
+    {
+      "id": 148,
+      "section_id": 2,
+      "sequence_no": 49,
+      "block_type": "glossary",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 149,
+      "section_id": 2,
+      "sequence_no": 50,
+      "block_type": "glossary_item",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "1) Saa'at = Ghadi, Waqt\n2) Chain = Aaram"
+    },
+    {
+      "id": 150,
+      "section_id": 2,
+      "sequence_no": 51,
+      "block_type": "explanation",
+      "pdf_page": 26,
+      "printed_page": 17,
+      "text": "Mafhoom :-\nAye Mere Dil! Kyun Ghabraate Ho\nAbhi Tumhari Shafa'at Ki Baari Ab Aane Hi Waali\nHai."
+    },
+    {
+      "id": 151,
+      "section_id": 2,
+      "sequence_no": 52,
+      "block_type": "poem",
+      "pdf_page": 27,
+      "printed_page": 18,
+      "text": "Raza Nafs Dushman Hai Dam Me Na Aana"
+    },
+    {
+      "id": 152,
+      "section_id": 2,
+      "sequence_no": 53,
+      "block_type": "poem",
+      "pdf_page": 27,
+      "printed_page": 18,
+      "text": "Kahan Tumne Dekhe Hain Chandraane Waale"
+    },
+    {
+      "id": 153,
+      "section_id": 2,
+      "sequence_no": 54,
+      "block_type": "glossary",
+      "pdf_page": 27,
+      "printed_page": 18,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 154,
+      "section_id": 2,
+      "sequence_no": 55,
+      "block_type": "glossary_item",
+      "pdf_page": 27,
+      "printed_page": 18,
+      "text": "1) Dam Me = Dhoke Me\n2) Chandraane Waale = Jhutlana"
+    },
+    {
+      "id": 155,
+      "section_id": 2,
+      "sequence_no": 56,
+      "block_type": "explanation",
+      "pdf_page": 27,
+      "printed_page": 18,
+      "text": "Mafhoom :-\nAye Ahmed Raza! Nafs Ke Dhoke Aur Fareb Me\nNa Aana Tu Ne Abhi Behkane Waale Aur Phislaane\nWaale Dekhe Hi Kahan Hai Aur Tu Kya Jaane Ke Wo\nKis Tarah Tere Imaan Par Hamla Aawar Hokar Tera\nKitna Nuqsaan Kar Jaate Hain."
+    }
   ]
 }

@@ -19,118 +19,1022 @@
     "pdf_page": 7
   },
   "blocks": [
-    {"id":845,"section_id":12,"sequence_no":1,"block_type":"heading","pdf_page":109,"printed_page":100,"text":"(12)"},
-    {"id":846,"section_id":12,"sequence_no":2,"block_type":"poem","pdf_page":109,"printed_page":100,"text":"Wo Kamaal E Husn E Huzoor Hai Ke Gumaan E"},
-    {"id":847,"section_id":12,"sequence_no":3,"block_type":"poem","pdf_page":109,"printed_page":100,"text":"Naqs Jahaan Nahi"},
-    {"id":848,"section_id":12,"sequence_no":4,"block_type":"poem","pdf_page":109,"printed_page":100,"text":"Yahi Phool Khaar Se Door Hai Yahi Shama’ Hai"},
-    {"id":849,"section_id":12,"sequence_no":5,"block_type":"poem","pdf_page":109,"printed_page":100,"text":"Ke Dhuwaan Nahi"},
-    {"id":850,"section_id":12,"sequence_no":6,"block_type":"glossary","pdf_page":109,"printed_page":100,"text":"Mushkil Alfaz :-"},
-    {"id":851,"section_id":12,"sequence_no":7,"block_type":"glossary_item","pdf_page":109,"printed_page":100,"text":"Naqs = A’ib, Kami\nKhaar = Kaanta"},
-    {"id":852,"section_id":12,"sequence_no":8,"block_type":"explanation","pdf_page":109,"printed_page":100,"text":"Mafhoom :-\nAaqa E Do Jahaan ﷺ Ko Allah Ta’ala Ne\nKamaal Ka Husn Ata Farmaya Hai Ke Aap ﷺ Ke\nHusn Me Aib To Kya Aib Ka Gumaan Bhi Nahi\nHosakta , Duniya Ka Konsa Phool Hai Jiske Saath\nKaanta Nahi Magar Madine Ka Phool Har Kaante Se\nMehfooz Hai Aur Har Tarah Ka Kaanta Aapﷺ Se\nDoor Hai Aur Har Shama’ Ke Saath Dhuwaan Ka\nHona Laazim Hai Lekin Aap ﷺ Aise Shama’e\nRisalat Hai Ke Jahaan Dhuwein Ka Naam O Nishaan\nTak Nahi…."},
-    {"id":853,"section_id":12,"sequence_no":9,"block_type":"poem","pdf_page":110,"printed_page":101,"text":"Do Jahaan Ki Behtariyaan Nahi Ke Amaniye Dil o"},
-    {"id":854,"section_id":12,"sequence_no":10,"block_type":"poem","pdf_page":110,"printed_page":101,"text":"Jaan Nahi"},
-    {"id":855,"section_id":12,"sequence_no":11,"block_type":"poem","pdf_page":110,"printed_page":101,"text":"Kaho Kya Hai Wo Jo Yahaan Nahi Magar Ik"},
-    {"id":856,"section_id":12,"sequence_no":12,"block_type":"poem","pdf_page":110,"printed_page":101,"text":"Nahin Ki Wo Haan Nahi"},
-    {"id":857,"section_id":12,"sequence_no":13,"block_type":"glossary","pdf_page":110,"printed_page":101,"text":"Mushkil Alfaz :-"},
-    {"id":858,"section_id":12,"sequence_no":14,"block_type":"glossary_item","pdf_page":110,"printed_page":101,"text":"Amani = Aaram,Sukoon"},
-    {"id":859,"section_id":12,"sequence_no":15,"block_type":"explanation","pdf_page":110,"printed_page":101,"text":"Mafhoom :-\nDono Jahaano’n Ki Bhalaaiyaan\n,Duniya O Aakhirath Ka Aaram O Sukoon,Dil O Jaan\nKi Poori Tamannao’n Ka Poora Hona,Bhala Batao To\nSahi Koi Ne’mat Hai Jo Sarkarﷺ Ke Qadmo’n Me\nNahi Milti Haan Magar Ek Shayi’ Hai Ke Jo Yahaan\nNahi Aur Wo Ye Ke Kisi Ko Aapﷺ Ne Kabhi Bhi\n‘Nahi’ Na Farmaya Ke Kisi Ne Kuch Maanga Ho Aur\nAap ﷺNe Farmaya Ke Mere Paas Nahi Hain…."},
-    {"id":860,"section_id":12,"sequence_no":16,"block_type":"poem","pdf_page":110,"printed_page":101,"text":"Main Nisaar Tere Kalam Par Mili Yun To Kisko"},
-    {"id":861,"section_id":12,"sequence_no":17,"block_type":"poem","pdf_page":110,"printed_page":101,"text":"Zubaan Nahi"},
-    {"id":862,"section_id":12,"sequence_no":18,"block_type":"poem","pdf_page":110,"printed_page":101,"text":"Wo Sukhan Hain Jis Mein Sukhan Na Ho Wo"},
-    {"id":863,"section_id":12,"sequence_no":19,"block_type":"poem","pdf_page":110,"printed_page":101,"text":"Bayaan Hai Jiska Bayaan Nahi"},
-    {"id":864,"section_id":12,"sequence_no":20,"block_type":"glossary","pdf_page":110,"printed_page":101,"text":"Mushkil Alfaz :-"},
-    {"id":865,"section_id":12,"sequence_no":21,"block_type":"glossary_item","pdf_page":110,"printed_page":101,"text":"Nisaar = Qurban\nSukhan 1 = Baat,Kalam\nSukhan 2 = A’eteraz"},
-    {"id":866,"section_id":12,"sequence_no":22,"block_type":"explanation","pdf_page":111,"printed_page":102,"text":"Mafhoom :-\nAye Mere Pyare Aaqa ﷺ Duniya\nMe Zabaan Daani Aur Qaadir Ul Kalami To Bohat\nSaare Logon Ko Mila Hai Lekin Mai Aap ﷺ Ke\nKalam Par Kyu Na Qurbaan Hojaun Kyun Ki Aap ﷺ\nKi Har Baat Hi Be Misaal La Jawaab Hai Aur Ba\nKamal Bhi,Jahaan Aap ﷺ Bol Gaye Wahaan Bade\nBado’n Ne Sar E Tasleem Kham Karliya Aur Kisi Ko\nA’eteraz Karne Ki Gunjaish Na Rahi Aur Aap ﷺ Ka\nBayan Aisa Bayaan Hai Ke Koi Us Ko Bayan Hi Na\nKar Saka…."},
-    {"id":867,"section_id":12,"sequence_no":23,"block_type":"poem","pdf_page":111,"printed_page":102,"text":"Bakhuda Khuda Ka Yahi Hai Dar Nahin Aur Koi"},
-    {"id":868,"section_id":12,"sequence_no":24,"block_type":"poem","pdf_page":111,"printed_page":102,"text":"Mafar Maqar"},
-    {"id":869,"section_id":12,"sequence_no":25,"block_type":"poem","pdf_page":111,"printed_page":102,"text":"Jo Wahaan Se Ho Yahin Aake Ho Jo Yahaan"},
-    {"id":870,"section_id":12,"sequence_no":26,"block_type":"poem","pdf_page":111,"printed_page":102,"text":"Nahi To Wahaan Nahi"},
-    {"id":871,"section_id":12,"sequence_no":27,"block_type":"glossary","pdf_page":111,"printed_page":102,"text":"Mushkil Alfaz :-"},
-    {"id":872,"section_id":12,"sequence_no":28,"block_type":"glossary_item","pdf_page":111,"printed_page":102,"text":"Bakhuda = Khuda Ki Qasam\nMafar = Bhaagne Ki Jagah\nMaqar = Panah Ki Jagah"},
-    {"id":873,"section_id":12,"sequence_no":29,"block_type":"explanation","pdf_page":111,"printed_page":102,"text":"Mafhoom :-\nQasam Allah Ki Baat Bohat Pakki\nHain Ke Khuda Ka Darwaza Wohi Hain Jo Mustafa Ka\nDarwaza Hai Huzoor ﷺ Ki Bargah Ke Ilawa Na\nKahin Aman O Qaraar Naseeb Ho Sakta Hai.Aur Na\nHi Aapﷺ Ke Bargah Ke Ilawa Kahi Jaaye Panah Hai\nAllah Ta’ala Ka Har Hukm ,Ne’mat Pehle Huzoorﷺ\nKe Paas Aati Hai Phir Huzoor ﷺUs Ko Makhlooq Me\nTaqseem Karte Hain.Agar Kisi Ko Huzoor ﷺ Ki\nBargah Se Kuch Nahi Mila To Samajh Le Uske Liye\nKhuda Ki Bargah Me Bhi Kuch Bhi Nahi…."},
-    {"id":874,"section_id":12,"sequence_no":30,"block_type":"poem","pdf_page":112,"printed_page":103,"text":"Kare Mustafa Ki Ihaanatien Khule Band Us Pe Ye"},
-    {"id":875,"section_id":12,"sequence_no":31,"block_type":"poem","pdf_page":112,"printed_page":103,"text":"Jurra’tien"},
-    {"id":876,"section_id":12,"sequence_no":32,"block_type":"poem","pdf_page":112,"printed_page":103,"text":"Ke Main Kya Nahi Hoon Muhammadi ? Are"},
-    {"id":877,"section_id":12,"sequence_no":33,"block_type":"poem","pdf_page":112,"printed_page":103,"text":"Haan Nahin Arey Haan Nahi"},
-    {"id":878,"section_id":12,"sequence_no":34,"block_type":"glossary","pdf_page":112,"printed_page":103,"text":"Mushkil Alfaz :-"},
-    {"id":879,"section_id":12,"sequence_no":35,"block_type":"glossary_item","pdf_page":112,"printed_page":103,"text":"Ihaanatien = Gustakhiyaan\nKhule Band = Alal E’laan, Khule Aam\nJurra’tien = Bahaadurian"},
-    {"id":880,"section_id":12,"sequence_no":36,"block_type":"explanation","pdf_page":112,"printed_page":103,"text":"Mafhoom :-\nYe Ajeeb Musalmani Hain Ke\nHuzoor Nabi E Kareem ﷺ Jin Ki Mohabbat A’in\nEmaan Hai Balke Imaan Ki Jaan Hai Unki Shaan Me\nGustakhiyaan Bhi Bakte Hain Aur Phir Kehte Hain Ki\nKya Ham Muhammadi Nahi ? To Sun Lo ! Haan Tu\nNa Muhammadi Hai Na Musalman Hai."},
-    {"id":881,"section_id":12,"sequence_no":37,"block_type":"poem","pdf_page":113,"printed_page":104,"text":"Tere Aage Yoon Hai Dabe Lachey Fusahaa Arab"},
-    {"id":882,"section_id":12,"sequence_no":38,"block_type":"poem","pdf_page":113,"printed_page":104,"text":"Ke Bade Bade"},
-    {"id":883,"section_id":12,"sequence_no":39,"block_type":"poem","pdf_page":113,"printed_page":104,"text":"Koi Jaane Munh Me Zubaan Nahi , Nahi Balke"},
-    {"id":884,"section_id":12,"sequence_no":40,"block_type":"poem","pdf_page":113,"printed_page":104,"text":"Jism Me Jaan Nahi"},
-    {"id":885,"section_id":12,"sequence_no":41,"block_type":"glossary","pdf_page":113,"printed_page":104,"text":"Mushkil Alfaz :-"},
-    {"id":886,"section_id":12,"sequence_no":42,"block_type":"glossary_item","pdf_page":113,"printed_page":104,"text":"Dabe Lache = Sharmaaye,Dare Huwe\nFusahaa = Acchi Aur Umda Baat Karne Waala"},
-    {"id":887,"section_id":12,"sequence_no":43,"block_type":"explanation","pdf_page":113,"printed_page":104,"text":"Mafhoom :-\nBade Bade Zabaan Daraaz Khutaba,Faseeh O\nBaleegh Jin Per Khutbaat O Shayari Bhi Naaz Karti\nHai.Mere Aaqa ﷺKi Bargah Me Haazir Hote Hain To\nZabaanien Band Hojaati Goya Aisa Lagta Hai Munh\nMe Zabaan Hi Nahi ,Balke Yun Lagta Hai Jism Me\nJaan Bhi Nahi Hai."},
-    {"id":888,"section_id":12,"sequence_no":44,"block_type":"poem","pdf_page":113,"printed_page":104,"text":"Wo Sharaf Ke Qat’a Hai Nisbatien Wo Karam Ke"},
-    {"id":889,"section_id":12,"sequence_no":45,"block_type":"poem","pdf_page":113,"printed_page":104,"text":"Sab Se Qareeb Hain"},
-    {"id":890,"section_id":12,"sequence_no":46,"block_type":"poem","pdf_page":113,"printed_page":104,"text":"Koi Keh Do Yaas O Ummed Se Wo Kaheen Nahin"},
-    {"id":891,"section_id":12,"sequence_no":47,"block_type":"poem","pdf_page":113,"printed_page":104,"text":"Wo Kahaan Nahi"},
-    {"id":892,"section_id":12,"sequence_no":48,"block_type":"glossary","pdf_page":114,"printed_page":105,"text":"Mushkil Alfaz :-"},
-    {"id":893,"section_id":12,"sequence_no":49,"block_type":"glossary_item","pdf_page":114,"printed_page":105,"text":"Sharaf = Buzurgi\nQat’a = Kaatna\nNisbatien = Ta’lluqat\nYaas = Na Umeed"},
-    {"id":894,"section_id":12,"sequence_no":50,"block_type":"explanation","pdf_page":114,"printed_page":105,"text":"Mafhoom :-\nApni Azmat O Shaan Ke Aetebar Se Huzoor ﷺ\nSe Kya Nisbat Ho Sakti Hai Ye To Aapﷺ Ka Karam\nHai Ke Wo Imaan Waalon Ki Jaano’n Se Bhi Zyada\nQareeb Hai Lihaza Mayooso’n Se Kaho Ke Aaqa\nﷺKa Daaman E Rehmat Me Tumhare Liye Koi Jaga\nNahi Kyun Ke Wo Sarapa Rehmat Hai . Aur Jo Aap\nﷺ Ki Rehmat Ke Ummedwaar Hai Un Se Kaho!Ke\nUnka Karam Kisi Ko Mehroom Nahi Karega.Apni\nUmmed Unse Waabsta Rakho Ke Aap ﷺAllah Ki\nRehmat Hai Aur Allah Ne Rehmat Se Na Ummed Na\nHone Ka Hukm Diya Hai."},
-    {"id":895,"section_id":12,"sequence_no":51,"block_type":"poem","pdf_page":114,"printed_page":105,"text":"Yeh Nahin Ke Khuld Na Ho Neko Wo Nekoi Ki"},
-    {"id":896,"section_id":12,"sequence_no":52,"block_type":"poem","pdf_page":114,"printed_page":105,"text":"Bhee Hay Abroo"},
-    {"id":897,"section_id":12,"sequence_no":53,"block_type":"poem","pdf_page":114,"printed_page":105,"text":"Magar Aye Madina Ki Aarzoo Jise Chahe To Wo"},
-    {"id":898,"section_id":12,"sequence_no":54,"block_type":"poem","pdf_page":114,"printed_page":105,"text":"Samaan Nahi"},
-    {"id":899,"section_id":12,"sequence_no":55,"block_type":"glossary","pdf_page":115,"printed_page":106,"text":"Mushkil Alfaz :-"},
-    {"id":900,"section_id":12,"sequence_no":56,"block_type":"glossary_item","pdf_page":115,"printed_page":106,"text":"Khuld = Jannat\nNeko,Nekoi = Bhalayi,Behtari\nAabroo = Izzat\nSamaan = Barabar"},
-    {"id":901,"section_id":12,"sequence_no":57,"block_type":"explanation","pdf_page":115,"printed_page":106,"text":"Mafhoom :-\nMai Is Baat Se Inkaar Nahi Karta Ke Jannat\nKhubsoorat Nahi.Balke Mai To Ye Keh Raha Hoon Ke\nJannat Ka Husn Bhi Us Dar Ki Khairat Hai Lekin Aye\nAarzo E Madina Jis Seene Me Tu Basi Jaaye Uska\nMaqam Kya Hoga Ye Khud Jannat Se Hi Poochlo\nBhala Jannat Us Seene Ki Barabari Kaise Kar Sakti\nHai Jis Seene Ko Madine Ki Aarzoo Ne Madina Bana\nDiya."},
-    {"id":902,"section_id":12,"sequence_no":58,"block_type":"poem","pdf_page":115,"printed_page":106,"text":"Hay Unhi Ke Noor Se Sab A’yaan Hai Unhi Ke"},
-    {"id":903,"section_id":12,"sequence_no":59,"block_type":"poem","pdf_page":115,"printed_page":106,"text":"Jalwa Me Sab Nihaan"},
-    {"id":904,"section_id":12,"sequence_no":60,"block_type":"poem","pdf_page":115,"printed_page":106,"text":"Bane Subhe Taabisg Mehr Se Rahe Pesh Mehr"},
-    {"id":905,"section_id":12,"sequence_no":61,"block_type":"poem","pdf_page":115,"printed_page":106,"text":"Ye Jaan Hain"},
-    {"id":906,"section_id":12,"sequence_no":62,"block_type":"glossary","pdf_page":115,"printed_page":106,"text":"Mushkil Alfaz :-"},
-    {"id":907,"section_id":12,"sequence_no":63,"block_type":"glossary_item","pdf_page":115,"printed_page":106,"text":"A’yaan = Zaahir\nJalwa = Chamak\nNihaan = Posheeda\nTaabish = Suraj Ki Roshni\nPesh = Saamne\nJaan = Taqat,Taab"},
-    {"id":908,"section_id":12,"sequence_no":64,"block_type":"explanation","pdf_page":116,"printed_page":107,"text":"Mafhoom :-\nHamare Aaqaﷺ Ke Noor Se Hi Har Shay'i Ka\nZahoor Huwa Aur Aapﷺ Hi ke Noor Ke Saamne Har\nShayi Parde Me Chali Jaati Hai Jaise Subh Sadiq Ki\nRoshni Ke Suraj Ke Noor Ke Saamne Chup Jaati Hai\nKyun Ke Is Me Kitni Taqat Nahi Hoti Ke Suraj Ke\nNoor Ka Saamna Kar Sake.Isi Tarah Huzoor ﷺKe\nNoor Ke Saamne Koi Roshni Bhi Apni Infradiyat\nQaayim Nahi Kar Sakti."},
-    {"id":909,"section_id":12,"sequence_no":65,"block_type":"poem","pdf_page":116,"printed_page":107,"text":"Wahi Noor E Haq Wahi Zill E Rab Hain Unhi Ke"},
-    {"id":910,"section_id":12,"sequence_no":66,"block_type":"poem","pdf_page":116,"printed_page":107,"text":"Sab Hay Unhi Se Sab"},
-    {"id":911,"section_id":12,"sequence_no":67,"block_type":"poem","pdf_page":116,"printed_page":107,"text":"Nahin Un Ki Milk Me Aasmaan Ke Zameen Nahi"},
-    {"id":912,"section_id":12,"sequence_no":68,"block_type":"poem","pdf_page":116,"printed_page":107,"text":"Ke Zamaan Nahi"},
-    {"id":913,"section_id":12,"sequence_no":69,"block_type":"glossary","pdf_page":116,"printed_page":107,"text":"Mushkil Alfaz :-"},
-    {"id":914,"section_id":12,"sequence_no":70,"block_type":"glossary_item","pdf_page":116,"printed_page":107,"text":"Zil = Saaya\nZamaan = Zamaana"},
-    {"id":915,"section_id":12,"sequence_no":71,"block_type":"explanation","pdf_page":116,"printed_page":107,"text":"Mafhoom :-\nHamare Aaqa O Maula ﷺ Hi Noor\nE Zaati Baari Hai Yaani Allah Ne Apne Noor Ke Parto\nSe Aap Ka Noor Paida Farmaya,Saare Jahaan Ko Phir\nAapﷺ Ke Noor Ke Faiz Se Paida Kiya Aur Saara\nJahaan Aap Hi Ke Liye Banaya,Aap Hi Ki Milkiyat\nMe Sab Kuch Hai Chahe Wo Aasmaan Kyun Na Ho\nZameen Ya Koi Bhi Zamaana Jab Aap Mehboob E\nKhuda Tehre To Malik E Konain Bhi Tehre."},
-    {"id":916,"section_id":12,"sequence_no":72,"block_type":"poem","pdf_page":117,"printed_page":108,"text":"Wahi La Makaan Ke Makeen Huwe Sare Arsh"},
-    {"id":917,"section_id":12,"sequence_no":73,"block_type":"poem","pdf_page":117,"printed_page":108,"text":"Takht Nasheen Huwe"},
-    {"id":918,"section_id":12,"sequence_no":74,"block_type":"poem","pdf_page":117,"printed_page":108,"text":"Woh Nabi Hai Jiske Hain Ye Makaan Wo Khuda"},
-    {"id":919,"section_id":12,"sequence_no":75,"block_type":"poem","pdf_page":117,"printed_page":108,"text":"Hai Jiska Makaan Nahi"},
-    {"id":920,"section_id":12,"sequence_no":76,"block_type":"glossary","pdf_page":117,"printed_page":108,"text":"Mushkil Alfaz :-"},
-    {"id":921,"section_id":12,"sequence_no":77,"block_type":"glossary_item","pdf_page":117,"printed_page":108,"text":"La Makaan = Jis Par Jagah Aur Makan Ka Itlaq Na Ho\nMakeen = Makaan Me Rehne Waala\nSare Arsh = Arsh Ke Upar\nTakht Nasheen = Takht Par Baithne Waala"},
-    {"id":922,"section_id":12,"sequence_no":78,"block_type":"explanation","pdf_page":117,"printed_page":108,"text":"Mafhoom :-\nLa Makaan Bhi Huzoorﷺ Ki\nQiyam Gaah Hai Aur Arsh Ke Upar Jalwagari Bhi\nHuzoorﷺ Ne Farmayi Hai Ye Saare Makaan\nHuzoorﷺ\nHi\nKe\nHai\nKyun\nKe\nMakaan,Jism,Jismaaniyat Ke Liye Hota Hai Aur Allah\nTa’ala Chunke In Cheezo’n Se Paak Hai Lihaza Us Ki\nZaat E Ba Barkat Makaan Se Paak Hai."},
-    {"id":923,"section_id":12,"sequence_no":79,"block_type":"poem","pdf_page":118,"printed_page":109,"text":"Sare Arsh Par Hai Teri Guzar Dil E Farsh Par Hai"},
-    {"id":924,"section_id":12,"sequence_no":80,"block_type":"poem","pdf_page":118,"printed_page":109,"text":"Teri Nazar"},
-    {"id":925,"section_id":12,"sequence_no":81,"block_type":"poem","pdf_page":118,"printed_page":109,"text":"Malakoot O Mulk Me Koi Shayi Nahi Wo Jo Tujh"},
-    {"id":926,"section_id":12,"sequence_no":82,"block_type":"poem","pdf_page":118,"printed_page":109,"text":"Pe A’yaan Nahi"},
-    {"id":927,"section_id":12,"sequence_no":83,"block_type":"glossary","pdf_page":118,"printed_page":109,"text":"Mushkil Alfaz :-"},
-    {"id":928,"section_id":12,"sequence_no":84,"block_type":"glossary_item","pdf_page":118,"printed_page":109,"text":"Guzar = Aana Jaana\nMalakoot = Farishto’n Ki Rehne Ki Jagah\nA’yaan = Zaahir,Khula Huwa"},
-    {"id":929,"section_id":12,"sequence_no":85,"block_type":"explanation","pdf_page":118,"printed_page":109,"text":"Mafhoom :-\nMadine Shareef Ki Galiyo’n Me\nChalne Waale ,Mehboob Ki Arsh Par Bhi Aana Jaan\nHai Aur Allah Ki Mehrbani Se Dilo’n Ki Raazo’n Ki\nNa Sirf Khabar Rakhtte Hain Balke Unko Dekhte Bhi\nHain Algaraz Zameen O Aasmnaan Ya Makaan O La\nMaakan Koi Zarra Aisa Nahi Jo Aap Ki Nigaho'n Ke\nSaamne Na Ho ."},
-    {"id":930,"section_id":12,"sequence_no":86,"block_type":"poem","pdf_page":118,"printed_page":109,"text":"Karoon Tere Naam Pe Jaan Fida Na Bas Ek Jaan"},
-    {"id":931,"section_id":12,"sequence_no":87,"block_type":"poem","pdf_page":118,"printed_page":109,"text":"Do Jahaan Fida"},
-    {"id":932,"section_id":12,"sequence_no":88,"block_type":"poem","pdf_page":118,"printed_page":109,"text":"Do Jahaan Se Bhi Nahi Jee Bhara Karoon Kya"},
-    {"id":933,"section_id":12,"sequence_no":89,"block_type":"poem","pdf_page":118,"printed_page":109,"text":"Karoro Jahaan Nahi"},
-    {"id":934,"section_id":12,"sequence_no":90,"block_type":"glossary","pdf_page":118,"printed_page":109,"text":"Mushkil Alfaz :-"},
-    {"id":935,"section_id":12,"sequence_no":91,"block_type":"glossary_item","pdf_page":118,"printed_page":109,"text":"Fida = Qurbaan\nBas = Sirf"},
-    {"id":936,"section_id":12,"sequence_no":92,"block_type":"explanation","pdf_page":119,"printed_page":110,"text":"Mafhoom :-\nAye Mere Pyare Nabi ﷺ Mera Dil To Yahi\nChahta Hai Ke Main Aapﷺ Ke Naam E Aqdas Pe\nJaan Qurban Kardun Aur Mere Pyare Aaqaﷺ Ek Sirf\nJaan Aap ﷺKe Naam E Naami Par Qurbaan Karna To\nAap Ke Shayaan E Shaan Nahi Samjhta Main To\nChahta Hoon Ke Dono Jahaan Agar Mere Ikhtiyaar Me\nHo To Aap Ke Naam E Aqdas Par Nisaar Kardun Aur\nMere Pyare Aaq Aap Ka Naam E Mubarak To Is\nQaabil Hai Ke Karoron Jahaan Bhi Us Par Nichawar\nKardun Lekin Kya Karun Karoron Jahaan To Hai Hi\nNahi."},
-    {"id":937,"section_id":12,"sequence_no":93,"block_type":"poem","pdf_page":119,"printed_page":110,"text":"Tere Qaf Ko Naadire Daher Hai Koi Misl To Misaal"},
-    {"id":938,"section_id":12,"sequence_no":94,"block_type":"poem","pdf_page":119,"printed_page":110,"text":"De"},
-    {"id":939,"section_id":12,"sequence_no":95,"block_type":"poem","pdf_page":119,"printed_page":110,"text":"Nahi Gul Ke Paudo Me Daaliya Ke Chaman Me"},
-    {"id":940,"section_id":12,"sequence_no":96,"block_type":"poem","pdf_page":119,"printed_page":110,"text":"Saro Chamaan Nahi"},
-    {"id":941,"section_id":12,"sequence_no":97,"block_type":"glossary","pdf_page":119,"printed_page":110,"text":"Mushkil Alfaz :-"},
-    {"id":942,"section_id":12,"sequence_no":98,"block_type":"glossary_item","pdf_page":119,"printed_page":110,"text":"Nadir = Ajeeb O Ghareeb\nMisl = Bara Bar\nMisaal = Nazeer\nDaaliyan = Shaakhien\nChaman = Baagh\nChamaan = Naaz Se Chalna"},
-    {"id":943,"section_id":12,"sequence_no":99,"block_type":"explanation","pdf_page":120,"printed_page":111,"text":"Mafhoom :-\nYa Rasool Allah ﷺ Aap Ka Qad E Anwar\nSubhanallah ! Allah Ta’ala Ne Aisa Bana Diya Hai Ke\nUske Saath Kisi Shayi Ki Misaal Nahi Di Jaa\nSakti.Chahe Wo Baagh Me Gulaab Ke Paudo’n Ki\nSeedhi Daaliyan Ho Ya Saro Ka Seedha Tana Darakht\nHo Ye Cheezien Aap Ke Qad E Anwar Ke Saath\nMisaal Di Jaane Ke Qaabil Hi Nahi."},
-    {"id":944,"section_id":12,"sequence_no":100,"block_type":"poem","pdf_page":120,"printed_page":111,"text":"Nahi Jis Ke Rang Ka Doosra Na To Ho Koi Na"},
-    {"id":945,"section_id":12,"sequence_no":101,"block_type":"poem","pdf_page":120,"printed_page":111,"text":"Kabhi Huwa"},
-    {"id":946,"section_id":12,"sequence_no":102,"block_type":"poem","pdf_page":120,"printed_page":111,"text":"Kahu Us Ko Gul Kahe Koi Ke Gulo’n Ka Dher"},
-    {"id":947,"section_id":12,"sequence_no":103,"block_type":"poem","pdf_page":120,"printed_page":111,"text":"Kahaan Nahi"},
-    {"id":948,"section_id":12,"sequence_no":104,"block_type":"glossary","pdf_page":120,"printed_page":111,"text":"Mushkil Alfaz :-"},
-    {"id":949,"section_id":12,"sequence_no":105,"block_type":"glossary_item","pdf_page":120,"printed_page":111,"text":"Gulo’n = Phool\nDher = Bohat"},
-    {"id":950,"section_id":12,"sequence_no":106,"block_type":"explanation","pdf_page":120,"printed_page":111,"text":"Mafhoom :-\nAye Mere Pyare Aaqa ﷺAap Jaisa Koi Paida\nHuwa Hai Na Hoga.Kya Main Aap Ko Phool\nKahun?Magar Kyun Kahun?Isliye Ke Phoolo’n Ke To\nDher Hi Dher Nazar Aa Rahe Hai Aur Aap Jaisa To Ek\nBhi Nahi Hai."},
-    {"id":951,"section_id":12,"sequence_no":107,"block_type":"poem","pdf_page":121,"printed_page":112,"text":"Karun Madh E Ahle E Duwal Raza Pade Is Balaa"},
-    {"id":952,"section_id":12,"sequence_no":108,"block_type":"poem","pdf_page":121,"printed_page":112,"text":"Me Meri Balaa"},
-    {"id":953,"section_id":12,"sequence_no":109,"block_type":"poem","pdf_page":121,"printed_page":112,"text":"Main Gadaa Hun Apne Kareem Ka Mera Deen"},
-    {"id":954,"section_id":12,"sequence_no":110,"block_type":"poem","pdf_page":121,"printed_page":112,"text":"Paara E Naan Nahi"},
-    {"id":955,"section_id":12,"sequence_no":111,"block_type":"glossary","pdf_page":121,"printed_page":112,"text":"Mushkil Alfaz :-"},
-    {"id":956,"section_id":12,"sequence_no":112,"block_type":"glossary_item","pdf_page":121,"printed_page":112,"text":"Madh = Tareef\nDuwal = Daulat Waale\nBalaa = Museebat\nGada = Mangta\nPaara = Tukda\nNaan = Roti"},
-    {"id":957,"section_id":12,"sequence_no":113,"block_type":"explanation","pdf_page":121,"printed_page":112,"text":"Mafhoom :-\nAhmed Raza Ka Qalam Sirf Naat E\nRasool Ke Liye Waqf Hai .Baqi Raha Baadshaho’n Ki\nTareef Karna Is Museebat Me Mai To Kya Mera Joota\nBhi Nahi Jayega.Is Liye Ke Main Apne Aaqa Ke Dar\nKa Bhikaari Hoon ,Kya Unki Bheek Khatam Thodi\nHogyi Ke Main Roti Ke Tukde Ki Khaatir Kisi Nawab\nKi Tareef Karun."}
+    {
+      "id": 845,
+      "section_id": 12,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 109,
+      "printed_page": 100,
+      "text": "(12)"
+    },
+    {
+      "id": 846,
+      "section_id": 12,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 109,
+      "printed_page": 100,
+      "text": "Wo Kamaal E Husn E Huzoor Hai Ke Gumaan E"
+    },
+    {
+      "id": 847,
+      "section_id": 12,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 109,
+      "printed_page": 100,
+      "text": "Naqs Jahaan Nahi"
+    },
+    {
+      "id": 848,
+      "section_id": 12,
+      "sequence_no": 4,
+      "block_type": "poem",
+      "pdf_page": 109,
+      "printed_page": 100,
+      "text": "Yahi Phool Khaar Se Door Hai Yahi Shama’ Hai"
+    },
+    {
+      "id": 849,
+      "section_id": 12,
+      "sequence_no": 5,
+      "block_type": "poem",
+      "pdf_page": 109,
+      "printed_page": 100,
+      "text": "Ke Dhuwaan Nahi"
+    },
+    {
+      "id": 850,
+      "section_id": 12,
+      "sequence_no": 6,
+      "block_type": "glossary",
+      "pdf_page": 109,
+      "printed_page": 100,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 851,
+      "section_id": 12,
+      "sequence_no": 7,
+      "block_type": "glossary_item",
+      "pdf_page": 109,
+      "printed_page": 100,
+      "text": "Naqs = A’ib, Kami\nKhaar = Kaanta"
+    },
+    {
+      "id": 852,
+      "section_id": 12,
+      "sequence_no": 8,
+      "block_type": "explanation",
+      "pdf_page": 109,
+      "printed_page": 100,
+      "text": "Mafhoom :-\nAaqa E Do Jahaan ﷺ Ko Allah Ta’ala Ne\nKamaal Ka Husn Ata Farmaya Hai Ke Aap ﷺ Ke\nHusn Me Aib To Kya Aib Ka Gumaan Bhi Nahi\nHosakta , Duniya Ka Konsa Phool Hai Jiske Saath\nKaanta Nahi Magar Madine Ka Phool Har Kaante Se\nMehfooz Hai Aur Har Tarah Ka Kaanta Aapﷺ Se\nDoor Hai Aur Har Shama’ Ke Saath Dhuwaan Ka\nHona Laazim Hai Lekin Aap ﷺ Aise Shama’e\nRisalat Hai Ke Jahaan Dhuwein Ka Naam O Nishaan\nTak Nahi…."
+    },
+    {
+      "id": 853,
+      "section_id": 12,
+      "sequence_no": 9,
+      "block_type": "poem",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Do Jahaan Ki Behtariyaan Nahi Ke Amaniye Dil o"
+    },
+    {
+      "id": 854,
+      "section_id": 12,
+      "sequence_no": 10,
+      "block_type": "poem",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Jaan Nahi"
+    },
+    {
+      "id": 855,
+      "section_id": 12,
+      "sequence_no": 11,
+      "block_type": "poem",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Kaho Kya Hai Wo Jo Yahaan Nahi Magar Ik"
+    },
+    {
+      "id": 856,
+      "section_id": 12,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Nahin Ki Wo Haan Nahi"
+    },
+    {
+      "id": 857,
+      "section_id": 12,
+      "sequence_no": 13,
+      "block_type": "glossary",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 858,
+      "section_id": 12,
+      "sequence_no": 14,
+      "block_type": "glossary_item",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Amani = Aaram,Sukoon"
+    },
+    {
+      "id": 859,
+      "section_id": 12,
+      "sequence_no": 15,
+      "block_type": "explanation",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Mafhoom :-\nDono Jahaano’n Ki Bhalaaiyaan\n,Duniya O Aakhirath Ka Aaram O Sukoon,Dil O Jaan\nKi Poori Tamannao’n Ka Poora Hona,Bhala Batao To\nSahi Koi Ne’mat Hai Jo Sarkarﷺ Ke Qadmo’n Me\nNahi Milti Haan Magar Ek Shayi’ Hai Ke Jo Yahaan\nNahi Aur Wo Ye Ke Kisi Ko Aapﷺ Ne Kabhi Bhi\n‘Nahi’ Na Farmaya Ke Kisi Ne Kuch Maanga Ho Aur\nAap ﷺNe Farmaya Ke Mere Paas Nahi Hain…."
+    },
+    {
+      "id": 860,
+      "section_id": 12,
+      "sequence_no": 16,
+      "block_type": "poem",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Main Nisaar Tere Kalam Par Mili Yun To Kisko"
+    },
+    {
+      "id": 861,
+      "section_id": 12,
+      "sequence_no": 17,
+      "block_type": "poem",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Zubaan Nahi"
+    },
+    {
+      "id": 862,
+      "section_id": 12,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Wo Sukhan Hain Jis Mein Sukhan Na Ho Wo"
+    },
+    {
+      "id": 863,
+      "section_id": 12,
+      "sequence_no": 19,
+      "block_type": "poem",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Bayaan Hai Jiska Bayaan Nahi"
+    },
+    {
+      "id": 864,
+      "section_id": 12,
+      "sequence_no": 20,
+      "block_type": "glossary",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 865,
+      "section_id": 12,
+      "sequence_no": 21,
+      "block_type": "glossary_item",
+      "pdf_page": 110,
+      "printed_page": 101,
+      "text": "Nisaar = Qurban\nSukhan 1 = Baat,Kalam\nSukhan 2 = A’eteraz"
+    },
+    {
+      "id": 866,
+      "section_id": 12,
+      "sequence_no": 22,
+      "block_type": "explanation",
+      "pdf_page": 111,
+      "printed_page": 102,
+      "text": "Mafhoom :-\nAye Mere Pyare Aaqa ﷺ Duniya\nMe Zabaan Daani Aur Qaadir Ul Kalami To Bohat\nSaare Logon Ko Mila Hai Lekin Mai Aap ﷺ Ke\nKalam Par Kyu Na Qurbaan Hojaun Kyun Ki Aap ﷺ\nKi Har Baat Hi Be Misaal La Jawaab Hai Aur Ba\nKamal Bhi,Jahaan Aap ﷺ Bol Gaye Wahaan Bade\nBado’n Ne Sar E Tasleem Kham Karliya Aur Kisi Ko\nA’eteraz Karne Ki Gunjaish Na Rahi Aur Aap ﷺ Ka\nBayan Aisa Bayaan Hai Ke Koi Us Ko Bayan Hi Na\nKar Saka…."
+    },
+    {
+      "id": 867,
+      "section_id": 12,
+      "sequence_no": 23,
+      "block_type": "poem",
+      "pdf_page": 111,
+      "printed_page": 102,
+      "text": "Bakhuda Khuda Ka Yahi Hai Dar Nahin Aur Koi"
+    },
+    {
+      "id": 868,
+      "section_id": 12,
+      "sequence_no": 24,
+      "block_type": "poem",
+      "pdf_page": 111,
+      "printed_page": 102,
+      "text": "Mafar Maqar"
+    },
+    {
+      "id": 869,
+      "section_id": 12,
+      "sequence_no": 25,
+      "block_type": "poem",
+      "pdf_page": 111,
+      "printed_page": 102,
+      "text": "Jo Wahaan Se Ho Yahin Aake Ho Jo Yahaan"
+    },
+    {
+      "id": 870,
+      "section_id": 12,
+      "sequence_no": 26,
+      "block_type": "poem",
+      "pdf_page": 111,
+      "printed_page": 102,
+      "text": "Nahi To Wahaan Nahi"
+    },
+    {
+      "id": 871,
+      "section_id": 12,
+      "sequence_no": 27,
+      "block_type": "glossary",
+      "pdf_page": 111,
+      "printed_page": 102,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 872,
+      "section_id": 12,
+      "sequence_no": 28,
+      "block_type": "glossary_item",
+      "pdf_page": 111,
+      "printed_page": 102,
+      "text": "Bakhuda = Khuda Ki Qasam\nMafar = Bhaagne Ki Jagah\nMaqar = Panah Ki Jagah"
+    },
+    {
+      "id": 873,
+      "section_id": 12,
+      "sequence_no": 29,
+      "block_type": "explanation",
+      "pdf_page": 111,
+      "printed_page": 102,
+      "text": "Mafhoom :-\nQasam Allah Ki Baat Bohat Pakki\nHain Ke Khuda Ka Darwaza Wohi Hain Jo Mustafa Ka\nDarwaza Hai Huzoor ﷺ Ki Bargah Ke Ilawa Na\nKahin Aman O Qaraar Naseeb Ho Sakta Hai.Aur Na\nHi Aapﷺ Ke Bargah Ke Ilawa Kahi Jaaye Panah Hai\nAllah Ta’ala Ka Har Hukm ,Ne’mat Pehle Huzoorﷺ\nKe Paas Aati Hai Phir Huzoor ﷺUs Ko Makhlooq Me\nTaqseem Karte Hain.Agar Kisi Ko Huzoor ﷺ Ki\nBargah Se Kuch Nahi Mila To Samajh Le Uske Liye\nKhuda Ki Bargah Me Bhi Kuch Bhi Nahi…."
+    },
+    {
+      "id": 874,
+      "section_id": 12,
+      "sequence_no": 30,
+      "block_type": "poem",
+      "pdf_page": 112,
+      "printed_page": 103,
+      "text": "Kare Mustafa Ki Ihaanatien Khule Band Us Pe Ye"
+    },
+    {
+      "id": 875,
+      "section_id": 12,
+      "sequence_no": 31,
+      "block_type": "poem",
+      "pdf_page": 112,
+      "printed_page": 103,
+      "text": "Jurra’tien"
+    },
+    {
+      "id": 876,
+      "section_id": 12,
+      "sequence_no": 32,
+      "block_type": "poem",
+      "pdf_page": 112,
+      "printed_page": 103,
+      "text": "Ke Main Kya Nahi Hoon Muhammadi ? Are"
+    },
+    {
+      "id": 877,
+      "section_id": 12,
+      "sequence_no": 33,
+      "block_type": "poem",
+      "pdf_page": 112,
+      "printed_page": 103,
+      "text": "Haan Nahin Arey Haan Nahi"
+    },
+    {
+      "id": 878,
+      "section_id": 12,
+      "sequence_no": 34,
+      "block_type": "glossary",
+      "pdf_page": 112,
+      "printed_page": 103,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 879,
+      "section_id": 12,
+      "sequence_no": 35,
+      "block_type": "glossary_item",
+      "pdf_page": 112,
+      "printed_page": 103,
+      "text": "Ihaanatien = Gustakhiyaan\nKhule Band = Alal E’laan, Khule Aam\nJurra’tien = Bahaadurian"
+    },
+    {
+      "id": 880,
+      "section_id": 12,
+      "sequence_no": 36,
+      "block_type": "explanation",
+      "pdf_page": 112,
+      "printed_page": 103,
+      "text": "Mafhoom :-\nYe Ajeeb Musalmani Hain Ke\nHuzoor Nabi E Kareem ﷺ Jin Ki Mohabbat A’in\nEmaan Hai Balke Imaan Ki Jaan Hai Unki Shaan Me\nGustakhiyaan Bhi Bakte Hain Aur Phir Kehte Hain Ki\nKya Ham Muhammadi Nahi ? To Sun Lo ! Haan Tu\nNa Muhammadi Hai Na Musalman Hai."
+    },
+    {
+      "id": 881,
+      "section_id": 12,
+      "sequence_no": 37,
+      "block_type": "poem",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Tere Aage Yoon Hai Dabe Lachey Fusahaa Arab"
+    },
+    {
+      "id": 882,
+      "section_id": 12,
+      "sequence_no": 38,
+      "block_type": "poem",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Ke Bade Bade"
+    },
+    {
+      "id": 883,
+      "section_id": 12,
+      "sequence_no": 39,
+      "block_type": "poem",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Koi Jaane Munh Me Zubaan Nahi , Nahi Balke"
+    },
+    {
+      "id": 884,
+      "section_id": 12,
+      "sequence_no": 40,
+      "block_type": "poem",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Jism Me Jaan Nahi"
+    },
+    {
+      "id": 885,
+      "section_id": 12,
+      "sequence_no": 41,
+      "block_type": "glossary",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 886,
+      "section_id": 12,
+      "sequence_no": 42,
+      "block_type": "glossary_item",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Dabe Lache = Sharmaaye,Dare Huwe\nFusahaa = Acchi Aur Umda Baat Karne Waala"
+    },
+    {
+      "id": 887,
+      "section_id": 12,
+      "sequence_no": 43,
+      "block_type": "explanation",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Mafhoom :-\nBade Bade Zabaan Daraaz Khutaba,Faseeh O\nBaleegh Jin Per Khutbaat O Shayari Bhi Naaz Karti\nHai.Mere Aaqa ﷺKi Bargah Me Haazir Hote Hain To\nZabaanien Band Hojaati Goya Aisa Lagta Hai Munh\nMe Zabaan Hi Nahi ,Balke Yun Lagta Hai Jism Me\nJaan Bhi Nahi Hai."
+    },
+    {
+      "id": 888,
+      "section_id": 12,
+      "sequence_no": 44,
+      "block_type": "poem",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Wo Sharaf Ke Qat’a Hai Nisbatien Wo Karam Ke"
+    },
+    {
+      "id": 889,
+      "section_id": 12,
+      "sequence_no": 45,
+      "block_type": "poem",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Sab Se Qareeb Hain"
+    },
+    {
+      "id": 890,
+      "section_id": 12,
+      "sequence_no": 46,
+      "block_type": "poem",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Koi Keh Do Yaas O Ummed Se Wo Kaheen Nahin"
+    },
+    {
+      "id": 891,
+      "section_id": 12,
+      "sequence_no": 47,
+      "block_type": "poem",
+      "pdf_page": 113,
+      "printed_page": 104,
+      "text": "Wo Kahaan Nahi"
+    },
+    {
+      "id": 892,
+      "section_id": 12,
+      "sequence_no": 48,
+      "block_type": "glossary",
+      "pdf_page": 114,
+      "printed_page": 105,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 893,
+      "section_id": 12,
+      "sequence_no": 49,
+      "block_type": "glossary_item",
+      "pdf_page": 114,
+      "printed_page": 105,
+      "text": "Sharaf = Buzurgi\nQat’a = Kaatna\nNisbatien = Ta’lluqat\nYaas = Na Umeed"
+    },
+    {
+      "id": 894,
+      "section_id": 12,
+      "sequence_no": 50,
+      "block_type": "explanation",
+      "pdf_page": 114,
+      "printed_page": 105,
+      "text": "Mafhoom :-\nApni Azmat O Shaan Ke Aetebar Se Huzoor ﷺ\nSe Kya Nisbat Ho Sakti Hai Ye To Aapﷺ Ka Karam\nHai Ke Wo Imaan Waalon Ki Jaano’n Se Bhi Zyada\nQareeb Hai Lihaza Mayooso’n Se Kaho Ke Aaqa\nﷺKa Daaman E Rehmat Me Tumhare Liye Koi Jaga\nNahi Kyun Ke Wo Sarapa Rehmat Hai . Aur Jo Aap\nﷺ Ki Rehmat Ke Ummedwaar Hai Un Se Kaho!Ke\nUnka Karam Kisi Ko Mehroom Nahi Karega.Apni\nUmmed Unse Waabsta Rakho Ke Aap ﷺAllah Ki\nRehmat Hai Aur Allah Ne Rehmat Se Na Ummed Na\nHone Ka Hukm Diya Hai."
+    },
+    {
+      "id": 895,
+      "section_id": 12,
+      "sequence_no": 51,
+      "block_type": "poem",
+      "pdf_page": 114,
+      "printed_page": 105,
+      "text": "Yeh Nahin Ke Khuld Na Ho Neko Wo Nekoi Ki"
+    },
+    {
+      "id": 896,
+      "section_id": 12,
+      "sequence_no": 52,
+      "block_type": "poem",
+      "pdf_page": 114,
+      "printed_page": 105,
+      "text": "Bhee Hay Abroo"
+    },
+    {
+      "id": 897,
+      "section_id": 12,
+      "sequence_no": 53,
+      "block_type": "poem",
+      "pdf_page": 114,
+      "printed_page": 105,
+      "text": "Magar Aye Madina Ki Aarzoo Jise Chahe To Wo"
+    },
+    {
+      "id": 898,
+      "section_id": 12,
+      "sequence_no": 54,
+      "block_type": "poem",
+      "pdf_page": 114,
+      "printed_page": 105,
+      "text": "Samaan Nahi"
+    },
+    {
+      "id": 899,
+      "section_id": 12,
+      "sequence_no": 55,
+      "block_type": "glossary",
+      "pdf_page": 115,
+      "printed_page": 106,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 900,
+      "section_id": 12,
+      "sequence_no": 56,
+      "block_type": "glossary_item",
+      "pdf_page": 115,
+      "printed_page": 106,
+      "text": "Khuld = Jannat\nNeko,Nekoi = Bhalayi,Behtari\nAabroo = Izzat\nSamaan = Barabar"
+    },
+    {
+      "id": 901,
+      "section_id": 12,
+      "sequence_no": 57,
+      "block_type": "explanation",
+      "pdf_page": 115,
+      "printed_page": 106,
+      "text": "Mafhoom :-\nMai Is Baat Se Inkaar Nahi Karta Ke Jannat\nKhubsoorat Nahi.Balke Mai To Ye Keh Raha Hoon Ke\nJannat Ka Husn Bhi Us Dar Ki Khairat Hai Lekin Aye\nAarzo E Madina Jis Seene Me Tu Basi Jaaye Uska\nMaqam Kya Hoga Ye Khud Jannat Se Hi Poochlo\nBhala Jannat Us Seene Ki Barabari Kaise Kar Sakti\nHai Jis Seene Ko Madine Ki Aarzoo Ne Madina Bana\nDiya."
+    },
+    {
+      "id": 902,
+      "section_id": 12,
+      "sequence_no": 58,
+      "block_type": "poem",
+      "pdf_page": 115,
+      "printed_page": 106,
+      "text": "Hay Unhi Ke Noor Se Sab A’yaan Hai Unhi Ke"
+    },
+    {
+      "id": 903,
+      "section_id": 12,
+      "sequence_no": 59,
+      "block_type": "poem",
+      "pdf_page": 115,
+      "printed_page": 106,
+      "text": "Jalwa Me Sab Nihaan"
+    },
+    {
+      "id": 904,
+      "section_id": 12,
+      "sequence_no": 60,
+      "block_type": "poem",
+      "pdf_page": 115,
+      "printed_page": 106,
+      "text": "Bane Subhe Taabisg Mehr Se Rahe Pesh Mehr"
+    },
+    {
+      "id": 905,
+      "section_id": 12,
+      "sequence_no": 61,
+      "block_type": "poem",
+      "pdf_page": 115,
+      "printed_page": 106,
+      "text": "Ye Jaan Hain"
+    },
+    {
+      "id": 906,
+      "section_id": 12,
+      "sequence_no": 62,
+      "block_type": "glossary",
+      "pdf_page": 115,
+      "printed_page": 106,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 907,
+      "section_id": 12,
+      "sequence_no": 63,
+      "block_type": "glossary_item",
+      "pdf_page": 115,
+      "printed_page": 106,
+      "text": "A’yaan = Zaahir\nJalwa = Chamak\nNihaan = Posheeda\nTaabish = Suraj Ki Roshni\nPesh = Saamne\nJaan = Taqat,Taab"
+    },
+    {
+      "id": 908,
+      "section_id": 12,
+      "sequence_no": 64,
+      "block_type": "explanation",
+      "pdf_page": 116,
+      "printed_page": 107,
+      "text": "Mafhoom :-\nHamare Aaqaﷺ Ke Noor Se Hi Har Shay'i Ka\nZahoor Huwa Aur Aapﷺ Hi ke Noor Ke Saamne Har\nShayi Parde Me Chali Jaati Hai Jaise Subh Sadiq Ki\nRoshni Ke Suraj Ke Noor Ke Saamne Chup Jaati Hai\nKyun Ke Is Me Kitni Taqat Nahi Hoti Ke Suraj Ke\nNoor Ka Saamna Kar Sake.Isi Tarah Huzoor ﷺKe\nNoor Ke Saamne Koi Roshni Bhi Apni Infradiyat\nQaayim Nahi Kar Sakti."
+    },
+    {
+      "id": 909,
+      "section_id": 12,
+      "sequence_no": 65,
+      "block_type": "poem",
+      "pdf_page": 116,
+      "printed_page": 107,
+      "text": "Wahi Noor E Haq Wahi Zill E Rab Hain Unhi Ke"
+    },
+    {
+      "id": 910,
+      "section_id": 12,
+      "sequence_no": 66,
+      "block_type": "poem",
+      "pdf_page": 116,
+      "printed_page": 107,
+      "text": "Sab Hay Unhi Se Sab"
+    },
+    {
+      "id": 911,
+      "section_id": 12,
+      "sequence_no": 67,
+      "block_type": "poem",
+      "pdf_page": 116,
+      "printed_page": 107,
+      "text": "Nahin Un Ki Milk Me Aasmaan Ke Zameen Nahi"
+    },
+    {
+      "id": 912,
+      "section_id": 12,
+      "sequence_no": 68,
+      "block_type": "poem",
+      "pdf_page": 116,
+      "printed_page": 107,
+      "text": "Ke Zamaan Nahi"
+    },
+    {
+      "id": 913,
+      "section_id": 12,
+      "sequence_no": 69,
+      "block_type": "glossary",
+      "pdf_page": 116,
+      "printed_page": 107,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 914,
+      "section_id": 12,
+      "sequence_no": 70,
+      "block_type": "glossary_item",
+      "pdf_page": 116,
+      "printed_page": 107,
+      "text": "Zil = Saaya\nZamaan = Zamaana"
+    },
+    {
+      "id": 915,
+      "section_id": 12,
+      "sequence_no": 71,
+      "block_type": "explanation",
+      "pdf_page": 116,
+      "printed_page": 107,
+      "text": "Mafhoom :-\nHamare Aaqa O Maula ﷺ Hi Noor\nE Zaati Baari Hai Yaani Allah Ne Apne Noor Ke Parto\nSe Aap Ka Noor Paida Farmaya,Saare Jahaan Ko Phir\nAapﷺ Ke Noor Ke Faiz Se Paida Kiya Aur Saara\nJahaan Aap Hi Ke Liye Banaya,Aap Hi Ki Milkiyat\nMe Sab Kuch Hai Chahe Wo Aasmaan Kyun Na Ho\nZameen Ya Koi Bhi Zamaana Jab Aap Mehboob E\nKhuda Tehre To Malik E Konain Bhi Tehre."
+    },
+    {
+      "id": 916,
+      "section_id": 12,
+      "sequence_no": 72,
+      "block_type": "poem",
+      "pdf_page": 117,
+      "printed_page": 108,
+      "text": "Wahi La Makaan Ke Makeen Huwe Sare Arsh"
+    },
+    {
+      "id": 917,
+      "section_id": 12,
+      "sequence_no": 73,
+      "block_type": "poem",
+      "pdf_page": 117,
+      "printed_page": 108,
+      "text": "Takht Nasheen Huwe"
+    },
+    {
+      "id": 918,
+      "section_id": 12,
+      "sequence_no": 74,
+      "block_type": "poem",
+      "pdf_page": 117,
+      "printed_page": 108,
+      "text": "Woh Nabi Hai Jiske Hain Ye Makaan Wo Khuda"
+    },
+    {
+      "id": 919,
+      "section_id": 12,
+      "sequence_no": 75,
+      "block_type": "poem",
+      "pdf_page": 117,
+      "printed_page": 108,
+      "text": "Hai Jiska Makaan Nahi"
+    },
+    {
+      "id": 920,
+      "section_id": 12,
+      "sequence_no": 76,
+      "block_type": "glossary",
+      "pdf_page": 117,
+      "printed_page": 108,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 921,
+      "section_id": 12,
+      "sequence_no": 77,
+      "block_type": "glossary_item",
+      "pdf_page": 117,
+      "printed_page": 108,
+      "text": "La Makaan = Jis Par Jagah Aur Makan Ka Itlaq Na Ho\nMakeen = Makaan Me Rehne Waala\nSare Arsh = Arsh Ke Upar\nTakht Nasheen = Takht Par Baithne Waala"
+    },
+    {
+      "id": 922,
+      "section_id": 12,
+      "sequence_no": 78,
+      "block_type": "explanation",
+      "pdf_page": 117,
+      "printed_page": 108,
+      "text": "Mafhoom :-\nLa Makaan Bhi Huzoorﷺ Ki\nQiyam Gaah Hai Aur Arsh Ke Upar Jalwagari Bhi\nHuzoorﷺ Ne Farmayi Hai Ye Saare Makaan\nHuzoorﷺ\nHi\nKe\nHai\nKyun\nKe\nMakaan,Jism,Jismaaniyat Ke Liye Hota Hai Aur Allah\nTa’ala Chunke In Cheezo’n Se Paak Hai Lihaza Us Ki\nZaat E Ba Barkat Makaan Se Paak Hai."
+    },
+    {
+      "id": 923,
+      "section_id": 12,
+      "sequence_no": 79,
+      "block_type": "poem",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Sare Arsh Par Hai Teri Guzar Dil E Farsh Par Hai"
+    },
+    {
+      "id": 924,
+      "section_id": 12,
+      "sequence_no": 80,
+      "block_type": "poem",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Teri Nazar"
+    },
+    {
+      "id": 925,
+      "section_id": 12,
+      "sequence_no": 81,
+      "block_type": "poem",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Malakoot O Mulk Me Koi Shayi Nahi Wo Jo Tujh"
+    },
+    {
+      "id": 926,
+      "section_id": 12,
+      "sequence_no": 82,
+      "block_type": "poem",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Pe A’yaan Nahi"
+    },
+    {
+      "id": 927,
+      "section_id": 12,
+      "sequence_no": 83,
+      "block_type": "glossary",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 928,
+      "section_id": 12,
+      "sequence_no": 84,
+      "block_type": "glossary_item",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Guzar = Aana Jaana\nMalakoot = Farishto’n Ki Rehne Ki Jagah\nA’yaan = Zaahir,Khula Huwa"
+    },
+    {
+      "id": 929,
+      "section_id": 12,
+      "sequence_no": 85,
+      "block_type": "explanation",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Mafhoom :-\nMadine Shareef Ki Galiyo’n Me\nChalne Waale ,Mehboob Ki Arsh Par Bhi Aana Jaan\nHai Aur Allah Ki Mehrbani Se Dilo’n Ki Raazo’n Ki\nNa Sirf Khabar Rakhtte Hain Balke Unko Dekhte Bhi\nHain Algaraz Zameen O Aasmnaan Ya Makaan O La\nMaakan Koi Zarra Aisa Nahi Jo Aap Ki Nigaho'n Ke\nSaamne Na Ho ."
+    },
+    {
+      "id": 930,
+      "section_id": 12,
+      "sequence_no": 86,
+      "block_type": "poem",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Karoon Tere Naam Pe Jaan Fida Na Bas Ek Jaan"
+    },
+    {
+      "id": 931,
+      "section_id": 12,
+      "sequence_no": 87,
+      "block_type": "poem",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Do Jahaan Fida"
+    },
+    {
+      "id": 932,
+      "section_id": 12,
+      "sequence_no": 88,
+      "block_type": "poem",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Do Jahaan Se Bhi Nahi Jee Bhara Karoon Kya"
+    },
+    {
+      "id": 933,
+      "section_id": 12,
+      "sequence_no": 89,
+      "block_type": "poem",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Karoro Jahaan Nahi"
+    },
+    {
+      "id": 934,
+      "section_id": 12,
+      "sequence_no": 90,
+      "block_type": "glossary",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 935,
+      "section_id": 12,
+      "sequence_no": 91,
+      "block_type": "glossary_item",
+      "pdf_page": 118,
+      "printed_page": 109,
+      "text": "Fida = Qurbaan\nBas = Sirf"
+    },
+    {
+      "id": 936,
+      "section_id": 12,
+      "sequence_no": 92,
+      "block_type": "explanation",
+      "pdf_page": 119,
+      "printed_page": 110,
+      "text": "Mafhoom :-\nAye Mere Pyare Nabi ﷺ Mera Dil To Yahi\nChahta Hai Ke Main Aapﷺ Ke Naam E Aqdas Pe\nJaan Qurban Kardun Aur Mere Pyare Aaqaﷺ Ek Sirf\nJaan Aap ﷺKe Naam E Naami Par Qurbaan Karna To\nAap Ke Shayaan E Shaan Nahi Samjhta Main To\nChahta Hoon Ke Dono Jahaan Agar Mere Ikhtiyaar Me\nHo To Aap Ke Naam E Aqdas Par Nisaar Kardun Aur\nMere Pyare Aaq Aap Ka Naam E Mubarak To Is\nQaabil Hai Ke Karoron Jahaan Bhi Us Par Nichawar\nKardun Lekin Kya Karun Karoron Jahaan To Hai Hi\nNahi."
+    },
+    {
+      "id": 937,
+      "section_id": 12,
+      "sequence_no": 93,
+      "block_type": "poem",
+      "pdf_page": 119,
+      "printed_page": 110,
+      "text": "Tere Qaf Ko Naadire Daher Hai Koi Misl To Misaal"
+    },
+    {
+      "id": 938,
+      "section_id": 12,
+      "sequence_no": 94,
+      "block_type": "poem",
+      "pdf_page": 119,
+      "printed_page": 110,
+      "text": "De"
+    },
+    {
+      "id": 939,
+      "section_id": 12,
+      "sequence_no": 95,
+      "block_type": "poem",
+      "pdf_page": 119,
+      "printed_page": 110,
+      "text": "Nahi Gul Ke Paudo Me Daaliya Ke Chaman Me"
+    },
+    {
+      "id": 940,
+      "section_id": 12,
+      "sequence_no": 96,
+      "block_type": "poem",
+      "pdf_page": 119,
+      "printed_page": 110,
+      "text": "Saro Chamaan Nahi"
+    },
+    {
+      "id": 941,
+      "section_id": 12,
+      "sequence_no": 97,
+      "block_type": "glossary",
+      "pdf_page": 119,
+      "printed_page": 110,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 942,
+      "section_id": 12,
+      "sequence_no": 98,
+      "block_type": "glossary_item",
+      "pdf_page": 119,
+      "printed_page": 110,
+      "text": "Nadir = Ajeeb O Ghareeb\nMisl = Bara Bar\nMisaal = Nazeer\nDaaliyan = Shaakhien\nChaman = Baagh\nChamaan = Naaz Se Chalna"
+    },
+    {
+      "id": 943,
+      "section_id": 12,
+      "sequence_no": 99,
+      "block_type": "explanation",
+      "pdf_page": 120,
+      "printed_page": 111,
+      "text": "Mafhoom :-\nYa Rasool Allah ﷺ Aap Ka Qad E Anwar\nSubhanallah ! Allah Ta’ala Ne Aisa Bana Diya Hai Ke\nUske Saath Kisi Shayi Ki Misaal Nahi Di Jaa\nSakti.Chahe Wo Baagh Me Gulaab Ke Paudo’n Ki\nSeedhi Daaliyan Ho Ya Saro Ka Seedha Tana Darakht\nHo Ye Cheezien Aap Ke Qad E Anwar Ke Saath\nMisaal Di Jaane Ke Qaabil Hi Nahi."
+    },
+    {
+      "id": 944,
+      "section_id": 12,
+      "sequence_no": 100,
+      "block_type": "poem",
+      "pdf_page": 120,
+      "printed_page": 111,
+      "text": "Nahi Jis Ke Rang Ka Doosra Na To Ho Koi Na"
+    },
+    {
+      "id": 945,
+      "section_id": 12,
+      "sequence_no": 101,
+      "block_type": "poem",
+      "pdf_page": 120,
+      "printed_page": 111,
+      "text": "Kabhi Huwa"
+    },
+    {
+      "id": 946,
+      "section_id": 12,
+      "sequence_no": 102,
+      "block_type": "poem",
+      "pdf_page": 120,
+      "printed_page": 111,
+      "text": "Kahu Us Ko Gul Kahe Koi Ke Gulo’n Ka Dher"
+    },
+    {
+      "id": 947,
+      "section_id": 12,
+      "sequence_no": 103,
+      "block_type": "poem",
+      "pdf_page": 120,
+      "printed_page": 111,
+      "text": "Kahaan Nahi"
+    },
+    {
+      "id": 948,
+      "section_id": 12,
+      "sequence_no": 104,
+      "block_type": "glossary",
+      "pdf_page": 120,
+      "printed_page": 111,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 949,
+      "section_id": 12,
+      "sequence_no": 105,
+      "block_type": "glossary_item",
+      "pdf_page": 120,
+      "printed_page": 111,
+      "text": "Gulo’n = Phool\nDher = Bohat"
+    },
+    {
+      "id": 950,
+      "section_id": 12,
+      "sequence_no": 106,
+      "block_type": "explanation",
+      "pdf_page": 120,
+      "printed_page": 111,
+      "text": "Mafhoom :-\nAye Mere Pyare Aaqa ﷺAap Jaisa Koi Paida\nHuwa Hai Na Hoga.Kya Main Aap Ko Phool\nKahun?Magar Kyun Kahun?Isliye Ke Phoolo’n Ke To\nDher Hi Dher Nazar Aa Rahe Hai Aur Aap Jaisa To Ek\nBhi Nahi Hai."
+    },
+    {
+      "id": 951,
+      "section_id": 12,
+      "sequence_no": 107,
+      "block_type": "poem",
+      "pdf_page": 121,
+      "printed_page": 112,
+      "text": "Karun Madh E Ahle E Duwal Raza Pade Is Balaa"
+    },
+    {
+      "id": 952,
+      "section_id": 12,
+      "sequence_no": 108,
+      "block_type": "poem",
+      "pdf_page": 121,
+      "printed_page": 112,
+      "text": "Me Meri Balaa"
+    },
+    {
+      "id": 953,
+      "section_id": 12,
+      "sequence_no": 109,
+      "block_type": "poem",
+      "pdf_page": 121,
+      "printed_page": 112,
+      "text": "Main Gadaa Hun Apne Kareem Ka Mera Deen"
+    },
+    {
+      "id": 954,
+      "section_id": 12,
+      "sequence_no": 110,
+      "block_type": "poem",
+      "pdf_page": 121,
+      "printed_page": 112,
+      "text": "Paara E Naan Nahi"
+    },
+    {
+      "id": 955,
+      "section_id": 12,
+      "sequence_no": 111,
+      "block_type": "glossary",
+      "pdf_page": 121,
+      "printed_page": 112,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 956,
+      "section_id": 12,
+      "sequence_no": 112,
+      "block_type": "glossary_item",
+      "pdf_page": 121,
+      "printed_page": 112,
+      "text": "Madh = Tareef\nDuwal = Daulat Waale\nBalaa = Museebat\nGada = Mangta\nPaara = Tukda\nNaan = Roti"
+    },
+    {
+      "id": 957,
+      "section_id": 12,
+      "sequence_no": 113,
+      "block_type": "explanation",
+      "pdf_page": 121,
+      "printed_page": 112,
+      "text": "Mafhoom :-\nAhmed Raza Ka Qalam Sirf Naat E\nRasool Ke Liye Waqf Hai .Baqi Raha Baadshaho’n Ki\nTareef Karna Is Museebat Me Mai To Kya Mera Joota\nBhi Nahi Jayega.Is Liye Ke Main Apne Aaqa Ke Dar\nKa Bhikaari Hoon ,Kya Unki Bheek Khatam Thodi\nHogyi Ke Main Roti Ke Tukde Ki Khaatir Kisi Nawab\nKi Tareef Karun."
+    }
   ]
 }

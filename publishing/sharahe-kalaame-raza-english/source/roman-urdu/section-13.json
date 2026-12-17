@@ -19,125 +19,1085 @@
     "pdf_page": 7
   },
   "blocks": [
-    {"id":958,"section_id":13,"sequence_no":1,"block_type":"heading","pdf_page":122,"printed_page":113,"text":"(13)"},
-    {"id":959,"section_id":13,"sequence_no":2,"block_type":"poem","pdf_page":122,"printed_page":113,"text":"Wasf E Rukh Unka Kiya Karte Hain Sharah E"},
-    {"id":960,"section_id":13,"sequence_no":3,"block_type":"poem","pdf_page":122,"printed_page":113,"text":"Wash Shams O Dhuha Karte Hain"},
-    {"id":961,"section_id":13,"sequence_no":4,"block_type":"poem","pdf_page":122,"printed_page":113,"text":"Unki Hum Madh O Sana Karte Hain Jinko"},
-    {"id":962,"section_id":13,"sequence_no":5,"block_type":"poem","pdf_page":122,"printed_page":113,"text":"Mehmood Kaha Karte Hain"},
-    {"id":963,"section_id":13,"sequence_no":6,"block_type":"glossary","pdf_page":122,"printed_page":113,"text":"Mushkil Alfaz :-"},
-    {"id":964,"section_id":13,"sequence_no":7,"block_type":"glossary_item","pdf_page":122,"printed_page":113,"text":"Wasf E Rukh = Chehre Ki Tareef\nSharah Wash Shams O Dhuha = Surah E Shams O\nSurah E Dhuha Ki Tahsreeh,Tafseel\nMadh O Sana = Tareef\nMehmood = Tareef Kiya Huwa"},
-    {"id":965,"section_id":13,"sequence_no":8,"block_type":"explanation","pdf_page":122,"printed_page":113,"text":"Mafhoom :-\nHum Jo Apne Aaqa Ki Rukh E\nAnwar Ki Tareef Karte Hain To Koi Na Jaiz Ya\nMa’mooli Kaam Nahi Karte Balke Surah E Shams Aur\nSurah Dhuha Ki Tashreeh Karte Hain Aur Us Ki\nTareef Karte Hain Jiski Khuda Ne Tareef Ki Hai Ke\nUs Ko Mehmood (Tareef Kiya Huwa) Bana Diya Hai."},
-    {"id":966,"section_id":13,"sequence_no":9,"block_type":"poem","pdf_page":122,"printed_page":113,"text":"Mah E Shaq Gashta Ki Soorat Dekho Kaanp Kar"},
-    {"id":967,"section_id":13,"sequence_no":10,"block_type":"poem","pdf_page":122,"printed_page":113,"text":"Mehr Ki Raja’t Dekho"},
-    {"id":968,"section_id":13,"sequence_no":11,"block_type":"poem","pdf_page":122,"printed_page":113,"text":"Mustafa Pyare Ki Qudrat Dekho Kaise Ae'jaz Huwa"},
-    {"id":969,"section_id":13,"sequence_no":12,"block_type":"poem","pdf_page":122,"printed_page":113,"text":"Karte Hain"},
-    {"id":970,"section_id":13,"sequence_no":13,"block_type":"glossary","pdf_page":123,"printed_page":114,"text":"Mushkil Alfaz :-"},
-    {"id":971,"section_id":13,"sequence_no":14,"block_type":"glossary_item","pdf_page":123,"printed_page":114,"text":"Mah E Shaq Ghashta = Tukda Tukda Chaand\nMehr = Suraj\nAejaz = Aajiz Karna"},
-    {"id":972,"section_id":13,"sequence_no":15,"block_type":"explanation","pdf_page":123,"printed_page":114,"text":"Mafhoom :-\nAye Azmat E Mustafa Ke Munkiro!\nZara Dekho Mere Aaqa Ne Kaise Chaand Ke Do\nTukde Kardiya,Aur Kis Tarah Suraj Kaanpta Huwa\nDoobne Ke Baad Wapis Aaya.Mere Pyare Aaqa Ki\nQudrat O Taqat Ka Zara Andaaza To Lagao Aur Ghaur\nKaro Ke Kaise Mo’jizaat Huwa Karte Hain."},
-    {"id":973,"section_id":13,"sequence_no":16,"block_type":"poem","pdf_page":123,"printed_page":114,"text":"Tu Hai Khursheed E Risaalat Pyaare Chup Gaye"},
-    {"id":974,"section_id":13,"sequence_no":17,"block_type":"poem","pdf_page":123,"printed_page":114,"text":"Teri Ziya Me Taare"},
-    {"id":975,"section_id":13,"sequence_no":18,"block_type":"poem","pdf_page":123,"printed_page":114,"text":"Ambiya Aur Hai Sab Mah Pare Tujh Se Hi Noor"},
-    {"id":976,"section_id":13,"sequence_no":19,"block_type":"poem","pdf_page":123,"printed_page":114,"text":"Liya Karte Hain"},
-    {"id":977,"section_id":13,"sequence_no":20,"block_type":"glossary","pdf_page":123,"printed_page":114,"text":"Mushkil Alfaz :-"},
-    {"id":978,"section_id":13,"sequence_no":21,"block_type":"glossary_item","pdf_page":123,"printed_page":114,"text":"Khursheed E Risalat = Risalat Ka Suraj\nZiya = Roshni\nMah Pare = Chaand Ke Tukde"},
-    {"id":979,"section_id":13,"sequence_no":22,"block_type":"explanation","pdf_page":123,"printed_page":114,"text":"Mafhoom :-\nAye Mere Pyare Aaqa Aap\nAasmaan E Nabuwwat Ke Suraj Hai Jiski Roshni Me\nSitaare Chup Jaate Hain.Baaqi Tamaam Ambiya\nChaand Ke Tukde Hain Jinko Noor Aap Hi Ke Faiz Se\nMila Hai."},
-    {"id":980,"section_id":13,"sequence_no":23,"block_type":"poem","pdf_page":124,"printed_page":115,"text":"Aye Balaa Be Khirdi E Kuffar Rakhte Hain Aise Ke"},
-    {"id":981,"section_id":13,"sequence_no":24,"block_type":"poem","pdf_page":124,"printed_page":115,"text":"Haq Me Inkaar"},
-    {"id":982,"section_id":13,"sequence_no":25,"block_type":"poem","pdf_page":124,"printed_page":115,"text":"Ke Gawaahi Ho Gar Usko Darkaar Be Zubaan Bol"},
-    {"id":983,"section_id":13,"sequence_no":26,"block_type":"poem","pdf_page":124,"printed_page":115,"text":"Utha Karte Hain"},
-    {"id":984,"section_id":13,"sequence_no":27,"block_type":"glossary","pdf_page":124,"printed_page":115,"text":"Mushkil Alfaz :-"},
-    {"id":985,"section_id":13,"sequence_no":28,"block_type":"glossary_item","pdf_page":124,"printed_page":115,"text":"Be Khirdi = Kam Aqal\nDarkaar = Zaroorat"},
-    {"id":986,"section_id":13,"sequence_no":29,"block_type":"explanation","pdf_page":124,"printed_page":115,"text":"Mafhoom :-\nHaaye Afsos Kam Aql Aur Jahalat\nKitni Bari Museebat Hai Ke Kaafiro’n Ne Us Ki\nNabuwwat O Kamalaat Ka Inkar Karte Hain Jis Ki\nAzmath O Risaalat Ki Gawahi Hi Be Zabaan\n(Chaand,Suraj,Patthar,Darakht)Dete Hain."},
-    {"id":987,"section_id":13,"sequence_no":30,"block_type":"poem","pdf_page":124,"printed_page":115,"text":"Apne Moula Ki Hai Bas Shaan E Azeem ,Jaanwar"},
-    {"id":988,"section_id":13,"sequence_no":31,"block_type":"poem","pdf_page":124,"printed_page":115,"text":"Bhi Kare Jinki Tazeem"},
-    {"id":989,"section_id":13,"sequence_no":32,"block_type":"poem","pdf_page":124,"printed_page":115,"text":"Sang Karte Hain Adab Se Tasleem Ped Sajde Me"},
-    {"id":990,"section_id":13,"sequence_no":33,"block_type":"poem","pdf_page":124,"printed_page":115,"text":"Gira Karte Hain"},
-    {"id":991,"section_id":13,"sequence_no":34,"block_type":"glossary","pdf_page":125,"printed_page":116,"text":"Mushkil Alfaz :-"},
-    {"id":992,"section_id":13,"sequence_no":35,"block_type":"glossary_item","pdf_page":125,"printed_page":116,"text":"Shaan E Azeem = Buland Maqam O Martaba\nTazeem = Izzat Karna\nSang = Patthar\nTasleem = Salam Karna\nPed = Darakht"},
-    {"id":993,"section_id":13,"sequence_no":36,"block_type":"explanation","pdf_page":125,"printed_page":116,"text":"Mafhoom :-\nImam Ul Ambiya Ki Zara Shaan\nBhi To Dekho Ke Jaanwar Bhi Tazeem Karte\nHain.Patthar Aap Ka Ehteram Karte Hain Aur Darakht\nAap Ki Bargah Me Haazir Hokar Sajda Rez Hote Hain."},
-    {"id":994,"section_id":13,"sequence_no":37,"block_type":"poem","pdf_page":125,"printed_page":116,"text":"Rifa’te Zikr Hai Tera Hissa, Dono’n Aalam Me Hai"},
-    {"id":995,"section_id":13,"sequence_no":38,"block_type":"poem","pdf_page":125,"printed_page":116,"text":"Tera Charcha"},
-    {"id":996,"section_id":13,"sequence_no":39,"block_type":"poem","pdf_page":125,"printed_page":116,"text":"Margh E Firdous Pas Az Hamd E Khuda, Teri Hi"},
-    {"id":997,"section_id":13,"sequence_no":40,"block_type":"poem","pdf_page":125,"printed_page":116,"text":"Madh O Sana Karte Hain"},
-    {"id":998,"section_id":13,"sequence_no":41,"block_type":"glossary","pdf_page":125,"printed_page":116,"text":"Mushkil Alfaz :-"},
-    {"id":999,"section_id":13,"sequence_no":42,"block_type":"glossary_item","pdf_page":125,"printed_page":116,"text":"Rifa’t = Buland\nCharcha = Shohrat\nMargh E Firdous = Jannati Parinde(Farishte)\nPas Az Hamd = Allah Ki Taraf Karne Ke Baad"},
-    {"id":1000,"section_id":13,"sequence_no":43,"block_type":"explanation","pdf_page":125,"printed_page":116,"text":"Mafhoom :-\nMere Aaqa Aap Ki Bulandiyo’n Ka\nAndaaza Kon Laga Sakta Hai Ke Arsh O Farsh Aur\nZameen O Aasmaan Pe Aap Ki Azmat Ke Danke Baj\nRahe Hain Hai.Zameen Me Namaz Me , Aasman\nMe,Jabke Allah Ke Farishtey Allah Ki Hamd O Sana\nKe Baad Aap Ki Zaat Par Durood O Salaam Hi Padte\nHain."},
-    {"id":1001,"section_id":13,"sequence_no":44,"block_type":"poem","pdf_page":126,"printed_page":117,"text":"Ungliyaan Paayi Wo Pyaari Pyaari Jinse Darya E"},
-    {"id":1002,"section_id":13,"sequence_no":45,"block_type":"poem","pdf_page":126,"printed_page":117,"text":"Karam Hai Jaari"},
-    {"id":1003,"section_id":13,"sequence_no":46,"block_type":"poem","pdf_page":126,"printed_page":117,"text":"Josh Par Aati Hai Jab GhamKhwaari Tishne"},
-    {"id":1004,"section_id":13,"sequence_no":47,"block_type":"poem","pdf_page":126,"printed_page":117,"text":"Sairaab Huwa Karte Hain"},
-    {"id":1005,"section_id":13,"sequence_no":48,"block_type":"glossary","pdf_page":126,"printed_page":117,"text":"Mushkil Alfaz :-"},
-    {"id":1006,"section_id":13,"sequence_no":49,"block_type":"glossary_item","pdf_page":126,"printed_page":117,"text":"Josh = Ghalba\nGhamkhwaari = Hamdardi\nTishne = Pyase\nSairaab = Bharpoor"},
-    {"id":1007,"section_id":13,"sequence_no":50,"block_type":"explanation","pdf_page":126,"printed_page":117,"text":"Mafhoom :-\nHamare Aaqa Ke Narm O Nazook Aur Pyaari\nPyaari Ungliyo’n Kis Qadar Shaan Rakhti Thi Ke Un\nSe Karam Ke Darya Paani Jaari Hojate Aur Jab Aaqa\nApne Ghulamo’n Pe Mehrban Hojaaye To Un\nPyaaso’n Ko Us Punjab E Rehmat Se Sairaab Farmaa\nDete Hain."},
-    {"id":1008,"section_id":13,"sequence_no":51,"block_type":"poem","pdf_page":127,"printed_page":118,"text":"Haan Yahin Karti Hain Chidiyaan Faryad, Yahin"},
-    {"id":1009,"section_id":13,"sequence_no":52,"block_type":"poem","pdf_page":127,"printed_page":118,"text":"Se Chahti Hai Harni Daad"},
-    {"id":1010,"section_id":13,"sequence_no":53,"block_type":"poem","pdf_page":127,"printed_page":118,"text":"Isi Dar Pe Shutraan E Nashaad Gil E Ranj O ‘Anaa"},
-    {"id":1011,"section_id":13,"sequence_no":54,"block_type":"poem","pdf_page":127,"printed_page":118,"text":"Karte Hain"},
-    {"id":1012,"section_id":13,"sequence_no":55,"block_type":"glossary","pdf_page":127,"printed_page":118,"text":"Mushkil Alfaz :-"},
-    {"id":1013,"section_id":13,"sequence_no":56,"block_type":"glossary_item","pdf_page":127,"printed_page":118,"text":"Yahin = Aap Hi Ke Bargah Me\nDaad = Insaaf\nDar = Darwaza\nShutraan E Nashaad = Ghamgeen Oont\nGil = Shikayat\nRanj O ‘Anaa = Dukh Museebat"},
-    {"id":1014,"section_id":13,"sequence_no":57,"block_type":"explanation","pdf_page":127,"printed_page":118,"text":"Mafhoom :-\nMere Aaqa ﷺ Ki Bargah To Wo\nHai Ke Jahaan Chidiyaan Bhi Aakar Faryad Karti Hai\nAur Unki Faryad Rasi Suni Jaati Hai.Har Insafi\nMaangi Jaati Hai Aur Usko Insaaf Milta Hai,Oont\nApni Takleef Ki Shikayat Karta Hai To Uski Shikayat\nDoor Kardi Jaati Hai."},
-    {"id":1015,"section_id":13,"sequence_no":58,"block_type":"poem","pdf_page":127,"printed_page":118,"text":"Aasteen Rehmat E Aalam Ulteh Kamar E Pak Pe"},
-    {"id":1016,"section_id":13,"sequence_no":59,"block_type":"poem","pdf_page":127,"printed_page":118,"text":"Daaman Baandhe"},
-    {"id":1017,"section_id":13,"sequence_no":60,"block_type":"poem","pdf_page":127,"printed_page":118,"text":"Girne Walo’n Ko Koocha E Dozakh Se Saaf Alag"},
-    {"id":1018,"section_id":13,"sequence_no":61,"block_type":"poem","pdf_page":127,"printed_page":118,"text":"Kheench Liya Karte Hain"},
-    {"id":1019,"section_id":13,"sequence_no":62,"block_type":"glossary","pdf_page":128,"printed_page":119,"text":"Mushkil Alfaz :-"},
-    {"id":1020,"section_id":13,"sequence_no":63,"block_type":"glossary_item","pdf_page":128,"printed_page":119,"text":"Aasteen = Qamees,Ya Shirt Ka Daaman\nRehmat E Aalam ﷺ = Jahaano’n Ki Rehmat\nKoocha = Gali,Raasta"},
-    {"id":1021,"section_id":13,"sequence_no":64,"block_type":"explanation","pdf_page":128,"printed_page":119,"text":"Mafhoom :-\nMere Aaqa O Moula ﷺ Ne Apna\nDaaman Chada Kar Tayyar Hokar Pul Sirat Par Khade\nHain Ta Ke Aasani Ke Saath Ummatiyon Ko Dozakh\nKe Gado’n Se Nikal Kar Jannat Ke Baghaat Me\nPahuncha Sake."},
-    {"id":1022,"section_id":13,"sequence_no":65,"block_type":"poem","pdf_page":128,"printed_page":119,"text":"Jab Saba Aati Hai Taiba Se Idhar, Khilkhilaa Padti"},
-    {"id":1023,"section_id":13,"sequence_no":66,"block_type":"poem","pdf_page":128,"printed_page":119,"text":"Hai Kaliyaan Yaksar"},
-    {"id":1024,"section_id":13,"sequence_no":67,"block_type":"poem","pdf_page":128,"printed_page":119,"text":"Phool Jaamah Se Nikal Kar Baahar Rukh E"},
-    {"id":1025,"section_id":13,"sequence_no":68,"block_type":"poem","pdf_page":128,"printed_page":119,"text":"Rangeen Ki Sana Karte Hain"},
-    {"id":1026,"section_id":13,"sequence_no":69,"block_type":"glossary","pdf_page":128,"printed_page":119,"text":"Mushkil Alfaz :-"},
-    {"id":1027,"section_id":13,"sequence_no":70,"block_type":"glossary_item","pdf_page":128,"printed_page":119,"text":"Saba = Hawa\nYaksar = Mukammal\nJaamah = Libaas\nRukh E Rangeen = Khoobsurat"},
-    {"id":1028,"section_id":13,"sequence_no":71,"block_type":"explanation","pdf_page":128,"printed_page":119,"text":"Mafhoom :-\nJab Madine Se Khushbudaar Thandi\nThandi Hawa Nikal Kar Baagh Ki Taraf Aati Hai To\nGhuncha Wajd Me Jhoom Jaate Hain Aur Yakdam\nKhilkhila Kar Khushi Se Jhoom Ut the Hai Aur Phir\nHamare Aaqa ﷺ Ki Shaan Me Naghma Saraa Hojaate\nHain."},
-    {"id":1029,"section_id":13,"sequence_no":72,"block_type":"poem","pdf_page":129,"printed_page":120,"text":"Tu Hai Wo Baadhsha E Kouno Makaan Ki Malake"},
-    {"id":1030,"section_id":13,"sequence_no":73,"block_type":"poem","pdf_page":129,"printed_page":120,"text":"Haft Falak Ke Har Aan"},
-    {"id":1031,"section_id":13,"sequence_no":74,"block_type":"poem","pdf_page":129,"printed_page":120,"text":"Tere Moula Se Shah E Arsh ‘Aywan Teri Daulat Ki"},
-    {"id":1032,"section_id":13,"sequence_no":75,"block_type":"poem","pdf_page":129,"printed_page":120,"text":"Dua Karte Hain"},
-    {"id":1033,"section_id":13,"sequence_no":76,"block_type":"glossary","pdf_page":129,"printed_page":120,"text":"Mushkil Alfaz :-"},
-    {"id":1034,"section_id":13,"sequence_no":77,"block_type":"glossary_item","pdf_page":129,"printed_page":120,"text":"Kon O Makaan = Saara Jahaan\nMalak = Farishtey\nHaft Falak = Saath Aasmaan\nHar Aan = Har Waqt\nShah E Arsh ‘Aywaan = Allah Ke Mehal Ke Baadshah"},
-    {"id":1035,"section_id":13,"sequence_no":78,"block_type":"explanation","pdf_page":129,"printed_page":120,"text":"Mafhoom :-\nAye Saare Jahano’n Ke Aaqa ﷺ Saatho\nAasamaano’n Ke Tamaam Noorani Farishte Har Waqt\nAap ﷺ Ki Iqbal Bulandi Ke Liye Aap ﷺ Ke Rab Ki\nBargah Me Dua Goh Hain.Yaanidurood O Salam Pad\nRahe Hain.Hain"},
-    {"id":1036,"section_id":13,"sequence_no":79,"block_type":"poem","pdf_page":130,"printed_page":121,"text":"Jiske Jalwe Se Uhad Haibataan, Ma’dan E Noor"},
-    {"id":1037,"section_id":13,"sequence_no":80,"block_type":"poem","pdf_page":130,"printed_page":121,"text":"Hai Uska Daaman"},
-    {"id":1038,"section_id":13,"sequence_no":81,"block_type":"poem","pdf_page":130,"printed_page":121,"text":"Hum Bhi Us Chaand Pe Ho Kar Qurbaan,Dil E"},
-    {"id":1039,"section_id":13,"sequence_no":82,"block_type":"poem","pdf_page":130,"printed_page":121,"text":"Sangeen Ki Jila Karte Hain"},
-    {"id":1040,"section_id":13,"sequence_no":83,"block_type":"glossary","pdf_page":130,"printed_page":121,"text":"Mushkil Alfaz :-"},
-    {"id":1041,"section_id":13,"sequence_no":84,"block_type":"glossary_item","pdf_page":130,"printed_page":121,"text":"Ma’dan E E Noor = Noor Ki Kaan,Markaz E Noor\nDaaman = Daaman\nDil E Sangeen- = Patthar Dil\nJila = Safayi,Zinda"},
-    {"id":1042,"section_id":13,"sequence_no":85,"block_type":"explanation","pdf_page":130,"printed_page":121,"text":"Mafhoom :-\nJis Aaqa ﷺ Ke Jalwo Se Uhad\nPahad Aaj Tak Aur Ta Qiyamat Chamkta Rahe Ga Us\nMarkaz E Noor Aur Mahtab E Nabuwwat Pe Qurban\nHokar Hum Bhi Kyu Na Apne Siyah Aur Patthar Dil\nKi Safayi Kar Ke Uska Ilaj Karlien."},
-    {"id":1043,"section_id":13,"sequence_no":86,"block_type":"poem","pdf_page":130,"printed_page":121,"text":"Kyu Na Zeba Ho Tujhse Taajwari Tere Hi Dam Ki"},
-    {"id":1044,"section_id":13,"sequence_no":87,"block_type":"poem","pdf_page":130,"printed_page":121,"text":"Hai Sab Jalwa Gari"},
-    {"id":1045,"section_id":13,"sequence_no":88,"block_type":"poem","pdf_page":130,"printed_page":121,"text":"Malak O Jinno Bashar Hoor O Pari Sab Jaan Tujh"},
-    {"id":1046,"section_id":13,"sequence_no":89,"block_type":"poem","pdf_page":130,"printed_page":121,"text":"Pe Fida Karte Hain"},
-    {"id":1047,"section_id":13,"sequence_no":90,"block_type":"glossary","pdf_page":130,"printed_page":121,"text":"Mushkil Alfaz :-"},
-    {"id":1048,"section_id":13,"sequence_no":91,"block_type":"glossary_item","pdf_page":130,"printed_page":121,"text":"Taajwari = Baadshahat\nJalwagari = Roshni\nMalak = Farishte\nBashar = Insaan\nHoor O Pari = Jannat Ki Pakeeza Auratien"},
-    {"id":1049,"section_id":13,"sequence_no":92,"block_type":"explanation","pdf_page":131,"printed_page":122,"text":"Mafhoom :-\nAye Tajdaar E Shafa’t ﷺ Asal\nHukoomat To Aap Hi Ki Hai Kyun Ke Saari\nKaayenath Ki Saari Baharien Aap ﷺ Hi Ke Dam\nQadmo’n Se Hai Aur Aakhirath Ki Saari Ronaqien\nAapﷺ Hi Ki Shafa’t E Kubra Ke Tufail Hai,.Yahi\nWajah Hai Ke Farishte,Jinn,Insaan.Hoor O Pari Sab\nAapﷺ Per Jaan Nichaawar Karte Huwe Nazar Aate\nHain."},
-    {"id":1050,"section_id":13,"sequence_no":93,"block_type":"poem","pdf_page":131,"printed_page":122,"text":"Toot Parrti Hain Balaayien Jin Par,Jinko Milta"},
-    {"id":1051,"section_id":13,"sequence_no":94,"block_type":"poem","pdf_page":131,"printed_page":122,"text":"Nahin Koi Yaawar"},
-    {"id":1052,"section_id":13,"sequence_no":95,"block_type":"poem","pdf_page":131,"printed_page":122,"text":"Har Taraf Se Wo Pur Armaan Phir Kar Unke"},
-    {"id":1053,"section_id":13,"sequence_no":96,"block_type":"poem","pdf_page":131,"printed_page":122,"text":"Daaman Me Chupa Karte Hain"},
-    {"id":1054,"section_id":13,"sequence_no":97,"block_type":"glossary","pdf_page":131,"printed_page":122,"text":"Mushkil Alfaz :-"},
-    {"id":1055,"section_id":13,"sequence_no":98,"block_type":"glossary_item","pdf_page":131,"printed_page":122,"text":"Yaawar = Madadgar\nPur Armaan = Ummedwaar"},
-    {"id":1056,"section_id":13,"sequence_no":99,"block_type":"explanation","pdf_page":131,"printed_page":122,"text":"Mafhoom :-\nJo Aapﷺ Ka Daaman E Karam\nChor Dete Hain Un Par Museebatien.Takleefain Toot\nPadte Hain Aur Har Taraf Se Dhakke Khaa Khaa Kar\nAakhirkaar Jab Koi Bhi Unka Sahara Nahi Banta To\nPhir Aaja Ke Aapﷺ Hi Ke Daaman Me Unko Bhi\nPanah Milti Hai Aur Jo Aapﷺ Hi Ke Dar Ke Hokar\nBaith Jaate Hain Unke Liye Masaib O Aalaam Bhi\nJannat Ke Phool Ban Jaate Hain."},
-    {"id":1057,"section_id":13,"sequence_no":100,"block_type":"poem","pdf_page":132,"printed_page":123,"text":"Lab Pe Aajata Hai Jab Naam E Janab, Munh Me"},
-    {"id":1058,"section_id":13,"sequence_no":101,"block_type":"poem","pdf_page":132,"printed_page":123,"text":"Ghul Jaata Hai Shahad E Naayaab"},
-    {"id":1059,"section_id":13,"sequence_no":102,"block_type":"poem","pdf_page":132,"printed_page":123,"text":"Wajd Me Hoke Hum Hai Aye Jaan Betaab Apne"},
-    {"id":1060,"section_id":13,"sequence_no":103,"block_type":"poem","pdf_page":132,"printed_page":123,"text":"Lab Choom Liya Karte Hain"},
-    {"id":1061,"section_id":13,"sequence_no":104,"block_type":"glossary","pdf_page":132,"printed_page":123,"text":"Mushkil Alfaz :-"},
-    {"id":1062,"section_id":13,"sequence_no":105,"block_type":"glossary_item","pdf_page":132,"printed_page":123,"text":"Lab = Hont\nShahad Nayaab = Khalis Shahad\nGhul Jaana = Mil Jaana\nWajd = Bekhudi\nBetaab = Be Qaraar"},
-    {"id":1063,"section_id":13,"sequence_no":106,"block_type":"explanation","pdf_page":132,"printed_page":123,"text":"Mafhoom :-\nAye Mere Pyare Aaqa ﷺ Aap Ki Zaat Me Kya\nKya Kamalat Honge Jabke Aap Ka Naam E Naami\nHamare Labo’n Pe Aata Hai To Aisa Lagta Hai Jaise\nKisi Ne Khaalis Shahad Hamare Munh Me Daal Diya\nHai Jo Fauran Hi Munh Me Ghul Jaata Hai Aur Poore\nJisme Ko Raahat O Sukoon Mayassar Hota Aajata Hai\nIsi Khushi Me Hont Aapas Me Mil Jaate Hai Aur Ek\nDoosre Ko Bosa Lete Hain."},
-    {"id":1064,"section_id":13,"sequence_no":107,"block_type":"poem","pdf_page":133,"printed_page":124,"text":"Lab Pe Kis Munh Se Gham E Ulfat Layien Kya"},
-    {"id":1065,"section_id":13,"sequence_no":108,"block_type":"poem","pdf_page":133,"printed_page":124,"text":"Balaa Dil Hay Alam Jiska Sunaien"},
-    {"id":1066,"section_id":13,"sequence_no":109,"block_type":"poem","pdf_page":133,"printed_page":124,"text":"Hum To Unke Kafe Paa Par Mit Jaye Unke Dar Par"},
-    {"id":1067,"section_id":13,"sequence_no":110,"block_type":"poem","pdf_page":133,"printed_page":124,"text":"Jo Mita Karte Hain"},
-    {"id":1068,"section_id":13,"sequence_no":111,"block_type":"glossary","pdf_page":133,"printed_page":124,"text":"Mushkil Alfaz :-"},
-    {"id":1069,"section_id":13,"sequence_no":112,"block_type":"glossary_item","pdf_page":133,"printed_page":124,"text":"Gham E Ulfat = Mohabbat Ka Gham\nAlam = Takleef\nKafe Pa = Paon Ka Talwa"},
-    {"id":1070,"section_id":13,"sequence_no":113,"block_type":"explanation","pdf_page":133,"printed_page":124,"text":"Mafhoom :-\nHum Kyun Apna Dukhda Aap ﷺ\nKo Sunaye Aur Aap Ko Pareshaan Karien Hamare Dil\nKi Haisiyyat Hi Kya Ke Jis Ka Gham Suna Suna Kar\nAap Ke Dil Ko Ghamgheen Karien Hum To Ye\nChahte Hain Ke Us Dil Ki Bala Samet Un Aashiqan E\nMustafa ﷺ Ke Qadmo’n Pe Qurbaan Ho Jaate Hain\nJo Khush Naseeb Aap Ke Khaak Pe Fidaa Hogaye."},
-    {"id":1071,"section_id":13,"sequence_no":114,"block_type":"poem","pdf_page":133,"printed_page":124,"text":"Apne Dil Ka Unhi Se Hai Aaram Sonpe Hai Apne"},
-    {"id":1072,"section_id":13,"sequence_no":115,"block_type":"poem","pdf_page":133,"printed_page":124,"text":"Unhi Ko Sab Kaam"},
-    {"id":1073,"section_id":13,"sequence_no":116,"block_type":"poem","pdf_page":133,"printed_page":124,"text":"Lau’ Lagi Hain Ke Ab Us Dar Ke Ghulam"},
-    {"id":1074,"section_id":13,"sequence_no":117,"block_type":"poem","pdf_page":133,"printed_page":124,"text":"Charaye Dard E Raza Karte Hain"},
-    {"id":1075,"section_id":13,"sequence_no":118,"block_type":"glossary","pdf_page":134,"printed_page":125,"text":"Mushkil Alfaz :-"},
-    {"id":1076,"section_id":13,"sequence_no":119,"block_type":"glossary_item","pdf_page":134,"printed_page":125,"text":"Sonpe = Supurd Kiye\nLau’ = Dhyaan\nCharaye Dard = Beemari Ka Ilaj"},
-    {"id":1077,"section_id":13,"sequence_no":120,"block_type":"explanation","pdf_page":134,"printed_page":125,"text":"Mafhoom :-\nChunke Hamare Dil Ka Aaram O Sukoon Bhi\nHuzoor ﷺ Hi Ke Damqadam Se Hai Us Liye Hum Ne\nApne Tamam Kaam Huzoor ﷺ Hi Ke Supurd\nKardiya Hain Ke Jab Duniya Ka Sukoon Huzoor ﷺ\nSe Hai To Aakhirath Bhi Huzoor Hi Ke Dam Qadam\nSe Hai.Jab Hum Ne Itna Kaam Karliya Ab Ummed Hai\nKe Huzoor ﷺ Ke Darbar Ke Khusoosi Auliya Allah\nJo Dil Ke Tabeeb Hote Ahmed Raza Ke Gham Ka Ilaj\nKarne Ke Liye Mutaharrik Hogaye Hai Kyun Ke Un\nKo Pata Chal Gaya Hai Ke Ye To Apni Hi Party Ka\nBanda Hai."}
+    {
+      "id": 958,
+      "section_id": 13,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "(13)"
+    },
+    {
+      "id": 959,
+      "section_id": 13,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Wasf E Rukh Unka Kiya Karte Hain Sharah E"
+    },
+    {
+      "id": 960,
+      "section_id": 13,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Wash Shams O Dhuha Karte Hain"
+    },
+    {
+      "id": 961,
+      "section_id": 13,
+      "sequence_no": 4,
+      "block_type": "poem",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Unki Hum Madh O Sana Karte Hain Jinko"
+    },
+    {
+      "id": 962,
+      "section_id": 13,
+      "sequence_no": 5,
+      "block_type": "poem",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Mehmood Kaha Karte Hain"
+    },
+    {
+      "id": 963,
+      "section_id": 13,
+      "sequence_no": 6,
+      "block_type": "glossary",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 964,
+      "section_id": 13,
+      "sequence_no": 7,
+      "block_type": "glossary_item",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Wasf E Rukh = Chehre Ki Tareef\nSharah Wash Shams O Dhuha = Surah E Shams O\nSurah E Dhuha Ki Tahsreeh,Tafseel\nMadh O Sana = Tareef\nMehmood = Tareef Kiya Huwa"
+    },
+    {
+      "id": 965,
+      "section_id": 13,
+      "sequence_no": 8,
+      "block_type": "explanation",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Mafhoom :-\nHum Jo Apne Aaqa Ki Rukh E\nAnwar Ki Tareef Karte Hain To Koi Na Jaiz Ya\nMa’mooli Kaam Nahi Karte Balke Surah E Shams Aur\nSurah Dhuha Ki Tashreeh Karte Hain Aur Us Ki\nTareef Karte Hain Jiski Khuda Ne Tareef Ki Hai Ke\nUs Ko Mehmood (Tareef Kiya Huwa) Bana Diya Hai."
+    },
+    {
+      "id": 966,
+      "section_id": 13,
+      "sequence_no": 9,
+      "block_type": "poem",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Mah E Shaq Gashta Ki Soorat Dekho Kaanp Kar"
+    },
+    {
+      "id": 967,
+      "section_id": 13,
+      "sequence_no": 10,
+      "block_type": "poem",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Mehr Ki Raja’t Dekho"
+    },
+    {
+      "id": 968,
+      "section_id": 13,
+      "sequence_no": 11,
+      "block_type": "poem",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Mustafa Pyare Ki Qudrat Dekho Kaise Ae'jaz Huwa"
+    },
+    {
+      "id": 969,
+      "section_id": 13,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 122,
+      "printed_page": 113,
+      "text": "Karte Hain"
+    },
+    {
+      "id": 970,
+      "section_id": 13,
+      "sequence_no": 13,
+      "block_type": "glossary",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 971,
+      "section_id": 13,
+      "sequence_no": 14,
+      "block_type": "glossary_item",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Mah E Shaq Ghashta = Tukda Tukda Chaand\nMehr = Suraj\nAejaz = Aajiz Karna"
+    },
+    {
+      "id": 972,
+      "section_id": 13,
+      "sequence_no": 15,
+      "block_type": "explanation",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Mafhoom :-\nAye Azmat E Mustafa Ke Munkiro!\nZara Dekho Mere Aaqa Ne Kaise Chaand Ke Do\nTukde Kardiya,Aur Kis Tarah Suraj Kaanpta Huwa\nDoobne Ke Baad Wapis Aaya.Mere Pyare Aaqa Ki\nQudrat O Taqat Ka Zara Andaaza To Lagao Aur Ghaur\nKaro Ke Kaise Mo’jizaat Huwa Karte Hain."
+    },
+    {
+      "id": 973,
+      "section_id": 13,
+      "sequence_no": 16,
+      "block_type": "poem",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Tu Hai Khursheed E Risaalat Pyaare Chup Gaye"
+    },
+    {
+      "id": 974,
+      "section_id": 13,
+      "sequence_no": 17,
+      "block_type": "poem",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Teri Ziya Me Taare"
+    },
+    {
+      "id": 975,
+      "section_id": 13,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Ambiya Aur Hai Sab Mah Pare Tujh Se Hi Noor"
+    },
+    {
+      "id": 976,
+      "section_id": 13,
+      "sequence_no": 19,
+      "block_type": "poem",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Liya Karte Hain"
+    },
+    {
+      "id": 977,
+      "section_id": 13,
+      "sequence_no": 20,
+      "block_type": "glossary",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 978,
+      "section_id": 13,
+      "sequence_no": 21,
+      "block_type": "glossary_item",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Khursheed E Risalat = Risalat Ka Suraj\nZiya = Roshni\nMah Pare = Chaand Ke Tukde"
+    },
+    {
+      "id": 979,
+      "section_id": 13,
+      "sequence_no": 22,
+      "block_type": "explanation",
+      "pdf_page": 123,
+      "printed_page": 114,
+      "text": "Mafhoom :-\nAye Mere Pyare Aaqa Aap\nAasmaan E Nabuwwat Ke Suraj Hai Jiski Roshni Me\nSitaare Chup Jaate Hain.Baaqi Tamaam Ambiya\nChaand Ke Tukde Hain Jinko Noor Aap Hi Ke Faiz Se\nMila Hai."
+    },
+    {
+      "id": 980,
+      "section_id": 13,
+      "sequence_no": 23,
+      "block_type": "poem",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Aye Balaa Be Khirdi E Kuffar Rakhte Hain Aise Ke"
+    },
+    {
+      "id": 981,
+      "section_id": 13,
+      "sequence_no": 24,
+      "block_type": "poem",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Haq Me Inkaar"
+    },
+    {
+      "id": 982,
+      "section_id": 13,
+      "sequence_no": 25,
+      "block_type": "poem",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Ke Gawaahi Ho Gar Usko Darkaar Be Zubaan Bol"
+    },
+    {
+      "id": 983,
+      "section_id": 13,
+      "sequence_no": 26,
+      "block_type": "poem",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Utha Karte Hain"
+    },
+    {
+      "id": 984,
+      "section_id": 13,
+      "sequence_no": 27,
+      "block_type": "glossary",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 985,
+      "section_id": 13,
+      "sequence_no": 28,
+      "block_type": "glossary_item",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Be Khirdi = Kam Aqal\nDarkaar = Zaroorat"
+    },
+    {
+      "id": 986,
+      "section_id": 13,
+      "sequence_no": 29,
+      "block_type": "explanation",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Mafhoom :-\nHaaye Afsos Kam Aql Aur Jahalat\nKitni Bari Museebat Hai Ke Kaafiro’n Ne Us Ki\nNabuwwat O Kamalaat Ka Inkar Karte Hain Jis Ki\nAzmath O Risaalat Ki Gawahi Hi Be Zabaan\n(Chaand,Suraj,Patthar,Darakht)Dete Hain."
+    },
+    {
+      "id": 987,
+      "section_id": 13,
+      "sequence_no": 30,
+      "block_type": "poem",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Apne Moula Ki Hai Bas Shaan E Azeem ,Jaanwar"
+    },
+    {
+      "id": 988,
+      "section_id": 13,
+      "sequence_no": 31,
+      "block_type": "poem",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Bhi Kare Jinki Tazeem"
+    },
+    {
+      "id": 989,
+      "section_id": 13,
+      "sequence_no": 32,
+      "block_type": "poem",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Sang Karte Hain Adab Se Tasleem Ped Sajde Me"
+    },
+    {
+      "id": 990,
+      "section_id": 13,
+      "sequence_no": 33,
+      "block_type": "poem",
+      "pdf_page": 124,
+      "printed_page": 115,
+      "text": "Gira Karte Hain"
+    },
+    {
+      "id": 991,
+      "section_id": 13,
+      "sequence_no": 34,
+      "block_type": "glossary",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 992,
+      "section_id": 13,
+      "sequence_no": 35,
+      "block_type": "glossary_item",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Shaan E Azeem = Buland Maqam O Martaba\nTazeem = Izzat Karna\nSang = Patthar\nTasleem = Salam Karna\nPed = Darakht"
+    },
+    {
+      "id": 993,
+      "section_id": 13,
+      "sequence_no": 36,
+      "block_type": "explanation",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Mafhoom :-\nImam Ul Ambiya Ki Zara Shaan\nBhi To Dekho Ke Jaanwar Bhi Tazeem Karte\nHain.Patthar Aap Ka Ehteram Karte Hain Aur Darakht\nAap Ki Bargah Me Haazir Hokar Sajda Rez Hote Hain."
+    },
+    {
+      "id": 994,
+      "section_id": 13,
+      "sequence_no": 37,
+      "block_type": "poem",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Rifa’te Zikr Hai Tera Hissa, Dono’n Aalam Me Hai"
+    },
+    {
+      "id": 995,
+      "section_id": 13,
+      "sequence_no": 38,
+      "block_type": "poem",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Tera Charcha"
+    },
+    {
+      "id": 996,
+      "section_id": 13,
+      "sequence_no": 39,
+      "block_type": "poem",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Margh E Firdous Pas Az Hamd E Khuda, Teri Hi"
+    },
+    {
+      "id": 997,
+      "section_id": 13,
+      "sequence_no": 40,
+      "block_type": "poem",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Madh O Sana Karte Hain"
+    },
+    {
+      "id": 998,
+      "section_id": 13,
+      "sequence_no": 41,
+      "block_type": "glossary",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 999,
+      "section_id": 13,
+      "sequence_no": 42,
+      "block_type": "glossary_item",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Rifa’t = Buland\nCharcha = Shohrat\nMargh E Firdous = Jannati Parinde(Farishte)\nPas Az Hamd = Allah Ki Taraf Karne Ke Baad"
+    },
+    {
+      "id": 1000,
+      "section_id": 13,
+      "sequence_no": 43,
+      "block_type": "explanation",
+      "pdf_page": 125,
+      "printed_page": 116,
+      "text": "Mafhoom :-\nMere Aaqa Aap Ki Bulandiyo’n Ka\nAndaaza Kon Laga Sakta Hai Ke Arsh O Farsh Aur\nZameen O Aasmaan Pe Aap Ki Azmat Ke Danke Baj\nRahe Hain Hai.Zameen Me Namaz Me , Aasman\nMe,Jabke Allah Ke Farishtey Allah Ki Hamd O Sana\nKe Baad Aap Ki Zaat Par Durood O Salaam Hi Padte\nHain."
+    },
+    {
+      "id": 1001,
+      "section_id": 13,
+      "sequence_no": 44,
+      "block_type": "poem",
+      "pdf_page": 126,
+      "printed_page": 117,
+      "text": "Ungliyaan Paayi Wo Pyaari Pyaari Jinse Darya E"
+    },
+    {
+      "id": 1002,
+      "section_id": 13,
+      "sequence_no": 45,
+      "block_type": "poem",
+      "pdf_page": 126,
+      "printed_page": 117,
+      "text": "Karam Hai Jaari"
+    },
+    {
+      "id": 1003,
+      "section_id": 13,
+      "sequence_no": 46,
+      "block_type": "poem",
+      "pdf_page": 126,
+      "printed_page": 117,
+      "text": "Josh Par Aati Hai Jab GhamKhwaari Tishne"
+    },
+    {
+      "id": 1004,
+      "section_id": 13,
+      "sequence_no": 47,
+      "block_type": "poem",
+      "pdf_page": 126,
+      "printed_page": 117,
+      "text": "Sairaab Huwa Karte Hain"
+    },
+    {
+      "id": 1005,
+      "section_id": 13,
+      "sequence_no": 48,
+      "block_type": "glossary",
+      "pdf_page": 126,
+      "printed_page": 117,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1006,
+      "section_id": 13,
+      "sequence_no": 49,
+      "block_type": "glossary_item",
+      "pdf_page": 126,
+      "printed_page": 117,
+      "text": "Josh = Ghalba\nGhamkhwaari = Hamdardi\nTishne = Pyase\nSairaab = Bharpoor"
+    },
+    {
+      "id": 1007,
+      "section_id": 13,
+      "sequence_no": 50,
+      "block_type": "explanation",
+      "pdf_page": 126,
+      "printed_page": 117,
+      "text": "Mafhoom :-\nHamare Aaqa Ke Narm O Nazook Aur Pyaari\nPyaari Ungliyo’n Kis Qadar Shaan Rakhti Thi Ke Un\nSe Karam Ke Darya Paani Jaari Hojate Aur Jab Aaqa\nApne Ghulamo’n Pe Mehrban Hojaaye To Un\nPyaaso’n Ko Us Punjab E Rehmat Se Sairaab Farmaa\nDete Hain."
+    },
+    {
+      "id": 1008,
+      "section_id": 13,
+      "sequence_no": 51,
+      "block_type": "poem",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Haan Yahin Karti Hain Chidiyaan Faryad, Yahin"
+    },
+    {
+      "id": 1009,
+      "section_id": 13,
+      "sequence_no": 52,
+      "block_type": "poem",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Se Chahti Hai Harni Daad"
+    },
+    {
+      "id": 1010,
+      "section_id": 13,
+      "sequence_no": 53,
+      "block_type": "poem",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Isi Dar Pe Shutraan E Nashaad Gil E Ranj O ‘Anaa"
+    },
+    {
+      "id": 1011,
+      "section_id": 13,
+      "sequence_no": 54,
+      "block_type": "poem",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Karte Hain"
+    },
+    {
+      "id": 1012,
+      "section_id": 13,
+      "sequence_no": 55,
+      "block_type": "glossary",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1013,
+      "section_id": 13,
+      "sequence_no": 56,
+      "block_type": "glossary_item",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Yahin = Aap Hi Ke Bargah Me\nDaad = Insaaf\nDar = Darwaza\nShutraan E Nashaad = Ghamgeen Oont\nGil = Shikayat\nRanj O ‘Anaa = Dukh Museebat"
+    },
+    {
+      "id": 1014,
+      "section_id": 13,
+      "sequence_no": 57,
+      "block_type": "explanation",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Mafhoom :-\nMere Aaqa ﷺ Ki Bargah To Wo\nHai Ke Jahaan Chidiyaan Bhi Aakar Faryad Karti Hai\nAur Unki Faryad Rasi Suni Jaati Hai.Har Insafi\nMaangi Jaati Hai Aur Usko Insaaf Milta Hai,Oont\nApni Takleef Ki Shikayat Karta Hai To Uski Shikayat\nDoor Kardi Jaati Hai."
+    },
+    {
+      "id": 1015,
+      "section_id": 13,
+      "sequence_no": 58,
+      "block_type": "poem",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Aasteen Rehmat E Aalam Ulteh Kamar E Pak Pe"
+    },
+    {
+      "id": 1016,
+      "section_id": 13,
+      "sequence_no": 59,
+      "block_type": "poem",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Daaman Baandhe"
+    },
+    {
+      "id": 1017,
+      "section_id": 13,
+      "sequence_no": 60,
+      "block_type": "poem",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Girne Walo’n Ko Koocha E Dozakh Se Saaf Alag"
+    },
+    {
+      "id": 1018,
+      "section_id": 13,
+      "sequence_no": 61,
+      "block_type": "poem",
+      "pdf_page": 127,
+      "printed_page": 118,
+      "text": "Kheench Liya Karte Hain"
+    },
+    {
+      "id": 1019,
+      "section_id": 13,
+      "sequence_no": 62,
+      "block_type": "glossary",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1020,
+      "section_id": 13,
+      "sequence_no": 63,
+      "block_type": "glossary_item",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Aasteen = Qamees,Ya Shirt Ka Daaman\nRehmat E Aalam ﷺ = Jahaano’n Ki Rehmat\nKoocha = Gali,Raasta"
+    },
+    {
+      "id": 1021,
+      "section_id": 13,
+      "sequence_no": 64,
+      "block_type": "explanation",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Mafhoom :-\nMere Aaqa O Moula ﷺ Ne Apna\nDaaman Chada Kar Tayyar Hokar Pul Sirat Par Khade\nHain Ta Ke Aasani Ke Saath Ummatiyon Ko Dozakh\nKe Gado’n Se Nikal Kar Jannat Ke Baghaat Me\nPahuncha Sake."
+    },
+    {
+      "id": 1022,
+      "section_id": 13,
+      "sequence_no": 65,
+      "block_type": "poem",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Jab Saba Aati Hai Taiba Se Idhar, Khilkhilaa Padti"
+    },
+    {
+      "id": 1023,
+      "section_id": 13,
+      "sequence_no": 66,
+      "block_type": "poem",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Hai Kaliyaan Yaksar"
+    },
+    {
+      "id": 1024,
+      "section_id": 13,
+      "sequence_no": 67,
+      "block_type": "poem",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Phool Jaamah Se Nikal Kar Baahar Rukh E"
+    },
+    {
+      "id": 1025,
+      "section_id": 13,
+      "sequence_no": 68,
+      "block_type": "poem",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Rangeen Ki Sana Karte Hain"
+    },
+    {
+      "id": 1026,
+      "section_id": 13,
+      "sequence_no": 69,
+      "block_type": "glossary",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1027,
+      "section_id": 13,
+      "sequence_no": 70,
+      "block_type": "glossary_item",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Saba = Hawa\nYaksar = Mukammal\nJaamah = Libaas\nRukh E Rangeen = Khoobsurat"
+    },
+    {
+      "id": 1028,
+      "section_id": 13,
+      "sequence_no": 71,
+      "block_type": "explanation",
+      "pdf_page": 128,
+      "printed_page": 119,
+      "text": "Mafhoom :-\nJab Madine Se Khushbudaar Thandi\nThandi Hawa Nikal Kar Baagh Ki Taraf Aati Hai To\nGhuncha Wajd Me Jhoom Jaate Hain Aur Yakdam\nKhilkhila Kar Khushi Se Jhoom Ut the Hai Aur Phir\nHamare Aaqa ﷺ Ki Shaan Me Naghma Saraa Hojaate\nHain."
+    },
+    {
+      "id": 1029,
+      "section_id": 13,
+      "sequence_no": 72,
+      "block_type": "poem",
+      "pdf_page": 129,
+      "printed_page": 120,
+      "text": "Tu Hai Wo Baadhsha E Kouno Makaan Ki Malake"
+    },
+    {
+      "id": 1030,
+      "section_id": 13,
+      "sequence_no": 73,
+      "block_type": "poem",
+      "pdf_page": 129,
+      "printed_page": 120,
+      "text": "Haft Falak Ke Har Aan"
+    },
+    {
+      "id": 1031,
+      "section_id": 13,
+      "sequence_no": 74,
+      "block_type": "poem",
+      "pdf_page": 129,
+      "printed_page": 120,
+      "text": "Tere Moula Se Shah E Arsh ‘Aywan Teri Daulat Ki"
+    },
+    {
+      "id": 1032,
+      "section_id": 13,
+      "sequence_no": 75,
+      "block_type": "poem",
+      "pdf_page": 129,
+      "printed_page": 120,
+      "text": "Dua Karte Hain"
+    },
+    {
+      "id": 1033,
+      "section_id": 13,
+      "sequence_no": 76,
+      "block_type": "glossary",
+      "pdf_page": 129,
+      "printed_page": 120,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1034,
+      "section_id": 13,
+      "sequence_no": 77,
+      "block_type": "glossary_item",
+      "pdf_page": 129,
+      "printed_page": 120,
+      "text": "Kon O Makaan = Saara Jahaan\nMalak = Farishtey\nHaft Falak = Saath Aasmaan\nHar Aan = Har Waqt\nShah E Arsh ‘Aywaan = Allah Ke Mehal Ke Baadshah"
+    },
+    {
+      "id": 1035,
+      "section_id": 13,
+      "sequence_no": 78,
+      "block_type": "explanation",
+      "pdf_page": 129,
+      "printed_page": 120,
+      "text": "Mafhoom :-\nAye Saare Jahano’n Ke Aaqa ﷺ Saatho\nAasamaano’n Ke Tamaam Noorani Farishte Har Waqt\nAap ﷺ Ki Iqbal Bulandi Ke Liye Aap ﷺ Ke Rab Ki\nBargah Me Dua Goh Hain.Yaanidurood O Salam Pad\nRahe Hain.Hain"
+    },
+    {
+      "id": 1036,
+      "section_id": 13,
+      "sequence_no": 79,
+      "block_type": "poem",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Jiske Jalwe Se Uhad Haibataan, Ma’dan E Noor"
+    },
+    {
+      "id": 1037,
+      "section_id": 13,
+      "sequence_no": 80,
+      "block_type": "poem",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Hai Uska Daaman"
+    },
+    {
+      "id": 1038,
+      "section_id": 13,
+      "sequence_no": 81,
+      "block_type": "poem",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Hum Bhi Us Chaand Pe Ho Kar Qurbaan,Dil E"
+    },
+    {
+      "id": 1039,
+      "section_id": 13,
+      "sequence_no": 82,
+      "block_type": "poem",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Sangeen Ki Jila Karte Hain"
+    },
+    {
+      "id": 1040,
+      "section_id": 13,
+      "sequence_no": 83,
+      "block_type": "glossary",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1041,
+      "section_id": 13,
+      "sequence_no": 84,
+      "block_type": "glossary_item",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Ma’dan E E Noor = Noor Ki Kaan,Markaz E Noor\nDaaman = Daaman\nDil E Sangeen- = Patthar Dil\nJila = Safayi,Zinda"
+    },
+    {
+      "id": 1042,
+      "section_id": 13,
+      "sequence_no": 85,
+      "block_type": "explanation",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Mafhoom :-\nJis Aaqa ﷺ Ke Jalwo Se Uhad\nPahad Aaj Tak Aur Ta Qiyamat Chamkta Rahe Ga Us\nMarkaz E Noor Aur Mahtab E Nabuwwat Pe Qurban\nHokar Hum Bhi Kyu Na Apne Siyah Aur Patthar Dil\nKi Safayi Kar Ke Uska Ilaj Karlien."
+    },
+    {
+      "id": 1043,
+      "section_id": 13,
+      "sequence_no": 86,
+      "block_type": "poem",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Kyu Na Zeba Ho Tujhse Taajwari Tere Hi Dam Ki"
+    },
+    {
+      "id": 1044,
+      "section_id": 13,
+      "sequence_no": 87,
+      "block_type": "poem",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Hai Sab Jalwa Gari"
+    },
+    {
+      "id": 1045,
+      "section_id": 13,
+      "sequence_no": 88,
+      "block_type": "poem",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Malak O Jinno Bashar Hoor O Pari Sab Jaan Tujh"
+    },
+    {
+      "id": 1046,
+      "section_id": 13,
+      "sequence_no": 89,
+      "block_type": "poem",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Pe Fida Karte Hain"
+    },
+    {
+      "id": 1047,
+      "section_id": 13,
+      "sequence_no": 90,
+      "block_type": "glossary",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1048,
+      "section_id": 13,
+      "sequence_no": 91,
+      "block_type": "glossary_item",
+      "pdf_page": 130,
+      "printed_page": 121,
+      "text": "Taajwari = Baadshahat\nJalwagari = Roshni\nMalak = Farishte\nBashar = Insaan\nHoor O Pari = Jannat Ki Pakeeza Auratien"
+    },
+    {
+      "id": 1049,
+      "section_id": 13,
+      "sequence_no": 92,
+      "block_type": "explanation",
+      "pdf_page": 131,
+      "printed_page": 122,
+      "text": "Mafhoom :-\nAye Tajdaar E Shafa’t ﷺ Asal\nHukoomat To Aap Hi Ki Hai Kyun Ke Saari\nKaayenath Ki Saari Baharien Aap ﷺ Hi Ke Dam\nQadmo’n Se Hai Aur Aakhirath Ki Saari Ronaqien\nAapﷺ Hi Ki Shafa’t E Kubra Ke Tufail Hai,.Yahi\nWajah Hai Ke Farishte,Jinn,Insaan.Hoor O Pari Sab\nAapﷺ Per Jaan Nichaawar Karte Huwe Nazar Aate\nHain."
+    },
+    {
+      "id": 1050,
+      "section_id": 13,
+      "sequence_no": 93,
+      "block_type": "poem",
+      "pdf_page": 131,
+      "printed_page": 122,
+      "text": "Toot Parrti Hain Balaayien Jin Par,Jinko Milta"
+    },
+    {
+      "id": 1051,
+      "section_id": 13,
+      "sequence_no": 94,
+      "block_type": "poem",
+      "pdf_page": 131,
+      "printed_page": 122,
+      "text": "Nahin Koi Yaawar"
+    },
+    {
+      "id": 1052,
+      "section_id": 13,
+      "sequence_no": 95,
+      "block_type": "poem",
+      "pdf_page": 131,
+      "printed_page": 122,
+      "text": "Har Taraf Se Wo Pur Armaan Phir Kar Unke"
+    },
+    {
+      "id": 1053,
+      "section_id": 13,
+      "sequence_no": 96,
+      "block_type": "poem",
+      "pdf_page": 131,
+      "printed_page": 122,
+      "text": "Daaman Me Chupa Karte Hain"
+    },
+    {
+      "id": 1054,
+      "section_id": 13,
+      "sequence_no": 97,
+      "block_type": "glossary",
+      "pdf_page": 131,
+      "printed_page": 122,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1055,
+      "section_id": 13,
+      "sequence_no": 98,
+      "block_type": "glossary_item",
+      "pdf_page": 131,
+      "printed_page": 122,
+      "text": "Yaawar = Madadgar\nPur Armaan = Ummedwaar"
+    },
+    {
+      "id": 1056,
+      "section_id": 13,
+      "sequence_no": 99,
+      "block_type": "explanation",
+      "pdf_page": 131,
+      "printed_page": 122,
+      "text": "Mafhoom :-\nJo Aapﷺ Ka Daaman E Karam\nChor Dete Hain Un Par Museebatien.Takleefain Toot\nPadte Hain Aur Har Taraf Se Dhakke Khaa Khaa Kar\nAakhirkaar Jab Koi Bhi Unka Sahara Nahi Banta To\nPhir Aaja Ke Aapﷺ Hi Ke Daaman Me Unko Bhi\nPanah Milti Hai Aur Jo Aapﷺ Hi Ke Dar Ke Hokar\nBaith Jaate Hain Unke Liye Masaib O Aalaam Bhi\nJannat Ke Phool Ban Jaate Hain."
+    },
+    {
+      "id": 1057,
+      "section_id": 13,
+      "sequence_no": 100,
+      "block_type": "poem",
+      "pdf_page": 132,
+      "printed_page": 123,
+      "text": "Lab Pe Aajata Hai Jab Naam E Janab, Munh Me"
+    },
+    {
+      "id": 1058,
+      "section_id": 13,
+      "sequence_no": 101,
+      "block_type": "poem",
+      "pdf_page": 132,
+      "printed_page": 123,
+      "text": "Ghul Jaata Hai Shahad E Naayaab"
+    },
+    {
+      "id": 1059,
+      "section_id": 13,
+      "sequence_no": 102,
+      "block_type": "poem",
+      "pdf_page": 132,
+      "printed_page": 123,
+      "text": "Wajd Me Hoke Hum Hai Aye Jaan Betaab Apne"
+    },
+    {
+      "id": 1060,
+      "section_id": 13,
+      "sequence_no": 103,
+      "block_type": "poem",
+      "pdf_page": 132,
+      "printed_page": 123,
+      "text": "Lab Choom Liya Karte Hain"
+    },
+    {
+      "id": 1061,
+      "section_id": 13,
+      "sequence_no": 104,
+      "block_type": "glossary",
+      "pdf_page": 132,
+      "printed_page": 123,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1062,
+      "section_id": 13,
+      "sequence_no": 105,
+      "block_type": "glossary_item",
+      "pdf_page": 132,
+      "printed_page": 123,
+      "text": "Lab = Hont\nShahad Nayaab = Khalis Shahad\nGhul Jaana = Mil Jaana\nWajd = Bekhudi\nBetaab = Be Qaraar"
+    },
+    {
+      "id": 1063,
+      "section_id": 13,
+      "sequence_no": 106,
+      "block_type": "explanation",
+      "pdf_page": 132,
+      "printed_page": 123,
+      "text": "Mafhoom :-\nAye Mere Pyare Aaqa ﷺ Aap Ki Zaat Me Kya\nKya Kamalat Honge Jabke Aap Ka Naam E Naami\nHamare Labo’n Pe Aata Hai To Aisa Lagta Hai Jaise\nKisi Ne Khaalis Shahad Hamare Munh Me Daal Diya\nHai Jo Fauran Hi Munh Me Ghul Jaata Hai Aur Poore\nJisme Ko Raahat O Sukoon Mayassar Hota Aajata Hai\nIsi Khushi Me Hont Aapas Me Mil Jaate Hai Aur Ek\nDoosre Ko Bosa Lete Hain."
+    },
+    {
+      "id": 1064,
+      "section_id": 13,
+      "sequence_no": 107,
+      "block_type": "poem",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Lab Pe Kis Munh Se Gham E Ulfat Layien Kya"
+    },
+    {
+      "id": 1065,
+      "section_id": 13,
+      "sequence_no": 108,
+      "block_type": "poem",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Balaa Dil Hay Alam Jiska Sunaien"
+    },
+    {
+      "id": 1066,
+      "section_id": 13,
+      "sequence_no": 109,
+      "block_type": "poem",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Hum To Unke Kafe Paa Par Mit Jaye Unke Dar Par"
+    },
+    {
+      "id": 1067,
+      "section_id": 13,
+      "sequence_no": 110,
+      "block_type": "poem",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Jo Mita Karte Hain"
+    },
+    {
+      "id": 1068,
+      "section_id": 13,
+      "sequence_no": 111,
+      "block_type": "glossary",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1069,
+      "section_id": 13,
+      "sequence_no": 112,
+      "block_type": "glossary_item",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Gham E Ulfat = Mohabbat Ka Gham\nAlam = Takleef\nKafe Pa = Paon Ka Talwa"
+    },
+    {
+      "id": 1070,
+      "section_id": 13,
+      "sequence_no": 113,
+      "block_type": "explanation",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Mafhoom :-\nHum Kyun Apna Dukhda Aap ﷺ\nKo Sunaye Aur Aap Ko Pareshaan Karien Hamare Dil\nKi Haisiyyat Hi Kya Ke Jis Ka Gham Suna Suna Kar\nAap Ke Dil Ko Ghamgheen Karien Hum To Ye\nChahte Hain Ke Us Dil Ki Bala Samet Un Aashiqan E\nMustafa ﷺ Ke Qadmo’n Pe Qurbaan Ho Jaate Hain\nJo Khush Naseeb Aap Ke Khaak Pe Fidaa Hogaye."
+    },
+    {
+      "id": 1071,
+      "section_id": 13,
+      "sequence_no": 114,
+      "block_type": "poem",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Apne Dil Ka Unhi Se Hai Aaram Sonpe Hai Apne"
+    },
+    {
+      "id": 1072,
+      "section_id": 13,
+      "sequence_no": 115,
+      "block_type": "poem",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Unhi Ko Sab Kaam"
+    },
+    {
+      "id": 1073,
+      "section_id": 13,
+      "sequence_no": 116,
+      "block_type": "poem",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Lau’ Lagi Hain Ke Ab Us Dar Ke Ghulam"
+    },
+    {
+      "id": 1074,
+      "section_id": 13,
+      "sequence_no": 117,
+      "block_type": "poem",
+      "pdf_page": 133,
+      "printed_page": 124,
+      "text": "Charaye Dard E Raza Karte Hain"
+    },
+    {
+      "id": 1075,
+      "section_id": 13,
+      "sequence_no": 118,
+      "block_type": "glossary",
+      "pdf_page": 134,
+      "printed_page": 125,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1076,
+      "section_id": 13,
+      "sequence_no": 119,
+      "block_type": "glossary_item",
+      "pdf_page": 134,
+      "printed_page": 125,
+      "text": "Sonpe = Supurd Kiye\nLau’ = Dhyaan\nCharaye Dard = Beemari Ka Ilaj"
+    },
+    {
+      "id": 1077,
+      "section_id": 13,
+      "sequence_no": 120,
+      "block_type": "explanation",
+      "pdf_page": 134,
+      "printed_page": 125,
+      "text": "Mafhoom :-\nChunke Hamare Dil Ka Aaram O Sukoon Bhi\nHuzoor ﷺ Hi Ke Damqadam Se Hai Us Liye Hum Ne\nApne Tamam Kaam Huzoor ﷺ Hi Ke Supurd\nKardiya Hain Ke Jab Duniya Ka Sukoon Huzoor ﷺ\nSe Hai To Aakhirath Bhi Huzoor Hi Ke Dam Qadam\nSe Hai.Jab Hum Ne Itna Kaam Karliya Ab Ummed Hai\nKe Huzoor ﷺ Ke Darbar Ke Khusoosi Auliya Allah\nJo Dil Ke Tabeeb Hote Ahmed Raza Ke Gham Ka Ilaj\nKarne Ke Liye Mutaharrik Hogaye Hai Kyun Ke Un\nKo Pata Chal Gaya Hai Ke Ye To Apni Hi Party Ka\nBanda Hai."
+    }
   ]
 }

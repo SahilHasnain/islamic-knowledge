@@ -19,76 +19,644 @@
     "pdf_page": 8
   },
   "blocks": [
-    {"id":1449,"section_id":18,"sequence_no":1,"block_type":"heading","pdf_page":182,"printed_page":173,"text":"(18)"},
-    {"id":1450,"section_id":18,"sequence_no":2,"block_type":"poem","pdf_page":182,"printed_page":173,"text":"Lam Yaati Nazeeruka Fee Nazarin Mithle To Na"},
-    {"id":1451,"section_id":18,"sequence_no":3,"block_type":"poem","pdf_page":182,"printed_page":173,"text":"Shud Paida Jaana"},
-    {"id":1452,"section_id":18,"sequence_no":4,"block_type":"poem","pdf_page":182,"printed_page":173,"text":"Jag Raaj Ko Taaj Tore Sarso Hai Tujhko Shahe Do"},
-    {"id":1453,"section_id":18,"sequence_no":5,"block_type":"poem","pdf_page":182,"printed_page":173,"text":"Saraa Jaana"},
-    {"id":1454,"section_id":18,"sequence_no":6,"block_type":"glossary","pdf_page":182,"printed_page":173,"text":"Mushkil Alfaz :-"},
-    {"id":1455,"section_id":18,"sequence_no":7,"block_type":"glossary_item","pdf_page":182,"printed_page":173,"text":"Lam Yaati Nazeeruka Fee Nazarin = Aap Ka Misl\nKisi Ko Nazar Nahi Aaya\nMithle Tu Shud Paida Jaana = Aap Ki Tarah Koi\nPaida Huwa Hi Nahi\nJag Raaj Ko Taaj Tore Sar So = Saare Jahano’n Ka\nTaaj Aap Hi Ke Sar Par Sajaa Hai"},
-    {"id":1456,"section_id":18,"sequence_no":8,"block_type":"explanation","pdf_page":182,"printed_page":173,"text":"Mafhoom :-\nYa Rasool Allah ﷺ Aap Jaisa To\nNa Kabhi Dekha Gaya Hai Na Dekha Jayega Kyun Ke\nAllah Ta’ala Ne Aap Jaisa Koi Paida Hi Nahi Farmaya.\nJahano’n Ki Baadhshahi Aap Hi Ko Sajti Hai Is Liye\nHum Ne Aap Ko Jahaano’n Ka Baadshah Maan Liya\nHai."},
-    {"id":1457,"section_id":18,"sequence_no":9,"block_type":"poem","pdf_page":182,"printed_page":173,"text":"Al Bahru A’laa Wal Mauju Taghaa Mann Bekas O"},
-    {"id":1458,"section_id":18,"sequence_no":10,"block_type":"poem","pdf_page":182,"printed_page":173,"text":"Toofan Hosh Ruba"},
-    {"id":1459,"section_id":18,"sequence_no":11,"block_type":"poem","pdf_page":182,"printed_page":173,"text":"Manjdhaar Me Hoon Bigdi Hai Hawa Mori Nayya"},
-    {"id":1460,"section_id":18,"sequence_no":12,"block_type":"poem","pdf_page":182,"printed_page":173,"text":"Paar Laga Jaana"},
-    {"id":1461,"section_id":18,"sequence_no":13,"block_type":"glossary","pdf_page":183,"printed_page":174,"text":"Mushkil Alfaz :-"},
-    {"id":1462,"section_id":18,"sequence_no":14,"block_type":"glossary_item","pdf_page":183,"printed_page":174,"text":"Al Bahru A’laa Wal Mauju Taghaa = Samundar\nOoncha Gehra Hai Aur Maujien Tughyaani Par (Josh\nPar)\nMann Bekas O Toofan Hosh Ruba = Main Majboor\nHoon Aur Toofan Hosh Uda Raha Hai\nManjhdaar Me Hoon Bigdi Hai Hawa = Main\nBhanwar Me Phans Gaya Aur Hawa Mukhalifat Ki\nSimt Se Tez Chal Rahi Hai\nMori Nayya Paar Laga Jaana = Aaqa Meri Kashti\nKinaare Par Lagaa Dien"},
-    {"id":1463,"section_id":18,"sequence_no":15,"block_type":"explanation","pdf_page":183,"printed_page":174,"text":"Mafhoom :-\nBad Amali O Bad Aqeedgi Ka Samundar\nToofani Par Hai Aur Mai Akela Usme Ghera Huwa\nHoon ,Kashti Bhanwar Me Phansi Huwi Hai Khudara\nMeri Madad Farma Kar Is Muqable Me Kamiyaab\nKarwa Kar Meri Kasthi Kinaare Laga Dijiye."},
-    {"id":1464,"section_id":18,"sequence_no":16,"block_type":"poem","pdf_page":183,"printed_page":174,"text":"Ya Shamsu Nazarti Ilaa Lailee Chu Ba Taiba Rasi"},
-    {"id":1465,"section_id":18,"sequence_no":17,"block_type":"poem","pdf_page":183,"printed_page":174,"text":"‘Arz E Ba Kuni"},
-    {"id":1466,"section_id":18,"sequence_no":18,"block_type":"poem","pdf_page":183,"printed_page":174,"text":"Tori Jowt Ki Jhaljhal Jag Me Rachi Mori Shab Ne"},
-    {"id":1467,"section_id":18,"sequence_no":19,"block_type":"poem","pdf_page":183,"printed_page":174,"text":"Na Din Hona Jaana"},
-    {"id":1468,"section_id":18,"sequence_no":20,"block_type":"glossary","pdf_page":183,"printed_page":174,"text":"Mushkil Alfaz :-"},
-    {"id":1469,"section_id":18,"sequence_no":21,"block_type":"glossary_item","pdf_page":184,"printed_page":175,"text":"Ya Shamsu Nazarti Ilaa Lailee = Aye Suraj Tu Ne\nMeri Raat Ko Dekha , Masaib Ki Sakhti Ki Taraf\nIshara Hai\nChu Ba Taiba Rasi ‘Arz E Ba Kuni = Jab Tu Madine\nSe Guzre To Meri Haalat Mere Mehboob Ke Saamne\nBayan Karna\nTori Jowt Ki Jhaljhal Jag Me Rachi = Aap Ke Noor\nSe Tamam Jahaan Roshan Hai\nMeri Shab Ne Na Din Honaa Jaana = Magar Meri\nRaat Hai Ke Din Hone Ka Naam Nahi Leti"},
-    {"id":1470,"section_id":18,"sequence_no":22,"block_type":"explanation","pdf_page":184,"printed_page":175,"text":"Mafhoom :-\nAye Dopahar Ke Suraj Tu Ne Mere\nMushkilat Ki Raat Ko Apni Aankh Se Dekha Hai Ke\nTere Hote Huwe Bhi Din Na Huwa Hai Lihaza Jab\nMere Mehboob Ki Nagri Se Guzre To Habeeb Ko Meri\nHaalat E Zaar Arz Kardena Ke Aaqa Aap Ke Noor Ne\nTo Zamana Roshan Kardiya Mai Abhi Tak Hijr O\nFiraq Ki Tareeki Me Dooba Huwa Hoon Aur Meri Aap\nSe Doori Ki Raat Aap Ki Bargha Me Haazri Se Din\nNahi Huwi Hai."},
-    {"id":1471,"section_id":18,"sequence_no":23,"block_type":"poem","pdf_page":184,"printed_page":175,"text":"Laka Badrun Fil Wajhil Ajmal Khat Haala E Mah"},
-    {"id":1472,"section_id":18,"sequence_no":24,"block_type":"poem","pdf_page":184,"printed_page":175,"text":"Zulf Abr E Ajil"},
-    {"id":1473,"section_id":18,"sequence_no":25,"block_type":"poem","pdf_page":184,"printed_page":175,"text":"Tore Chandan Chandar Paro Kundal Rahmat Ki"},
-    {"id":1474,"section_id":18,"sequence_no":26,"block_type":"poem","pdf_page":184,"printed_page":175,"text":"Bharan Barsaa Jaana"},
-    {"id":1475,"section_id":18,"sequence_no":27,"block_type":"glossary","pdf_page":185,"printed_page":176,"text":"Mushkil Alfaz :-"},
-    {"id":1476,"section_id":18,"sequence_no":28,"block_type":"glossary_item","pdf_page":185,"printed_page":176,"text":"Laka Badrun Fil Wajhil Ajmal = Aap Ke Chehre E\nHaseen Me Chaudvi Raat Ka Chaand Tulu’ Hota\nDikhaayi Deta Hai\nKhat Haala E Mah Zulf Abr E Ajil = Daadhi Mubarak\nChaand Ki Gird Halqa Lagta Hai Aur Zulf Mubarak\nTaqdeer Ka Zabardast Baadal Hai\nTore Chandan Chandar Paro Kundal = Sandal Jaise\nChehre Pe Ye Bata Raha Hai\nRahmat Ki Bharan Barsa Jaana = Ab Baarish Aayi Ke\nAayi"},
-    {"id":1477,"section_id":18,"sequence_no":29,"block_type":"explanation","pdf_page":185,"printed_page":176,"text":"Mafhoom :-\nAye Mere Aaqa ﷺ Aap Ka Haseen O Jameel\nChehra To Chaudvi Ka Chaand Lagta Hai Aur Aap Ki\nDaadhi Mubarak Chaand Ki Gird Haala Ka Manzar\nPesh Kar Rahi Hai Aur Suna Hai Ke Chaand Ke Gird\nHaala Pad Jaaye To Baarish Zaroor Hoti Hai Lihaza\nMujh Ghareeb O Bekas Par Apni Rehmat Ki Baarish\nBarsa Jaaye."},
-    {"id":1478,"section_id":18,"sequence_no":30,"block_type":"poem","pdf_page":185,"printed_page":176,"text":"Ana Fi Atashin Wa Sakha Ka Atam Aay Gesuye"},
-    {"id":1479,"section_id":18,"sequence_no":31,"block_type":"poem","pdf_page":185,"printed_page":176,"text":"Pak Aye Abre Karam"},
-    {"id":1480,"section_id":18,"sequence_no":32,"block_type":"poem","pdf_page":185,"printed_page":176,"text":"Barsan Hare Rimjhim Rimjhim Do Boond Idhar"},
-    {"id":1481,"section_id":18,"sequence_no":33,"block_type":"poem","pdf_page":185,"printed_page":176,"text":"Bhi Gira Jaana"},
-    {"id":1482,"section_id":18,"sequence_no":34,"block_type":"glossary","pdf_page":186,"printed_page":177,"text":"Mushkil Alfaz :-"},
-    {"id":1483,"section_id":18,"sequence_no":35,"block_type":"glossary_item","pdf_page":186,"printed_page":177,"text":"Ana Fi Atashin Wa Sakha Ka Atam = Main Pyasa\nHoon Aur Aap Ki Sakhawat Kaamil O Mukammal Hai\nAye Gesuye Pak Aye Abre Karam = Aye Pak Gesuo’n\nKaram Ke Baadalo’n\nBarsan Hare Rimjhim Rimjhim = Halki Baarish\nBarsaane Waalo\nDo Boond Idhar Bhi Gira Jaana = Idhar Mere Upar\nBhi Do Qatre Gira Do"},
-    {"id":1484,"section_id":18,"sequence_no":36,"block_type":"explanation","pdf_page":186,"printed_page":177,"text":"Mafhoom :-\nAye Mere Aaqa ﷺ Mai To Aap\nKe Hijr O Firaq Me Pyaas Se Mar Raha Hoon Aur Aap\nKi Sakhawat Me Bhi Koi Shak Nahi Aap Apne Karam\nKi Hamesha Barasne Waali Baarish Se Mere Daaman\nMe Bhi Do Qatre Gira Dien."},
-    {"id":1485,"section_id":18,"sequence_no":37,"block_type":"poem","pdf_page":186,"printed_page":177,"text":"Ya Qafilatee Zeede Ajalak Rahme Bar Hasrate"},
-    {"id":1486,"section_id":18,"sequence_no":38,"block_type":"poem","pdf_page":186,"printed_page":177,"text":"Tishna Labak"},
-    {"id":1487,"section_id":18,"sequence_no":39,"block_type":"poem","pdf_page":186,"printed_page":177,"text":"Mora Jiyara Larje Darak Darak Taiba Se Abhi Na"},
-    {"id":1488,"section_id":18,"sequence_no":40,"block_type":"poem","pdf_page":186,"printed_page":177,"text":"Sunaa Jaana"},
-    {"id":1489,"section_id":18,"sequence_no":41,"block_type":"glossary","pdf_page":186,"printed_page":177,"text":"Mushkil Alfaz :-"},
-    {"id":1490,"section_id":18,"sequence_no":42,"block_type":"glossary_item","pdf_page":186,"printed_page":177,"text":"Ya Qafilatee Zeede Ajalak = Aye Qaafile Waalo’n\nApne Qiyam Ki Mudaat Zyada Karo\nRahme Bar Hasrate Tishna Labak = Hasrat Ke Maare\nPyaase Labo’n Par Reham Karo\nMora Jiyara Larje Darak Darak = Mera Dil Ghabra\nRaha Hai ,Laraz Raha Hai\nTaiba Se Abhi Na Sunaa Jaana = Madine Se Jaane Ki\nKhabar Abhi Na Suna"},
-    {"id":1491,"section_id":18,"sequence_no":43,"block_type":"explanation","pdf_page":187,"printed_page":178,"text":"Mafhoom :-\nAye Mere Qaafile Waalo’n Mere Saathiyo\nKhuda Ke Liye Madine Ka Qiyaam Badha Do Kyun\nKe Tum Madine Se Jaan Eki Baat Karte Ho To Mera\nDil Ghabra Kar Dhadak Dhadak Karta Hai Aur Jaan\nNikal Nikal Jaati Hai.Isliye Abhi Jaane Ki Khabar Na\nSunana."},
-    {"id":1492,"section_id":18,"sequence_no":44,"block_type":"poem","pdf_page":187,"printed_page":178,"text":"Wa Aahan Lisooway’aatin Zahabat Aan Ahad E"},
-    {"id":1493,"section_id":18,"sequence_no":45,"block_type":"poem","pdf_page":187,"printed_page":178,"text":"Huzoor Baar E Gahat"},
-    {"id":1494,"section_id":18,"sequence_no":46,"block_type":"poem","pdf_page":187,"printed_page":178,"text":"Jab Yaad Awat Mohe Kar Na Parat Darda Wo"},
-    {"id":1495,"section_id":18,"sequence_no":47,"block_type":"poem","pdf_page":187,"printed_page":178,"text":"Madina Ka Jaana"},
-    {"id":1496,"section_id":18,"sequence_no":48,"block_type":"glossary","pdf_page":187,"printed_page":178,"text":"Mushkil Alfaz :-"},
-    {"id":1497,"section_id":18,"sequence_no":49,"block_type":"glossary_item","pdf_page":187,"printed_page":178,"text":"Wa Aahan Lisooway’aatin Zahabat = Haaye Afsos\nChand Hi Ghadiyaanthi Guzar Gayi\nAan Ahad E Huzoor Baar E Gahat = Aap Ki Bargah\nKi Hazri Ki\nJab Yaad Awat Mohe Kar Na Parat = Jab Mujhe Aap\nKi Bargah Me Haazri Ka Manzar Yaad Aata Hai\nDarda Wo Madina Ka Jaana = Ke Takleef Ke Parwa\nKiye Baghair Madine Me Jaa Raha Tha"},
-    {"id":1498,"section_id":18,"sequence_no":50,"block_type":"explanation","pdf_page":188,"printed_page":179,"text":"Mafhoom :-\nHaaye Afsos Ke Madina Shareef Mi\nQiyam Ke Liye Chand Ghadiyaan Mili Jo Guzar Bhi\nGayi."},
-    {"id":1499,"section_id":18,"sequence_no":51,"block_type":"poem","pdf_page":188,"printed_page":179,"text":"Al Qalbu Shajin Wal Hammu Shujoon Dil Zaar"},
-    {"id":1500,"section_id":18,"sequence_no":52,"block_type":"poem","pdf_page":188,"printed_page":179,"text":"Chunaa Jaan Zer O Chunoo"},
-    {"id":1501,"section_id":18,"sequence_no":53,"block_type":"poem","pdf_page":188,"printed_page":179,"text":"Pat Apni Bipat Mai Kaa Se Kahoo Mera Kaun Hai"},
-    {"id":1502,"section_id":18,"sequence_no":54,"block_type":"poem","pdf_page":188,"printed_page":179,"text":"Tere Siwa Jaana"},
-    {"id":1503,"section_id":18,"sequence_no":55,"block_type":"glossary","pdf_page":188,"printed_page":179,"text":"Mushkil Alfaz :-"},
-    {"id":1504,"section_id":18,"sequence_no":56,"block_type":"glossary_item","pdf_page":188,"printed_page":179,"text":"Al Qalbu Shajin Wal Hammu Shjoon = Dil Zakhmi\nHai Aur Pareshaaniyaa’n Beshumaar Hai\nDil Zaar Chunaa Jaan Zer O Chunoo = Dil Faryaad\nKunaa Hai Jaan Bohat Kamzor Hai\nPat Apni Bipat Mai Kaa Se Kahoo = Apna Dukhda\nKis Se Kahun\nMera Kon Hai Tere Siwa Jaana = Aap Ke Siwa Mera\nHa Ikon"},
-    {"id":1505,"section_id":18,"sequence_no":57,"block_type":"explanation","pdf_page":188,"printed_page":179,"text":"Mafhoom :-\nAye Mere Aaqa ﷺ Mera Dil Aap\nKi Judaayi Me Betaab Hai Aur Us Par Mazeed Ye Hai\nTarah Tarah Ke Aalam O Masaaib Ne Ghera Huwa Hai\nHuzoor Mera Aap Ke Siwa Kon Hai Jis Se Mai Apna\nDukh Bayan Karun."},
-    {"id":1506,"section_id":18,"sequence_no":58,"block_type":"poem","pdf_page":189,"printed_page":180,"text":"Arruhu Fidaaka Fazid Harqaa Yak Sho’la Digar"},
-    {"id":1507,"section_id":18,"sequence_no":59,"block_type":"poem","pdf_page":189,"printed_page":180,"text":"Barzan ‘Ishqaa"},
-    {"id":1508,"section_id":18,"sequence_no":60,"block_type":"poem","pdf_page":189,"printed_page":180,"text":"Mora Tan Man Dhan Sab Phoon Diya Ye Jaan Bhi"},
-    {"id":1509,"section_id":18,"sequence_no":61,"block_type":"poem","pdf_page":189,"printed_page":180,"text":"Pyaare Jalaa Jaana"},
-    {"id":1510,"section_id":18,"sequence_no":62,"block_type":"glossary","pdf_page":189,"printed_page":180,"text":"Mushkil Alfaz :-"},
-    {"id":1511,"section_id":18,"sequence_no":63,"block_type":"glossary_item","pdf_page":189,"printed_page":180,"text":"Arruhu Fidaaka Fazed Harqaa = Meri Jaan Aap Par\nQurbaan Zara Ishq Ki Aag Aur Badhaayiye\nYak Sho’la Digar Barzan Ishqaa = Apne Ishq Ki Ek\nAur Chingaari Mere Dil Par Rakhiye\nMora Tan Man Dhan Sab Phoonk Diya = Mera Saara\nJism To Jal Chuka Hai\nYe Jaan Bhi Pyaare Jala Jaana = Aaqa Ye Jaan Mai\nKya Karunga Is Ko Bhi Jalaa Dijiye"},
-    {"id":1512,"section_id":18,"sequence_no":64,"block_type":"explanation","pdf_page":189,"printed_page":180,"text":"Mafhoom :-\nMeri Rooh Aap ﷺ Ke Qurbaan Mere Aaqa Aap\nKi Mohabbat Ki Aag Ne To Mera Sab Kuch Jala Diya\nHai Ek Sho’la Aur Inayat Farmaye Taa Ke Jaa Bhi Aap\nKe Ishq Me Jala Doon."},
-    {"id":1513,"section_id":18,"sequence_no":65,"block_type":"poem","pdf_page":190,"printed_page":181,"text":"Bas Khaamae Khaam E Nawaa E Raza Na Ye Tarz"},
-    {"id":1514,"section_id":18,"sequence_no":66,"block_type":"poem","pdf_page":190,"printed_page":181,"text":"Meri Na Ye Rang Mera"},
-    {"id":1515,"section_id":18,"sequence_no":67,"block_type":"poem","pdf_page":190,"printed_page":181,"text":"Irshaad E Ahibba Naatiq Tha Naachaar Is Raah"},
-    {"id":1516,"section_id":18,"sequence_no":68,"block_type":"poem","pdf_page":190,"printed_page":181,"text":"Parra Jaana"},
-    {"id":1517,"section_id":18,"sequence_no":69,"block_type":"glossary","pdf_page":190,"printed_page":181,"text":"Mushkil Alfaz :-"},
-    {"id":1518,"section_id":18,"sequence_no":70,"block_type":"glossary_item","pdf_page":190,"printed_page":181,"text":"Bas Khaamae Khaam E Nawaa E Raza = Ahmed Raza\nKa Kamzor Qalamna Ye Tarz Meri Na Ye Rang Mera\n= Mera Andaaz Ye Nahi Hai\nIrshaad E Ahibba Naatiq Tha = Dosto’n Ke Israar Ne\nMajboor Kiya\nNaachaar Is Raah Parra Jaana = Majbooran Unki\nFarmaish Poora Karna Pada"},
-    {"id":1519,"section_id":18,"sequence_no":71,"block_type":"explanation","pdf_page":190,"printed_page":181,"text":"Mafhoom :-\nMain Is Qaabil Kahaan Ke Chaar Zabano’n Me\nAshaar Likhoon Bas Dosto’n Nemohabbat Bhara\nIsraar Kiya To Apni Na Tajrube Kaari Ke Ba Wajood\nMajbooran Chand Ashaar Kah Diya Ya Ahbaab E\nNaatiq Se Muraad Do Sho’raa Me Ek Naatiq Naami\nShayar Huwa Guzra Aur Doosre Aap Ke Khalifa\nHazrath Muhiba Bhikri ,Jinho Ne Chaar Zabaano’n Me\nKalam Lihne Ki Farmaish Ki Thi."}
+    {
+      "id": 1449,
+      "section_id": 18,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "(18)"
+    },
+    {
+      "id": 1450,
+      "section_id": 18,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Lam Yaati Nazeeruka Fee Nazarin Mithle To Na"
+    },
+    {
+      "id": 1451,
+      "section_id": 18,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Shud Paida Jaana"
+    },
+    {
+      "id": 1452,
+      "section_id": 18,
+      "sequence_no": 4,
+      "block_type": "poem",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Jag Raaj Ko Taaj Tore Sarso Hai Tujhko Shahe Do"
+    },
+    {
+      "id": 1453,
+      "section_id": 18,
+      "sequence_no": 5,
+      "block_type": "poem",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Saraa Jaana"
+    },
+    {
+      "id": 1454,
+      "section_id": 18,
+      "sequence_no": 6,
+      "block_type": "glossary",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1455,
+      "section_id": 18,
+      "sequence_no": 7,
+      "block_type": "glossary_item",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Lam Yaati Nazeeruka Fee Nazarin = Aap Ka Misl\nKisi Ko Nazar Nahi Aaya\nMithle Tu Shud Paida Jaana = Aap Ki Tarah Koi\nPaida Huwa Hi Nahi\nJag Raaj Ko Taaj Tore Sar So = Saare Jahano’n Ka\nTaaj Aap Hi Ke Sar Par Sajaa Hai"
+    },
+    {
+      "id": 1456,
+      "section_id": 18,
+      "sequence_no": 8,
+      "block_type": "explanation",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Mafhoom :-\nYa Rasool Allah ﷺ Aap Jaisa To\nNa Kabhi Dekha Gaya Hai Na Dekha Jayega Kyun Ke\nAllah Ta’ala Ne Aap Jaisa Koi Paida Hi Nahi Farmaya.\nJahano’n Ki Baadhshahi Aap Hi Ko Sajti Hai Is Liye\nHum Ne Aap Ko Jahaano’n Ka Baadshah Maan Liya\nHai."
+    },
+    {
+      "id": 1457,
+      "section_id": 18,
+      "sequence_no": 9,
+      "block_type": "poem",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Al Bahru A’laa Wal Mauju Taghaa Mann Bekas O"
+    },
+    {
+      "id": 1458,
+      "section_id": 18,
+      "sequence_no": 10,
+      "block_type": "poem",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Toofan Hosh Ruba"
+    },
+    {
+      "id": 1459,
+      "section_id": 18,
+      "sequence_no": 11,
+      "block_type": "poem",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Manjdhaar Me Hoon Bigdi Hai Hawa Mori Nayya"
+    },
+    {
+      "id": 1460,
+      "section_id": 18,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 182,
+      "printed_page": 173,
+      "text": "Paar Laga Jaana"
+    },
+    {
+      "id": 1461,
+      "section_id": 18,
+      "sequence_no": 13,
+      "block_type": "glossary",
+      "pdf_page": 183,
+      "printed_page": 174,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1462,
+      "section_id": 18,
+      "sequence_no": 14,
+      "block_type": "glossary_item",
+      "pdf_page": 183,
+      "printed_page": 174,
+      "text": "Al Bahru A’laa Wal Mauju Taghaa = Samundar\nOoncha Gehra Hai Aur Maujien Tughyaani Par (Josh\nPar)\nMann Bekas O Toofan Hosh Ruba = Main Majboor\nHoon Aur Toofan Hosh Uda Raha Hai\nManjhdaar Me Hoon Bigdi Hai Hawa = Main\nBhanwar Me Phans Gaya Aur Hawa Mukhalifat Ki\nSimt Se Tez Chal Rahi Hai\nMori Nayya Paar Laga Jaana = Aaqa Meri Kashti\nKinaare Par Lagaa Dien"
+    },
+    {
+      "id": 1463,
+      "section_id": 18,
+      "sequence_no": 15,
+      "block_type": "explanation",
+      "pdf_page": 183,
+      "printed_page": 174,
+      "text": "Mafhoom :-\nBad Amali O Bad Aqeedgi Ka Samundar\nToofani Par Hai Aur Mai Akela Usme Ghera Huwa\nHoon ,Kashti Bhanwar Me Phansi Huwi Hai Khudara\nMeri Madad Farma Kar Is Muqable Me Kamiyaab\nKarwa Kar Meri Kasthi Kinaare Laga Dijiye."
+    },
+    {
+      "id": 1464,
+      "section_id": 18,
+      "sequence_no": 16,
+      "block_type": "poem",
+      "pdf_page": 183,
+      "printed_page": 174,
+      "text": "Ya Shamsu Nazarti Ilaa Lailee Chu Ba Taiba Rasi"
+    },
+    {
+      "id": 1465,
+      "section_id": 18,
+      "sequence_no": 17,
+      "block_type": "poem",
+      "pdf_page": 183,
+      "printed_page": 174,
+      "text": "‘Arz E Ba Kuni"
+    },
+    {
+      "id": 1466,
+      "section_id": 18,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 183,
+      "printed_page": 174,
+      "text": "Tori Jowt Ki Jhaljhal Jag Me Rachi Mori Shab Ne"
+    },
+    {
+      "id": 1467,
+      "section_id": 18,
+      "sequence_no": 19,
+      "block_type": "poem",
+      "pdf_page": 183,
+      "printed_page": 174,
+      "text": "Na Din Hona Jaana"
+    },
+    {
+      "id": 1468,
+      "section_id": 18,
+      "sequence_no": 20,
+      "block_type": "glossary",
+      "pdf_page": 183,
+      "printed_page": 174,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1469,
+      "section_id": 18,
+      "sequence_no": 21,
+      "block_type": "glossary_item",
+      "pdf_page": 184,
+      "printed_page": 175,
+      "text": "Ya Shamsu Nazarti Ilaa Lailee = Aye Suraj Tu Ne\nMeri Raat Ko Dekha , Masaib Ki Sakhti Ki Taraf\nIshara Hai\nChu Ba Taiba Rasi ‘Arz E Ba Kuni = Jab Tu Madine\nSe Guzre To Meri Haalat Mere Mehboob Ke Saamne\nBayan Karna\nTori Jowt Ki Jhaljhal Jag Me Rachi = Aap Ke Noor\nSe Tamam Jahaan Roshan Hai\nMeri Shab Ne Na Din Honaa Jaana = Magar Meri\nRaat Hai Ke Din Hone Ka Naam Nahi Leti"
+    },
+    {
+      "id": 1470,
+      "section_id": 18,
+      "sequence_no": 22,
+      "block_type": "explanation",
+      "pdf_page": 184,
+      "printed_page": 175,
+      "text": "Mafhoom :-\nAye Dopahar Ke Suraj Tu Ne Mere\nMushkilat Ki Raat Ko Apni Aankh Se Dekha Hai Ke\nTere Hote Huwe Bhi Din Na Huwa Hai Lihaza Jab\nMere Mehboob Ki Nagri Se Guzre To Habeeb Ko Meri\nHaalat E Zaar Arz Kardena Ke Aaqa Aap Ke Noor Ne\nTo Zamana Roshan Kardiya Mai Abhi Tak Hijr O\nFiraq Ki Tareeki Me Dooba Huwa Hoon Aur Meri Aap\nSe Doori Ki Raat Aap Ki Bargha Me Haazri Se Din\nNahi Huwi Hai."
+    },
+    {
+      "id": 1471,
+      "section_id": 18,
+      "sequence_no": 23,
+      "block_type": "poem",
+      "pdf_page": 184,
+      "printed_page": 175,
+      "text": "Laka Badrun Fil Wajhil Ajmal Khat Haala E Mah"
+    },
+    {
+      "id": 1472,
+      "section_id": 18,
+      "sequence_no": 24,
+      "block_type": "poem",
+      "pdf_page": 184,
+      "printed_page": 175,
+      "text": "Zulf Abr E Ajil"
+    },
+    {
+      "id": 1473,
+      "section_id": 18,
+      "sequence_no": 25,
+      "block_type": "poem",
+      "pdf_page": 184,
+      "printed_page": 175,
+      "text": "Tore Chandan Chandar Paro Kundal Rahmat Ki"
+    },
+    {
+      "id": 1474,
+      "section_id": 18,
+      "sequence_no": 26,
+      "block_type": "poem",
+      "pdf_page": 184,
+      "printed_page": 175,
+      "text": "Bharan Barsaa Jaana"
+    },
+    {
+      "id": 1475,
+      "section_id": 18,
+      "sequence_no": 27,
+      "block_type": "glossary",
+      "pdf_page": 185,
+      "printed_page": 176,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1476,
+      "section_id": 18,
+      "sequence_no": 28,
+      "block_type": "glossary_item",
+      "pdf_page": 185,
+      "printed_page": 176,
+      "text": "Laka Badrun Fil Wajhil Ajmal = Aap Ke Chehre E\nHaseen Me Chaudvi Raat Ka Chaand Tulu’ Hota\nDikhaayi Deta Hai\nKhat Haala E Mah Zulf Abr E Ajil = Daadhi Mubarak\nChaand Ki Gird Halqa Lagta Hai Aur Zulf Mubarak\nTaqdeer Ka Zabardast Baadal Hai\nTore Chandan Chandar Paro Kundal = Sandal Jaise\nChehre Pe Ye Bata Raha Hai\nRahmat Ki Bharan Barsa Jaana = Ab Baarish Aayi Ke\nAayi"
+    },
+    {
+      "id": 1477,
+      "section_id": 18,
+      "sequence_no": 29,
+      "block_type": "explanation",
+      "pdf_page": 185,
+      "printed_page": 176,
+      "text": "Mafhoom :-\nAye Mere Aaqa ﷺ Aap Ka Haseen O Jameel\nChehra To Chaudvi Ka Chaand Lagta Hai Aur Aap Ki\nDaadhi Mubarak Chaand Ki Gird Haala Ka Manzar\nPesh Kar Rahi Hai Aur Suna Hai Ke Chaand Ke Gird\nHaala Pad Jaaye To Baarish Zaroor Hoti Hai Lihaza\nMujh Ghareeb O Bekas Par Apni Rehmat Ki Baarish\nBarsa Jaaye."
+    },
+    {
+      "id": 1478,
+      "section_id": 18,
+      "sequence_no": 30,
+      "block_type": "poem",
+      "pdf_page": 185,
+      "printed_page": 176,
+      "text": "Ana Fi Atashin Wa Sakha Ka Atam Aay Gesuye"
+    },
+    {
+      "id": 1479,
+      "section_id": 18,
+      "sequence_no": 31,
+      "block_type": "poem",
+      "pdf_page": 185,
+      "printed_page": 176,
+      "text": "Pak Aye Abre Karam"
+    },
+    {
+      "id": 1480,
+      "section_id": 18,
+      "sequence_no": 32,
+      "block_type": "poem",
+      "pdf_page": 185,
+      "printed_page": 176,
+      "text": "Barsan Hare Rimjhim Rimjhim Do Boond Idhar"
+    },
+    {
+      "id": 1481,
+      "section_id": 18,
+      "sequence_no": 33,
+      "block_type": "poem",
+      "pdf_page": 185,
+      "printed_page": 176,
+      "text": "Bhi Gira Jaana"
+    },
+    {
+      "id": 1482,
+      "section_id": 18,
+      "sequence_no": 34,
+      "block_type": "glossary",
+      "pdf_page": 186,
+      "printed_page": 177,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1483,
+      "section_id": 18,
+      "sequence_no": 35,
+      "block_type": "glossary_item",
+      "pdf_page": 186,
+      "printed_page": 177,
+      "text": "Ana Fi Atashin Wa Sakha Ka Atam = Main Pyasa\nHoon Aur Aap Ki Sakhawat Kaamil O Mukammal Hai\nAye Gesuye Pak Aye Abre Karam = Aye Pak Gesuo’n\nKaram Ke Baadalo’n\nBarsan Hare Rimjhim Rimjhim = Halki Baarish\nBarsaane Waalo\nDo Boond Idhar Bhi Gira Jaana = Idhar Mere Upar\nBhi Do Qatre Gira Do"
+    },
+    {
+      "id": 1484,
+      "section_id": 18,
+      "sequence_no": 36,
+      "block_type": "explanation",
+      "pdf_page": 186,
+      "printed_page": 177,
+      "text": "Mafhoom :-\nAye Mere Aaqa ﷺ Mai To Aap\nKe Hijr O Firaq Me Pyaas Se Mar Raha Hoon Aur Aap\nKi Sakhawat Me Bhi Koi Shak Nahi Aap Apne Karam\nKi Hamesha Barasne Waali Baarish Se Mere Daaman\nMe Bhi Do Qatre Gira Dien."
+    },
+    {
+      "id": 1485,
+      "section_id": 18,
+      "sequence_no": 37,
+      "block_type": "poem",
+      "pdf_page": 186,
+      "printed_page": 177,
+      "text": "Ya Qafilatee Zeede Ajalak Rahme Bar Hasrate"
+    },
+    {
+      "id": 1486,
+      "section_id": 18,
+      "sequence_no": 38,
+      "block_type": "poem",
+      "pdf_page": 186,
+      "printed_page": 177,
+      "text": "Tishna Labak"
+    },
+    {
+      "id": 1487,
+      "section_id": 18,
+      "sequence_no": 39,
+      "block_type": "poem",
+      "pdf_page": 186,
+      "printed_page": 177,
+      "text": "Mora Jiyara Larje Darak Darak Taiba Se Abhi Na"
+    },
+    {
+      "id": 1488,
+      "section_id": 18,
+      "sequence_no": 40,
+      "block_type": "poem",
+      "pdf_page": 186,
+      "printed_page": 177,
+      "text": "Sunaa Jaana"
+    },
+    {
+      "id": 1489,
+      "section_id": 18,
+      "sequence_no": 41,
+      "block_type": "glossary",
+      "pdf_page": 186,
+      "printed_page": 177,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1490,
+      "section_id": 18,
+      "sequence_no": 42,
+      "block_type": "glossary_item",
+      "pdf_page": 186,
+      "printed_page": 177,
+      "text": "Ya Qafilatee Zeede Ajalak = Aye Qaafile Waalo’n\nApne Qiyam Ki Mudaat Zyada Karo\nRahme Bar Hasrate Tishna Labak = Hasrat Ke Maare\nPyaase Labo’n Par Reham Karo\nMora Jiyara Larje Darak Darak = Mera Dil Ghabra\nRaha Hai ,Laraz Raha Hai\nTaiba Se Abhi Na Sunaa Jaana = Madine Se Jaane Ki\nKhabar Abhi Na Suna"
+    },
+    {
+      "id": 1491,
+      "section_id": 18,
+      "sequence_no": 43,
+      "block_type": "explanation",
+      "pdf_page": 187,
+      "printed_page": 178,
+      "text": "Mafhoom :-\nAye Mere Qaafile Waalo’n Mere Saathiyo\nKhuda Ke Liye Madine Ka Qiyaam Badha Do Kyun\nKe Tum Madine Se Jaan Eki Baat Karte Ho To Mera\nDil Ghabra Kar Dhadak Dhadak Karta Hai Aur Jaan\nNikal Nikal Jaati Hai.Isliye Abhi Jaane Ki Khabar Na\nSunana."
+    },
+    {
+      "id": 1492,
+      "section_id": 18,
+      "sequence_no": 44,
+      "block_type": "poem",
+      "pdf_page": 187,
+      "printed_page": 178,
+      "text": "Wa Aahan Lisooway’aatin Zahabat Aan Ahad E"
+    },
+    {
+      "id": 1493,
+      "section_id": 18,
+      "sequence_no": 45,
+      "block_type": "poem",
+      "pdf_page": 187,
+      "printed_page": 178,
+      "text": "Huzoor Baar E Gahat"
+    },
+    {
+      "id": 1494,
+      "section_id": 18,
+      "sequence_no": 46,
+      "block_type": "poem",
+      "pdf_page": 187,
+      "printed_page": 178,
+      "text": "Jab Yaad Awat Mohe Kar Na Parat Darda Wo"
+    },
+    {
+      "id": 1495,
+      "section_id": 18,
+      "sequence_no": 47,
+      "block_type": "poem",
+      "pdf_page": 187,
+      "printed_page": 178,
+      "text": "Madina Ka Jaana"
+    },
+    {
+      "id": 1496,
+      "section_id": 18,
+      "sequence_no": 48,
+      "block_type": "glossary",
+      "pdf_page": 187,
+      "printed_page": 178,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1497,
+      "section_id": 18,
+      "sequence_no": 49,
+      "block_type": "glossary_item",
+      "pdf_page": 187,
+      "printed_page": 178,
+      "text": "Wa Aahan Lisooway’aatin Zahabat = Haaye Afsos\nChand Hi Ghadiyaanthi Guzar Gayi\nAan Ahad E Huzoor Baar E Gahat = Aap Ki Bargah\nKi Hazri Ki\nJab Yaad Awat Mohe Kar Na Parat = Jab Mujhe Aap\nKi Bargah Me Haazri Ka Manzar Yaad Aata Hai\nDarda Wo Madina Ka Jaana = Ke Takleef Ke Parwa\nKiye Baghair Madine Me Jaa Raha Tha"
+    },
+    {
+      "id": 1498,
+      "section_id": 18,
+      "sequence_no": 50,
+      "block_type": "explanation",
+      "pdf_page": 188,
+      "printed_page": 179,
+      "text": "Mafhoom :-\nHaaye Afsos Ke Madina Shareef Mi\nQiyam Ke Liye Chand Ghadiyaan Mili Jo Guzar Bhi\nGayi."
+    },
+    {
+      "id": 1499,
+      "section_id": 18,
+      "sequence_no": 51,
+      "block_type": "poem",
+      "pdf_page": 188,
+      "printed_page": 179,
+      "text": "Al Qalbu Shajin Wal Hammu Shujoon Dil Zaar"
+    },
+    {
+      "id": 1500,
+      "section_id": 18,
+      "sequence_no": 52,
+      "block_type": "poem",
+      "pdf_page": 188,
+      "printed_page": 179,
+      "text": "Chunaa Jaan Zer O Chunoo"
+    },
+    {
+      "id": 1501,
+      "section_id": 18,
+      "sequence_no": 53,
+      "block_type": "poem",
+      "pdf_page": 188,
+      "printed_page": 179,
+      "text": "Pat Apni Bipat Mai Kaa Se Kahoo Mera Kaun Hai"
+    },
+    {
+      "id": 1502,
+      "section_id": 18,
+      "sequence_no": 54,
+      "block_type": "poem",
+      "pdf_page": 188,
+      "printed_page": 179,
+      "text": "Tere Siwa Jaana"
+    },
+    {
+      "id": 1503,
+      "section_id": 18,
+      "sequence_no": 55,
+      "block_type": "glossary",
+      "pdf_page": 188,
+      "printed_page": 179,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1504,
+      "section_id": 18,
+      "sequence_no": 56,
+      "block_type": "glossary_item",
+      "pdf_page": 188,
+      "printed_page": 179,
+      "text": "Al Qalbu Shajin Wal Hammu Shjoon = Dil Zakhmi\nHai Aur Pareshaaniyaa’n Beshumaar Hai\nDil Zaar Chunaa Jaan Zer O Chunoo = Dil Faryaad\nKunaa Hai Jaan Bohat Kamzor Hai\nPat Apni Bipat Mai Kaa Se Kahoo = Apna Dukhda\nKis Se Kahun\nMera Kon Hai Tere Siwa Jaana = Aap Ke Siwa Mera\nHa Ikon"
+    },
+    {
+      "id": 1505,
+      "section_id": 18,
+      "sequence_no": 57,
+      "block_type": "explanation",
+      "pdf_page": 188,
+      "printed_page": 179,
+      "text": "Mafhoom :-\nAye Mere Aaqa ﷺ Mera Dil Aap\nKi Judaayi Me Betaab Hai Aur Us Par Mazeed Ye Hai\nTarah Tarah Ke Aalam O Masaaib Ne Ghera Huwa Hai\nHuzoor Mera Aap Ke Siwa Kon Hai Jis Se Mai Apna\nDukh Bayan Karun."
+    },
+    {
+      "id": 1506,
+      "section_id": 18,
+      "sequence_no": 58,
+      "block_type": "poem",
+      "pdf_page": 189,
+      "printed_page": 180,
+      "text": "Arruhu Fidaaka Fazid Harqaa Yak Sho’la Digar"
+    },
+    {
+      "id": 1507,
+      "section_id": 18,
+      "sequence_no": 59,
+      "block_type": "poem",
+      "pdf_page": 189,
+      "printed_page": 180,
+      "text": "Barzan ‘Ishqaa"
+    },
+    {
+      "id": 1508,
+      "section_id": 18,
+      "sequence_no": 60,
+      "block_type": "poem",
+      "pdf_page": 189,
+      "printed_page": 180,
+      "text": "Mora Tan Man Dhan Sab Phoon Diya Ye Jaan Bhi"
+    },
+    {
+      "id": 1509,
+      "section_id": 18,
+      "sequence_no": 61,
+      "block_type": "poem",
+      "pdf_page": 189,
+      "printed_page": 180,
+      "text": "Pyaare Jalaa Jaana"
+    },
+    {
+      "id": 1510,
+      "section_id": 18,
+      "sequence_no": 62,
+      "block_type": "glossary",
+      "pdf_page": 189,
+      "printed_page": 180,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1511,
+      "section_id": 18,
+      "sequence_no": 63,
+      "block_type": "glossary_item",
+      "pdf_page": 189,
+      "printed_page": 180,
+      "text": "Arruhu Fidaaka Fazed Harqaa = Meri Jaan Aap Par\nQurbaan Zara Ishq Ki Aag Aur Badhaayiye\nYak Sho’la Digar Barzan Ishqaa = Apne Ishq Ki Ek\nAur Chingaari Mere Dil Par Rakhiye\nMora Tan Man Dhan Sab Phoonk Diya = Mera Saara\nJism To Jal Chuka Hai\nYe Jaan Bhi Pyaare Jala Jaana = Aaqa Ye Jaan Mai\nKya Karunga Is Ko Bhi Jalaa Dijiye"
+    },
+    {
+      "id": 1512,
+      "section_id": 18,
+      "sequence_no": 64,
+      "block_type": "explanation",
+      "pdf_page": 189,
+      "printed_page": 180,
+      "text": "Mafhoom :-\nMeri Rooh Aap ﷺ Ke Qurbaan Mere Aaqa Aap\nKi Mohabbat Ki Aag Ne To Mera Sab Kuch Jala Diya\nHai Ek Sho’la Aur Inayat Farmaye Taa Ke Jaa Bhi Aap\nKe Ishq Me Jala Doon."
+    },
+    {
+      "id": 1513,
+      "section_id": 18,
+      "sequence_no": 65,
+      "block_type": "poem",
+      "pdf_page": 190,
+      "printed_page": 181,
+      "text": "Bas Khaamae Khaam E Nawaa E Raza Na Ye Tarz"
+    },
+    {
+      "id": 1514,
+      "section_id": 18,
+      "sequence_no": 66,
+      "block_type": "poem",
+      "pdf_page": 190,
+      "printed_page": 181,
+      "text": "Meri Na Ye Rang Mera"
+    },
+    {
+      "id": 1515,
+      "section_id": 18,
+      "sequence_no": 67,
+      "block_type": "poem",
+      "pdf_page": 190,
+      "printed_page": 181,
+      "text": "Irshaad E Ahibba Naatiq Tha Naachaar Is Raah"
+    },
+    {
+      "id": 1516,
+      "section_id": 18,
+      "sequence_no": 68,
+      "block_type": "poem",
+      "pdf_page": 190,
+      "printed_page": 181,
+      "text": "Parra Jaana"
+    },
+    {
+      "id": 1517,
+      "section_id": 18,
+      "sequence_no": 69,
+      "block_type": "glossary",
+      "pdf_page": 190,
+      "printed_page": 181,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1518,
+      "section_id": 18,
+      "sequence_no": 70,
+      "block_type": "glossary_item",
+      "pdf_page": 190,
+      "printed_page": 181,
+      "text": "Bas Khaamae Khaam E Nawaa E Raza = Ahmed Raza\nKa Kamzor Qalamna Ye Tarz Meri Na Ye Rang Mera\n= Mera Andaaz Ye Nahi Hai\nIrshaad E Ahibba Naatiq Tha = Dosto’n Ke Israar Ne\nMajboor Kiya\nNaachaar Is Raah Parra Jaana = Majbooran Unki\nFarmaish Poora Karna Pada"
+    },
+    {
+      "id": 1519,
+      "section_id": 18,
+      "sequence_no": 71,
+      "block_type": "explanation",
+      "pdf_page": 190,
+      "printed_page": 181,
+      "text": "Mafhoom :-\nMain Is Qaabil Kahaan Ke Chaar Zabano’n Me\nAshaar Likhoon Bas Dosto’n Nemohabbat Bhara\nIsraar Kiya To Apni Na Tajrube Kaari Ke Ba Wajood\nMajbooran Chand Ashaar Kah Diya Ya Ahbaab E\nNaatiq Se Muraad Do Sho’raa Me Ek Naatiq Naami\nShayar Huwa Guzra Aur Doosre Aap Ke Khalifa\nHazrath Muhiba Bhikri ,Jinho Ne Chaar Zabaano’n Me\nKalam Lihne Ki Farmaish Ki Thi."
+    }
   ]
 }

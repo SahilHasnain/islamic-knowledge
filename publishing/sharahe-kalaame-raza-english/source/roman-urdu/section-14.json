@@ -19,92 +19,788 @@
     "pdf_page": 7
   },
   "blocks": [
-    {"id":1078,"section_id":14,"sequence_no":1,"block_type":"heading","pdf_page":135,"printed_page":126,"text":"(14)"},
-    {"id":1079,"section_id":14,"sequence_no":2,"block_type":"poem","pdf_page":135,"printed_page":126,"text":"Arsh E Haq Hai Masnad E Rifa’t Rasool Allah Ki"},
-    {"id":1080,"section_id":14,"sequence_no":3,"block_type":"poem","pdf_page":135,"printed_page":126,"text":"Dekhni Hai Hashr Me Izzat Rasool Allah Ki"},
-    {"id":1081,"section_id":14,"sequence_no":4,"block_type":"glossary","pdf_page":135,"printed_page":126,"text":"Mushkil Alfaz :-"},
-    {"id":1082,"section_id":14,"sequence_no":5,"block_type":"glossary_item","pdf_page":135,"printed_page":126,"text":"Masnad = Baithne Ki Jaga\nRifa’t = Bulandi\nIzzat = Maqam O Martaba"},
-    {"id":1083,"section_id":14,"sequence_no":6,"block_type":"explanation","pdf_page":135,"printed_page":126,"text":"Mafhoom :-\nHum Sab Ne Jo Allah Ke Mehboob\nﷺ Ki Shaan Duniya Me Padi Aur Hum Maanne\nWaale Hogaye Aur Munkir Padh Kar Bhi Inkaar Kar\nGaye Apni Aankho’n Se Dekhni Hai Ke Khuda Ke\nArsh E Mo’alla Par Huzoor Tashreef Farma Hai."},
-    {"id":1084,"section_id":14,"sequence_no":7,"block_type":"poem","pdf_page":135,"printed_page":126,"text":"Qabr Me Lehraayenge Ta Hashr Chashme Noor Ke"},
-    {"id":1085,"section_id":14,"sequence_no":8,"block_type":"poem","pdf_page":135,"printed_page":126,"text":"Jalwa Farma Hogi Jab Tala’t Rasool Allah Ki"},
-    {"id":1086,"section_id":14,"sequence_no":9,"block_type":"glossary","pdf_page":135,"printed_page":126,"text":"Mushkil Alfaz :-"},
-    {"id":1087,"section_id":14,"sequence_no":10,"block_type":"glossary_item","pdf_page":135,"printed_page":126,"text":"Lehrana = Jhoolne,Jaari Hona\nTal’at = Chehra Noorani,Surat"},
-    {"id":1088,"section_id":14,"sequence_no":11,"block_type":"explanation","pdf_page":135,"printed_page":126,"text":"Mafhoom :-\nQabr Me Aashiqane Mustafa ﷺ\nKe Liye Huzoor ﷺ Ki Aamad Par Aap Ke Chehre\nAqdas Se Noor Ke Aise Jalwe Uthengey Jhando’n Ki\nTarah Momin Ki Qabr Ta Qiyamat Lehraate\nRahengey."},
-    {"id":1089,"section_id":14,"sequence_no":12,"block_type":"poem","pdf_page":136,"printed_page":127,"text":"Kaafiro’n Par Tegh Waala Se Giri Barq E Gazab"},
-    {"id":1090,"section_id":14,"sequence_no":13,"block_type":"poem","pdf_page":136,"printed_page":127,"text":"Abr Aa saa Cha Gayi Haibat Rasool Allah Ki"},
-    {"id":1091,"section_id":14,"sequence_no":14,"block_type":"glossary","pdf_page":136,"printed_page":127,"text":"Mushkil Alfaz :-"},
-    {"id":1092,"section_id":14,"sequence_no":15,"block_type":"glossary_item","pdf_page":136,"printed_page":127,"text":"Taigh Waala = Buland Talwar\nBarq E Ghazab = Qahar Ki Bijli\nAbr Aasaa = Baadal Ki Tarah"},
-    {"id":1093,"section_id":14,"sequence_no":16,"block_type":"explanation","pdf_page":136,"printed_page":127,"text":"Mafhoom :-\nMere Aaqa ﷺ Ne Jab Apne Dast E\nAqdas Me Talwar Ko Lekar Us Ko Bulandi Ata\nFarmayi To Ab Uski Haibat Itni Baat Se Hi Kaafiro’n\nKe Dilo’n Pe Aisi Baithi Ke Aisa Lagta Hai Un Par\nQahr Ki Bijli Giri."},
-    {"id":1094,"section_id":14,"sequence_no":17,"block_type":"poem","pdf_page":136,"printed_page":127,"text":"La Wa Rabbil ‘Arsh Jisko Jo Mila Unse Mila"},
-    {"id":1095,"section_id":14,"sequence_no":18,"block_type":"poem","pdf_page":136,"printed_page":127,"text":"Bat Ti Hai Kaunain Me Ne’mat Rasool Allah Ki"},
-    {"id":1096,"section_id":14,"sequence_no":19,"block_type":"glossary","pdf_page":136,"printed_page":127,"text":"Mushkil Alfaz :-"},
-    {"id":1097,"section_id":14,"sequence_no":20,"block_type":"glossary_item","pdf_page":136,"printed_page":127,"text":"La Wa Rabbil Arsh = Qasam Hai Arsh Ke Rab Ki"},
-    {"id":1098,"section_id":14,"sequence_no":21,"block_type":"explanation","pdf_page":137,"printed_page":128,"text":"Mafhoom :-\nMujhe Arsh Ke Rab Ki Qasam Jis Ko Jo Nemat\nBhi Milti Hai Dar E Rasool Se Hi Milti Hai Dono\nJahan Me Rasoolallah ﷺ Ke Qadmo’n Ka Sadqe Hi\nNematien Banti Ja Rahi Hai."},
-    {"id":1099,"section_id":14,"sequence_no":22,"block_type":"poem","pdf_page":137,"printed_page":128,"text":"Wo Jahannum Me Gaya Jo Un Se Mustaghni Huwa"},
-    {"id":1100,"section_id":14,"sequence_no":23,"block_type":"poem","pdf_page":137,"printed_page":128,"text":"Hai Khaleelullah Ko Haajat Rasool Allah Ki"},
-    {"id":1101,"section_id":14,"sequence_no":24,"block_type":"glossary","pdf_page":137,"printed_page":128,"text":"Mushkil Alfaz :-"},
-    {"id":1102,"section_id":14,"sequence_no":25,"block_type":"glossary_item","pdf_page":137,"printed_page":128,"text":"Mustaghni = Be Niyaz, La Parwa\nKhaleelullah = Hazrat E Ibrahim Alaihissalam\nHajat = Zaroorat"},
-    {"id":1103,"section_id":14,"sequence_no":26,"block_type":"explanation","pdf_page":137,"printed_page":128,"text":"Mafhoom :-\nJo Mere Aaqa ﷺ Se Be Niyaz Aur La Parwa\nHogaya Aur Ye Kaha Ke Humien Ab Unki Zaroorat\nNahi Wo Seedha Jahannum Me Jayega Kyun Ke Baroz\nE Mehshar Hazrath E Ibrahim Alihissalam Ko ,Balke\nSab Ko Hi Zaroorat Hai To Tumhari Kya Auqat Hai."},
-    {"id":1104,"section_id":14,"sequence_no":27,"block_type":"poem","pdf_page":137,"printed_page":128,"text":"Suraj Ulteh Paun Palteh Chaand Ishaare Se Ho"},
-    {"id":1105,"section_id":14,"sequence_no":28,"block_type":"poem","pdf_page":137,"printed_page":128,"text":"Chaak"},
-    {"id":1106,"section_id":14,"sequence_no":29,"block_type":"poem","pdf_page":137,"printed_page":128,"text":"Andhe Najdi Dekh Le Qudrat Rasool Allah Ki"},
-    {"id":1107,"section_id":14,"sequence_no":30,"block_type":"glossary","pdf_page":138,"printed_page":129,"text":"Mushkil Alfaz :-"},
-    {"id":1108,"section_id":14,"sequence_no":31,"block_type":"glossary_item","pdf_page":138,"printed_page":129,"text":"Ulte Paun Palatna = Unhi Qadmo Pe Wapis Hona\nChaak = Do Tukde"},
-    {"id":1109,"section_id":14,"sequence_no":32,"block_type":"explanation","pdf_page":138,"printed_page":129,"text":"Mafhoom :-\nAye Gustakh E Rasool , Andhe Najdi Dekh Isse\nBadh Kar Huzoor ﷺ Ki Qudrat O Taqath Ki Kya\nDaleel Ho Sakti Hai Ke Aap ﷺ Ishaara Farma Dein\nTo Dooba Huwa Suraj Wapis Laut Aata Hai Aur\nChaand Do Tukde Hojata."},
-    {"id":1110,"section_id":14,"sequence_no":33,"block_type":"poem","pdf_page":138,"printed_page":129,"text":"Tujh Se Aur Jannat Se Kya Matlab Wahabi Door"},
-    {"id":1111,"section_id":14,"sequence_no":34,"block_type":"poem","pdf_page":138,"printed_page":129,"text":"Ho"},
-    {"id":1112,"section_id":14,"sequence_no":35,"block_type":"poem","pdf_page":138,"printed_page":129,"text":"Hum Rasool Allah Ke Jannat Rasool Allah Ki"},
-    {"id":1113,"section_id":14,"sequence_no":36,"block_type":"glossary","pdf_page":138,"printed_page":129,"text":"Mushkil Alfaz :-"},
-    {"id":1114,"section_id":14,"sequence_no":37,"block_type":"glossary_item","pdf_page":138,"printed_page":129,"text":"Matlab = Kaam"},
-    {"id":1115,"section_id":14,"sequence_no":38,"block_type":"explanation","pdf_page":138,"printed_page":129,"text":"Mafhoom :-\nAye Azmat E Mustafa ﷺ Ke Munkir,Aye\nGustakh Tujh Se Aur Jannat Se Kya Matlab.Tera Us\nKi Taraf Lau Lagana Bekaar Hai Kyun Ke Jannat To\nUnke Deewano’n Ki Hai Aur Isliye Hum Rasool Allah\nKe Jannat Rasool Allah Ki."},
-    {"id":1116,"section_id":14,"sequence_no":39,"block_type":"poem","pdf_page":139,"printed_page":130,"text":"Zikr Roke Fazl Kaate Naqs Ka Jooyan Rahe"},
-    {"id":1117,"section_id":14,"sequence_no":40,"block_type":"poem","pdf_page":139,"printed_page":130,"text":"Phir Kahe Mardak Ke Hoon Ummat Rasool Allah"},
-    {"id":1118,"section_id":14,"sequence_no":41,"block_type":"poem","pdf_page":139,"printed_page":130,"text":"Ki"},
-    {"id":1119,"section_id":14,"sequence_no":42,"block_type":"glossary","pdf_page":139,"printed_page":130,"text":"Mushkil Alfaz :-"},
-    {"id":1120,"section_id":14,"sequence_no":43,"block_type":"glossary_item","pdf_page":139,"printed_page":130,"text":"Fazl = Fazeelat\nKaate = Kaant Chaat Kare,Fazeelat Ka Inkar Kare\nNaqs = A’ib\nJooyan = Talash Karne Waala\nMardak = Zaleel Kameena"},
-    {"id":1121,"section_id":14,"sequence_no":44,"block_type":"explanation","pdf_page":139,"printed_page":130,"text":"Mafhoom :-\nAye Najdi Tuhe Sharm Nahi Aati\nKe Jinka Kalma Padta Hai Unhi Ke Zikr Se Chidta\nHai,Rokne Ki Koshish Karta Hai,Fazeelato’n Ko\nChupata,A’ib Talash Karne Ki Koshish Karta Hai,Aur\nPhir Kehta Hai Ke Ummati Hoon Rasool Allah Ka Aye\nZaleel Tujhe Sharm Karni Chahiye."},
-    {"id":1122,"section_id":14,"sequence_no":45,"block_type":"poem","pdf_page":139,"printed_page":130,"text":"Najdi Usne Tujh Ko Mohlat Di Ke Is Aalam Me Hai"},
-    {"id":1123,"section_id":14,"sequence_no":46,"block_type":"poem","pdf_page":139,"printed_page":130,"text":"Kaafir O Murtad Pe Bhi Rehmat Rasool Allah Ki"},
-    {"id":1124,"section_id":14,"sequence_no":47,"block_type":"glossary","pdf_page":139,"printed_page":130,"text":"Mushkil Alfaz :-"},
-    {"id":1125,"section_id":14,"sequence_no":48,"block_type":"glossary_item","pdf_page":139,"printed_page":130,"text":"Mohlat = Dheel\nAalam = Jahaan\nKaafir O Murtad = Deen Se Phirne Waala"},
-    {"id":1126,"section_id":14,"sequence_no":49,"block_type":"explanation","pdf_page":140,"printed_page":131,"text":"Mafhoom :-\nSun Najdi! Agar Tu Kahta Hai Ke\nAgar Hum Aise Hain To Allah Apne Mehboob Ke\nGustakhi Ki Wajah Se Apne Azaab Me Mubtila Kyun\nNahi Kar Raha To Sun Allah Ne Apne Mehboob Ke\nSadqe Me Mohlat De Rakhi Hai .Kyunke Duniya Me\nKaafir O Murtad Pe Bhi Huzoor ﷺ Ki Rehmat Baras\nRahi Hai Ke Bade Azaab Se Bache Huwe Hain Aur\nApne Nek Kaamo’n Ki Wajah Se Jo Sirf Duniya Me\nAjar Milne Wala Hai Use Nematien Pa Rahe Hain."},
-    {"id":1127,"section_id":14,"sequence_no":50,"block_type":"poem","pdf_page":140,"printed_page":131,"text":"Hum Bhikaari Wo Kareem Unka Khuda Unse"},
-    {"id":1128,"section_id":14,"sequence_no":51,"block_type":"poem","pdf_page":140,"printed_page":131,"text":"Fuzoo"},
-    {"id":1129,"section_id":14,"sequence_no":52,"block_type":"poem","pdf_page":140,"printed_page":131,"text":"Aur Na Kehna Nahi Aadat Rasool Allah Ki"},
-    {"id":1130,"section_id":14,"sequence_no":53,"block_type":"glossary","pdf_page":140,"printed_page":131,"text":"Mushkil Alfaz :-"},
-    {"id":1131,"section_id":14,"sequence_no":54,"block_type":"glossary_item","pdf_page":140,"printed_page":131,"text":"Fuzoo = Zyada\nNa = Nahi"},
-    {"id":1132,"section_id":14,"sequence_no":55,"block_type":"explanation","pdf_page":140,"printed_page":131,"text":"Mafhoom :-\nAlhamdulillah! Hum Apne Aaqa ﷺ Ke Dar Ke\nBhikaari Hai Aur Humien Apne Aaqa Sab Kuch Dete\nHain Kyun Ke Wo Kareem Hai Aur Unka Khuda Unko\nAta Fermata Hai. Aur Hamare Nabi Ki Shaan Ye Hai\nKe Wo ‘Na’ Nahi Farmate Aur ‘Na Kehna’ Unki Aadat\nHi Nahi Hai."},
-    {"id":1133,"section_id":14,"sequence_no":56,"block_type":"poem","pdf_page":141,"printed_page":132,"text":"Ahle Sunnat Ka Hai Bedaa Paar Ashaabe Huzoor"},
-    {"id":1134,"section_id":14,"sequence_no":57,"block_type":"poem","pdf_page":141,"printed_page":132,"text":"Najm Hai Aur Naaw Hai ‘Itrat Rasool Allah Ki"},
-    {"id":1135,"section_id":14,"sequence_no":58,"block_type":"glossary","pdf_page":141,"printed_page":132,"text":"Mushkil Alfaz :-"},
-    {"id":1136,"section_id":14,"sequence_no":59,"block_type":"glossary_item","pdf_page":141,"printed_page":132,"text":"Ashaab E Huzoor = Huzoor ﷺ Ke Sahaba\nNajm = Sitaare\nNaaw = Kashti\nItrat = Aal"},
-    {"id":1137,"section_id":14,"sequence_no":60,"block_type":"explanation","pdf_page":141,"printed_page":132,"text":"Mafhoom :-\nInshallah Allah Ta’ala Hum Ahle\nSunnath Wa Jama’at Jo Sahaba E Kiram Aur Ahle\nBaith Dono Ko Maanne Waale’unka Ehteram Karne\nWaale Unki Mohabbat Ko Apne Imaan Ki Jaan\nSamajhne Waale, Duniya Aur Aakhirath Me Hamara\nBeda Paar,Hamari Kashti Kinaare Par Pahunch Jayegi\nKyunki Hamare Liye Sahaba E Kiram Sitaare Aur\nAhle Baith E Kiram Kashti Hai."},
-    {"id":1138,"section_id":14,"sequence_no":61,"block_type":"poem","pdf_page":141,"printed_page":132,"text":"Khaak Hokar Ishq Me Aaram Se Sona Mila"},
-    {"id":1139,"section_id":14,"sequence_no":62,"block_type":"poem","pdf_page":141,"printed_page":132,"text":"Jaan Ki Ikseer Hai Ulfat Rasool Allah Ki"},
-    {"id":1140,"section_id":14,"sequence_no":63,"block_type":"glossary","pdf_page":141,"printed_page":132,"text":"Mushkil Alfaz :-"},
-    {"id":1141,"section_id":14,"sequence_no":64,"block_type":"glossary_item","pdf_page":141,"printed_page":132,"text":"Ikseer = Kimiya Jis Se Sona Banta Hai\nUlfat = Mohabbat"},
-    {"id":1142,"section_id":14,"sequence_no":65,"block_type":"explanation","pdf_page":142,"printed_page":133,"text":"Mafhoom :-\nHum Huzoor ﷺ Ke Qadmo’n Ki Khaak Banien\nTo Allah Ta’ala Ne Humien Chain Ki Neend Ata\nFarmayi Is Se Saabit Huwa Ke Aaqa ﷺ Ki Mohabbat\nMitti Ko Sona Banana Waale Kimiya Hai."},
-    {"id":1143,"section_id":14,"sequence_no":66,"block_type":"poem","pdf_page":142,"printed_page":133,"text":"Toot Jayiengey Gunahgaaro’n Ke Fauran Qaid O"},
-    {"id":1144,"section_id":14,"sequence_no":67,"block_type":"poem","pdf_page":142,"printed_page":133,"text":"Band"},
-    {"id":1145,"section_id":14,"sequence_no":68,"block_type":"poem","pdf_page":142,"printed_page":133,"text":"Hashr Ko Khul Jaayegi Taqat Rasool Allah Ki"},
-    {"id":1146,"section_id":14,"sequence_no":69,"block_type":"glossary","pdf_page":142,"printed_page":133,"text":"Mushkil Alfaz :-"},
-    {"id":1147,"section_id":14,"sequence_no":70,"block_type":"glossary_item","pdf_page":142,"printed_page":133,"text":"Qaid O Band = Bediyaan"},
-    {"id":1148,"section_id":14,"sequence_no":71,"block_type":"explanation","pdf_page":142,"printed_page":133,"text":"Mafhoom :-\nQiyamat Ke Din Hamare Aaqa ﷺ\nKi Taqat Ka Andaza Hoga Jab Carodo’n Mujrim Qaid\nO Band Me Daal Kar Jahannum Ki Taraf Le Jaaye Ja\nRahe Hongey To Huzoor ﷺ Ka Ek Sajda Saari\nBediyaan Tod Kar Murimo’n Ko Riha Kara Dega Aur\nJahannum Se Logo’n Ko Nikal Kar Bahar Kare Ga ."},
-    {"id":1149,"section_id":14,"sequence_no":72,"block_type":"poem","pdf_page":142,"printed_page":133,"text":"Ya Rab Ek Sa’at Me Dhool Jayien Siyaahkaro’n"},
-    {"id":1150,"section_id":14,"sequence_no":73,"block_type":"poem","pdf_page":142,"printed_page":133,"text":"Ke Jurm"},
-    {"id":1151,"section_id":14,"sequence_no":74,"block_type":"poem","pdf_page":142,"printed_page":133,"text":"Josh Me Aajaye Ab Rehmat Rasool Allah Ki"},
-    {"id":1152,"section_id":14,"sequence_no":75,"block_type":"glossary","pdf_page":143,"printed_page":134,"text":"Mushkil Alfaz :-"},
-    {"id":1153,"section_id":14,"sequence_no":76,"block_type":"glossary_item","pdf_page":143,"printed_page":134,"text":"Sa’at = Lamha,Ghadi\nDhool Jayien = Saaf Hojayien"},
-    {"id":1154,"section_id":14,"sequence_no":77,"block_type":"explanation","pdf_page":143,"printed_page":134,"text":"Mafhoom :-\nAye Allah,Wo Ghadi Jald Aaye Ke Tere\nMehboob Ki Rehmat Ka Darya Ho Aru Ek Hi Lamhe\nMe Siyaakaro’n K Jurm Aise Dhool Jayien Ke Naam\nO Nishaan Tak Baaqi Na Rahe."},
-    {"id":1155,"section_id":14,"sequence_no":78,"block_type":"poem","pdf_page":143,"printed_page":134,"text":"Hai Gul E Baagh E Qudus Rukhsaar Zebaaye"},
-    {"id":1156,"section_id":14,"sequence_no":79,"block_type":"poem","pdf_page":143,"printed_page":134,"text":"Huzoor"},
-    {"id":1157,"section_id":14,"sequence_no":80,"block_type":"poem","pdf_page":143,"printed_page":134,"text":"Sarwe Gulzaare Qidam Qaamat Rasool Allah\nMushkil Alfz :-\nGul E Baagh E Qudus = Taqaddus (Ilahi) Ke Baagh Ke\nPhool\nRukhsaar Zebaaye = Khoobsuat Gaal\nSarwe Gulzaare Qidam = Qadeem (Sifa’at Eilahi Ka\nJalwa)\nQamat = Qad Anwar"},
-    {"id":1158,"section_id":14,"sequence_no":81,"block_type":"explanation","pdf_page":143,"printed_page":134,"text":"Mafhoom :-\nMere Aaqa ﷺ Ka Chehra Anwar\nPakeezgi Ki Azemusshan Gulistaan Ka Chamkta\nHuwa Tar O Taaza Phool Hai Aur Aap Ka Qad E\nAnwar Qadeem Ke Haseen Baagh Ka Sarw Hai."},
-    {"id":1159,"section_id":14,"sequence_no":82,"block_type":"poem","pdf_page":144,"printed_page":135,"text":"Aye Raza Khud Sahib E Quraan Hai Maddah E"},
-    {"id":1160,"section_id":14,"sequence_no":83,"block_type":"poem","pdf_page":144,"printed_page":135,"text":"Huzoor"},
-    {"id":1161,"section_id":14,"sequence_no":84,"block_type":"poem","pdf_page":144,"printed_page":135,"text":"Tujh Se Kab Mumkin Hai Midhat Rasool Allah Ki"},
-    {"id":1162,"section_id":14,"sequence_no":85,"block_type":"glossary","pdf_page":144,"printed_page":135,"text":"Mushkil Alfaz :-"},
-    {"id":1163,"section_id":14,"sequence_no":86,"block_type":"glossary_item","pdf_page":144,"printed_page":135,"text":"Sahib E Quraan = Khuda Ta’ala\nMaddah = Tareef Karne Waala\nMidhat = Tareef"},
-    {"id":1164,"section_id":14,"sequence_no":87,"block_type":"explanation","pdf_page":144,"printed_page":135,"text":"Mafhoom :-\nAye Raza Tu Jitni Bhi Apne Aaqa Ki Tareef\nKarega Kama Haqquhu Nahi Kar Sakega Kyun Ke\nJabunka Parwardigar Khud Unki Tareef Karne Waala\nHai."}
+    {
+      "id": 1078,
+      "section_id": 14,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "(14)"
+    },
+    {
+      "id": 1079,
+      "section_id": 14,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Arsh E Haq Hai Masnad E Rifa’t Rasool Allah Ki"
+    },
+    {
+      "id": 1080,
+      "section_id": 14,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Dekhni Hai Hashr Me Izzat Rasool Allah Ki"
+    },
+    {
+      "id": 1081,
+      "section_id": 14,
+      "sequence_no": 4,
+      "block_type": "glossary",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1082,
+      "section_id": 14,
+      "sequence_no": 5,
+      "block_type": "glossary_item",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Masnad = Baithne Ki Jaga\nRifa’t = Bulandi\nIzzat = Maqam O Martaba"
+    },
+    {
+      "id": 1083,
+      "section_id": 14,
+      "sequence_no": 6,
+      "block_type": "explanation",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Mafhoom :-\nHum Sab Ne Jo Allah Ke Mehboob\nﷺ Ki Shaan Duniya Me Padi Aur Hum Maanne\nWaale Hogaye Aur Munkir Padh Kar Bhi Inkaar Kar\nGaye Apni Aankho’n Se Dekhni Hai Ke Khuda Ke\nArsh E Mo’alla Par Huzoor Tashreef Farma Hai."
+    },
+    {
+      "id": 1084,
+      "section_id": 14,
+      "sequence_no": 7,
+      "block_type": "poem",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Qabr Me Lehraayenge Ta Hashr Chashme Noor Ke"
+    },
+    {
+      "id": 1085,
+      "section_id": 14,
+      "sequence_no": 8,
+      "block_type": "poem",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Jalwa Farma Hogi Jab Tala’t Rasool Allah Ki"
+    },
+    {
+      "id": 1086,
+      "section_id": 14,
+      "sequence_no": 9,
+      "block_type": "glossary",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1087,
+      "section_id": 14,
+      "sequence_no": 10,
+      "block_type": "glossary_item",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Lehrana = Jhoolne,Jaari Hona\nTal’at = Chehra Noorani,Surat"
+    },
+    {
+      "id": 1088,
+      "section_id": 14,
+      "sequence_no": 11,
+      "block_type": "explanation",
+      "pdf_page": 135,
+      "printed_page": 126,
+      "text": "Mafhoom :-\nQabr Me Aashiqane Mustafa ﷺ\nKe Liye Huzoor ﷺ Ki Aamad Par Aap Ke Chehre\nAqdas Se Noor Ke Aise Jalwe Uthengey Jhando’n Ki\nTarah Momin Ki Qabr Ta Qiyamat Lehraate\nRahengey."
+    },
+    {
+      "id": 1089,
+      "section_id": 14,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 136,
+      "printed_page": 127,
+      "text": "Kaafiro’n Par Tegh Waala Se Giri Barq E Gazab"
+    },
+    {
+      "id": 1090,
+      "section_id": 14,
+      "sequence_no": 13,
+      "block_type": "poem",
+      "pdf_page": 136,
+      "printed_page": 127,
+      "text": "Abr Aa saa Cha Gayi Haibat Rasool Allah Ki"
+    },
+    {
+      "id": 1091,
+      "section_id": 14,
+      "sequence_no": 14,
+      "block_type": "glossary",
+      "pdf_page": 136,
+      "printed_page": 127,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1092,
+      "section_id": 14,
+      "sequence_no": 15,
+      "block_type": "glossary_item",
+      "pdf_page": 136,
+      "printed_page": 127,
+      "text": "Taigh Waala = Buland Talwar\nBarq E Ghazab = Qahar Ki Bijli\nAbr Aasaa = Baadal Ki Tarah"
+    },
+    {
+      "id": 1093,
+      "section_id": 14,
+      "sequence_no": 16,
+      "block_type": "explanation",
+      "pdf_page": 136,
+      "printed_page": 127,
+      "text": "Mafhoom :-\nMere Aaqa ﷺ Ne Jab Apne Dast E\nAqdas Me Talwar Ko Lekar Us Ko Bulandi Ata\nFarmayi To Ab Uski Haibat Itni Baat Se Hi Kaafiro’n\nKe Dilo’n Pe Aisi Baithi Ke Aisa Lagta Hai Un Par\nQahr Ki Bijli Giri."
+    },
+    {
+      "id": 1094,
+      "section_id": 14,
+      "sequence_no": 17,
+      "block_type": "poem",
+      "pdf_page": 136,
+      "printed_page": 127,
+      "text": "La Wa Rabbil ‘Arsh Jisko Jo Mila Unse Mila"
+    },
+    {
+      "id": 1095,
+      "section_id": 14,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 136,
+      "printed_page": 127,
+      "text": "Bat Ti Hai Kaunain Me Ne’mat Rasool Allah Ki"
+    },
+    {
+      "id": 1096,
+      "section_id": 14,
+      "sequence_no": 19,
+      "block_type": "glossary",
+      "pdf_page": 136,
+      "printed_page": 127,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1097,
+      "section_id": 14,
+      "sequence_no": 20,
+      "block_type": "glossary_item",
+      "pdf_page": 136,
+      "printed_page": 127,
+      "text": "La Wa Rabbil Arsh = Qasam Hai Arsh Ke Rab Ki"
+    },
+    {
+      "id": 1098,
+      "section_id": 14,
+      "sequence_no": 21,
+      "block_type": "explanation",
+      "pdf_page": 137,
+      "printed_page": 128,
+      "text": "Mafhoom :-\nMujhe Arsh Ke Rab Ki Qasam Jis Ko Jo Nemat\nBhi Milti Hai Dar E Rasool Se Hi Milti Hai Dono\nJahan Me Rasoolallah ﷺ Ke Qadmo’n Ka Sadqe Hi\nNematien Banti Ja Rahi Hai."
+    },
+    {
+      "id": 1099,
+      "section_id": 14,
+      "sequence_no": 22,
+      "block_type": "poem",
+      "pdf_page": 137,
+      "printed_page": 128,
+      "text": "Wo Jahannum Me Gaya Jo Un Se Mustaghni Huwa"
+    },
+    {
+      "id": 1100,
+      "section_id": 14,
+      "sequence_no": 23,
+      "block_type": "poem",
+      "pdf_page": 137,
+      "printed_page": 128,
+      "text": "Hai Khaleelullah Ko Haajat Rasool Allah Ki"
+    },
+    {
+      "id": 1101,
+      "section_id": 14,
+      "sequence_no": 24,
+      "block_type": "glossary",
+      "pdf_page": 137,
+      "printed_page": 128,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1102,
+      "section_id": 14,
+      "sequence_no": 25,
+      "block_type": "glossary_item",
+      "pdf_page": 137,
+      "printed_page": 128,
+      "text": "Mustaghni = Be Niyaz, La Parwa\nKhaleelullah = Hazrat E Ibrahim Alaihissalam\nHajat = Zaroorat"
+    },
+    {
+      "id": 1103,
+      "section_id": 14,
+      "sequence_no": 26,
+      "block_type": "explanation",
+      "pdf_page": 137,
+      "printed_page": 128,
+      "text": "Mafhoom :-\nJo Mere Aaqa ﷺ Se Be Niyaz Aur La Parwa\nHogaya Aur Ye Kaha Ke Humien Ab Unki Zaroorat\nNahi Wo Seedha Jahannum Me Jayega Kyun Ke Baroz\nE Mehshar Hazrath E Ibrahim Alihissalam Ko ,Balke\nSab Ko Hi Zaroorat Hai To Tumhari Kya Auqat Hai."
+    },
+    {
+      "id": 1104,
+      "section_id": 14,
+      "sequence_no": 27,
+      "block_type": "poem",
+      "pdf_page": 137,
+      "printed_page": 128,
+      "text": "Suraj Ulteh Paun Palteh Chaand Ishaare Se Ho"
+    },
+    {
+      "id": 1105,
+      "section_id": 14,
+      "sequence_no": 28,
+      "block_type": "poem",
+      "pdf_page": 137,
+      "printed_page": 128,
+      "text": "Chaak"
+    },
+    {
+      "id": 1106,
+      "section_id": 14,
+      "sequence_no": 29,
+      "block_type": "poem",
+      "pdf_page": 137,
+      "printed_page": 128,
+      "text": "Andhe Najdi Dekh Le Qudrat Rasool Allah Ki"
+    },
+    {
+      "id": 1107,
+      "section_id": 14,
+      "sequence_no": 30,
+      "block_type": "glossary",
+      "pdf_page": 138,
+      "printed_page": 129,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1108,
+      "section_id": 14,
+      "sequence_no": 31,
+      "block_type": "glossary_item",
+      "pdf_page": 138,
+      "printed_page": 129,
+      "text": "Ulte Paun Palatna = Unhi Qadmo Pe Wapis Hona\nChaak = Do Tukde"
+    },
+    {
+      "id": 1109,
+      "section_id": 14,
+      "sequence_no": 32,
+      "block_type": "explanation",
+      "pdf_page": 138,
+      "printed_page": 129,
+      "text": "Mafhoom :-\nAye Gustakh E Rasool , Andhe Najdi Dekh Isse\nBadh Kar Huzoor ﷺ Ki Qudrat O Taqath Ki Kya\nDaleel Ho Sakti Hai Ke Aap ﷺ Ishaara Farma Dein\nTo Dooba Huwa Suraj Wapis Laut Aata Hai Aur\nChaand Do Tukde Hojata."
+    },
+    {
+      "id": 1110,
+      "section_id": 14,
+      "sequence_no": 33,
+      "block_type": "poem",
+      "pdf_page": 138,
+      "printed_page": 129,
+      "text": "Tujh Se Aur Jannat Se Kya Matlab Wahabi Door"
+    },
+    {
+      "id": 1111,
+      "section_id": 14,
+      "sequence_no": 34,
+      "block_type": "poem",
+      "pdf_page": 138,
+      "printed_page": 129,
+      "text": "Ho"
+    },
+    {
+      "id": 1112,
+      "section_id": 14,
+      "sequence_no": 35,
+      "block_type": "poem",
+      "pdf_page": 138,
+      "printed_page": 129,
+      "text": "Hum Rasool Allah Ke Jannat Rasool Allah Ki"
+    },
+    {
+      "id": 1113,
+      "section_id": 14,
+      "sequence_no": 36,
+      "block_type": "glossary",
+      "pdf_page": 138,
+      "printed_page": 129,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1114,
+      "section_id": 14,
+      "sequence_no": 37,
+      "block_type": "glossary_item",
+      "pdf_page": 138,
+      "printed_page": 129,
+      "text": "Matlab = Kaam"
+    },
+    {
+      "id": 1115,
+      "section_id": 14,
+      "sequence_no": 38,
+      "block_type": "explanation",
+      "pdf_page": 138,
+      "printed_page": 129,
+      "text": "Mafhoom :-\nAye Azmat E Mustafa ﷺ Ke Munkir,Aye\nGustakh Tujh Se Aur Jannat Se Kya Matlab.Tera Us\nKi Taraf Lau Lagana Bekaar Hai Kyun Ke Jannat To\nUnke Deewano’n Ki Hai Aur Isliye Hum Rasool Allah\nKe Jannat Rasool Allah Ki."
+    },
+    {
+      "id": 1116,
+      "section_id": 14,
+      "sequence_no": 39,
+      "block_type": "poem",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Zikr Roke Fazl Kaate Naqs Ka Jooyan Rahe"
+    },
+    {
+      "id": 1117,
+      "section_id": 14,
+      "sequence_no": 40,
+      "block_type": "poem",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Phir Kahe Mardak Ke Hoon Ummat Rasool Allah"
+    },
+    {
+      "id": 1118,
+      "section_id": 14,
+      "sequence_no": 41,
+      "block_type": "poem",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Ki"
+    },
+    {
+      "id": 1119,
+      "section_id": 14,
+      "sequence_no": 42,
+      "block_type": "glossary",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1120,
+      "section_id": 14,
+      "sequence_no": 43,
+      "block_type": "glossary_item",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Fazl = Fazeelat\nKaate = Kaant Chaat Kare,Fazeelat Ka Inkar Kare\nNaqs = A’ib\nJooyan = Talash Karne Waala\nMardak = Zaleel Kameena"
+    },
+    {
+      "id": 1121,
+      "section_id": 14,
+      "sequence_no": 44,
+      "block_type": "explanation",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Mafhoom :-\nAye Najdi Tuhe Sharm Nahi Aati\nKe Jinka Kalma Padta Hai Unhi Ke Zikr Se Chidta\nHai,Rokne Ki Koshish Karta Hai,Fazeelato’n Ko\nChupata,A’ib Talash Karne Ki Koshish Karta Hai,Aur\nPhir Kehta Hai Ke Ummati Hoon Rasool Allah Ka Aye\nZaleel Tujhe Sharm Karni Chahiye."
+    },
+    {
+      "id": 1122,
+      "section_id": 14,
+      "sequence_no": 45,
+      "block_type": "poem",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Najdi Usne Tujh Ko Mohlat Di Ke Is Aalam Me Hai"
+    },
+    {
+      "id": 1123,
+      "section_id": 14,
+      "sequence_no": 46,
+      "block_type": "poem",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Kaafir O Murtad Pe Bhi Rehmat Rasool Allah Ki"
+    },
+    {
+      "id": 1124,
+      "section_id": 14,
+      "sequence_no": 47,
+      "block_type": "glossary",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1125,
+      "section_id": 14,
+      "sequence_no": 48,
+      "block_type": "glossary_item",
+      "pdf_page": 139,
+      "printed_page": 130,
+      "text": "Mohlat = Dheel\nAalam = Jahaan\nKaafir O Murtad = Deen Se Phirne Waala"
+    },
+    {
+      "id": 1126,
+      "section_id": 14,
+      "sequence_no": 49,
+      "block_type": "explanation",
+      "pdf_page": 140,
+      "printed_page": 131,
+      "text": "Mafhoom :-\nSun Najdi! Agar Tu Kahta Hai Ke\nAgar Hum Aise Hain To Allah Apne Mehboob Ke\nGustakhi Ki Wajah Se Apne Azaab Me Mubtila Kyun\nNahi Kar Raha To Sun Allah Ne Apne Mehboob Ke\nSadqe Me Mohlat De Rakhi Hai .Kyunke Duniya Me\nKaafir O Murtad Pe Bhi Huzoor ﷺ Ki Rehmat Baras\nRahi Hai Ke Bade Azaab Se Bache Huwe Hain Aur\nApne Nek Kaamo’n Ki Wajah Se Jo Sirf Duniya Me\nAjar Milne Wala Hai Use Nematien Pa Rahe Hain."
+    },
+    {
+      "id": 1127,
+      "section_id": 14,
+      "sequence_no": 50,
+      "block_type": "poem",
+      "pdf_page": 140,
+      "printed_page": 131,
+      "text": "Hum Bhikaari Wo Kareem Unka Khuda Unse"
+    },
+    {
+      "id": 1128,
+      "section_id": 14,
+      "sequence_no": 51,
+      "block_type": "poem",
+      "pdf_page": 140,
+      "printed_page": 131,
+      "text": "Fuzoo"
+    },
+    {
+      "id": 1129,
+      "section_id": 14,
+      "sequence_no": 52,
+      "block_type": "poem",
+      "pdf_page": 140,
+      "printed_page": 131,
+      "text": "Aur Na Kehna Nahi Aadat Rasool Allah Ki"
+    },
+    {
+      "id": 1130,
+      "section_id": 14,
+      "sequence_no": 53,
+      "block_type": "glossary",
+      "pdf_page": 140,
+      "printed_page": 131,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1131,
+      "section_id": 14,
+      "sequence_no": 54,
+      "block_type": "glossary_item",
+      "pdf_page": 140,
+      "printed_page": 131,
+      "text": "Fuzoo = Zyada\nNa = Nahi"
+    },
+    {
+      "id": 1132,
+      "section_id": 14,
+      "sequence_no": 55,
+      "block_type": "explanation",
+      "pdf_page": 140,
+      "printed_page": 131,
+      "text": "Mafhoom :-\nAlhamdulillah! Hum Apne Aaqa ﷺ Ke Dar Ke\nBhikaari Hai Aur Humien Apne Aaqa Sab Kuch Dete\nHain Kyun Ke Wo Kareem Hai Aur Unka Khuda Unko\nAta Fermata Hai. Aur Hamare Nabi Ki Shaan Ye Hai\nKe Wo ‘Na’ Nahi Farmate Aur ‘Na Kehna’ Unki Aadat\nHi Nahi Hai."
+    },
+    {
+      "id": 1133,
+      "section_id": 14,
+      "sequence_no": 56,
+      "block_type": "poem",
+      "pdf_page": 141,
+      "printed_page": 132,
+      "text": "Ahle Sunnat Ka Hai Bedaa Paar Ashaabe Huzoor"
+    },
+    {
+      "id": 1134,
+      "section_id": 14,
+      "sequence_no": 57,
+      "block_type": "poem",
+      "pdf_page": 141,
+      "printed_page": 132,
+      "text": "Najm Hai Aur Naaw Hai ‘Itrat Rasool Allah Ki"
+    },
+    {
+      "id": 1135,
+      "section_id": 14,
+      "sequence_no": 58,
+      "block_type": "glossary",
+      "pdf_page": 141,
+      "printed_page": 132,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1136,
+      "section_id": 14,
+      "sequence_no": 59,
+      "block_type": "glossary_item",
+      "pdf_page": 141,
+      "printed_page": 132,
+      "text": "Ashaab E Huzoor = Huzoor ﷺ Ke Sahaba\nNajm = Sitaare\nNaaw = Kashti\nItrat = Aal"
+    },
+    {
+      "id": 1137,
+      "section_id": 14,
+      "sequence_no": 60,
+      "block_type": "explanation",
+      "pdf_page": 141,
+      "printed_page": 132,
+      "text": "Mafhoom :-\nInshallah Allah Ta’ala Hum Ahle\nSunnath Wa Jama’at Jo Sahaba E Kiram Aur Ahle\nBaith Dono Ko Maanne Waale’unka Ehteram Karne\nWaale Unki Mohabbat Ko Apne Imaan Ki Jaan\nSamajhne Waale, Duniya Aur Aakhirath Me Hamara\nBeda Paar,Hamari Kashti Kinaare Par Pahunch Jayegi\nKyunki Hamare Liye Sahaba E Kiram Sitaare Aur\nAhle Baith E Kiram Kashti Hai."
+    },
+    {
+      "id": 1138,
+      "section_id": 14,
+      "sequence_no": 61,
+      "block_type": "poem",
+      "pdf_page": 141,
+      "printed_page": 132,
+      "text": "Khaak Hokar Ishq Me Aaram Se Sona Mila"
+    },
+    {
+      "id": 1139,
+      "section_id": 14,
+      "sequence_no": 62,
+      "block_type": "poem",
+      "pdf_page": 141,
+      "printed_page": 132,
+      "text": "Jaan Ki Ikseer Hai Ulfat Rasool Allah Ki"
+    },
+    {
+      "id": 1140,
+      "section_id": 14,
+      "sequence_no": 63,
+      "block_type": "glossary",
+      "pdf_page": 141,
+      "printed_page": 132,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1141,
+      "section_id": 14,
+      "sequence_no": 64,
+      "block_type": "glossary_item",
+      "pdf_page": 141,
+      "printed_page": 132,
+      "text": "Ikseer = Kimiya Jis Se Sona Banta Hai\nUlfat = Mohabbat"
+    },
+    {
+      "id": 1142,
+      "section_id": 14,
+      "sequence_no": 65,
+      "block_type": "explanation",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Mafhoom :-\nHum Huzoor ﷺ Ke Qadmo’n Ki Khaak Banien\nTo Allah Ta’ala Ne Humien Chain Ki Neend Ata\nFarmayi Is Se Saabit Huwa Ke Aaqa ﷺ Ki Mohabbat\nMitti Ko Sona Banana Waale Kimiya Hai."
+    },
+    {
+      "id": 1143,
+      "section_id": 14,
+      "sequence_no": 66,
+      "block_type": "poem",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Toot Jayiengey Gunahgaaro’n Ke Fauran Qaid O"
+    },
+    {
+      "id": 1144,
+      "section_id": 14,
+      "sequence_no": 67,
+      "block_type": "poem",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Band"
+    },
+    {
+      "id": 1145,
+      "section_id": 14,
+      "sequence_no": 68,
+      "block_type": "poem",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Hashr Ko Khul Jaayegi Taqat Rasool Allah Ki"
+    },
+    {
+      "id": 1146,
+      "section_id": 14,
+      "sequence_no": 69,
+      "block_type": "glossary",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1147,
+      "section_id": 14,
+      "sequence_no": 70,
+      "block_type": "glossary_item",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Qaid O Band = Bediyaan"
+    },
+    {
+      "id": 1148,
+      "section_id": 14,
+      "sequence_no": 71,
+      "block_type": "explanation",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Mafhoom :-\nQiyamat Ke Din Hamare Aaqa ﷺ\nKi Taqat Ka Andaza Hoga Jab Carodo’n Mujrim Qaid\nO Band Me Daal Kar Jahannum Ki Taraf Le Jaaye Ja\nRahe Hongey To Huzoor ﷺ Ka Ek Sajda Saari\nBediyaan Tod Kar Murimo’n Ko Riha Kara Dega Aur\nJahannum Se Logo’n Ko Nikal Kar Bahar Kare Ga ."
+    },
+    {
+      "id": 1149,
+      "section_id": 14,
+      "sequence_no": 72,
+      "block_type": "poem",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Ya Rab Ek Sa’at Me Dhool Jayien Siyaahkaro’n"
+    },
+    {
+      "id": 1150,
+      "section_id": 14,
+      "sequence_no": 73,
+      "block_type": "poem",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Ke Jurm"
+    },
+    {
+      "id": 1151,
+      "section_id": 14,
+      "sequence_no": 74,
+      "block_type": "poem",
+      "pdf_page": 142,
+      "printed_page": 133,
+      "text": "Josh Me Aajaye Ab Rehmat Rasool Allah Ki"
+    },
+    {
+      "id": 1152,
+      "section_id": 14,
+      "sequence_no": 75,
+      "block_type": "glossary",
+      "pdf_page": 143,
+      "printed_page": 134,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1153,
+      "section_id": 14,
+      "sequence_no": 76,
+      "block_type": "glossary_item",
+      "pdf_page": 143,
+      "printed_page": 134,
+      "text": "Sa’at = Lamha,Ghadi\nDhool Jayien = Saaf Hojayien"
+    },
+    {
+      "id": 1154,
+      "section_id": 14,
+      "sequence_no": 77,
+      "block_type": "explanation",
+      "pdf_page": 143,
+      "printed_page": 134,
+      "text": "Mafhoom :-\nAye Allah,Wo Ghadi Jald Aaye Ke Tere\nMehboob Ki Rehmat Ka Darya Ho Aru Ek Hi Lamhe\nMe Siyaakaro’n K Jurm Aise Dhool Jayien Ke Naam\nO Nishaan Tak Baaqi Na Rahe."
+    },
+    {
+      "id": 1155,
+      "section_id": 14,
+      "sequence_no": 78,
+      "block_type": "poem",
+      "pdf_page": 143,
+      "printed_page": 134,
+      "text": "Hai Gul E Baagh E Qudus Rukhsaar Zebaaye"
+    },
+    {
+      "id": 1156,
+      "section_id": 14,
+      "sequence_no": 79,
+      "block_type": "poem",
+      "pdf_page": 143,
+      "printed_page": 134,
+      "text": "Huzoor"
+    },
+    {
+      "id": 1157,
+      "section_id": 14,
+      "sequence_no": 80,
+      "block_type": "poem",
+      "pdf_page": 143,
+      "printed_page": 134,
+      "text": "Sarwe Gulzaare Qidam Qaamat Rasool Allah\nMushkil Alfz :-\nGul E Baagh E Qudus = Taqaddus (Ilahi) Ke Baagh Ke\nPhool\nRukhsaar Zebaaye = Khoobsuat Gaal\nSarwe Gulzaare Qidam = Qadeem (Sifa’at Eilahi Ka\nJalwa)\nQamat = Qad Anwar"
+    },
+    {
+      "id": 1158,
+      "section_id": 14,
+      "sequence_no": 81,
+      "block_type": "explanation",
+      "pdf_page": 143,
+      "printed_page": 134,
+      "text": "Mafhoom :-\nMere Aaqa ﷺ Ka Chehra Anwar\nPakeezgi Ki Azemusshan Gulistaan Ka Chamkta\nHuwa Tar O Taaza Phool Hai Aur Aap Ka Qad E\nAnwar Qadeem Ke Haseen Baagh Ka Sarw Hai."
+    },
+    {
+      "id": 1159,
+      "section_id": 14,
+      "sequence_no": 82,
+      "block_type": "poem",
+      "pdf_page": 144,
+      "printed_page": 135,
+      "text": "Aye Raza Khud Sahib E Quraan Hai Maddah E"
+    },
+    {
+      "id": 1160,
+      "section_id": 14,
+      "sequence_no": 83,
+      "block_type": "poem",
+      "pdf_page": 144,
+      "printed_page": 135,
+      "text": "Huzoor"
+    },
+    {
+      "id": 1161,
+      "section_id": 14,
+      "sequence_no": 84,
+      "block_type": "poem",
+      "pdf_page": 144,
+      "printed_page": 135,
+      "text": "Tujh Se Kab Mumkin Hai Midhat Rasool Allah Ki"
+    },
+    {
+      "id": 1162,
+      "section_id": 14,
+      "sequence_no": 85,
+      "block_type": "glossary",
+      "pdf_page": 144,
+      "printed_page": 135,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1163,
+      "section_id": 14,
+      "sequence_no": 86,
+      "block_type": "glossary_item",
+      "pdf_page": 144,
+      "printed_page": 135,
+      "text": "Sahib E Quraan = Khuda Ta’ala\nMaddah = Tareef Karne Waala\nMidhat = Tareef"
+    },
+    {
+      "id": 1164,
+      "section_id": 14,
+      "sequence_no": 87,
+      "block_type": "explanation",
+      "pdf_page": 144,
+      "printed_page": 135,
+      "text": "Mafhoom :-\nAye Raza Tu Jitni Bhi Apne Aaqa Ki Tareef\nKarega Kama Haqquhu Nahi Kar Sakega Kyun Ke\nJabunka Parwardigar Khud Unki Tareef Karne Waala\nHai."
+    }
   ]
 }

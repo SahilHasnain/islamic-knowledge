@@ -19,120 +19,1040 @@
     "pdf_page": 8
   },
   "blocks": [
-    {"id":1733,"section_id":21,"sequence_no":1,"block_type":"heading","pdf_page":215,"printed_page":206,"text":"(21)"},
-    {"id":1734,"section_id":21,"sequence_no":2,"block_type":"poem","pdf_page":215,"printed_page":206,"text":"Wahi Rab Hai Jisne Tujhko Hamatan Karam"},
-    {"id":1735,"section_id":21,"sequence_no":3,"block_type":"poem","pdf_page":215,"printed_page":206,"text":"Banaya"},
-    {"id":1736,"section_id":21,"sequence_no":4,"block_type":"poem","pdf_page":215,"printed_page":206,"text":"Humien Bheek Maangne Ko Tera Aastaan"},
-    {"id":1737,"section_id":21,"sequence_no":5,"block_type":"poem","pdf_page":215,"printed_page":206,"text":"Bataya"},
-    {"id":1738,"section_id":21,"sequence_no":6,"block_type":"poem","pdf_page":215,"printed_page":206,"text":"Tujhe Hamd Hai Khudaya"},
-    {"id":1739,"section_id":21,"sequence_no":7,"block_type":"glossary","pdf_page":215,"printed_page":206,"text":"Mushkil Alfaz :-"},
-    {"id":1740,"section_id":21,"sequence_no":8,"block_type":"glossary_item","pdf_page":215,"printed_page":206,"text":"Hamatan = Mukammal Taur Par\nAastaan = Choukat\nHamd = Tareef"},
-    {"id":1741,"section_id":21,"sequence_no":9,"block_type":"explanation","pdf_page":215,"printed_page":206,"text":"Mafhoom :-\nAye Hamare Aaqa ﷺ Hamara Parwardigar Bas\nWahi Akela Rab Hai Jis Ne Aap Ko Sarapa Karam Aur\nBakhish O Ata Banaya Hai Aur Us Ne Humien Us\nKaram,Bakhsish Ki Bheek Maangne Ke Liye Aap Ki\nBaargah Ka Raasta Dikhaya Hai. Aye Allah Hamd Ke\nLaayiq To Sirf Teri Hi Zaat Hai."},
-    {"id":1742,"section_id":21,"sequence_no":10,"block_type":"poem","pdf_page":216,"printed_page":207,"text":"Tumhin Haakim E Baraayaa Tumhin Qaasim E"},
-    {"id":1743,"section_id":21,"sequence_no":11,"block_type":"poem","pdf_page":216,"printed_page":207,"text":"‘Ataaya"},
-    {"id":1744,"section_id":21,"sequence_no":12,"block_type":"poem","pdf_page":216,"printed_page":207,"text":"Tumhin Daaf’ E Balaaya Tumhin Shaaf’ E"},
-    {"id":1745,"section_id":21,"sequence_no":13,"block_type":"poem","pdf_page":216,"printed_page":207,"text":"Khataaya"},
-    {"id":1746,"section_id":21,"sequence_no":14,"block_type":"poem","pdf_page":216,"printed_page":207,"text":"Koi Tum Sa Kaun Aaya"},
-    {"id":1747,"section_id":21,"sequence_no":15,"block_type":"glossary","pdf_page":216,"printed_page":207,"text":"Muhskil Alfaz :-"},
-    {"id":1748,"section_id":21,"sequence_no":16,"block_type":"glossary_item","pdf_page":216,"printed_page":207,"text":"Baraaya = Makhlooq, Jahaan\nQaasim = Taqseem Karne Waala\n‘Ataaya = Ata Karne Waala\nDaaf’e = Door Karne Waala\nBalaaya = Balaiyyat,Museebatien\nShaaf’e = Shifa’at Karne Waala\nKhataaya = Gunah\nTum Sa = Tumhare Jaisa"},
-    {"id":1749,"section_id":21,"sequence_no":17,"block_type":"explanation","pdf_page":216,"printed_page":207,"text":"Mafhoom :-\nAye Mere Pyare Aaqa ﷺ Allah Ta’ala Ne Aap\nHi Ko Tamaam Jahaano’n Ka Haakim Banaya Hai .\nAap ﷺ Hi Allah Pak Ki Tamam Ne’mato’n Ko\nTaqseem Farmate Hain.Allah Ta’ala Ke Hukm Se Aap\nHi Mushkilo’n Ko Taalne Waale Hai. Aap Khatao’n\nKo Darguzar Karne Waale Aur Ummat Ke Gunaho’n\nKo Apni Shafa’at Ke Noor Se Mitaane Waale Hain.\nAye Mere Aaqa ﷺ Aap To Be Misl O Be Misaal\n,Lajwab Hai Aap Jaisa Koi Aaya Hain Na Aayega."},
-    {"id":1750,"section_id":21,"sequence_no":18,"block_type":"poem","pdf_page":217,"printed_page":208,"text":"Woh Kunwaari Pak Maryam Woh Nafakhtofeeh Ka"},
-    {"id":1751,"section_id":21,"sequence_no":19,"block_type":"poem","pdf_page":217,"printed_page":208,"text":"Dam"},
-    {"id":1752,"section_id":21,"sequence_no":20,"block_type":"poem","pdf_page":217,"printed_page":208,"text":"Hai Ajab Nishaan E Azam Magar Aamina Ka Jaaya"},
-    {"id":1753,"section_id":21,"sequence_no":21,"block_type":"poem","pdf_page":217,"printed_page":208,"text":"Wohi Sab Se Afzal Aaya"},
-    {"id":1754,"section_id":21,"sequence_no":22,"block_type":"glossary","pdf_page":217,"printed_page":208,"text":"Mushkil Alfaz :-"},
-    {"id":1755,"section_id":21,"sequence_no":23,"block_type":"glossary_item","pdf_page":217,"printed_page":208,"text":"Kunwaari = Ghair Shaadi Shuda\nMaryam = Isa Aliahissalam Ki Maa\nNafakhtofeeh = Main Ne Us Me Phoonka\nDam = Phoonk\nAjab = Hairan Kun\nAzam = Sab Se Bada\nJaaya = Jana Huwa, Beta"},
-    {"id":1756,"section_id":21,"sequence_no":24,"block_type":"explanation","pdf_page":217,"printed_page":208,"text":"Mafhoom :-\nBeshak Hazrat E Isa Alaihissalam\nKa Hazrath E Mariyam Sallamulla Alaiah Ke Pet Me\nBaghair Baap Ke Sirf Phoonk Ke Zariya Paida Ho\nJaana Badi Kamal O Hairan Kun Hai Aur Ye Allah\nTa’ala Ki Badi Nishaani Tehri Magar Sayyada Amina\nKa Laal Sayyidul Ambiya Ki Paidaish Bhi Koi Kam\nNahi, Ke Bade Bade Hairat Angez Waqiyaat Kasrat Ke\nSaath Zikr Kiye Gaye Hain.Is Se Pata Chalta Hai Ke\nHamare Aaqa ﷺ Sab Se Badi Allah Ki Nishaani Hai."},
-    {"id":1757,"section_id":21,"sequence_no":25,"block_type":"poem","pdf_page":218,"printed_page":209,"text":"Yahi Bole Sidra Waale Chaman E Jahaan Ke"},
-    {"id":1758,"section_id":21,"sequence_no":26,"block_type":"poem","pdf_page":218,"printed_page":209,"text":"Thaale"},
-    {"id":1759,"section_id":21,"sequence_no":27,"block_type":"poem","pdf_page":218,"printed_page":209,"text":"Sabhi Maine Chaan Dhaale Tere Paaye Ka Na"},
-    {"id":1760,"section_id":21,"sequence_no":28,"block_type":"poem","pdf_page":218,"printed_page":209,"text":"Paaya"},
-    {"id":1761,"section_id":21,"sequence_no":29,"block_type":"poem","pdf_page":218,"printed_page":209,"text":"Tujhe Yak Ne Yak Banaya"},
-    {"id":1762,"section_id":21,"sequence_no":30,"block_type":"glossary","pdf_page":218,"printed_page":209,"text":"Mushkil Alfaz :-"},
-    {"id":1763,"section_id":21,"sequence_no":31,"block_type":"glossary_item","pdf_page":218,"printed_page":209,"text":"Sidra Waale = Jibrael Alaihissalam\nThaale = Daaire\nChaan Dhaale = Dekh Liya\nPaaya = Rutba\nYak = Ek , Be Misaal"},
-    {"id":1764,"section_id":21,"sequence_no":32,"block_type":"explanation","pdf_page":218,"printed_page":209,"text":"Mafhoom :-\nFarishto’n Ke Sardaar Bhi Pukar Utthe Ke Hum\nNe Poore Jahaan Chaan Dhaale Lekin Huzoor ﷺ\nJaisa Martaba O Maqam Kisi Ka Nahi Hai Wajah Yahi\nHai Ke Us Wahdahu La Shareek Ne Apne Mehboob\nKo Yakta O Be Misl O Lajwab Banaya Hai."},
-    {"id":1765,"section_id":21,"sequence_no":33,"block_type":"poem","pdf_page":219,"printed_page":210,"text":"Fa Izaa Farghta Fansab Ye Mila Hai Tum Ko"},
-    {"id":1766,"section_id":21,"sequence_no":34,"block_type":"poem","pdf_page":219,"printed_page":210,"text":"Mansab"},
-    {"id":1767,"section_id":21,"sequence_no":35,"block_type":"poem","pdf_page":219,"printed_page":210,"text":"Jo Gadaa Bana Chuke Ab Uttho Waqt E Bakhsish"},
-    {"id":1768,"section_id":21,"sequence_no":36,"block_type":"poem","pdf_page":219,"printed_page":210,"text":"Aaya"},
-    {"id":1769,"section_id":21,"sequence_no":37,"block_type":"poem","pdf_page":219,"printed_page":210,"text":"Karo Qismat E ‘Ataaya"},
-    {"id":1770,"section_id":21,"sequence_no":38,"block_type":"glossary","pdf_page":219,"printed_page":210,"text":"Mushkil Alfaz :-"},
-    {"id":1771,"section_id":21,"sequence_no":39,"block_type":"glossary_item","pdf_page":219,"printed_page":210,"text":"Fa Iza Faraghta Fan Sab = Jab Tu Farigh Ho To Khade\nHo Ja Allah Ki Bargah Me.\nMansab = Maqam O Martaba\nGada = Bhikaari\nQismat E ‘Ataaya = Ne’mato’n Ki Taqseem"},
-    {"id":1772,"section_id":21,"sequence_no":40,"block_type":"explanation","pdf_page":219,"printed_page":210,"text":"Mafhoom :-\nQuran E Majeed Me Allah Ta’ala Ne Apne\nMehboob Ko “ Pas Aap Jab Farigh Hojaye To Apne\nRab Ki Bargah Me Khade Hojaye” Ka Azeem Mansab\nAta Farmaya Hai. Aye Pyare Aaqa ﷺ Jinko Aapne\nApna Gada Bana Liya Hai Khudara Uthien Aur\nGadao’n Ko Allah Ki Ne’matien Taqseem Farmaye."},
-    {"id":1773,"section_id":21,"sequence_no":41,"block_type":"poem","pdf_page":220,"printed_page":211,"text":"Wa Ilalilaahi Farghab Karo Arz Sab Ke Matlab"},
-    {"id":1774,"section_id":21,"sequence_no":42,"block_type":"poem","pdf_page":220,"printed_page":211,"text":"Ke Tumhin Ko Takte Hai Sab Karo Un Par Apna"},
-    {"id":1775,"section_id":21,"sequence_no":43,"block_type":"poem","pdf_page":220,"printed_page":211,"text":"Saaya"},
-    {"id":1776,"section_id":21,"sequence_no":44,"block_type":"poem","pdf_page":220,"printed_page":211,"text":"Bano Shaaf’ E Khataaya"},
-    {"id":1777,"section_id":21,"sequence_no":45,"block_type":"glossary","pdf_page":220,"printed_page":211,"text":"Mushkil Alfaz :-"},
-    {"id":1778,"section_id":21,"sequence_no":46,"block_type":"glossary_item","pdf_page":220,"printed_page":211,"text":"Wa Ilalilaahi Farghab = Allah Ki Taraf Raaghib O\nMutawajje Ho\nArz Karna = Pesh Karna\nMatlab = Maqasid O Hajat"},
-    {"id":1779,"section_id":21,"sequence_no":47,"block_type":"explanation","pdf_page":220,"printed_page":211,"text":"Mafhoom :-\nJab Allah Ne Aap Ko Hukm Diya\nHain Ke Uski Bargah Me Mutawajjeh Ho To Phir Aye\nMere Pyare Aaqa ﷺ Apne Rab Ki Taraf Ruju’\nFarmaye Aur Hum Sab Ki Haajaat Allah Ki Bargah\nMe Pesh Farmaye, Aap Ke Tamam Gada To Sirf Aap\nHi Ka Munh Tak Rahe Hain,Ke Abhi Hamare Aaqa\nﷺ Rehmat Ka Saaya Farmayengey, Shafa’at Ke Lab\nHilaayengey Aur Hum Sab Ki Bakhshish Hojayegi."},
-    {"id":1780,"section_id":21,"sequence_no":48,"block_type":"poem","pdf_page":220,"printed_page":211,"text":"Are Aye Khuda Ke Bando’n Koi Mere Dil Ko"},
-    {"id":1781,"section_id":21,"sequence_no":49,"block_type":"poem","pdf_page":220,"printed_page":211,"text":"Dhundoo"},
-    {"id":1782,"section_id":21,"sequence_no":50,"block_type":"poem","pdf_page":220,"printed_page":211,"text":"Mere Paas Tha Abhi To Abhi Kya Huwa Khudaaya"},
-    {"id":1783,"section_id":21,"sequence_no":51,"block_type":"poem","pdf_page":220,"printed_page":211,"text":"Naa Koi Gaya Na Aaya\nMushkil :-\nKhudaaya = Ya Allah"},
-    {"id":1784,"section_id":21,"sequence_no":52,"block_type":"explanation","pdf_page":221,"printed_page":212,"text":"Mafhoom :-\nAye Khuda Ke Bando’n Zara Mere Dil Ki\nKhabar Lo Ke Kahaan Chala Gaya Hai Abhi To Yahi\nTha Aur Koi Gaya Aaya Bhi Nahi."},
-    {"id":1785,"section_id":21,"sequence_no":53,"block_type":"poem","pdf_page":221,"printed_page":212,"text":"Kabhi Khandah Zer Lab Hai Kabhi Girya Saari"},
-    {"id":1786,"section_id":21,"sequence_no":54,"block_type":"poem","pdf_page":221,"printed_page":212,"text":"Shab Hai"},
-    {"id":1787,"section_id":21,"sequence_no":55,"block_type":"poem","pdf_page":221,"printed_page":212,"text":"Kabhi Gham Kabhi Tarab Hai Na Sabab Samajh"},
-    {"id":1788,"section_id":21,"sequence_no":56,"block_type":"poem","pdf_page":221,"printed_page":212,"text":"Me Aaya"},
-    {"id":1789,"section_id":21,"sequence_no":57,"block_type":"poem","pdf_page":221,"printed_page":212,"text":"Na Usi Ne Kuch Bataya"},
-    {"id":1790,"section_id":21,"sequence_no":58,"block_type":"glossary","pdf_page":221,"printed_page":212,"text":"Mushkil Alfaz :-"},
-    {"id":1791,"section_id":21,"sequence_no":59,"block_type":"glossary_item","pdf_page":221,"printed_page":212,"text":"Khanda Zer E Lab = Nazar Chura Kar Lab Muskurana\nGirya = Rona\nTarab = Khushi\nSabab = Wajah"},
-    {"id":1792,"section_id":21,"sequence_no":60,"block_type":"explanation","pdf_page":221,"printed_page":212,"text":"Mafhoom :-\nAjeeb Deewana Dil Hai Kabhi Zere Lab\nMuskurata Hai Aur Kabhi Deedar Ki Hasrat Me Raat\nRaat Bhar Rota Hai , Kabhi Gham Se Nidhaal Hai To\nKabhi Khushi Se Phoola Nahi Samata. In Kaifiyaat Ki\nWajah Na Mujhe Khud Samjh Me Aayi Aur Na Hi\nUsne Mujhe Kuch Bataya."},
-    {"id":1793,"section_id":21,"sequence_no":61,"block_type":"poem","pdf_page":222,"printed_page":213,"text":"Kabhi Khaak Par Pada Hay Sar E Charkh Zer E"},
-    {"id":1794,"section_id":21,"sequence_no":62,"block_type":"poem","pdf_page":222,"printed_page":213,"text":"Paa Hai"},
-    {"id":1795,"section_id":21,"sequence_no":63,"block_type":"poem","pdf_page":222,"printed_page":213,"text":"Kabhi Pesh E Dar Khada Hai Sar E Bandagi"},
-    {"id":1796,"section_id":21,"sequence_no":64,"block_type":"poem","pdf_page":222,"printed_page":213,"text":"Jhukaaya"},
-    {"id":1797,"section_id":21,"sequence_no":65,"block_type":"poem","pdf_page":222,"printed_page":213,"text":"To Qadam E Arsh Paaya"},
-    {"id":1798,"section_id":21,"sequence_no":66,"block_type":"glossary","pdf_page":222,"printed_page":213,"text":"Mushkil Alfaz :-"},
-    {"id":1799,"section_id":21,"sequence_no":67,"block_type":"glossary_item","pdf_page":222,"printed_page":213,"text":"Sar E Charkh = Aasmaan Ke Upar\nZer E Paa = Paun Ke Neeche\nPesh E Dar = Darwaze Ke Saamne"},
-    {"id":1800,"section_id":21,"sequence_no":68,"block_type":"explanation","pdf_page":222,"printed_page":213,"text":"Mafhoom :-\nKabhi Mera Dil Deewana Khaak Pe Lot Pot Hota\nHai,Kabhi Aasmaan Ke Upar Parwaaz Karna Shuru\nKardeta Hai Aur Aasmaan Uske Zare Pa Hojata Hai.\nKabhi Roza E Pak Ke Saamne Adab Se Ghulami Ka\nHaq Ada Karne Ke Liya Khada Hojata Hai, Phir Ek\nLamhe Me Arsh Se Upar Pahunch Jaata Hai Aur Meraj\nUn Nabi Ke Tasawwuraat Me Gum Ho Jaata Hai."},
-    {"id":1801,"section_id":21,"sequence_no":69,"block_type":"poem","pdf_page":223,"printed_page":214,"text":"Kabhi Wo Tapak Ke Aatish Kabhi Wo Tapak Ke"},
-    {"id":1802,"section_id":21,"sequence_no":70,"block_type":"poem","pdf_page":223,"printed_page":214,"text":"Baarish"},
-    {"id":1803,"section_id":21,"sequence_no":71,"block_type":"poem","pdf_page":223,"printed_page":214,"text":"Kabhi Wo Hujoom E Naalish Koi Jaane Abr"},
-    {"id":1804,"section_id":21,"sequence_no":72,"block_type":"poem","pdf_page":223,"printed_page":214,"text":"Chaaya"},
-    {"id":1805,"section_id":21,"sequence_no":73,"block_type":"poem","pdf_page":223,"printed_page":214,"text":"Bari Joshishon Se Aaya"},
-    {"id":1806,"section_id":21,"sequence_no":74,"block_type":"glossary","pdf_page":223,"printed_page":214,"text":"Mushkil Alfaz :-"},
-    {"id":1807,"section_id":21,"sequence_no":75,"block_type":"glossary_item","pdf_page":223,"printed_page":214,"text":"Tapak 1 = Dard Ki Garmi\nAatish = Aag\nTapak 2 = Tapakna Se\nNaaish = Rona, Duhaayi Dena\nAbr = Baadal\nJoshishon = Zor O Shor"},
-    {"id":1808,"section_id":21,"sequence_no":76,"block_type":"explanation","pdf_page":223,"printed_page":214,"text":"Mafhoom :-\nKabhi Dard Ki Wajah Se Is Tarah\nTadapta Hai Ke Aag Hojaata Hai Aur Kabhi Us Aag\nKo Apni Aansuon Ki Baarish Se Bujata Hai . Kabhi Us\nPar Ghamo’n Ka Is Qadar Hujoom Hojata Hai Ke\nGoya Kale Baadal Chaa Gaye Hain Ye Haalat Is Par\nBade Zor Shor Ke Saath Hoti Hai."},
-    {"id":1809,"section_id":21,"sequence_no":77,"block_type":"poem","pdf_page":223,"printed_page":214,"text":"Kabhi Wo Chehek Ke Bulbul Kabhi Wo Mehak Ke"},
-    {"id":1810,"section_id":21,"sequence_no":78,"block_type":"poem","pdf_page":223,"printed_page":214,"text":"Khud Gul"},
-    {"id":1811,"section_id":21,"sequence_no":79,"block_type":"poem","pdf_page":223,"printed_page":214,"text":"Kabhi Wo Lehak Ke Bilkul Chaman E Jinaan"},
-    {"id":1812,"section_id":21,"sequence_no":80,"block_type":"poem","pdf_page":223,"printed_page":214,"text":"Khilaaya"},
-    {"id":1813,"section_id":21,"sequence_no":81,"block_type":"poem","pdf_page":224,"printed_page":215,"text":"Gul E Quds Lehlaaya"},
-    {"id":1814,"section_id":21,"sequence_no":82,"block_type":"glossary","pdf_page":224,"printed_page":215,"text":"Mushkil Alfaz :-"},
-    {"id":1815,"section_id":21,"sequence_no":83,"block_type":"glossary_item","pdf_page":224,"printed_page":215,"text":"Chehak = Bulbul Ki Awaaz\nMehak = Khushboo\nGul = Phool\nLehak = Sabza\nJinaan = Jannatien\nGul E Quds = Mubarak Phool\nLehlaaya = Joban Par Aa Kar Lehraya"},
-    {"id":1816,"section_id":21,"sequence_no":84,"block_type":"explanation","pdf_page":224,"printed_page":215,"text":"Mafhoom :-\nKabhi Yaad E Mehboob Aati Hai\nTo Mera Dil Bulbul Ki Tarah Hojata Hai Aur Kabhi Is\nMe Mohabbat E Rasool Ki Aisi Khushboo Paida Hoti\nHai Ke Saara Phool Nazar Aane Lagta Hai Aur Phir\nUsko Deedar E Mehboob Ki Lazzat Mil Jaati Hai To\nKhilke Jannat Ka Baagh Ban Jaata Hai Aur Ye Ba\nBarkat Baagh Phir Lehlehaane Lagta Hai."},
-    {"id":1817,"section_id":21,"sequence_no":85,"block_type":"poem","pdf_page":224,"printed_page":215,"text":"Kabhi Zindagi Ke Armaan Kabhi Margh E Nau Ka"},
-    {"id":1818,"section_id":21,"sequence_no":86,"block_type":"poem","pdf_page":224,"printed_page":215,"text":"Khwaahaan"},
-    {"id":1819,"section_id":21,"sequence_no":87,"block_type":"poem","pdf_page":224,"printed_page":215,"text":"Wo Haya Ke Marg Qurbaan Wo Mawaa Ke Zeest"},
-    {"id":1820,"section_id":21,"sequence_no":88,"block_type":"poem","pdf_page":224,"printed_page":215,"text":"Laaya"},
-    {"id":1821,"section_id":21,"sequence_no":89,"block_type":"poem","pdf_page":224,"printed_page":215,"text":"Kahe Rooh Haan Jilaaya"},
-    {"id":1822,"section_id":21,"sequence_no":90,"block_type":"glossary","pdf_page":225,"printed_page":216,"text":"Mushkil Alfaz :-"},
-    {"id":1823,"section_id":21,"sequence_no":91,"block_type":"glossary_item","pdf_page":225,"printed_page":216,"text":"Armaan = Aarzo\nMarg E Nau = Nayi Maut\nKhwaahaan = Talib, Mutalashi,Talash Karne Waala\nHaya = Sharm\nMawaa = Murda\nZeest = Zindagi"},
-    {"id":1824,"section_id":21,"sequence_no":92,"block_type":"explanation","pdf_page":225,"printed_page":216,"text":"Mafhoom :-\nKabhi Zindaa Rehne Ki Khwaish Karta Hai To\nKabhi Har Waqt Maut Ka Talabgaar Hota Hai Magar\nUs Ki Zindagi Aisi Hai Ke Maut Us Par Qurbaan\nHojaati Hai Aur Uski Maut Bhi Aisi Hai Ke Hazaaro’n\nZindagiyaa’n Us Pe Nisaar Ho Jaati Hai Aur Markar\nBhi Zinda Hi Rehta Hai Kyun Ke Mohabbat E Rasool\nMe Shaheed Huwa Hai Aur Shaheed Zinda Hote Hain."},
-    {"id":1825,"section_id":21,"sequence_no":93,"block_type":"poem","pdf_page":225,"printed_page":216,"text":"Kabhi Gham Kabhi ‘Iyaan Hai Kabhi Sard Gah"},
-    {"id":1826,"section_id":21,"sequence_no":94,"block_type":"poem","pdf_page":225,"printed_page":216,"text":"Tapaan Hai"},
-    {"id":1827,"section_id":21,"sequence_no":95,"block_type":"poem","pdf_page":225,"printed_page":216,"text":"Kabhi Zer E Lab Faghaan Hai Kabhi Chup Ke Dam"},
-    {"id":1828,"section_id":21,"sequence_no":96,"block_type":"poem","pdf_page":225,"printed_page":216,"text":"Na Thaaya"},
-    {"id":1829,"section_id":21,"sequence_no":97,"block_type":"poem","pdf_page":225,"printed_page":216,"text":"Rukh Ke Kaam Jaan Dikhaya"},
-    {"id":1830,"section_id":21,"sequence_no":98,"block_type":"glossary","pdf_page":225,"printed_page":216,"text":"Muhskil Alfaz :-"},
-    {"id":1831,"section_id":21,"sequence_no":99,"block_type":"glossary_item","pdf_page":225,"printed_page":216,"text":"Iyaan = Zaahir\nSard = Thanda\nGah = Kabhi\nTapaan = Garam\nFaghaan = Rona,Pukarna\nDam = Saans\nNa Thaaya = Na Tha Yahan"},
-    {"id":1832,"section_id":21,"sequence_no":100,"block_type":"explanation","pdf_page":226,"printed_page":217,"text":"Mafhoom :-\nKabhi Mera Dil Deeewana Ghaib\nHojata Hai Kabhi Zaahir Hojata Hai,Kabhi Bilkul\nThanda Baraf Ho Jaata Hai Aur Kabhi Aisa Garam\nHojata Hai Ke Badan Me Aag Lega Deta Hai,Kabhi\nZer E Lab Rona Shuru Kardeta Hai Aur Kabhi Aisa\nChup Hojata Hai Ke Us Me Dam Kham Hi Nahi,Rooh\nNe Apne Kaam Ka Chehra Dikhaya."},
-    {"id":1833,"section_id":21,"sequence_no":101,"block_type":"poem","pdf_page":226,"printed_page":217,"text":"Ye Tasawwuraat E Baatil Tere Aage Kya Hain"},
-    {"id":1834,"section_id":21,"sequence_no":102,"block_type":"poem","pdf_page":226,"printed_page":217,"text":"Mushkil"},
-    {"id":1835,"section_id":21,"sequence_no":103,"block_type":"poem","pdf_page":226,"printed_page":217,"text":"Teri Qudratien Hai Kaamil Unhien Raast Kar"},
-    {"id":1836,"section_id":21,"sequence_no":104,"block_type":"poem","pdf_page":226,"printed_page":217,"text":"Khudaya"},
-    {"id":1837,"section_id":21,"sequence_no":105,"block_type":"poem","pdf_page":226,"printed_page":217,"text":"Main Unhien Shafee’ Laaya"},
-    {"id":1838,"section_id":21,"sequence_no":106,"block_type":"glossary","pdf_page":226,"printed_page":217,"text":"Mushkil Alfaz :-"},
-    {"id":1839,"section_id":21,"sequence_no":107,"block_type":"glossary_item","pdf_page":226,"printed_page":217,"text":"Tasawwuraat E Baatil = Ghalat Khayalat\nRaast = Saccha"},
-    {"id":1840,"section_id":21,"sequence_no":108,"block_type":"explanation","pdf_page":227,"printed_page":218,"text":"Mafhoom :-\nAye Mere Allah Teri Qudrat E Kaamila Ke Aage\nKya Baee'd Aur Mushkil Hai Ke Tu Mere In Khayalat\nE Baatila Jo Abhi Tak Poore Nahi Hosake Ko\nHaqeeqat Me Tabdeel Farma De Aur Mere Dil Ko\nYahi Kaifiyaat Aur Bulandiyaan Ata Farma. Main Teri\nBargah Me Tere Mehboob ﷺ Ko Sifarish Ke Liye\nAaya Hoon."},
-    {"id":1841,"section_id":21,"sequence_no":109,"block_type":"poem","pdf_page":227,"printed_page":218,"text":"Humien Aye Raza Tere Dil Ka Pata Chala Ba"},
-    {"id":1842,"section_id":21,"sequence_no":110,"block_type":"poem","pdf_page":227,"printed_page":218,"text":"Mushkil"},
-    {"id":1843,"section_id":21,"sequence_no":111,"block_type":"poem","pdf_page":227,"printed_page":218,"text":"Dar E Roza Ke Muqabil Wo Hamien Nazar To Aaya"},
-    {"id":1844,"section_id":21,"sequence_no":112,"block_type":"poem","pdf_page":227,"printed_page":218,"text":"Ye Na Pooch Kaisa Paaya"},
-    {"id":1845,"section_id":21,"sequence_no":113,"block_type":"glossary","pdf_page":227,"printed_page":218,"text":"Mushkil Alfaz :-"},
-    {"id":1846,"section_id":21,"sequence_no":114,"block_type":"glossary_item","pdf_page":227,"printed_page":218,"text":"Muqabil = Saamne"},
-    {"id":1847,"section_id":21,"sequence_no":115,"block_type":"explanation","pdf_page":227,"printed_page":218,"text":"Mafhoom :-\nAye Raza Tere Dil Ka Humne Badi Koshish Ki\nUse Dhoondne Ki To Hamien Wo Tasﷺ Urati\nDuniya Me Pyare Mehboob ﷺ Ke Roza E Pak Ke\nSaamne Nazar Aaya Magar Ye Na Pooch Kis Haalat\nMe Paaya Kyun Ke Kabhi Kuch Kabhi Kuch Kaifiyat\nMe Wo Humien Nazar Aaya Hai."}
+    {
+      "id": 1733,
+      "section_id": 21,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 215,
+      "printed_page": 206,
+      "text": "(21)"
+    },
+    {
+      "id": 1734,
+      "section_id": 21,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 215,
+      "printed_page": 206,
+      "text": "Wahi Rab Hai Jisne Tujhko Hamatan Karam"
+    },
+    {
+      "id": 1735,
+      "section_id": 21,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 215,
+      "printed_page": 206,
+      "text": "Banaya"
+    },
+    {
+      "id": 1736,
+      "section_id": 21,
+      "sequence_no": 4,
+      "block_type": "poem",
+      "pdf_page": 215,
+      "printed_page": 206,
+      "text": "Humien Bheek Maangne Ko Tera Aastaan"
+    },
+    {
+      "id": 1737,
+      "section_id": 21,
+      "sequence_no": 5,
+      "block_type": "poem",
+      "pdf_page": 215,
+      "printed_page": 206,
+      "text": "Bataya"
+    },
+    {
+      "id": 1738,
+      "section_id": 21,
+      "sequence_no": 6,
+      "block_type": "poem",
+      "pdf_page": 215,
+      "printed_page": 206,
+      "text": "Tujhe Hamd Hai Khudaya"
+    },
+    {
+      "id": 1739,
+      "section_id": 21,
+      "sequence_no": 7,
+      "block_type": "glossary",
+      "pdf_page": 215,
+      "printed_page": 206,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1740,
+      "section_id": 21,
+      "sequence_no": 8,
+      "block_type": "glossary_item",
+      "pdf_page": 215,
+      "printed_page": 206,
+      "text": "Hamatan = Mukammal Taur Par\nAastaan = Choukat\nHamd = Tareef"
+    },
+    {
+      "id": 1741,
+      "section_id": 21,
+      "sequence_no": 9,
+      "block_type": "explanation",
+      "pdf_page": 215,
+      "printed_page": 206,
+      "text": "Mafhoom :-\nAye Hamare Aaqa ﷺ Hamara Parwardigar Bas\nWahi Akela Rab Hai Jis Ne Aap Ko Sarapa Karam Aur\nBakhish O Ata Banaya Hai Aur Us Ne Humien Us\nKaram,Bakhsish Ki Bheek Maangne Ke Liye Aap Ki\nBaargah Ka Raasta Dikhaya Hai. Aye Allah Hamd Ke\nLaayiq To Sirf Teri Hi Zaat Hai."
+    },
+    {
+      "id": 1742,
+      "section_id": 21,
+      "sequence_no": 10,
+      "block_type": "poem",
+      "pdf_page": 216,
+      "printed_page": 207,
+      "text": "Tumhin Haakim E Baraayaa Tumhin Qaasim E"
+    },
+    {
+      "id": 1743,
+      "section_id": 21,
+      "sequence_no": 11,
+      "block_type": "poem",
+      "pdf_page": 216,
+      "printed_page": 207,
+      "text": "‘Ataaya"
+    },
+    {
+      "id": 1744,
+      "section_id": 21,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 216,
+      "printed_page": 207,
+      "text": "Tumhin Daaf’ E Balaaya Tumhin Shaaf’ E"
+    },
+    {
+      "id": 1745,
+      "section_id": 21,
+      "sequence_no": 13,
+      "block_type": "poem",
+      "pdf_page": 216,
+      "printed_page": 207,
+      "text": "Khataaya"
+    },
+    {
+      "id": 1746,
+      "section_id": 21,
+      "sequence_no": 14,
+      "block_type": "poem",
+      "pdf_page": 216,
+      "printed_page": 207,
+      "text": "Koi Tum Sa Kaun Aaya"
+    },
+    {
+      "id": 1747,
+      "section_id": 21,
+      "sequence_no": 15,
+      "block_type": "glossary",
+      "pdf_page": 216,
+      "printed_page": 207,
+      "text": "Muhskil Alfaz :-"
+    },
+    {
+      "id": 1748,
+      "section_id": 21,
+      "sequence_no": 16,
+      "block_type": "glossary_item",
+      "pdf_page": 216,
+      "printed_page": 207,
+      "text": "Baraaya = Makhlooq, Jahaan\nQaasim = Taqseem Karne Waala\n‘Ataaya = Ata Karne Waala\nDaaf’e = Door Karne Waala\nBalaaya = Balaiyyat,Museebatien\nShaaf’e = Shifa’at Karne Waala\nKhataaya = Gunah\nTum Sa = Tumhare Jaisa"
+    },
+    {
+      "id": 1749,
+      "section_id": 21,
+      "sequence_no": 17,
+      "block_type": "explanation",
+      "pdf_page": 216,
+      "printed_page": 207,
+      "text": "Mafhoom :-\nAye Mere Pyare Aaqa ﷺ Allah Ta’ala Ne Aap\nHi Ko Tamaam Jahaano’n Ka Haakim Banaya Hai .\nAap ﷺ Hi Allah Pak Ki Tamam Ne’mato’n Ko\nTaqseem Farmate Hain.Allah Ta’ala Ke Hukm Se Aap\nHi Mushkilo’n Ko Taalne Waale Hai. Aap Khatao’n\nKo Darguzar Karne Waale Aur Ummat Ke Gunaho’n\nKo Apni Shafa’at Ke Noor Se Mitaane Waale Hain.\nAye Mere Aaqa ﷺ Aap To Be Misl O Be Misaal\n,Lajwab Hai Aap Jaisa Koi Aaya Hain Na Aayega."
+    },
+    {
+      "id": 1750,
+      "section_id": 21,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 217,
+      "printed_page": 208,
+      "text": "Woh Kunwaari Pak Maryam Woh Nafakhtofeeh Ka"
+    },
+    {
+      "id": 1751,
+      "section_id": 21,
+      "sequence_no": 19,
+      "block_type": "poem",
+      "pdf_page": 217,
+      "printed_page": 208,
+      "text": "Dam"
+    },
+    {
+      "id": 1752,
+      "section_id": 21,
+      "sequence_no": 20,
+      "block_type": "poem",
+      "pdf_page": 217,
+      "printed_page": 208,
+      "text": "Hai Ajab Nishaan E Azam Magar Aamina Ka Jaaya"
+    },
+    {
+      "id": 1753,
+      "section_id": 21,
+      "sequence_no": 21,
+      "block_type": "poem",
+      "pdf_page": 217,
+      "printed_page": 208,
+      "text": "Wohi Sab Se Afzal Aaya"
+    },
+    {
+      "id": 1754,
+      "section_id": 21,
+      "sequence_no": 22,
+      "block_type": "glossary",
+      "pdf_page": 217,
+      "printed_page": 208,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1755,
+      "section_id": 21,
+      "sequence_no": 23,
+      "block_type": "glossary_item",
+      "pdf_page": 217,
+      "printed_page": 208,
+      "text": "Kunwaari = Ghair Shaadi Shuda\nMaryam = Isa Aliahissalam Ki Maa\nNafakhtofeeh = Main Ne Us Me Phoonka\nDam = Phoonk\nAjab = Hairan Kun\nAzam = Sab Se Bada\nJaaya = Jana Huwa, Beta"
+    },
+    {
+      "id": 1756,
+      "section_id": 21,
+      "sequence_no": 24,
+      "block_type": "explanation",
+      "pdf_page": 217,
+      "printed_page": 208,
+      "text": "Mafhoom :-\nBeshak Hazrat E Isa Alaihissalam\nKa Hazrath E Mariyam Sallamulla Alaiah Ke Pet Me\nBaghair Baap Ke Sirf Phoonk Ke Zariya Paida Ho\nJaana Badi Kamal O Hairan Kun Hai Aur Ye Allah\nTa’ala Ki Badi Nishaani Tehri Magar Sayyada Amina\nKa Laal Sayyidul Ambiya Ki Paidaish Bhi Koi Kam\nNahi, Ke Bade Bade Hairat Angez Waqiyaat Kasrat Ke\nSaath Zikr Kiye Gaye Hain.Is Se Pata Chalta Hai Ke\nHamare Aaqa ﷺ Sab Se Badi Allah Ki Nishaani Hai."
+    },
+    {
+      "id": 1757,
+      "section_id": 21,
+      "sequence_no": 25,
+      "block_type": "poem",
+      "pdf_page": 218,
+      "printed_page": 209,
+      "text": "Yahi Bole Sidra Waale Chaman E Jahaan Ke"
+    },
+    {
+      "id": 1758,
+      "section_id": 21,
+      "sequence_no": 26,
+      "block_type": "poem",
+      "pdf_page": 218,
+      "printed_page": 209,
+      "text": "Thaale"
+    },
+    {
+      "id": 1759,
+      "section_id": 21,
+      "sequence_no": 27,
+      "block_type": "poem",
+      "pdf_page": 218,
+      "printed_page": 209,
+      "text": "Sabhi Maine Chaan Dhaale Tere Paaye Ka Na"
+    },
+    {
+      "id": 1760,
+      "section_id": 21,
+      "sequence_no": 28,
+      "block_type": "poem",
+      "pdf_page": 218,
+      "printed_page": 209,
+      "text": "Paaya"
+    },
+    {
+      "id": 1761,
+      "section_id": 21,
+      "sequence_no": 29,
+      "block_type": "poem",
+      "pdf_page": 218,
+      "printed_page": 209,
+      "text": "Tujhe Yak Ne Yak Banaya"
+    },
+    {
+      "id": 1762,
+      "section_id": 21,
+      "sequence_no": 30,
+      "block_type": "glossary",
+      "pdf_page": 218,
+      "printed_page": 209,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1763,
+      "section_id": 21,
+      "sequence_no": 31,
+      "block_type": "glossary_item",
+      "pdf_page": 218,
+      "printed_page": 209,
+      "text": "Sidra Waale = Jibrael Alaihissalam\nThaale = Daaire\nChaan Dhaale = Dekh Liya\nPaaya = Rutba\nYak = Ek , Be Misaal"
+    },
+    {
+      "id": 1764,
+      "section_id": 21,
+      "sequence_no": 32,
+      "block_type": "explanation",
+      "pdf_page": 218,
+      "printed_page": 209,
+      "text": "Mafhoom :-\nFarishto’n Ke Sardaar Bhi Pukar Utthe Ke Hum\nNe Poore Jahaan Chaan Dhaale Lekin Huzoor ﷺ\nJaisa Martaba O Maqam Kisi Ka Nahi Hai Wajah Yahi\nHai Ke Us Wahdahu La Shareek Ne Apne Mehboob\nKo Yakta O Be Misl O Lajwab Banaya Hai."
+    },
+    {
+      "id": 1765,
+      "section_id": 21,
+      "sequence_no": 33,
+      "block_type": "poem",
+      "pdf_page": 219,
+      "printed_page": 210,
+      "text": "Fa Izaa Farghta Fansab Ye Mila Hai Tum Ko"
+    },
+    {
+      "id": 1766,
+      "section_id": 21,
+      "sequence_no": 34,
+      "block_type": "poem",
+      "pdf_page": 219,
+      "printed_page": 210,
+      "text": "Mansab"
+    },
+    {
+      "id": 1767,
+      "section_id": 21,
+      "sequence_no": 35,
+      "block_type": "poem",
+      "pdf_page": 219,
+      "printed_page": 210,
+      "text": "Jo Gadaa Bana Chuke Ab Uttho Waqt E Bakhsish"
+    },
+    {
+      "id": 1768,
+      "section_id": 21,
+      "sequence_no": 36,
+      "block_type": "poem",
+      "pdf_page": 219,
+      "printed_page": 210,
+      "text": "Aaya"
+    },
+    {
+      "id": 1769,
+      "section_id": 21,
+      "sequence_no": 37,
+      "block_type": "poem",
+      "pdf_page": 219,
+      "printed_page": 210,
+      "text": "Karo Qismat E ‘Ataaya"
+    },
+    {
+      "id": 1770,
+      "section_id": 21,
+      "sequence_no": 38,
+      "block_type": "glossary",
+      "pdf_page": 219,
+      "printed_page": 210,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1771,
+      "section_id": 21,
+      "sequence_no": 39,
+      "block_type": "glossary_item",
+      "pdf_page": 219,
+      "printed_page": 210,
+      "text": "Fa Iza Faraghta Fan Sab = Jab Tu Farigh Ho To Khade\nHo Ja Allah Ki Bargah Me.\nMansab = Maqam O Martaba\nGada = Bhikaari\nQismat E ‘Ataaya = Ne’mato’n Ki Taqseem"
+    },
+    {
+      "id": 1772,
+      "section_id": 21,
+      "sequence_no": 40,
+      "block_type": "explanation",
+      "pdf_page": 219,
+      "printed_page": 210,
+      "text": "Mafhoom :-\nQuran E Majeed Me Allah Ta’ala Ne Apne\nMehboob Ko “ Pas Aap Jab Farigh Hojaye To Apne\nRab Ki Bargah Me Khade Hojaye” Ka Azeem Mansab\nAta Farmaya Hai. Aye Pyare Aaqa ﷺ Jinko Aapne\nApna Gada Bana Liya Hai Khudara Uthien Aur\nGadao’n Ko Allah Ki Ne’matien Taqseem Farmaye."
+    },
+    {
+      "id": 1773,
+      "section_id": 21,
+      "sequence_no": 41,
+      "block_type": "poem",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Wa Ilalilaahi Farghab Karo Arz Sab Ke Matlab"
+    },
+    {
+      "id": 1774,
+      "section_id": 21,
+      "sequence_no": 42,
+      "block_type": "poem",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Ke Tumhin Ko Takte Hai Sab Karo Un Par Apna"
+    },
+    {
+      "id": 1775,
+      "section_id": 21,
+      "sequence_no": 43,
+      "block_type": "poem",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Saaya"
+    },
+    {
+      "id": 1776,
+      "section_id": 21,
+      "sequence_no": 44,
+      "block_type": "poem",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Bano Shaaf’ E Khataaya"
+    },
+    {
+      "id": 1777,
+      "section_id": 21,
+      "sequence_no": 45,
+      "block_type": "glossary",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1778,
+      "section_id": 21,
+      "sequence_no": 46,
+      "block_type": "glossary_item",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Wa Ilalilaahi Farghab = Allah Ki Taraf Raaghib O\nMutawajje Ho\nArz Karna = Pesh Karna\nMatlab = Maqasid O Hajat"
+    },
+    {
+      "id": 1779,
+      "section_id": 21,
+      "sequence_no": 47,
+      "block_type": "explanation",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Mafhoom :-\nJab Allah Ne Aap Ko Hukm Diya\nHain Ke Uski Bargah Me Mutawajjeh Ho To Phir Aye\nMere Pyare Aaqa ﷺ Apne Rab Ki Taraf Ruju’\nFarmaye Aur Hum Sab Ki Haajaat Allah Ki Bargah\nMe Pesh Farmaye, Aap Ke Tamam Gada To Sirf Aap\nHi Ka Munh Tak Rahe Hain,Ke Abhi Hamare Aaqa\nﷺ Rehmat Ka Saaya Farmayengey, Shafa’at Ke Lab\nHilaayengey Aur Hum Sab Ki Bakhshish Hojayegi."
+    },
+    {
+      "id": 1780,
+      "section_id": 21,
+      "sequence_no": 48,
+      "block_type": "poem",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Are Aye Khuda Ke Bando’n Koi Mere Dil Ko"
+    },
+    {
+      "id": 1781,
+      "section_id": 21,
+      "sequence_no": 49,
+      "block_type": "poem",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Dhundoo"
+    },
+    {
+      "id": 1782,
+      "section_id": 21,
+      "sequence_no": 50,
+      "block_type": "poem",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Mere Paas Tha Abhi To Abhi Kya Huwa Khudaaya"
+    },
+    {
+      "id": 1783,
+      "section_id": 21,
+      "sequence_no": 51,
+      "block_type": "poem",
+      "pdf_page": 220,
+      "printed_page": 211,
+      "text": "Naa Koi Gaya Na Aaya\nMushkil :-\nKhudaaya = Ya Allah"
+    },
+    {
+      "id": 1784,
+      "section_id": 21,
+      "sequence_no": 52,
+      "block_type": "explanation",
+      "pdf_page": 221,
+      "printed_page": 212,
+      "text": "Mafhoom :-\nAye Khuda Ke Bando’n Zara Mere Dil Ki\nKhabar Lo Ke Kahaan Chala Gaya Hai Abhi To Yahi\nTha Aur Koi Gaya Aaya Bhi Nahi."
+    },
+    {
+      "id": 1785,
+      "section_id": 21,
+      "sequence_no": 53,
+      "block_type": "poem",
+      "pdf_page": 221,
+      "printed_page": 212,
+      "text": "Kabhi Khandah Zer Lab Hai Kabhi Girya Saari"
+    },
+    {
+      "id": 1786,
+      "section_id": 21,
+      "sequence_no": 54,
+      "block_type": "poem",
+      "pdf_page": 221,
+      "printed_page": 212,
+      "text": "Shab Hai"
+    },
+    {
+      "id": 1787,
+      "section_id": 21,
+      "sequence_no": 55,
+      "block_type": "poem",
+      "pdf_page": 221,
+      "printed_page": 212,
+      "text": "Kabhi Gham Kabhi Tarab Hai Na Sabab Samajh"
+    },
+    {
+      "id": 1788,
+      "section_id": 21,
+      "sequence_no": 56,
+      "block_type": "poem",
+      "pdf_page": 221,
+      "printed_page": 212,
+      "text": "Me Aaya"
+    },
+    {
+      "id": 1789,
+      "section_id": 21,
+      "sequence_no": 57,
+      "block_type": "poem",
+      "pdf_page": 221,
+      "printed_page": 212,
+      "text": "Na Usi Ne Kuch Bataya"
+    },
+    {
+      "id": 1790,
+      "section_id": 21,
+      "sequence_no": 58,
+      "block_type": "glossary",
+      "pdf_page": 221,
+      "printed_page": 212,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1791,
+      "section_id": 21,
+      "sequence_no": 59,
+      "block_type": "glossary_item",
+      "pdf_page": 221,
+      "printed_page": 212,
+      "text": "Khanda Zer E Lab = Nazar Chura Kar Lab Muskurana\nGirya = Rona\nTarab = Khushi\nSabab = Wajah"
+    },
+    {
+      "id": 1792,
+      "section_id": 21,
+      "sequence_no": 60,
+      "block_type": "explanation",
+      "pdf_page": 221,
+      "printed_page": 212,
+      "text": "Mafhoom :-\nAjeeb Deewana Dil Hai Kabhi Zere Lab\nMuskurata Hai Aur Kabhi Deedar Ki Hasrat Me Raat\nRaat Bhar Rota Hai , Kabhi Gham Se Nidhaal Hai To\nKabhi Khushi Se Phoola Nahi Samata. In Kaifiyaat Ki\nWajah Na Mujhe Khud Samjh Me Aayi Aur Na Hi\nUsne Mujhe Kuch Bataya."
+    },
+    {
+      "id": 1793,
+      "section_id": 21,
+      "sequence_no": 61,
+      "block_type": "poem",
+      "pdf_page": 222,
+      "printed_page": 213,
+      "text": "Kabhi Khaak Par Pada Hay Sar E Charkh Zer E"
+    },
+    {
+      "id": 1794,
+      "section_id": 21,
+      "sequence_no": 62,
+      "block_type": "poem",
+      "pdf_page": 222,
+      "printed_page": 213,
+      "text": "Paa Hai"
+    },
+    {
+      "id": 1795,
+      "section_id": 21,
+      "sequence_no": 63,
+      "block_type": "poem",
+      "pdf_page": 222,
+      "printed_page": 213,
+      "text": "Kabhi Pesh E Dar Khada Hai Sar E Bandagi"
+    },
+    {
+      "id": 1796,
+      "section_id": 21,
+      "sequence_no": 64,
+      "block_type": "poem",
+      "pdf_page": 222,
+      "printed_page": 213,
+      "text": "Jhukaaya"
+    },
+    {
+      "id": 1797,
+      "section_id": 21,
+      "sequence_no": 65,
+      "block_type": "poem",
+      "pdf_page": 222,
+      "printed_page": 213,
+      "text": "To Qadam E Arsh Paaya"
+    },
+    {
+      "id": 1798,
+      "section_id": 21,
+      "sequence_no": 66,
+      "block_type": "glossary",
+      "pdf_page": 222,
+      "printed_page": 213,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1799,
+      "section_id": 21,
+      "sequence_no": 67,
+      "block_type": "glossary_item",
+      "pdf_page": 222,
+      "printed_page": 213,
+      "text": "Sar E Charkh = Aasmaan Ke Upar\nZer E Paa = Paun Ke Neeche\nPesh E Dar = Darwaze Ke Saamne"
+    },
+    {
+      "id": 1800,
+      "section_id": 21,
+      "sequence_no": 68,
+      "block_type": "explanation",
+      "pdf_page": 222,
+      "printed_page": 213,
+      "text": "Mafhoom :-\nKabhi Mera Dil Deewana Khaak Pe Lot Pot Hota\nHai,Kabhi Aasmaan Ke Upar Parwaaz Karna Shuru\nKardeta Hai Aur Aasmaan Uske Zare Pa Hojata Hai.\nKabhi Roza E Pak Ke Saamne Adab Se Ghulami Ka\nHaq Ada Karne Ke Liya Khada Hojata Hai, Phir Ek\nLamhe Me Arsh Se Upar Pahunch Jaata Hai Aur Meraj\nUn Nabi Ke Tasawwuraat Me Gum Ho Jaata Hai."
+    },
+    {
+      "id": 1801,
+      "section_id": 21,
+      "sequence_no": 69,
+      "block_type": "poem",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Kabhi Wo Tapak Ke Aatish Kabhi Wo Tapak Ke"
+    },
+    {
+      "id": 1802,
+      "section_id": 21,
+      "sequence_no": 70,
+      "block_type": "poem",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Baarish"
+    },
+    {
+      "id": 1803,
+      "section_id": 21,
+      "sequence_no": 71,
+      "block_type": "poem",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Kabhi Wo Hujoom E Naalish Koi Jaane Abr"
+    },
+    {
+      "id": 1804,
+      "section_id": 21,
+      "sequence_no": 72,
+      "block_type": "poem",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Chaaya"
+    },
+    {
+      "id": 1805,
+      "section_id": 21,
+      "sequence_no": 73,
+      "block_type": "poem",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Bari Joshishon Se Aaya"
+    },
+    {
+      "id": 1806,
+      "section_id": 21,
+      "sequence_no": 74,
+      "block_type": "glossary",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1807,
+      "section_id": 21,
+      "sequence_no": 75,
+      "block_type": "glossary_item",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Tapak 1 = Dard Ki Garmi\nAatish = Aag\nTapak 2 = Tapakna Se\nNaaish = Rona, Duhaayi Dena\nAbr = Baadal\nJoshishon = Zor O Shor"
+    },
+    {
+      "id": 1808,
+      "section_id": 21,
+      "sequence_no": 76,
+      "block_type": "explanation",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Mafhoom :-\nKabhi Dard Ki Wajah Se Is Tarah\nTadapta Hai Ke Aag Hojaata Hai Aur Kabhi Us Aag\nKo Apni Aansuon Ki Baarish Se Bujata Hai . Kabhi Us\nPar Ghamo’n Ka Is Qadar Hujoom Hojata Hai Ke\nGoya Kale Baadal Chaa Gaye Hain Ye Haalat Is Par\nBade Zor Shor Ke Saath Hoti Hai."
+    },
+    {
+      "id": 1809,
+      "section_id": 21,
+      "sequence_no": 77,
+      "block_type": "poem",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Kabhi Wo Chehek Ke Bulbul Kabhi Wo Mehak Ke"
+    },
+    {
+      "id": 1810,
+      "section_id": 21,
+      "sequence_no": 78,
+      "block_type": "poem",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Khud Gul"
+    },
+    {
+      "id": 1811,
+      "section_id": 21,
+      "sequence_no": 79,
+      "block_type": "poem",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Kabhi Wo Lehak Ke Bilkul Chaman E Jinaan"
+    },
+    {
+      "id": 1812,
+      "section_id": 21,
+      "sequence_no": 80,
+      "block_type": "poem",
+      "pdf_page": 223,
+      "printed_page": 214,
+      "text": "Khilaaya"
+    },
+    {
+      "id": 1813,
+      "section_id": 21,
+      "sequence_no": 81,
+      "block_type": "poem",
+      "pdf_page": 224,
+      "printed_page": 215,
+      "text": "Gul E Quds Lehlaaya"
+    },
+    {
+      "id": 1814,
+      "section_id": 21,
+      "sequence_no": 82,
+      "block_type": "glossary",
+      "pdf_page": 224,
+      "printed_page": 215,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1815,
+      "section_id": 21,
+      "sequence_no": 83,
+      "block_type": "glossary_item",
+      "pdf_page": 224,
+      "printed_page": 215,
+      "text": "Chehak = Bulbul Ki Awaaz\nMehak = Khushboo\nGul = Phool\nLehak = Sabza\nJinaan = Jannatien\nGul E Quds = Mubarak Phool\nLehlaaya = Joban Par Aa Kar Lehraya"
+    },
+    {
+      "id": 1816,
+      "section_id": 21,
+      "sequence_no": 84,
+      "block_type": "explanation",
+      "pdf_page": 224,
+      "printed_page": 215,
+      "text": "Mafhoom :-\nKabhi Yaad E Mehboob Aati Hai\nTo Mera Dil Bulbul Ki Tarah Hojata Hai Aur Kabhi Is\nMe Mohabbat E Rasool Ki Aisi Khushboo Paida Hoti\nHai Ke Saara Phool Nazar Aane Lagta Hai Aur Phir\nUsko Deedar E Mehboob Ki Lazzat Mil Jaati Hai To\nKhilke Jannat Ka Baagh Ban Jaata Hai Aur Ye Ba\nBarkat Baagh Phir Lehlehaane Lagta Hai."
+    },
+    {
+      "id": 1817,
+      "section_id": 21,
+      "sequence_no": 85,
+      "block_type": "poem",
+      "pdf_page": 224,
+      "printed_page": 215,
+      "text": "Kabhi Zindagi Ke Armaan Kabhi Margh E Nau Ka"
+    },
+    {
+      "id": 1818,
+      "section_id": 21,
+      "sequence_no": 86,
+      "block_type": "poem",
+      "pdf_page": 224,
+      "printed_page": 215,
+      "text": "Khwaahaan"
+    },
+    {
+      "id": 1819,
+      "section_id": 21,
+      "sequence_no": 87,
+      "block_type": "poem",
+      "pdf_page": 224,
+      "printed_page": 215,
+      "text": "Wo Haya Ke Marg Qurbaan Wo Mawaa Ke Zeest"
+    },
+    {
+      "id": 1820,
+      "section_id": 21,
+      "sequence_no": 88,
+      "block_type": "poem",
+      "pdf_page": 224,
+      "printed_page": 215,
+      "text": "Laaya"
+    },
+    {
+      "id": 1821,
+      "section_id": 21,
+      "sequence_no": 89,
+      "block_type": "poem",
+      "pdf_page": 224,
+      "printed_page": 215,
+      "text": "Kahe Rooh Haan Jilaaya"
+    },
+    {
+      "id": 1822,
+      "section_id": 21,
+      "sequence_no": 90,
+      "block_type": "glossary",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1823,
+      "section_id": 21,
+      "sequence_no": 91,
+      "block_type": "glossary_item",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Armaan = Aarzo\nMarg E Nau = Nayi Maut\nKhwaahaan = Talib, Mutalashi,Talash Karne Waala\nHaya = Sharm\nMawaa = Murda\nZeest = Zindagi"
+    },
+    {
+      "id": 1824,
+      "section_id": 21,
+      "sequence_no": 92,
+      "block_type": "explanation",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Mafhoom :-\nKabhi Zindaa Rehne Ki Khwaish Karta Hai To\nKabhi Har Waqt Maut Ka Talabgaar Hota Hai Magar\nUs Ki Zindagi Aisi Hai Ke Maut Us Par Qurbaan\nHojaati Hai Aur Uski Maut Bhi Aisi Hai Ke Hazaaro’n\nZindagiyaa’n Us Pe Nisaar Ho Jaati Hai Aur Markar\nBhi Zinda Hi Rehta Hai Kyun Ke Mohabbat E Rasool\nMe Shaheed Huwa Hai Aur Shaheed Zinda Hote Hain."
+    },
+    {
+      "id": 1825,
+      "section_id": 21,
+      "sequence_no": 93,
+      "block_type": "poem",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Kabhi Gham Kabhi ‘Iyaan Hai Kabhi Sard Gah"
+    },
+    {
+      "id": 1826,
+      "section_id": 21,
+      "sequence_no": 94,
+      "block_type": "poem",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Tapaan Hai"
+    },
+    {
+      "id": 1827,
+      "section_id": 21,
+      "sequence_no": 95,
+      "block_type": "poem",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Kabhi Zer E Lab Faghaan Hai Kabhi Chup Ke Dam"
+    },
+    {
+      "id": 1828,
+      "section_id": 21,
+      "sequence_no": 96,
+      "block_type": "poem",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Na Thaaya"
+    },
+    {
+      "id": 1829,
+      "section_id": 21,
+      "sequence_no": 97,
+      "block_type": "poem",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Rukh Ke Kaam Jaan Dikhaya"
+    },
+    {
+      "id": 1830,
+      "section_id": 21,
+      "sequence_no": 98,
+      "block_type": "glossary",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Muhskil Alfaz :-"
+    },
+    {
+      "id": 1831,
+      "section_id": 21,
+      "sequence_no": 99,
+      "block_type": "glossary_item",
+      "pdf_page": 225,
+      "printed_page": 216,
+      "text": "Iyaan = Zaahir\nSard = Thanda\nGah = Kabhi\nTapaan = Garam\nFaghaan = Rona,Pukarna\nDam = Saans\nNa Thaaya = Na Tha Yahan"
+    },
+    {
+      "id": 1832,
+      "section_id": 21,
+      "sequence_no": 100,
+      "block_type": "explanation",
+      "pdf_page": 226,
+      "printed_page": 217,
+      "text": "Mafhoom :-\nKabhi Mera Dil Deeewana Ghaib\nHojata Hai Kabhi Zaahir Hojata Hai,Kabhi Bilkul\nThanda Baraf Ho Jaata Hai Aur Kabhi Aisa Garam\nHojata Hai Ke Badan Me Aag Lega Deta Hai,Kabhi\nZer E Lab Rona Shuru Kardeta Hai Aur Kabhi Aisa\nChup Hojata Hai Ke Us Me Dam Kham Hi Nahi,Rooh\nNe Apne Kaam Ka Chehra Dikhaya."
+    },
+    {
+      "id": 1833,
+      "section_id": 21,
+      "sequence_no": 101,
+      "block_type": "poem",
+      "pdf_page": 226,
+      "printed_page": 217,
+      "text": "Ye Tasawwuraat E Baatil Tere Aage Kya Hain"
+    },
+    {
+      "id": 1834,
+      "section_id": 21,
+      "sequence_no": 102,
+      "block_type": "poem",
+      "pdf_page": 226,
+      "printed_page": 217,
+      "text": "Mushkil"
+    },
+    {
+      "id": 1835,
+      "section_id": 21,
+      "sequence_no": 103,
+      "block_type": "poem",
+      "pdf_page": 226,
+      "printed_page": 217,
+      "text": "Teri Qudratien Hai Kaamil Unhien Raast Kar"
+    },
+    {
+      "id": 1836,
+      "section_id": 21,
+      "sequence_no": 104,
+      "block_type": "poem",
+      "pdf_page": 226,
+      "printed_page": 217,
+      "text": "Khudaya"
+    },
+    {
+      "id": 1837,
+      "section_id": 21,
+      "sequence_no": 105,
+      "block_type": "poem",
+      "pdf_page": 226,
+      "printed_page": 217,
+      "text": "Main Unhien Shafee’ Laaya"
+    },
+    {
+      "id": 1838,
+      "section_id": 21,
+      "sequence_no": 106,
+      "block_type": "glossary",
+      "pdf_page": 226,
+      "printed_page": 217,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1839,
+      "section_id": 21,
+      "sequence_no": 107,
+      "block_type": "glossary_item",
+      "pdf_page": 226,
+      "printed_page": 217,
+      "text": "Tasawwuraat E Baatil = Ghalat Khayalat\nRaast = Saccha"
+    },
+    {
+      "id": 1840,
+      "section_id": 21,
+      "sequence_no": 108,
+      "block_type": "explanation",
+      "pdf_page": 227,
+      "printed_page": 218,
+      "text": "Mafhoom :-\nAye Mere Allah Teri Qudrat E Kaamila Ke Aage\nKya Baee'd Aur Mushkil Hai Ke Tu Mere In Khayalat\nE Baatila Jo Abhi Tak Poore Nahi Hosake Ko\nHaqeeqat Me Tabdeel Farma De Aur Mere Dil Ko\nYahi Kaifiyaat Aur Bulandiyaan Ata Farma. Main Teri\nBargah Me Tere Mehboob ﷺ Ko Sifarish Ke Liye\nAaya Hoon."
+    },
+    {
+      "id": 1841,
+      "section_id": 21,
+      "sequence_no": 109,
+      "block_type": "poem",
+      "pdf_page": 227,
+      "printed_page": 218,
+      "text": "Humien Aye Raza Tere Dil Ka Pata Chala Ba"
+    },
+    {
+      "id": 1842,
+      "section_id": 21,
+      "sequence_no": 110,
+      "block_type": "poem",
+      "pdf_page": 227,
+      "printed_page": 218,
+      "text": "Mushkil"
+    },
+    {
+      "id": 1843,
+      "section_id": 21,
+      "sequence_no": 111,
+      "block_type": "poem",
+      "pdf_page": 227,
+      "printed_page": 218,
+      "text": "Dar E Roza Ke Muqabil Wo Hamien Nazar To Aaya"
+    },
+    {
+      "id": 1844,
+      "section_id": 21,
+      "sequence_no": 112,
+      "block_type": "poem",
+      "pdf_page": 227,
+      "printed_page": 218,
+      "text": "Ye Na Pooch Kaisa Paaya"
+    },
+    {
+      "id": 1845,
+      "section_id": 21,
+      "sequence_no": 113,
+      "block_type": "glossary",
+      "pdf_page": 227,
+      "printed_page": 218,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 1846,
+      "section_id": 21,
+      "sequence_no": 114,
+      "block_type": "glossary_item",
+      "pdf_page": 227,
+      "printed_page": 218,
+      "text": "Muqabil = Saamne"
+    },
+    {
+      "id": 1847,
+      "section_id": 21,
+      "sequence_no": 115,
+      "block_type": "explanation",
+      "pdf_page": 227,
+      "printed_page": 218,
+      "text": "Mafhoom :-\nAye Raza Tere Dil Ka Humne Badi Koshish Ki\nUse Dhoondne Ki To Hamien Wo Tasﷺ Urati\nDuniya Me Pyare Mehboob ﷺ Ke Roza E Pak Ke\nSaamne Nazar Aaya Magar Ye Na Pooch Kis Haalat\nMe Paaya Kyun Ke Kabhi Kuch Kabhi Kuch Kaifiyat\nMe Wo Humien Nazar Aaya Hai."
+    }
   ]
 }

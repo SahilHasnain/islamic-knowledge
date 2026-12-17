@@ -19,62 +19,518 @@
     "pdf_page": 6
   },
   "blocks": [
-    {"id":451,"section_id":7,"sequence_no":1,"block_type":"heading","pdf_page":64,"printed_page":55,"text":"(7)"},
-    {"id":452,"section_id":7,"sequence_no":2,"block_type":"poem","pdf_page":64,"printed_page":55,"text":"Pul Se Utaro Rah Guzar Ko Khabar Na Ho"},
-    {"id":453,"section_id":7,"sequence_no":3,"block_type":"poem","pdf_page":64,"printed_page":55,"text":"Jibreel Par Bichaaye To Par Ko Khabar Na Ho"},
-    {"id":454,"section_id":7,"sequence_no":4,"block_type":"glossary","pdf_page":64,"printed_page":55,"text":"Mushkil Alfaz :-"},
-    {"id":455,"section_id":7,"sequence_no":5,"block_type":"glossary_item","pdf_page":64,"printed_page":55,"text":"Utaro = Guzaaro\nRah Guzar = Raasta"},
-    {"id":456,"section_id":7,"sequence_no":6,"block_type":"explanation","pdf_page":64,"printed_page":55,"text":"Mafhoom :-\nAye Mere Pyare Aaqa ﷺ! Apni Ummat Par Ye\nEhsaan Bhi Farma Dijiye Ke Jab Baroz E Qiyamat Aap\nKi Ummat Pul Sirat Se Guzarne Lage To Aap Ki\nMadad Shaamil E Haal Ho Jaaye Aur Ummati Aisi\nAasani Ke Saath Us Baal Se Zyada Bareek Talwaar Se\nZyada Tez Pul Se Guzar Jaaye Ke Khud Pul Ko Bhi\nPata Na Chale Ke Koi Mujh Pe Hai Ya Nahi Aur\nJibrael Ameen Apni Tamanna Poori Karne Ke Liye\nAap Ki Ummat Ki Qadmo Ke Neeche Pul Sirat Pe Par\nBhichaaye To Un Ke Par Ko Bhi Pata Na Chale."},
-    {"id":457,"section_id":7,"sequence_no":7,"block_type":"poem","pdf_page":64,"printed_page":55,"text":"Kaanta Mere Jigar Se Gham E Rozgaar Ka"},
-    {"id":458,"section_id":7,"sequence_no":8,"block_type":"poem","pdf_page":64,"printed_page":55,"text":"Yun Kheench Lijiye Ke Jigar Ko Khabar Na Ho"},
-    {"id":459,"section_id":7,"sequence_no":9,"block_type":"glossary","pdf_page":64,"printed_page":55,"text":"Mushkil Alfaz :-"},
-    {"id":460,"section_id":7,"sequence_no":10,"block_type":"glossary_item","pdf_page":64,"printed_page":55,"text":"Rozgaar = Fikr E Muash , Rozi Ki Fikr\nKheench Lijiye = Nikaal Lijiye"},
-    {"id":461,"section_id":7,"sequence_no":11,"block_type":"explanation","pdf_page":65,"printed_page":56,"text":"Mafhoom :-\nAye Mere Pyare Nabi ﷺ Duniya Ke Ranj O\nAlam Aur Fikr E Muash Ka Kaanta Mere Dil Se Is\nTarah Nikaal Dijiye Ke Mere Dil Aur Jigar Ko Us\nKaante Ka Nikalne Ka Ehsaas Tak Na Ho."},
-    {"id":462,"section_id":7,"sequence_no":12,"block_type":"poem","pdf_page":65,"printed_page":56,"text":"Faryad Ummati Jo Kare Haal E Zaar Me"},
-    {"id":463,"section_id":7,"sequence_no":13,"block_type":"poem","pdf_page":65,"printed_page":56,"text":"Mumkin Nahi Ke Khair E Bashar Ko Khabar Na"},
-    {"id":464,"section_id":7,"sequence_no":14,"block_type":"poem","pdf_page":65,"printed_page":56,"text":"Ho"},
-    {"id":465,"section_id":7,"sequence_no":15,"block_type":"glossary","pdf_page":65,"printed_page":56,"text":"Mushkil Alfaz :-"},
-    {"id":466,"section_id":7,"sequence_no":16,"block_type":"glossary_item","pdf_page":65,"printed_page":56,"text":"Fariyad = Madad Maangna\nHaal E Zaar = Mushkil Me\nKhair E Bashar = Insano'n Me Sab Se Behtar"},
-    {"id":467,"section_id":7,"sequence_no":17,"block_type":"explanation","pdf_page":65,"printed_page":56,"text":"Mafhoom :-\nBhala Ye Kaise Ho Sakta Hai Ke Koi Aap Ka\nMuseebat Me Phansa Huwa Ummati Khuloos Niyyat\nKe Saath Aap Ko Pukaare To Aap Tamaam Kaayenath\nKe Sardar Hokar Bhi Uski Faryaad Rasi Na Farmaye."},
-    {"id":468,"section_id":7,"sequence_no":18,"block_type":"poem","pdf_page":65,"printed_page":56,"text":"Kehti Thi Ye Buraq Se Uski Sabak Ravi"},
-    {"id":469,"section_id":7,"sequence_no":19,"block_type":"poem","pdf_page":65,"printed_page":56,"text":"Yun Jayiye Ke Gard E Safar Ko Khabar Na Ho"},
-    {"id":470,"section_id":7,"sequence_no":20,"block_type":"glossary","pdf_page":66,"printed_page":57,"text":"Mushkil Alfaz :-"},
-    {"id":471,"section_id":7,"sequence_no":21,"block_type":"glossary_item","pdf_page":66,"printed_page":57,"text":"Buraq = Me'raj Ki Raat Huzoor ﷺ Ki Sawari\nSabak Ravi = Tez Raftaari\nGard E Safar = Raaste Ka Ghubaar"},
-    {"id":472,"section_id":7,"sequence_no":22,"block_type":"explanation","pdf_page":66,"printed_page":57,"text":"Mafhoom :-\nMeraj Ki Shab Jab Hamare Aaqa O Moula ﷺ\nBuraq Par Jalwa Gar Huwe To Buraq Ki Tez Raftaari\nBuraq Ko Keh Rahi Thi Ke Aisi Sahulat O Aaram Se\nChalna Ke Raaste Ko Bhi Pata Na Chale Ke Mere Upar\nKon Ja Raha Hai."},
-    {"id":473,"section_id":7,"sequence_no":23,"block_type":"poem","pdf_page":66,"printed_page":57,"text":"Farmate Hain Ye Dono Hain Sardare E Do Jahaan"},
-    {"id":474,"section_id":7,"sequence_no":24,"block_type":"poem","pdf_page":66,"printed_page":57,"text":"Aye Murtaza! Ateeq O Umar Ko Khabar Na Ho"},
-    {"id":475,"section_id":7,"sequence_no":25,"block_type":"glossary","pdf_page":66,"printed_page":57,"text":"Mushkil Alfaz :-"},
-    {"id":476,"section_id":7,"sequence_no":26,"block_type":"glossary_item","pdf_page":66,"printed_page":57,"text":"Murtuza = Hazrth E Ali Ka Laqab\nAteeq = Hazrath E Siddique Akbar Ka Laqab"},
-    {"id":477,"section_id":7,"sequence_no":27,"block_type":"explanation","pdf_page":66,"printed_page":57,"text":"Mafhoom :-\nEk Hadees E Pak Ka Mafhoom Bayan Kiya Ja\nRaha Hai Ke Aye Ali! Abu Bakr O Umar Dono Sardar\nHai Aur Unhien Khabar Na Ho."},
-    {"id":478,"section_id":7,"sequence_no":28,"block_type":"poem","pdf_page":67,"printed_page":58,"text":"Aisa Ghuma De Unki Wila Me Khuda Humien"},
-    {"id":479,"section_id":7,"sequence_no":29,"block_type":"poem","pdf_page":67,"printed_page":58,"text":"Dhoonda Kare Par Apni Khabar Ko Khabar Na Ho"},
-    {"id":480,"section_id":7,"sequence_no":30,"block_type":"glossary","pdf_page":67,"printed_page":58,"text":"Mushkil Alfaz :-"},
-    {"id":481,"section_id":7,"sequence_no":31,"block_type":"glossary_item","pdf_page":67,"printed_page":58,"text":"Wila = Mohabbat"},
-    {"id":482,"section_id":7,"sequence_no":32,"block_type":"explanation","pdf_page":67,"printed_page":58,"text":"Mafhoom :-\nAllah Ta'ala Se Dua Hai Ke Humien Unki Aur\nAap Ke Sahaba E Kiram Ki, Ahle Baith Ki Mohabbat\nMe Aisa Fana Karde Ke Khud Hamari Khabar Ko Bhi\nPata Na Chale Ke Hum Kahaan Hai."},
-    {"id":483,"section_id":7,"sequence_no":33,"block_type":"poem","pdf_page":67,"printed_page":58,"text":"Aa Dil Haram Ko Rokne Waalo'n Se Chup Ke Aaj"},
-    {"id":484,"section_id":7,"sequence_no":34,"block_type":"poem","pdf_page":67,"printed_page":58,"text":"Yoon Uth Chalien Ke Pehlu O Bar Ko Khabar Na"},
-    {"id":485,"section_id":7,"sequence_no":35,"block_type":"poem","pdf_page":67,"printed_page":58,"text":"Ho"},
-    {"id":486,"section_id":7,"sequence_no":36,"block_type":"glossary","pdf_page":67,"printed_page":58,"text":"Mushkil Alfaz :-"},
-    {"id":487,"section_id":7,"sequence_no":37,"block_type":"glossary_item","pdf_page":67,"printed_page":58,"text":"Pehlu = Karwat, Pasli\nBar = Seena"},
-    {"id":488,"section_id":7,"sequence_no":38,"block_type":"explanation","pdf_page":67,"printed_page":58,"text":"Mafhoom :-\nHaram E Nabvi Se Rokne Waalo'n Ke Saath Aaj\nEk Chaal Chalte Hain Aur Wo Ye Ke Aaj Is Tarah\nHaazri Dete Hai Ke Rokne Waalo'n Ko To Kya Pata\nChale Ga Khud Hamare Pehlu Aur Deegar Aa'za Ko\nBhi Pata Na Chale Ga Aur Wo Haazri Dil Ki Haazri\nHai Ke Baithe Baithe Haazri Hogayi."},
-    {"id":489,"section_id":7,"sequence_no":39,"block_type":"poem","pdf_page":68,"printed_page":59,"text":"Tair E Haram Hai Ye Kahin Rishta Bapaa Na Hon"},
-    {"id":490,"section_id":7,"sequence_no":40,"block_type":"poem","pdf_page":68,"printed_page":59,"text":"Yoon Dekhiye Ke Taar E Nazar Ko Khabar Na Ho"},
-    {"id":491,"section_id":7,"sequence_no":41,"block_type":"glossary","pdf_page":68,"printed_page":59,"text":"Mushkil Alfaz :-"},
-    {"id":492,"section_id":7,"sequence_no":42,"block_type":"glossary_item","pdf_page":68,"printed_page":59,"text":"Tair E Haram = Haram Ke Parinde\nRishta Bapa = Ta'lluq Qayim Hona\nTaar E Nazar = Aankh Ki Putli"},
-    {"id":493,"section_id":7,"sequence_no":43,"block_type":"explanation","pdf_page":68,"printed_page":59,"text":"Mafhoom :-\nKahin Haram E Nabvi Ke Parindo'n Se Hamari\nDosti Na Paida Hojaye Lihaza Sarkar Roze Ko Aise\nAdab Se Dekhun Ke Aankh Ki Putli Bhi Dekhti Hi Rah\nJaaye Aur Us Ko Pata Hi Na Chale Ke Hum Ne Kis\nKo Dekh Liya Hai."},
-    {"id":494,"section_id":7,"sequence_no":44,"block_type":"poem","pdf_page":68,"printed_page":59,"text":"Aye Khaar E Taiba Dekh Ke Daaman Na Bheeg"},
-    {"id":495,"section_id":7,"sequence_no":45,"block_type":"poem","pdf_page":68,"printed_page":59,"text":"Jaaye"},
-    {"id":496,"section_id":7,"sequence_no":46,"block_type":"poem","pdf_page":68,"printed_page":59,"text":"Yun Dil Me Aa Ke Deedah E Tar Ko Khabar Na Ho"},
-    {"id":497,"section_id":7,"sequence_no":47,"block_type":"glossary","pdf_page":68,"printed_page":59,"text":"Mushkil Alfaz :-"},
-    {"id":498,"section_id":7,"sequence_no":48,"block_type":"glossary_item","pdf_page":69,"printed_page":60,"text":"Khaar E Taiba = Madine Ka Kaanta\nDeedah E Tar = Chashm E Tar, Purnam Aankh, Bheegi\nHuwi Aankh"},
-    {"id":499,"section_id":7,"sequence_no":49,"block_type":"explanation","pdf_page":69,"printed_page":60,"text":"Mafhoom :-\nAye Madine Ke Kaante Dekhna Kahin Meri\nAankh Tujhe Dekh Na Le Aur Tere Daaman Pe Koi\nCheenta Na Pad Jaaye, Us Ka Behtar Hal Ye Hai Ke\nAankh Ko Choron Wo Tere Shayan E Shaan Nahi Har\nEk Ko Dekhti Rehti Hai Aa Pyare Mere Dil Me Utar\nJa Jahan Madina Hi Madina Samaya Huwa Hai. Ta Ke\nMeri Bheegi Huwi Aankh Ko Pata Bhi Na Chale."},
-    {"id":500,"section_id":7,"sequence_no":50,"block_type":"poem","pdf_page":69,"printed_page":60,"text":"Aye Shauq E Dil Ye Sajda Gar Unko Rawaa Nahi"},
-    {"id":501,"section_id":7,"sequence_no":51,"block_type":"poem","pdf_page":69,"printed_page":60,"text":"Accha Wo Sajda Kijiye Ke Sar Ko Khabar Na Ho"},
-    {"id":502,"section_id":7,"sequence_no":52,"block_type":"glossary","pdf_page":69,"printed_page":60,"text":"Mushkil Alfaz :-"},
-    {"id":503,"section_id":7,"sequence_no":53,"block_type":"glossary_item","pdf_page":69,"printed_page":60,"text":"Rawaa = Jaiz"},
-    {"id":504,"section_id":7,"sequence_no":54,"block_type":"explanation","pdf_page":69,"printed_page":60,"text":"Mafhoom :-\nShariyat Me Kisi Ko Bhi Sajda E Tazeemi Karna\nJaiz Hi Nahi Hai To Aye Dil Agar Tujhe ShauqHai To\nAisa Dili Sajda Kar Ke Sar Ko Bhi Khabar Na Ho."},
-    {"id":505,"section_id":7,"sequence_no":55,"block_type":"poem","pdf_page":70,"printed_page":61,"text":"Unke Siwa Raza Koi Hami Nahi Jahaan"},
-    {"id":506,"section_id":7,"sequence_no":56,"block_type":"poem","pdf_page":70,"printed_page":61,"text":"Guzra Kare Pisar Pe Pidar Ko Khabar Na Ho\nPisar = Beta\nPidar = Baap"},
-    {"id":507,"section_id":7,"sequence_no":57,"block_type":"explanation","pdf_page":70,"printed_page":61,"text":"Mafhoom :-\nAye Raza Pyare Aaqa ﷺ Ke Siwa Us Din\nMaidan E Mehshar Me Jahan Na Walidain Apni Aulad\nKe Kaam Ayingey Wahan Par Siwaaye Huzoor ﷺ Ke\nTera Koi Bhi Haami Nahi Hai."}
+    {
+      "id": 451,
+      "section_id": 7,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "(7)"
+    },
+    {
+      "id": 452,
+      "section_id": 7,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "Pul Se Utaro Rah Guzar Ko Khabar Na Ho"
+    },
+    {
+      "id": 453,
+      "section_id": 7,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "Jibreel Par Bichaaye To Par Ko Khabar Na Ho"
+    },
+    {
+      "id": 454,
+      "section_id": 7,
+      "sequence_no": 4,
+      "block_type": "glossary",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 455,
+      "section_id": 7,
+      "sequence_no": 5,
+      "block_type": "glossary_item",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "Utaro = Guzaaro\nRah Guzar = Raasta"
+    },
+    {
+      "id": 456,
+      "section_id": 7,
+      "sequence_no": 6,
+      "block_type": "explanation",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "Mafhoom :-\nAye Mere Pyare Aaqa ﷺ! Apni Ummat Par Ye\nEhsaan Bhi Farma Dijiye Ke Jab Baroz E Qiyamat Aap\nKi Ummat Pul Sirat Se Guzarne Lage To Aap Ki\nMadad Shaamil E Haal Ho Jaaye Aur Ummati Aisi\nAasani Ke Saath Us Baal Se Zyada Bareek Talwaar Se\nZyada Tez Pul Se Guzar Jaaye Ke Khud Pul Ko Bhi\nPata Na Chale Ke Koi Mujh Pe Hai Ya Nahi Aur\nJibrael Ameen Apni Tamanna Poori Karne Ke Liye\nAap Ki Ummat Ki Qadmo Ke Neeche Pul Sirat Pe Par\nBhichaaye To Un Ke Par Ko Bhi Pata Na Chale."
+    },
+    {
+      "id": 457,
+      "section_id": 7,
+      "sequence_no": 7,
+      "block_type": "poem",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "Kaanta Mere Jigar Se Gham E Rozgaar Ka"
+    },
+    {
+      "id": 458,
+      "section_id": 7,
+      "sequence_no": 8,
+      "block_type": "poem",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "Yun Kheench Lijiye Ke Jigar Ko Khabar Na Ho"
+    },
+    {
+      "id": 459,
+      "section_id": 7,
+      "sequence_no": 9,
+      "block_type": "glossary",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 460,
+      "section_id": 7,
+      "sequence_no": 10,
+      "block_type": "glossary_item",
+      "pdf_page": 64,
+      "printed_page": 55,
+      "text": "Rozgaar = Fikr E Muash , Rozi Ki Fikr\nKheench Lijiye = Nikaal Lijiye"
+    },
+    {
+      "id": 461,
+      "section_id": 7,
+      "sequence_no": 11,
+      "block_type": "explanation",
+      "pdf_page": 65,
+      "printed_page": 56,
+      "text": "Mafhoom :-\nAye Mere Pyare Nabi ﷺ Duniya Ke Ranj O\nAlam Aur Fikr E Muash Ka Kaanta Mere Dil Se Is\nTarah Nikaal Dijiye Ke Mere Dil Aur Jigar Ko Us\nKaante Ka Nikalne Ka Ehsaas Tak Na Ho."
+    },
+    {
+      "id": 462,
+      "section_id": 7,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 65,
+      "printed_page": 56,
+      "text": "Faryad Ummati Jo Kare Haal E Zaar Me"
+    },
+    {
+      "id": 463,
+      "section_id": 7,
+      "sequence_no": 13,
+      "block_type": "poem",
+      "pdf_page": 65,
+      "printed_page": 56,
+      "text": "Mumkin Nahi Ke Khair E Bashar Ko Khabar Na"
+    },
+    {
+      "id": 464,
+      "section_id": 7,
+      "sequence_no": 14,
+      "block_type": "poem",
+      "pdf_page": 65,
+      "printed_page": 56,
+      "text": "Ho"
+    },
+    {
+      "id": 465,
+      "section_id": 7,
+      "sequence_no": 15,
+      "block_type": "glossary",
+      "pdf_page": 65,
+      "printed_page": 56,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 466,
+      "section_id": 7,
+      "sequence_no": 16,
+      "block_type": "glossary_item",
+      "pdf_page": 65,
+      "printed_page": 56,
+      "text": "Fariyad = Madad Maangna\nHaal E Zaar = Mushkil Me\nKhair E Bashar = Insano'n Me Sab Se Behtar"
+    },
+    {
+      "id": 467,
+      "section_id": 7,
+      "sequence_no": 17,
+      "block_type": "explanation",
+      "pdf_page": 65,
+      "printed_page": 56,
+      "text": "Mafhoom :-\nBhala Ye Kaise Ho Sakta Hai Ke Koi Aap Ka\nMuseebat Me Phansa Huwa Ummati Khuloos Niyyat\nKe Saath Aap Ko Pukaare To Aap Tamaam Kaayenath\nKe Sardar Hokar Bhi Uski Faryaad Rasi Na Farmaye."
+    },
+    {
+      "id": 468,
+      "section_id": 7,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 65,
+      "printed_page": 56,
+      "text": "Kehti Thi Ye Buraq Se Uski Sabak Ravi"
+    },
+    {
+      "id": 469,
+      "section_id": 7,
+      "sequence_no": 19,
+      "block_type": "poem",
+      "pdf_page": 65,
+      "printed_page": 56,
+      "text": "Yun Jayiye Ke Gard E Safar Ko Khabar Na Ho"
+    },
+    {
+      "id": 470,
+      "section_id": 7,
+      "sequence_no": 20,
+      "block_type": "glossary",
+      "pdf_page": 66,
+      "printed_page": 57,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 471,
+      "section_id": 7,
+      "sequence_no": 21,
+      "block_type": "glossary_item",
+      "pdf_page": 66,
+      "printed_page": 57,
+      "text": "Buraq = Me'raj Ki Raat Huzoor ﷺ Ki Sawari\nSabak Ravi = Tez Raftaari\nGard E Safar = Raaste Ka Ghubaar"
+    },
+    {
+      "id": 472,
+      "section_id": 7,
+      "sequence_no": 22,
+      "block_type": "explanation",
+      "pdf_page": 66,
+      "printed_page": 57,
+      "text": "Mafhoom :-\nMeraj Ki Shab Jab Hamare Aaqa O Moula ﷺ\nBuraq Par Jalwa Gar Huwe To Buraq Ki Tez Raftaari\nBuraq Ko Keh Rahi Thi Ke Aisi Sahulat O Aaram Se\nChalna Ke Raaste Ko Bhi Pata Na Chale Ke Mere Upar\nKon Ja Raha Hai."
+    },
+    {
+      "id": 473,
+      "section_id": 7,
+      "sequence_no": 23,
+      "block_type": "poem",
+      "pdf_page": 66,
+      "printed_page": 57,
+      "text": "Farmate Hain Ye Dono Hain Sardare E Do Jahaan"
+    },
+    {
+      "id": 474,
+      "section_id": 7,
+      "sequence_no": 24,
+      "block_type": "poem",
+      "pdf_page": 66,
+      "printed_page": 57,
+      "text": "Aye Murtaza! Ateeq O Umar Ko Khabar Na Ho"
+    },
+    {
+      "id": 475,
+      "section_id": 7,
+      "sequence_no": 25,
+      "block_type": "glossary",
+      "pdf_page": 66,
+      "printed_page": 57,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 476,
+      "section_id": 7,
+      "sequence_no": 26,
+      "block_type": "glossary_item",
+      "pdf_page": 66,
+      "printed_page": 57,
+      "text": "Murtuza = Hazrth E Ali Ka Laqab\nAteeq = Hazrath E Siddique Akbar Ka Laqab"
+    },
+    {
+      "id": 477,
+      "section_id": 7,
+      "sequence_no": 27,
+      "block_type": "explanation",
+      "pdf_page": 66,
+      "printed_page": 57,
+      "text": "Mafhoom :-\nEk Hadees E Pak Ka Mafhoom Bayan Kiya Ja\nRaha Hai Ke Aye Ali! Abu Bakr O Umar Dono Sardar\nHai Aur Unhien Khabar Na Ho."
+    },
+    {
+      "id": 478,
+      "section_id": 7,
+      "sequence_no": 28,
+      "block_type": "poem",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Aisa Ghuma De Unki Wila Me Khuda Humien"
+    },
+    {
+      "id": 479,
+      "section_id": 7,
+      "sequence_no": 29,
+      "block_type": "poem",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Dhoonda Kare Par Apni Khabar Ko Khabar Na Ho"
+    },
+    {
+      "id": 480,
+      "section_id": 7,
+      "sequence_no": 30,
+      "block_type": "glossary",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 481,
+      "section_id": 7,
+      "sequence_no": 31,
+      "block_type": "glossary_item",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Wila = Mohabbat"
+    },
+    {
+      "id": 482,
+      "section_id": 7,
+      "sequence_no": 32,
+      "block_type": "explanation",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Mafhoom :-\nAllah Ta'ala Se Dua Hai Ke Humien Unki Aur\nAap Ke Sahaba E Kiram Ki, Ahle Baith Ki Mohabbat\nMe Aisa Fana Karde Ke Khud Hamari Khabar Ko Bhi\nPata Na Chale Ke Hum Kahaan Hai."
+    },
+    {
+      "id": 483,
+      "section_id": 7,
+      "sequence_no": 33,
+      "block_type": "poem",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Aa Dil Haram Ko Rokne Waalo'n Se Chup Ke Aaj"
+    },
+    {
+      "id": 484,
+      "section_id": 7,
+      "sequence_no": 34,
+      "block_type": "poem",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Yoon Uth Chalien Ke Pehlu O Bar Ko Khabar Na"
+    },
+    {
+      "id": 485,
+      "section_id": 7,
+      "sequence_no": 35,
+      "block_type": "poem",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Ho"
+    },
+    {
+      "id": 486,
+      "section_id": 7,
+      "sequence_no": 36,
+      "block_type": "glossary",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 487,
+      "section_id": 7,
+      "sequence_no": 37,
+      "block_type": "glossary_item",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Pehlu = Karwat, Pasli\nBar = Seena"
+    },
+    {
+      "id": 488,
+      "section_id": 7,
+      "sequence_no": 38,
+      "block_type": "explanation",
+      "pdf_page": 67,
+      "printed_page": 58,
+      "text": "Mafhoom :-\nHaram E Nabvi Se Rokne Waalo'n Ke Saath Aaj\nEk Chaal Chalte Hain Aur Wo Ye Ke Aaj Is Tarah\nHaazri Dete Hai Ke Rokne Waalo'n Ko To Kya Pata\nChale Ga Khud Hamare Pehlu Aur Deegar Aa'za Ko\nBhi Pata Na Chale Ga Aur Wo Haazri Dil Ki Haazri\nHai Ke Baithe Baithe Haazri Hogayi."
+    },
+    {
+      "id": 489,
+      "section_id": 7,
+      "sequence_no": 39,
+      "block_type": "poem",
+      "pdf_page": 68,
+      "printed_page": 59,
+      "text": "Tair E Haram Hai Ye Kahin Rishta Bapaa Na Hon"
+    },
+    {
+      "id": 490,
+      "section_id": 7,
+      "sequence_no": 40,
+      "block_type": "poem",
+      "pdf_page": 68,
+      "printed_page": 59,
+      "text": "Yoon Dekhiye Ke Taar E Nazar Ko Khabar Na Ho"
+    },
+    {
+      "id": 491,
+      "section_id": 7,
+      "sequence_no": 41,
+      "block_type": "glossary",
+      "pdf_page": 68,
+      "printed_page": 59,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 492,
+      "section_id": 7,
+      "sequence_no": 42,
+      "block_type": "glossary_item",
+      "pdf_page": 68,
+      "printed_page": 59,
+      "text": "Tair E Haram = Haram Ke Parinde\nRishta Bapa = Ta'lluq Qayim Hona\nTaar E Nazar = Aankh Ki Putli"
+    },
+    {
+      "id": 493,
+      "section_id": 7,
+      "sequence_no": 43,
+      "block_type": "explanation",
+      "pdf_page": 68,
+      "printed_page": 59,
+      "text": "Mafhoom :-\nKahin Haram E Nabvi Ke Parindo'n Se Hamari\nDosti Na Paida Hojaye Lihaza Sarkar Roze Ko Aise\nAdab Se Dekhun Ke Aankh Ki Putli Bhi Dekhti Hi Rah\nJaaye Aur Us Ko Pata Hi Na Chale Ke Hum Ne Kis\nKo Dekh Liya Hai."
+    },
+    {
+      "id": 494,
+      "section_id": 7,
+      "sequence_no": 44,
+      "block_type": "poem",
+      "pdf_page": 68,
+      "printed_page": 59,
+      "text": "Aye Khaar E Taiba Dekh Ke Daaman Na Bheeg"
+    },
+    {
+      "id": 495,
+      "section_id": 7,
+      "sequence_no": 45,
+      "block_type": "poem",
+      "pdf_page": 68,
+      "printed_page": 59,
+      "text": "Jaaye"
+    },
+    {
+      "id": 496,
+      "section_id": 7,
+      "sequence_no": 46,
+      "block_type": "poem",
+      "pdf_page": 68,
+      "printed_page": 59,
+      "text": "Yun Dil Me Aa Ke Deedah E Tar Ko Khabar Na Ho"
+    },
+    {
+      "id": 497,
+      "section_id": 7,
+      "sequence_no": 47,
+      "block_type": "glossary",
+      "pdf_page": 68,
+      "printed_page": 59,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 498,
+      "section_id": 7,
+      "sequence_no": 48,
+      "block_type": "glossary_item",
+      "pdf_page": 69,
+      "printed_page": 60,
+      "text": "Khaar E Taiba = Madine Ka Kaanta\nDeedah E Tar = Chashm E Tar, Purnam Aankh, Bheegi\nHuwi Aankh"
+    },
+    {
+      "id": 499,
+      "section_id": 7,
+      "sequence_no": 49,
+      "block_type": "explanation",
+      "pdf_page": 69,
+      "printed_page": 60,
+      "text": "Mafhoom :-\nAye Madine Ke Kaante Dekhna Kahin Meri\nAankh Tujhe Dekh Na Le Aur Tere Daaman Pe Koi\nCheenta Na Pad Jaaye, Us Ka Behtar Hal Ye Hai Ke\nAankh Ko Choron Wo Tere Shayan E Shaan Nahi Har\nEk Ko Dekhti Rehti Hai Aa Pyare Mere Dil Me Utar\nJa Jahan Madina Hi Madina Samaya Huwa Hai. Ta Ke\nMeri Bheegi Huwi Aankh Ko Pata Bhi Na Chale."
+    },
+    {
+      "id": 500,
+      "section_id": 7,
+      "sequence_no": 50,
+      "block_type": "poem",
+      "pdf_page": 69,
+      "printed_page": 60,
+      "text": "Aye Shauq E Dil Ye Sajda Gar Unko Rawaa Nahi"
+    },
+    {
+      "id": 501,
+      "section_id": 7,
+      "sequence_no": 51,
+      "block_type": "poem",
+      "pdf_page": 69,
+      "printed_page": 60,
+      "text": "Accha Wo Sajda Kijiye Ke Sar Ko Khabar Na Ho"
+    },
+    {
+      "id": 502,
+      "section_id": 7,
+      "sequence_no": 52,
+      "block_type": "glossary",
+      "pdf_page": 69,
+      "printed_page": 60,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 503,
+      "section_id": 7,
+      "sequence_no": 53,
+      "block_type": "glossary_item",
+      "pdf_page": 69,
+      "printed_page": 60,
+      "text": "Rawaa = Jaiz"
+    },
+    {
+      "id": 504,
+      "section_id": 7,
+      "sequence_no": 54,
+      "block_type": "explanation",
+      "pdf_page": 69,
+      "printed_page": 60,
+      "text": "Mafhoom :-\nShariyat Me Kisi Ko Bhi Sajda E Tazeemi Karna\nJaiz Hi Nahi Hai To Aye Dil Agar Tujhe ShauqHai To\nAisa Dili Sajda Kar Ke Sar Ko Bhi Khabar Na Ho."
+    },
+    {
+      "id": 505,
+      "section_id": 7,
+      "sequence_no": 55,
+      "block_type": "poem",
+      "pdf_page": 70,
+      "printed_page": 61,
+      "text": "Unke Siwa Raza Koi Hami Nahi Jahaan"
+    },
+    {
+      "id": 506,
+      "section_id": 7,
+      "sequence_no": 56,
+      "block_type": "poem",
+      "pdf_page": 70,
+      "printed_page": 61,
+      "text": "Guzra Kare Pisar Pe Pidar Ko Khabar Na Ho\nPisar = Beta\nPidar = Baap"
+    },
+    {
+      "id": 507,
+      "section_id": 7,
+      "sequence_no": 57,
+      "block_type": "explanation",
+      "pdf_page": 70,
+      "printed_page": 61,
+      "text": "Mafhoom :-\nAye Raza Pyare Aaqa ﷺ Ke Siwa Us Din\nMaidan E Mehshar Me Jahan Na Walidain Apni Aulad\nKe Kaam Ayingey Wahan Par Siwaaye Huzoor ﷺ Ke\nTera Koi Bhi Haami Nahi Hai."
+    }
   ]
 }

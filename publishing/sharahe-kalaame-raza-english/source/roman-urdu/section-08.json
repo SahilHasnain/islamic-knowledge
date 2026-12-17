@@ -19,80 +19,680 @@
     "pdf_page": 6
   },
   "blocks": [
-    {"id":508,"section_id":8,"sequence_no":1,"block_type":"heading","pdf_page":70,"printed_page":61,"text":"(8)"},
-    {"id":509,"section_id":8,"sequence_no":2,"block_type":"poem","pdf_page":70,"printed_page":61,"text":"Wo Su'ey Laalah Zaar Phirte Hain"},
-    {"id":510,"section_id":8,"sequence_no":3,"block_type":"poem","pdf_page":70,"printed_page":61,"text":"Tere Din Aye Bahaar Phirte Hain"},
-    {"id":511,"section_id":8,"sequence_no":4,"block_type":"glossary","pdf_page":70,"printed_page":61,"text":"Mushkil Alfaz :-"},
-    {"id":512,"section_id":8,"sequence_no":5,"block_type":"glossary_item","pdf_page":70,"printed_page":61,"text":"Su'ey = Taraf\nLaalah Zaar = Baagh"},
-    {"id":513,"section_id":8,"sequence_no":6,"block_type":"explanation","pdf_page":70,"printed_page":61,"text":"Mafhoom :-\nAye Mausam E Bahaar Dekh Mere Aaqa Ka\nBaagh Kisi Taraf Khirmaan Khirmaan Jaa Raha Hai\nAb To Khush Ho Ja Ke Tere Upar Asal Bahaar Waqt\nAane Wala Hi Hain."},
-    {"id":514,"section_id":8,"sequence_no":7,"block_type":"poem","pdf_page":71,"printed_page":62,"text":"Jo Tere Dar Se Yaar Phirte Hain"},
-    {"id":515,"section_id":8,"sequence_no":8,"block_type":"poem","pdf_page":71,"printed_page":62,"text":"Dar Ba Dar Yun Hi Khaar Phirte Hain"},
-    {"id":516,"section_id":8,"sequence_no":9,"block_type":"glossary","pdf_page":71,"printed_page":62,"text":"Mushkil Alfaz :-"},
-    {"id":517,"section_id":8,"sequence_no":10,"block_type":"glossary_item","pdf_page":71,"printed_page":62,"text":"Dar Badar = Ek Darwaze Se Doosre Darwaze Tak\nKhaar = Zaleel"},
-    {"id":518,"section_id":8,"sequence_no":11,"block_type":"explanation","pdf_page":71,"printed_page":62,"text":"Mafhoom :-\nAye Mere Pyare Aaqa ﷺ Jo Aap Ke Dar Se\nNakam Waapis Laut Gaya Wo Kabhi Kisi Kaam Ka\nNa Ho Saka Dar Badar Dhakke Khaata Zaleel O\nRuswa Hota Raha."},
-    {"id":519,"section_id":8,"sequence_no":12,"block_type":"poem","pdf_page":71,"printed_page":62,"text":"Aah Kal A'ysh To Kiye Humne"},
-    {"id":520,"section_id":8,"sequence_no":13,"block_type":"poem","pdf_page":71,"printed_page":62,"text":"Aaj Wo Be Qaraar Phirte Hain"},
-    {"id":521,"section_id":8,"sequence_no":14,"block_type":"glossary","pdf_page":71,"printed_page":62,"text":"Mushkil Alfaz :-"},
-    {"id":522,"section_id":8,"sequence_no":15,"block_type":"glossary_item","pdf_page":71,"printed_page":62,"text":"Aah = Haaye, Afsos\nA'ysh = Aaram\nBe Qaraar = Be Chain"},
-    {"id":523,"section_id":8,"sequence_no":16,"block_type":"explanation","pdf_page":72,"printed_page":63,"text":"Mafhoom :-\nDuniya Ke Andar Ghaflat Me Pade Rahe\nAakhirat Ki Parwah Kiye Baghair Aish O Ishrat Me\nZindagi Guzarte Rahe Aur Aakhirat Ko Fikr Tak Na\nKi Lekin Maidan E Mehshar Me Dekho Kaise Be\nChain Phirte Hain."},
-    {"id":524,"section_id":8,"sequence_no":17,"block_type":"poem","pdf_page":72,"printed_page":63,"text":"Unke Eemaa Se Dono'n Baagho'n Par"},
-    {"id":525,"section_id":8,"sequence_no":18,"block_type":"poem","pdf_page":72,"printed_page":63,"text":"Khayl E Layl O Nahaar Phirte Hain"},
-    {"id":526,"section_id":8,"sequence_no":19,"block_type":"glossary","pdf_page":72,"printed_page":63,"text":"Mushkil Alfaz:-"},
-    {"id":527,"section_id":8,"sequence_no":20,"block_type":"glossary_item","pdf_page":72,"printed_page":63,"text":"Eemaa = Ishaara\nBaagh = Lagaam\nKhayl = Ghode\nLayl O Nahaar = Raat Din"},
-    {"id":528,"section_id":8,"sequence_no":21,"block_type":"explanation","pdf_page":72,"printed_page":63,"text":"Mafhoom :-\nDin Aur Raat Ke Ghode Ke Laagaamien Aap Hi\nKe Haath Me Hai Aur Aap Hi Ke Ishaare Par Rawaan\nDawaan Hai Aap Rok De To Ruk Jaaye Balke Wapis\nAajaye."},
-    {"id":529,"section_id":8,"sequence_no":22,"block_type":"poem","pdf_page":72,"printed_page":63,"text":"Har Chiragh E Mazar Par Qudsi"},
-    {"id":530,"section_id":8,"sequence_no":23,"block_type":"poem","pdf_page":72,"printed_page":63,"text":"Kaise Parwaana Waar Phirte Hain"},
-    {"id":531,"section_id":8,"sequence_no":24,"block_type":"glossary","pdf_page":73,"printed_page":64,"text":"Mushkil Alfaz :-"},
-    {"id":532,"section_id":8,"sequence_no":25,"block_type":"glossary_item","pdf_page":73,"printed_page":64,"text":"Qudsi = Farishte\nParwaana waar = Parwaane Ki Tarah"},
-    {"id":533,"section_id":8,"sequence_no":26,"block_type":"explanation","pdf_page":73,"printed_page":64,"text":"Mafhoom :-\nMere Aaqa ﷺ Ke Mazar E Pur\nAnwaar Pe Dekho Farishte Haazir Hote Hain Aur\nApne Noorani Paro'n Se Mazar Mubarak Par Jhaadun\nDete Hain Yaani Apne Paro'n Ko Sarkar Ki Qabr E\nAnwar Par Malte Hain."},
-    {"id":534,"section_id":8,"sequence_no":27,"block_type":"poem","pdf_page":73,"printed_page":64,"text":"Us Gali Ka Gada Hoon Main Jis Me"},
-    {"id":535,"section_id":8,"sequence_no":28,"block_type":"poem","pdf_page":73,"printed_page":64,"text":"Maangte Tajdaar Phirte Hain"},
-    {"id":536,"section_id":8,"sequence_no":29,"block_type":"glossary","pdf_page":73,"printed_page":64,"text":"Mushkil Alfaz :-"},
-    {"id":537,"section_id":8,"sequence_no":30,"block_type":"glossary_item","pdf_page":73,"printed_page":64,"text":"Gada = Bhikaari"},
-    {"id":538,"section_id":8,"sequence_no":31,"block_type":"explanation","pdf_page":73,"printed_page":64,"text":"Mafhoom :-\nMain Koi Kisi Mamooli Dar Ka Mangta Nahi\nHoon Balke Aaqa E Do Jahaan ﷺ Ki Gali Ka Faqeer\nHoon Jahaan Duniya Ke Bade Bade Baadshah Bhi\nSarkar Ki Bheek Mangte Phirte Hain."},
-    {"id":539,"section_id":8,"sequence_no":32,"block_type":"poem","pdf_page":73,"printed_page":64,"text":"Jaan Hai Jaan Kya Nazar Aaye"},
-    {"id":540,"section_id":8,"sequence_no":33,"block_type":"poem","pdf_page":73,"printed_page":64,"text":"Kyun A'du Gird O Ghaar Phirte Hain"},
-    {"id":541,"section_id":8,"sequence_no":34,"block_type":"glossary","pdf_page":74,"printed_page":65,"text":"Mushkil Alfaz :-"},
-    {"id":542,"section_id":8,"sequence_no":35,"block_type":"glossary_item","pdf_page":74,"printed_page":65,"text":"Jaan = Rooh\nA'du = Dushman\nGird O Ghaar = Ghaar Ke Ird Gird"},
-    {"id":543,"section_id":8,"sequence_no":36,"block_type":"explanation","pdf_page":74,"printed_page":65,"text":"Mafhoom :-\nGhaar E Saur Me Hijrt Ki Raat Qiyaam Ke\nDauran Dushman Ghaar Ke Dahaane Pe Chale Aaye\nAur Idhar Udhar Phirte Rahe Magar Mere Aaqa Unko\nNazar Na Aaye Is Liye Ke Aap To Rooh Aur Jaan E\nKainaat Hai Aur Jaan Bhala Kahan Nazar Aati Hai Aur\nAap To Emaan Ki Bhi Jaan Hai."},
-    {"id":544,"section_id":8,"sequence_no":37,"block_type":"poem","pdf_page":74,"printed_page":65,"text":"Phool Kya Dekhun Meri Aankhon Me"},
-    {"id":545,"section_id":8,"sequence_no":38,"block_type":"poem","pdf_page":74,"printed_page":65,"text":"Dasht E Taiba Ke Khaar Phirte Hain"},
-    {"id":546,"section_id":8,"sequence_no":39,"block_type":"glossary","pdf_page":74,"printed_page":65,"text":"Mushkil Alfaz :-"},
-    {"id":547,"section_id":8,"sequence_no":40,"block_type":"glossary_item","pdf_page":74,"printed_page":65,"text":"Dasht E Taiba = Madine Ka Jangal\nKhaar = Kaanta"},
-    {"id":548,"section_id":8,"sequence_no":41,"block_type":"explanation","pdf_page":74,"printed_page":65,"text":"Mafhoom :-\nAye Phoolo'n Mujhe Mazoor Samjho, Main\nTumhien Nahi Dekh Sakta Kyun Ke Meri Aankhon\nMe Madine Ke Kaante Aise Bas Gaye Hain Ke Ab\nDuniya Me Phoolo'n Se Zyada Madine Ka Kaanto'n Ki\nMohabbat Dil Me Sama Gayi."},
-    {"id":549,"section_id":8,"sequence_no":42,"block_type":"poem","pdf_page":75,"printed_page":66,"text":"Laakho'n Qudsi Hai Kaam Khidmat Par"},
-    {"id":550,"section_id":8,"sequence_no":43,"block_type":"poem","pdf_page":75,"printed_page":66,"text":"Laakho'n Gird E Mazaar Phirte Hain"},
-    {"id":551,"section_id":8,"sequence_no":44,"block_type":"glossary","pdf_page":75,"printed_page":66,"text":"Mushkil Alfaz :-"},
-    {"id":552,"section_id":8,"sequence_no":45,"block_type":"glossary_item","pdf_page":75,"printed_page":66,"text":"Kaam Khidmat = Nokri\nGird E Mazaar = Roz E Pak Ka Ird K Gird"},
-    {"id":553,"section_id":8,"sequence_no":46,"block_type":"explanation","pdf_page":75,"printed_page":66,"text":"Mafhoom :-\nSarkar E Madina ﷺ Ki Bargah\nMe Har Waqt Farishto'n Ka Hujoom Rehta Hai Har\nKisi Ke Zimme Koi Na Koi Khidmat Hai Aur\nLaakho'n Roza E Anwar Ke Gird Chakkar Laga Rahe\nHai Aur Wajd Ke Aalam Me Jhoom Kar Arz Kar Rahe\nHain."},
-    {"id":554,"section_id":8,"sequence_no":47,"block_type":"poem","pdf_page":75,"printed_page":66,"text":"Wardiyaan Bolte Hain Har Kaarey"},
-    {"id":555,"section_id":8,"sequence_no":48,"block_type":"poem","pdf_page":75,"printed_page":66,"text":"Pehra Dete Sawaar Phirte Hain"},
-    {"id":556,"section_id":8,"sequence_no":49,"block_type":"glossary","pdf_page":75,"printed_page":66,"text":"Mushkil Alfaz :-"},
-    {"id":557,"section_id":8,"sequence_no":50,"block_type":"glossary_item","pdf_page":75,"printed_page":66,"text":"Wardiyaan = Is Tarha Wazeefa Padte Hain\nHar Kaare = Elaan Karne Waala"},
-    {"id":558,"section_id":8,"sequence_no":51,"block_type":"explanation","pdf_page":76,"printed_page":67,"text":"Mafhoom :-\nKayi Farishte Aap Ki Bargah Ke\nBahar Nabuwwat Baja Kar Huzoor Ke Karam O\nRehmat Ka Elaan Kar Rahe Hain Aur Kayi Doosre\nNoor Ki Sanwaar Ho Kar Aap Ke Shahar Ka Pehra De\nRahe Hain."},
-    {"id":559,"section_id":8,"sequence_no":52,"block_type":"poem","pdf_page":76,"printed_page":67,"text":"Rakhiye Jaise Hain Khaana Zaad Hain Hum"},
-    {"id":560,"section_id":8,"sequence_no":53,"block_type":"poem","pdf_page":76,"printed_page":67,"text":"Mol Ke Ayb Daar Phirte Hain"},
-    {"id":561,"section_id":8,"sequence_no":54,"block_type":"glossary","pdf_page":76,"printed_page":67,"text":"Mushkil Alfaz :-"},
-    {"id":562,"section_id":8,"sequence_no":55,"block_type":"glossary_item","pdf_page":76,"printed_page":67,"text":"Khaana Zaad = Ghar Hi Me Paida Hone Wala Ghulam\nMol = Qeemat\nA'ib Daar = A'ib Waala"},
-    {"id":563,"section_id":8,"sequence_no":56,"block_type":"explanation","pdf_page":76,"printed_page":67,"text":"Mafhoom :-\nYa Rasool Allah ﷺ Hum Jaise Bhi\nHai Nikamme Hai Ya Kaam Ke Humien Apne Dar Par\nHi Rakhiye Kyun Ke Hum Aap Ke Tukdo Pe Pale\nHuwe Hain. Agar Aap Becheingey To Hum Jaise\nAibo'n Ko Kon Khareede Ga, Acche Bhale Qeemat\nWaale Maare Maare Phir Rahe Hain Aur Zaleel Ho\nRahe Hain To Hamara Kya Banega."},
-    {"id":564,"section_id":8,"sequence_no":57,"block_type":"poem","pdf_page":76,"printed_page":67,"text":"Haaye Ghafil Wo Kya Jaga Hai Jahaan"},
-    {"id":565,"section_id":8,"sequence_no":58,"block_type":"poem","pdf_page":76,"printed_page":67,"text":"Paanch Jaate Hai Chaar Phirte Hain"},
-    {"id":566,"section_id":8,"sequence_no":59,"block_type":"explanation","pdf_page":77,"printed_page":68,"text":"Mafhoom :-\nAye Maut Se Bakhabar Ho Kar\nGhaflat Ki Neend Sone Waale Nadaan! Hosh Kar\nApne Ird Gird Dekhta Nahi Chaar Chaar Ya Paanch\nPaanch Janaze Galiyo Me Phir Rahe Hain Aakar\nQabristano'n Ki Taraf Ja Rahe Hain."},
-    {"id":567,"section_id":8,"sequence_no":60,"block_type":"poem","pdf_page":77,"printed_page":68,"text":"Bayen Raaste Na Ja Musaafir Sun"},
-    {"id":568,"section_id":8,"sequence_no":61,"block_type":"poem","pdf_page":77,"printed_page":68,"text":"Maal He Raah Maar Phirte Hain"},
-    {"id":569,"section_id":8,"sequence_no":62,"block_type":"explanation","pdf_page":77,"printed_page":68,"text":"Mafhoom :-\nAye Duniya Ke Chand Roz Musafir\nAgar Tere Seene Me Ishq E Rasool ﷺ Ki Daulat Hai\nTo Baayien Ashaab Us Shimaal Waale Raaste Ki Taraf\nNa Ja Kyun Ke Us Raaste Par Bhes Badal Rahe Kat\nDaak Zani, Thag Baazi Me Masroof Kaar Hai Kahin\nIshq E Rasool ﷺ Ki Daulat Lut Na Jaaye."},
-    {"id":570,"section_id":8,"sequence_no":63,"block_type":"poem","pdf_page":77,"printed_page":68,"text":"Jaage Sunsaan Ban Hai Raat Aaye"},
-    {"id":571,"section_id":8,"sequence_no":64,"block_type":"poem","pdf_page":77,"printed_page":68,"text":"Gurg Behr E Shikaar Phirte Hain"},
-    {"id":572,"section_id":8,"sequence_no":65,"block_type":"glossary","pdf_page":77,"printed_page":68,"text":"Mushkil Alfaz :-"},
-    {"id":573,"section_id":8,"sequence_no":66,"block_type":"glossary_item","pdf_page":77,"printed_page":68,"text":"Sunsaan = Weeran\nBan = Jangal\nGurg = Bhediya\nBehr = Waaste"},
-    {"id":574,"section_id":8,"sequence_no":67,"block_type":"explanation","pdf_page":78,"printed_page":69,"text":"Mafhoom :-\nAye Ghafil Insan! Hoshiyaar, Kyun Ke Duniya\nKe Weeran Jangal Me Hai Aur Yahan Bade Bade\nBhediya Tera Shikaar Karne Nikle Huye Hain. Aur\nAgar Un Se Bach Gaya Bhi To Nafs O Shaitan Mauqa'\nPar Aakhirath Kahin Barbad Na Karde"},
-    {"id":575,"section_id":8,"sequence_no":68,"block_type":"poem","pdf_page":78,"printed_page":69,"text":"Nafs Ye Koo Chaal Hai Zaalim"},
-    {"id":576,"section_id":8,"sequence_no":69,"block_type":"poem","pdf_page":78,"printed_page":69,"text":"Jaise Khaase Bajaar Phirte Hain"},
-    {"id":577,"section_id":8,"sequence_no":70,"block_type":"glossary","pdf_page":78,"printed_page":69,"text":"Mushkil Alfaz :-"},
-    {"id":578,"section_id":8,"sequence_no":71,"block_type":"glossary_item","pdf_page":78,"printed_page":69,"text":"Khaase = Acche\nBajaar = Zabardast"},
-    {"id":579,"section_id":8,"sequence_no":72,"block_type":"explanation","pdf_page":78,"printed_page":69,"text":"Mafhoom :-\nAye Dhoke Baaz Nafs Ye Bhi Teri Koi Chaal Hi\nLagti Hai Ke Tu Ne Bade Bade Ke Ghar Ujaad Diye\nHain Ya Matlab Ye Hain Ke Aye Nafs Zaalim Teri\nShararat Az Baam Ho Chuki Hai Jaisi Chaal Chal Ke\nAayega."},
-    {"id":580,"section_id":8,"sequence_no":73,"block_type":"poem","pdf_page":78,"printed_page":69,"text":"Koi Kyun Pooche Teri Baat Raza"},
-    {"id":581,"section_id":8,"sequence_no":74,"block_type":"poem","pdf_page":78,"printed_page":69,"text":"Tujhse Kutte Hazaar Phirte Hain"},
-    {"id":582,"section_id":8,"sequence_no":75,"block_type":"explanation","pdf_page":79,"printed_page":70,"text":"Mafhoom :-\nAye Ahmed Raza Tu Kya Teri Haqeeqat Kya\nTujh Se Hazaaro'n Sag Madine Ki Galiyo Me Phir\nRahe Hain."}
+    {
+      "id": 508,
+      "section_id": 8,
+      "sequence_no": 1,
+      "block_type": "heading",
+      "pdf_page": 70,
+      "printed_page": 61,
+      "text": "(8)"
+    },
+    {
+      "id": 509,
+      "section_id": 8,
+      "sequence_no": 2,
+      "block_type": "poem",
+      "pdf_page": 70,
+      "printed_page": 61,
+      "text": "Wo Su'ey Laalah Zaar Phirte Hain"
+    },
+    {
+      "id": 510,
+      "section_id": 8,
+      "sequence_no": 3,
+      "block_type": "poem",
+      "pdf_page": 70,
+      "printed_page": 61,
+      "text": "Tere Din Aye Bahaar Phirte Hain"
+    },
+    {
+      "id": 511,
+      "section_id": 8,
+      "sequence_no": 4,
+      "block_type": "glossary",
+      "pdf_page": 70,
+      "printed_page": 61,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 512,
+      "section_id": 8,
+      "sequence_no": 5,
+      "block_type": "glossary_item",
+      "pdf_page": 70,
+      "printed_page": 61,
+      "text": "Su'ey = Taraf\nLaalah Zaar = Baagh"
+    },
+    {
+      "id": 513,
+      "section_id": 8,
+      "sequence_no": 6,
+      "block_type": "explanation",
+      "pdf_page": 70,
+      "printed_page": 61,
+      "text": "Mafhoom :-\nAye Mausam E Bahaar Dekh Mere Aaqa Ka\nBaagh Kisi Taraf Khirmaan Khirmaan Jaa Raha Hai\nAb To Khush Ho Ja Ke Tere Upar Asal Bahaar Waqt\nAane Wala Hi Hain."
+    },
+    {
+      "id": 514,
+      "section_id": 8,
+      "sequence_no": 7,
+      "block_type": "poem",
+      "pdf_page": 71,
+      "printed_page": 62,
+      "text": "Jo Tere Dar Se Yaar Phirte Hain"
+    },
+    {
+      "id": 515,
+      "section_id": 8,
+      "sequence_no": 8,
+      "block_type": "poem",
+      "pdf_page": 71,
+      "printed_page": 62,
+      "text": "Dar Ba Dar Yun Hi Khaar Phirte Hain"
+    },
+    {
+      "id": 516,
+      "section_id": 8,
+      "sequence_no": 9,
+      "block_type": "glossary",
+      "pdf_page": 71,
+      "printed_page": 62,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 517,
+      "section_id": 8,
+      "sequence_no": 10,
+      "block_type": "glossary_item",
+      "pdf_page": 71,
+      "printed_page": 62,
+      "text": "Dar Badar = Ek Darwaze Se Doosre Darwaze Tak\nKhaar = Zaleel"
+    },
+    {
+      "id": 518,
+      "section_id": 8,
+      "sequence_no": 11,
+      "block_type": "explanation",
+      "pdf_page": 71,
+      "printed_page": 62,
+      "text": "Mafhoom :-\nAye Mere Pyare Aaqa ﷺ Jo Aap Ke Dar Se\nNakam Waapis Laut Gaya Wo Kabhi Kisi Kaam Ka\nNa Ho Saka Dar Badar Dhakke Khaata Zaleel O\nRuswa Hota Raha."
+    },
+    {
+      "id": 519,
+      "section_id": 8,
+      "sequence_no": 12,
+      "block_type": "poem",
+      "pdf_page": 71,
+      "printed_page": 62,
+      "text": "Aah Kal A'ysh To Kiye Humne"
+    },
+    {
+      "id": 520,
+      "section_id": 8,
+      "sequence_no": 13,
+      "block_type": "poem",
+      "pdf_page": 71,
+      "printed_page": 62,
+      "text": "Aaj Wo Be Qaraar Phirte Hain"
+    },
+    {
+      "id": 521,
+      "section_id": 8,
+      "sequence_no": 14,
+      "block_type": "glossary",
+      "pdf_page": 71,
+      "printed_page": 62,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 522,
+      "section_id": 8,
+      "sequence_no": 15,
+      "block_type": "glossary_item",
+      "pdf_page": 71,
+      "printed_page": 62,
+      "text": "Aah = Haaye, Afsos\nA'ysh = Aaram\nBe Qaraar = Be Chain"
+    },
+    {
+      "id": 523,
+      "section_id": 8,
+      "sequence_no": 16,
+      "block_type": "explanation",
+      "pdf_page": 72,
+      "printed_page": 63,
+      "text": "Mafhoom :-\nDuniya Ke Andar Ghaflat Me Pade Rahe\nAakhirat Ki Parwah Kiye Baghair Aish O Ishrat Me\nZindagi Guzarte Rahe Aur Aakhirat Ko Fikr Tak Na\nKi Lekin Maidan E Mehshar Me Dekho Kaise Be\nChain Phirte Hain."
+    },
+    {
+      "id": 524,
+      "section_id": 8,
+      "sequence_no": 17,
+      "block_type": "poem",
+      "pdf_page": 72,
+      "printed_page": 63,
+      "text": "Unke Eemaa Se Dono'n Baagho'n Par"
+    },
+    {
+      "id": 525,
+      "section_id": 8,
+      "sequence_no": 18,
+      "block_type": "poem",
+      "pdf_page": 72,
+      "printed_page": 63,
+      "text": "Khayl E Layl O Nahaar Phirte Hain"
+    },
+    {
+      "id": 526,
+      "section_id": 8,
+      "sequence_no": 19,
+      "block_type": "glossary",
+      "pdf_page": 72,
+      "printed_page": 63,
+      "text": "Mushkil Alfaz:-"
+    },
+    {
+      "id": 527,
+      "section_id": 8,
+      "sequence_no": 20,
+      "block_type": "glossary_item",
+      "pdf_page": 72,
+      "printed_page": 63,
+      "text": "Eemaa = Ishaara\nBaagh = Lagaam\nKhayl = Ghode\nLayl O Nahaar = Raat Din"
+    },
+    {
+      "id": 528,
+      "section_id": 8,
+      "sequence_no": 21,
+      "block_type": "explanation",
+      "pdf_page": 72,
+      "printed_page": 63,
+      "text": "Mafhoom :-\nDin Aur Raat Ke Ghode Ke Laagaamien Aap Hi\nKe Haath Me Hai Aur Aap Hi Ke Ishaare Par Rawaan\nDawaan Hai Aap Rok De To Ruk Jaaye Balke Wapis\nAajaye."
+    },
+    {
+      "id": 529,
+      "section_id": 8,
+      "sequence_no": 22,
+      "block_type": "poem",
+      "pdf_page": 72,
+      "printed_page": 63,
+      "text": "Har Chiragh E Mazar Par Qudsi"
+    },
+    {
+      "id": 530,
+      "section_id": 8,
+      "sequence_no": 23,
+      "block_type": "poem",
+      "pdf_page": 72,
+      "printed_page": 63,
+      "text": "Kaise Parwaana Waar Phirte Hain"
+    },
+    {
+      "id": 531,
+      "section_id": 8,
+      "sequence_no": 24,
+      "block_type": "glossary",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 532,
+      "section_id": 8,
+      "sequence_no": 25,
+      "block_type": "glossary_item",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Qudsi = Farishte\nParwaana waar = Parwaane Ki Tarah"
+    },
+    {
+      "id": 533,
+      "section_id": 8,
+      "sequence_no": 26,
+      "block_type": "explanation",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Mafhoom :-\nMere Aaqa ﷺ Ke Mazar E Pur\nAnwaar Pe Dekho Farishte Haazir Hote Hain Aur\nApne Noorani Paro'n Se Mazar Mubarak Par Jhaadun\nDete Hain Yaani Apne Paro'n Ko Sarkar Ki Qabr E\nAnwar Par Malte Hain."
+    },
+    {
+      "id": 534,
+      "section_id": 8,
+      "sequence_no": 27,
+      "block_type": "poem",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Us Gali Ka Gada Hoon Main Jis Me"
+    },
+    {
+      "id": 535,
+      "section_id": 8,
+      "sequence_no": 28,
+      "block_type": "poem",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Maangte Tajdaar Phirte Hain"
+    },
+    {
+      "id": 536,
+      "section_id": 8,
+      "sequence_no": 29,
+      "block_type": "glossary",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 537,
+      "section_id": 8,
+      "sequence_no": 30,
+      "block_type": "glossary_item",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Gada = Bhikaari"
+    },
+    {
+      "id": 538,
+      "section_id": 8,
+      "sequence_no": 31,
+      "block_type": "explanation",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Mafhoom :-\nMain Koi Kisi Mamooli Dar Ka Mangta Nahi\nHoon Balke Aaqa E Do Jahaan ﷺ Ki Gali Ka Faqeer\nHoon Jahaan Duniya Ke Bade Bade Baadshah Bhi\nSarkar Ki Bheek Mangte Phirte Hain."
+    },
+    {
+      "id": 539,
+      "section_id": 8,
+      "sequence_no": 32,
+      "block_type": "poem",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Jaan Hai Jaan Kya Nazar Aaye"
+    },
+    {
+      "id": 540,
+      "section_id": 8,
+      "sequence_no": 33,
+      "block_type": "poem",
+      "pdf_page": 73,
+      "printed_page": 64,
+      "text": "Kyun A'du Gird O Ghaar Phirte Hain"
+    },
+    {
+      "id": 541,
+      "section_id": 8,
+      "sequence_no": 34,
+      "block_type": "glossary",
+      "pdf_page": 74,
+      "printed_page": 65,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 542,
+      "section_id": 8,
+      "sequence_no": 35,
+      "block_type": "glossary_item",
+      "pdf_page": 74,
+      "printed_page": 65,
+      "text": "Jaan = Rooh\nA'du = Dushman\nGird O Ghaar = Ghaar Ke Ird Gird"
+    },
+    {
+      "id": 543,
+      "section_id": 8,
+      "sequence_no": 36,
+      "block_type": "explanation",
+      "pdf_page": 74,
+      "printed_page": 65,
+      "text": "Mafhoom :-\nGhaar E Saur Me Hijrt Ki Raat Qiyaam Ke\nDauran Dushman Ghaar Ke Dahaane Pe Chale Aaye\nAur Idhar Udhar Phirte Rahe Magar Mere Aaqa Unko\nNazar Na Aaye Is Liye Ke Aap To Rooh Aur Jaan E\nKainaat Hai Aur Jaan Bhala Kahan Nazar Aati Hai Aur\nAap To Emaan Ki Bhi Jaan Hai."
+    },
+    {
+      "id": 544,
+      "section_id": 8,
+      "sequence_no": 37,
+      "block_type": "poem",
+      "pdf_page": 74,
+      "printed_page": 65,
+      "text": "Phool Kya Dekhun Meri Aankhon Me"
+    },
+    {
+      "id": 545,
+      "section_id": 8,
+      "sequence_no": 38,
+      "block_type": "poem",
+      "pdf_page": 74,
+      "printed_page": 65,
+      "text": "Dasht E Taiba Ke Khaar Phirte Hain"
+    },
+    {
+      "id": 546,
+      "section_id": 8,
+      "sequence_no": 39,
+      "block_type": "glossary",
+      "pdf_page": 74,
+      "printed_page": 65,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 547,
+      "section_id": 8,
+      "sequence_no": 40,
+      "block_type": "glossary_item",
+      "pdf_page": 74,
+      "printed_page": 65,
+      "text": "Dasht E Taiba = Madine Ka Jangal\nKhaar = Kaanta"
+    },
+    {
+      "id": 548,
+      "section_id": 8,
+      "sequence_no": 41,
+      "block_type": "explanation",
+      "pdf_page": 74,
+      "printed_page": 65,
+      "text": "Mafhoom :-\nAye Phoolo'n Mujhe Mazoor Samjho, Main\nTumhien Nahi Dekh Sakta Kyun Ke Meri Aankhon\nMe Madine Ke Kaante Aise Bas Gaye Hain Ke Ab\nDuniya Me Phoolo'n Se Zyada Madine Ka Kaanto'n Ki\nMohabbat Dil Me Sama Gayi."
+    },
+    {
+      "id": 549,
+      "section_id": 8,
+      "sequence_no": 42,
+      "block_type": "poem",
+      "pdf_page": 75,
+      "printed_page": 66,
+      "text": "Laakho'n Qudsi Hai Kaam Khidmat Par"
+    },
+    {
+      "id": 550,
+      "section_id": 8,
+      "sequence_no": 43,
+      "block_type": "poem",
+      "pdf_page": 75,
+      "printed_page": 66,
+      "text": "Laakho'n Gird E Mazaar Phirte Hain"
+    },
+    {
+      "id": 551,
+      "section_id": 8,
+      "sequence_no": 44,
+      "block_type": "glossary",
+      "pdf_page": 75,
+      "printed_page": 66,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 552,
+      "section_id": 8,
+      "sequence_no": 45,
+      "block_type": "glossary_item",
+      "pdf_page": 75,
+      "printed_page": 66,
+      "text": "Kaam Khidmat = Nokri\nGird E Mazaar = Roz E Pak Ka Ird K Gird"
+    },
+    {
+      "id": 553,
+      "section_id": 8,
+      "sequence_no": 46,
+      "block_type": "explanation",
+      "pdf_page": 75,
+      "printed_page": 66,
+      "text": "Mafhoom :-\nSarkar E Madina ﷺ Ki Bargah\nMe Har Waqt Farishto'n Ka Hujoom Rehta Hai Har\nKisi Ke Zimme Koi Na Koi Khidmat Hai Aur\nLaakho'n Roza E Anwar Ke Gird Chakkar Laga Rahe\nHai Aur Wajd Ke Aalam Me Jhoom Kar Arz Kar Rahe\nHain."
+    },
+    {
+      "id": 554,
+      "section_id": 8,
+      "sequence_no": 47,
+      "block_type": "poem",
+      "pdf_page": 75,
+      "printed_page": 66,
+      "text": "Wardiyaan Bolte Hain Har Kaarey"
+    },
+    {
+      "id": 555,
+      "section_id": 8,
+      "sequence_no": 48,
+      "block_type": "poem",
+      "pdf_page": 75,
+      "printed_page": 66,
+      "text": "Pehra Dete Sawaar Phirte Hain"
+    },
+    {
+      "id": 556,
+      "section_id": 8,
+      "sequence_no": 49,
+      "block_type": "glossary",
+      "pdf_page": 75,
+      "printed_page": 66,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 557,
+      "section_id": 8,
+      "sequence_no": 50,
+      "block_type": "glossary_item",
+      "pdf_page": 75,
+      "printed_page": 66,
+      "text": "Wardiyaan = Is Tarha Wazeefa Padte Hain\nHar Kaare = Elaan Karne Waala"
+    },
+    {
+      "id": 558,
+      "section_id": 8,
+      "sequence_no": 51,
+      "block_type": "explanation",
+      "pdf_page": 76,
+      "printed_page": 67,
+      "text": "Mafhoom :-\nKayi Farishte Aap Ki Bargah Ke\nBahar Nabuwwat Baja Kar Huzoor Ke Karam O\nRehmat Ka Elaan Kar Rahe Hain Aur Kayi Doosre\nNoor Ki Sanwaar Ho Kar Aap Ke Shahar Ka Pehra De\nRahe Hain."
+    },
+    {
+      "id": 559,
+      "section_id": 8,
+      "sequence_no": 52,
+      "block_type": "poem",
+      "pdf_page": 76,
+      "printed_page": 67,
+      "text": "Rakhiye Jaise Hain Khaana Zaad Hain Hum"
+    },
+    {
+      "id": 560,
+      "section_id": 8,
+      "sequence_no": 53,
+      "block_type": "poem",
+      "pdf_page": 76,
+      "printed_page": 67,
+      "text": "Mol Ke Ayb Daar Phirte Hain"
+    },
+    {
+      "id": 561,
+      "section_id": 8,
+      "sequence_no": 54,
+      "block_type": "glossary",
+      "pdf_page": 76,
+      "printed_page": 67,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 562,
+      "section_id": 8,
+      "sequence_no": 55,
+      "block_type": "glossary_item",
+      "pdf_page": 76,
+      "printed_page": 67,
+      "text": "Khaana Zaad = Ghar Hi Me Paida Hone Wala Ghulam\nMol = Qeemat\nA'ib Daar = A'ib Waala"
+    },
+    {
+      "id": 563,
+      "section_id": 8,
+      "sequence_no": 56,
+      "block_type": "explanation",
+      "pdf_page": 76,
+      "printed_page": 67,
+      "text": "Mafhoom :-\nYa Rasool Allah ﷺ Hum Jaise Bhi\nHai Nikamme Hai Ya Kaam Ke Humien Apne Dar Par\nHi Rakhiye Kyun Ke Hum Aap Ke Tukdo Pe Pale\nHuwe Hain. Agar Aap Becheingey To Hum Jaise\nAibo'n Ko Kon Khareede Ga, Acche Bhale Qeemat\nWaale Maare Maare Phir Rahe Hain Aur Zaleel Ho\nRahe Hain To Hamara Kya Banega."
+    },
+    {
+      "id": 564,
+      "section_id": 8,
+      "sequence_no": 57,
+      "block_type": "poem",
+      "pdf_page": 76,
+      "printed_page": 67,
+      "text": "Haaye Ghafil Wo Kya Jaga Hai Jahaan"
+    },
+    {
+      "id": 565,
+      "section_id": 8,
+      "sequence_no": 58,
+      "block_type": "poem",
+      "pdf_page": 76,
+      "printed_page": 67,
+      "text": "Paanch Jaate Hai Chaar Phirte Hain"
+    },
+    {
+      "id": 566,
+      "section_id": 8,
+      "sequence_no": 59,
+      "block_type": "explanation",
+      "pdf_page": 77,
+      "printed_page": 68,
+      "text": "Mafhoom :-\nAye Maut Se Bakhabar Ho Kar\nGhaflat Ki Neend Sone Waale Nadaan! Hosh Kar\nApne Ird Gird Dekhta Nahi Chaar Chaar Ya Paanch\nPaanch Janaze Galiyo Me Phir Rahe Hain Aakar\nQabristano'n Ki Taraf Ja Rahe Hain."
+    },
+    {
+      "id": 567,
+      "section_id": 8,
+      "sequence_no": 60,
+      "block_type": "poem",
+      "pdf_page": 77,
+      "printed_page": 68,
+      "text": "Bayen Raaste Na Ja Musaafir Sun"
+    },
+    {
+      "id": 568,
+      "section_id": 8,
+      "sequence_no": 61,
+      "block_type": "poem",
+      "pdf_page": 77,
+      "printed_page": 68,
+      "text": "Maal He Raah Maar Phirte Hain"
+    },
+    {
+      "id": 569,
+      "section_id": 8,
+      "sequence_no": 62,
+      "block_type": "explanation",
+      "pdf_page": 77,
+      "printed_page": 68,
+      "text": "Mafhoom :-\nAye Duniya Ke Chand Roz Musafir\nAgar Tere Seene Me Ishq E Rasool ﷺ Ki Daulat Hai\nTo Baayien Ashaab Us Shimaal Waale Raaste Ki Taraf\nNa Ja Kyun Ke Us Raaste Par Bhes Badal Rahe Kat\nDaak Zani, Thag Baazi Me Masroof Kaar Hai Kahin\nIshq E Rasool ﷺ Ki Daulat Lut Na Jaaye."
+    },
+    {
+      "id": 570,
+      "section_id": 8,
+      "sequence_no": 63,
+      "block_type": "poem",
+      "pdf_page": 77,
+      "printed_page": 68,
+      "text": "Jaage Sunsaan Ban Hai Raat Aaye"
+    },
+    {
+      "id": 571,
+      "section_id": 8,
+      "sequence_no": 64,
+      "block_type": "poem",
+      "pdf_page": 77,
+      "printed_page": 68,
+      "text": "Gurg Behr E Shikaar Phirte Hain"
+    },
+    {
+      "id": 572,
+      "section_id": 8,
+      "sequence_no": 65,
+      "block_type": "glossary",
+      "pdf_page": 77,
+      "printed_page": 68,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 573,
+      "section_id": 8,
+      "sequence_no": 66,
+      "block_type": "glossary_item",
+      "pdf_page": 77,
+      "printed_page": 68,
+      "text": "Sunsaan = Weeran\nBan = Jangal\nGurg = Bhediya\nBehr = Waaste"
+    },
+    {
+      "id": 574,
+      "section_id": 8,
+      "sequence_no": 67,
+      "block_type": "explanation",
+      "pdf_page": 78,
+      "printed_page": 69,
+      "text": "Mafhoom :-\nAye Ghafil Insan! Hoshiyaar, Kyun Ke Duniya\nKe Weeran Jangal Me Hai Aur Yahan Bade Bade\nBhediya Tera Shikaar Karne Nikle Huye Hain. Aur\nAgar Un Se Bach Gaya Bhi To Nafs O Shaitan Mauqa'\nPar Aakhirath Kahin Barbad Na Karde"
+    },
+    {
+      "id": 575,
+      "section_id": 8,
+      "sequence_no": 68,
+      "block_type": "poem",
+      "pdf_page": 78,
+      "printed_page": 69,
+      "text": "Nafs Ye Koo Chaal Hai Zaalim"
+    },
+    {
+      "id": 576,
+      "section_id": 8,
+      "sequence_no": 69,
+      "block_type": "poem",
+      "pdf_page": 78,
+      "printed_page": 69,
+      "text": "Jaise Khaase Bajaar Phirte Hain"
+    },
+    {
+      "id": 577,
+      "section_id": 8,
+      "sequence_no": 70,
+      "block_type": "glossary",
+      "pdf_page": 78,
+      "printed_page": 69,
+      "text": "Mushkil Alfaz :-"
+    },
+    {
+      "id": 578,
+      "section_id": 8,
+      "sequence_no": 71,
+      "block_type": "glossary_item",
+      "pdf_page": 78,
+      "printed_page": 69,
+      "text": "Khaase = Acche\nBajaar = Zabardast"
+    },
+    {
+      "id": 579,
+      "section_id": 8,
+      "sequence_no": 72,
+      "block_type": "explanation",
+      "pdf_page": 78,
+      "printed_page": 69,
+      "text": "Mafhoom :-\nAye Dhoke Baaz Nafs Ye Bhi Teri Koi Chaal Hi\nLagti Hai Ke Tu Ne Bade Bade Ke Ghar Ujaad Diye\nHain Ya Matlab Ye Hain Ke Aye Nafs Zaalim Teri\nShararat Az Baam Ho Chuki Hai Jaisi Chaal Chal Ke\nAayega."
+    },
+    {
+      "id": 580,
+      "section_id": 8,
+      "sequence_no": 73,
+      "block_type": "poem",
+      "pdf_page": 78,
+      "printed_page": 69,
+      "text": "Koi Kyun Pooche Teri Baat Raza"
+    },
+    {
+      "id": 581,
+      "section_id": 8,
+      "sequence_no": 74,
+      "block_type": "poem",
+      "pdf_page": 78,
+      "printed_page": 69,
+      "text": "Tujhse Kutte Hazaar Phirte Hain"
+    },
+    {
+      "id": 582,
+      "section_id": 8,
+      "sequence_no": 75,
+      "block_type": "explanation",
+      "pdf_page": 79,
+      "printed_page": 70,
+      "text": "Mafhoom :-\nAye Ahmed Raza Tu Kya Teri Haqeeqat Kya\nTujh Se Hazaaro'n Sag Madine Ki Galiyo Me Phir\nRahe Hain."
+    }
   ]
 }
