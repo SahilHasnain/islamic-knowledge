@@ -5,55 +5,297 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kanz-ul-Iman Translation Editor</title>
 <style>
-:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#202b25;background:#f4f6f2;--green:#246044;--soft:#e7f1e9;--line:#d8e1d9;--muted:#6d786f;--paper:#fff;--gold:#a77d35}
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#202b25;background:#f4f6f2;--green:#246044;--soft:#e7f1e9;--line:#d8e1d9;--muted:#6d786f;--paper:#fff}
 *{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}
-.app{max-width:1540px;margin:auto;padding:20px clamp(14px,3vw,42px) 36px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:18px}.brand{display:flex;gap:12px;align-items:center}.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--green);color:white;font-size:23px}.brand h1{font-size:21px;margin:0;letter-spacing:-.03em}.brand p{margin:3px 0 0;color:var(--muted);font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.btn{border:1px solid var(--line);border-radius:9px;background:var(--paper);min-height:38px;padding:0 12px;color:inherit;font-weight:650;font-size:12px}.btn:hover{border-color:#9bb39f}.btn.primary{background:var(--green);border-color:var(--green);color:white}.btn:disabled{opacity:.45;cursor:not-allowed}.file{display:none}
+.app{max-width:1540px;margin:auto;padding:20px clamp(14px,3vw,42px) 36px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:18px}.brand{display:flex;gap:12px;align-items:center}.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--green);color:white;font-size:23px}.brand h1{font-size:21px;margin:0;letter-spacing:-.03em}.brand p{margin:3px 0 0;color:var(--muted);font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.btn{border:1px solid var(--line);border-radius:9px;background:var(--paper);min-height:38px;padding:0 12px;color:inherit;font-weight:650;font-size:12px}.btn:hover{border-color:#9bb39f}.btn.primary{background:var(--green);border-color:var(--green);color:white}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.small{min-height:30px;padding:0 10px;font-size:11px}.file{display:none}
 .welcome{padding:18px 20px;border:1px solid #d6e5d8;border-radius:13px;background:linear-gradient(110deg,#fff,#edf6ee);margin-bottom:14px}.welcome h2{font-size:16px;margin:0 0 4px}.welcome p{color:var(--muted);font-size:13px;margin:0;line-height:1.55}.welcome strong{color:var(--green)}
-.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:14px}.bar input,.bar select{height:36px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:white;color:inherit}.search{width:min(310px,100%)}.count{margin-left:auto;color:var(--muted);font-size:12px}.meter{height:6px;min-width:110px;width:150px;background:#edf0ed;border-radius:99px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--green);transition:width .2s}
-.workspace{display:grid;grid-template-columns:280px minmax(0,1fr);gap:14px;min-height:640px}.list,.editor{border:1px solid var(--line);border-radius:12px;background:var(--paper);overflow:hidden}.list-head{padding:14px;border-bottom:1px solid var(--line)}.list-head b{font-size:13px}.entries{max-height:calc(100vh - 230px);overflow:auto}.entry{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #edf1ed;background:white;padding:11px 13px;color:inherit}.entry:hover{background:#f6faf6}.entry.active{background:var(--soft);box-shadow:inset 4px 0 var(--green)}.entry.done:after{content:"✓";float:right;color:var(--green);font-weight:bold}.entry small{display:block;color:var(--muted);font-size:10px;margin-bottom:3px}.entry span{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}.editor{display:flex;flex-direction:column}.editor-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 17px;border-bottom:1px solid var(--line)}.editor-head h2{font-size:16px;margin:0}.editor-head p{font-size:11px;color:var(--muted);margin:4px 0 0}.nav{display:flex;gap:7px}.nav .btn{min-width:34px;padding:0}.panes{display:grid;grid-template-columns:1fr 1fr;gap:0;flex:1}.pane{padding:18px;min-width:0}.pane:first-child{border-right:1px solid var(--line)}.label{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px}.label button{border:0;background:transparent;color:var(--green);font-size:11px;font-weight:650}.source{border:1px solid #e1e7e1;border-radius:10px;background:#fafcf9;padding:16px;min-height:230px;white-space:pre-wrap;line-height:1.9;font-size:19px;direction:rtl;text-align:right;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif}.arabic{border-top:1px solid var(--line);margin-top:16px;padding-top:13px;color:#303c34;direction:rtl;text-align:right;font-family:"Noto Naskh Arabic",serif;font-size:22px;line-height:2}.translation{width:100%;min-height:280px;resize:vertical;border:1px solid #b9cbbd;border-radius:10px;padding:15px;line-height:1.75;font-size:16px;color:#202b25}.translation:focus{outline:3px solid #d7e9da;border-color:var(--green)}.hint{color:var(--muted);font-size:11px;margin-top:8px}.status{display:flex;align-items:center;gap:9px;border-top:1px solid var(--line);padding:11px 17px}.status label{font-size:12px;color:var(--muted)}.status select{height:32px;border:1px solid var(--line);border-radius:7px;padding:0 8px}.saved{margin-left:auto;color:var(--muted);font-size:11px}.empty{display:grid;place-items:center;height:100%;padding:50px;text-align:center;color:var(--muted)}.toast{position:fixed;right:22px;bottom:22px;background:#20382b;color:white;padding:11px 15px;border-radius:9px;font-size:12px;box-shadow:0 8px 25px #0002;opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:none}.modal{position:fixed;inset:0;background:#17231c99;display:none;place-items:center;padding:20px}.modal.open{display:grid}.card{background:white;border-radius:14px;padding:22px;max-width:500px;box-shadow:0 20px 60px #0003}.card h2{margin:0 0 8px;font-size:18px}.card p{color:var(--muted);font-size:13px;line-height:1.6}.card code{background:#eef3ee;padding:2px 5px;border-radius:4px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:14px}.bar input,.bar select{height:36px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:white;color:inherit}.search{width:min(280px,100%)}.count{margin-left:auto;color:var(--muted);font-size:12px}.meter{height:6px;min-width:110px;width:150px;background:#edf0ed;border-radius:99px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--green);transition:width .2s}
+.workspace{display:grid;grid-template-columns:280px minmax(0,1fr);gap:14px;min-height:640px}.list,.editor{border:1px solid var(--line);border-radius:12px;background:var(--paper);overflow:hidden}.list-head{padding:14px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;flex-wrap:wrap}.list-head b{font-size:13px}.list-head .count{margin-left:auto}.entries{max-height:calc(100vh - 230px);overflow:auto}.entry{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #edf1ed;background:white;padding:11px 13px;color:inherit}.entry:hover{background:#f6faf6}.entry.active{background:var(--soft);box-shadow:inset 4px 0 var(--green)}.entry.done:after{content:"✓";float:right;color:var(--green);font-weight:bold}.entry small{display:block;color:var(--muted);font-size:10px;margin-bottom:3px}.entry span{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}.editor{display:flex;flex-direction:column}.editor-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 17px;border-bottom:1px solid var(--line)}.editor-head h2{font-size:16px;margin:0}.editor-head p{font-size:11px;color:var(--muted);margin:4px 0 0}.nav{display:flex;gap:7px}.nav .btn{min-width:34px;padding:0}.panes{display:grid;grid-template-columns:1fr 1fr;gap:0;flex:1}.pane{padding:18px;min-width:0}.pane:first-child{border-right:1px solid var(--line)}.label{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px;gap:8px;flex-wrap:wrap}.label .left{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.label button{border:0;background:transparent;color:var(--green);font-size:11px;font-weight:650;padding:0}.source{border:1px solid #e1e7e1;border-radius:10px;background:#fafcf9;padding:16px;min-height:230px;white-space:pre-wrap;line-height:1.9;font-size:19px;direction:rtl;text-align:right;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif}.arabic{border-top:1px solid var(--line);margin-top:16px;padding-top:13px;color:#303c34;direction:rtl;text-align:right;font-family:"Noto Naskh Arabic",serif;font-size:22px;line-height:2}.translation,.jsonbox{width:100%;min-height:300px;resize:vertical;border:1px solid #b9cbbd;border-radius:10px;padding:15px;line-height:1.75;font-size:16px;color:#202b25}.jsonbox{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px;line-height:1.6;min-height:180px}.translation:focus,.jsonbox:focus{outline:3px solid #d7e9da;border-color:var(--green)}.preview{margin-top:10px;border:1px solid #d8e1d9;border-radius:10px;background:#f8faf8;padding:12px;font-size:13px;line-height:1.7;overflow:auto;max-height:260px}.preview .lang{font-size:10px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}.preview .txt{white-space:pre-wrap;color:#24322a}.preview .block+.block{margin-top:12px;padding-top:10px;border-top:1px solid #e3e9e3}.hint{color:var(--muted);font-size:11px;margin-top:8px;line-height:1.6}.status{display:flex;align-items:center;gap:9px;border-top:1px solid var(--line);padding:11px 17px;flex-wrap:wrap}.saved{margin-left:auto;color:var(--muted);font-size:11px}.empty{display:grid;place-items:center;height:100%;padding:50px;text-align:center;color:var(--muted)}.toast{position:fixed;right:22px;bottom:22px;background:#20382b;color:white;padding:11px 15px;border-radius:9px;font-size:12px;box-shadow:0 8px 25px #0002;opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:none}.mode-tabs{display:flex;gap:6px}.mode-tabs .btn.active{background:var(--soft);border-color:#9bb39f;color:var(--green)}
 @media(max-width:850px){.top{align-items:flex-start;flex-direction:column}.actions{justify-content:flex-start}.workspace{grid-template-columns:1fr}.entries{max-height:220px;display:flex;overflow-x:auto}.entry{min-width:150px;border-right:1px solid #edf1ed;border-bottom:0}.panes{grid-template-columns:1fr}.pane:first-child{border-right:0;border-bottom:1px solid var(--line)}.source{min-height:150px}.editor{min-height:700px}.count{margin-left:0}}
 </style>
 </head>
 <body>
 <main class="app">
   <header class="top">
-    <div class="brand"><div class="logo">ق</div><div><h1>Kanz-ul-Iman Translation Editor</h1><p>Urdu source → Roman Urdu, English, or any target language</p></div></div>
+    <div class="brand"><div class="logo">ق</div><div><h1>Kanz-ul-Iman Translation Editor</h1><p>Urdu source → Roman Urdu / Hindi</p></div></div>
     <div class="actions"><button class="btn" id="openSource">Open source JSON</button><button class="btn" id="openDraft">Resume draft</button><button class="btn" id="saveDraft" disabled>Save draft</button><button class="btn" id="exportMarkdown" disabled>Markdown</button><button class="btn primary" id="export" disabled>Export translation</button><input class="file" id="sourceFile" type="file" accept=".json,application/json"><input class="file" id="draftFile" type="file" accept=".json,application/json"></div>
   </header>
-  <section class="welcome" id="welcome"><h2>Start with a QuranDB export</h2><p>Run <strong>python tools/kanzul_iman_translation.py --trans-type 1 --format json</strong>, then open the JSON here. Your Urdu source and Arabic remain read-only; only your translation is edited.</p></section>
-  <section class="bar" id="toolbar" hidden><input class="search" id="search" placeholder="Search ayat, Urdu, or your translation…"><select id="statusFilter"><option value="all">All entries</option><option value="todo">Not translated</option><option value="done">Translated</option><option value="review">Needs review</option></select><button class="btn" id="prevUnfinished">Next unfinished</button><span class="count" id="count"></span><div class="meter"><i id="progress"></i></div></section>
+  <section class="welcome" id="welcome"><h2>Start with a QuranDB export</h2><p>Run <strong>python tools/kanzul_iman_translation.py --trans-type 1 --format json</strong>, then open the JSON here. Languages are fixed to <strong>Roman Urdu</strong> and <strong>Hindi</strong>. For each ayah, use <strong>JSON mode</strong> to paste both translations in one go.</p></section>
+  <section class="bar" id="toolbar" hidden>
+    <input class="search" id="search" placeholder="Search ayat, Urdu, or your translation…">
+    <label style="font-size:12px;color:var(--muted)">Language</label>
+    <select id="langSelect"></select>
+    <button class="btn" id="bulkJsonBtn">Bulk JSON</button>
+    <button class="btn" id="prevUnfinished">Next unfinished</button>
+    <span class="count" id="count"></span>
+    <div class="meter"><i id="progress"></i></div>
+  </section>
   <section class="workspace" id="workspace">
-    <aside class="list"><div class="list-head"><b>Ayat</b><span class="count" id="listCount"></span></div><div class="entries" id="entries"><div class="empty">Open a source JSON to begin.</div></div></aside>
+    <aside class="list"><div class="list-head"><b>Ayat</b><span class="count" id="listCount"></span><button class="btn small" id="lastUnfinished">Next unfinished</button></div><div class="entries" id="entries"><div class="empty">Open a source JSON to begin.</div></div></aside>
     <section class="editor" id="editor"><div class="empty"><div><h2>Translation workspace</h2><p>Use the source exporter, then load its JSON file here.</p></div></div></section>
   </section>
 </main>
 <div class="toast" id="toast"></div>
-<div class="modal" id="help"><div class="card"><h2>Editor shortcuts</h2><p><code>Ctrl/⌘ + S</code> saves a draft. <code>Alt + ←/→</code> moves between ayat. <code>Ctrl/⌘ + Enter</code> marks the current entry translated.</p><button class="btn primary" onclick="help.classList.remove('open')">Continue editing</button></div></div>
+<div id="bulkModal" style="display:none;position:fixed;inset:0;background:#15221a88;align-items:center;justify-content:center;padding:20px;z-index:30">
+  <div style="background:#fff;border:1px solid #d8e1d9;border-radius:14px;max-width:920px;width:100%;padding:18px;box-shadow:0 20px 60px #0003">
+    <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap">
+      <div><h2 style="margin:0 0 6px;font-size:18px">Bulk JSON mode</h2><p style="margin:0;color:#6d786f;font-size:12px;line-height:1.6">The range starts automatically after the last completed ayah in the selected language and includes five ayahs. Copy the schema, paste translations JSON, then apply.</p></div>
+      <button class="btn" id="bulkClose">Close</button>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0">
+      <label style="font-size:12px;color:#6d786f">From #</label><input id="bulkFrom" type="number" min="1" value="1" style="width:90px;height:36px;border:1px solid #d8e1d9;border-radius:8px;padding:0 8px">
+      <label style="font-size:12px;color:#6d786f">To #</label><input id="bulkTo" type="number" min="1" value="10" style="width:90px;height:36px;border:1px solid #d8e1d9;border-radius:8px;padding:0 8px">
+      <span id="bulkRangeLabel" style="font-size:12px;color:#6d786f"></span>
+      <div style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn" id="bulkCopySchema">Copy schema</button>
+        <button class="btn" id="bulkCopyCurrent">Copy current JSON</button>
+        <button class="btn" id="bulkCopySource">Copy source JSON</button>
+      </div>
+    </div>
+    <textarea id="bulkJsonBox" spellcheck="false" placeholder='Paste JSON array here, e.g. [{"translationId":1,"ayatId":1,"Roman Urdu":"...","Hindi":"..."}]' style="width:100%;min-height:260px;border:1px solid #b9cbbd;border-radius:10px;padding:12px;font:13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace"></textarea>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px;flex-wrap:wrap">
+      <button class="btn primary" id="bulkApply">Apply JSON</button>
+    </div>
+  </div>
+</div>
 <script>
 const $=id=>document.getElementById(id);
-let state={data:null,entries:[],current:0,filtered:[],draftKey:"",ayatMap:{},surahMap:{},saveTimer:null};
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let state={data:null,entries:[],current:0,filtered:[],draftKey:"",ayatMap:{},surahMap:{},saveTimer:null,lang:"Roman Urdu",languages:["Roman Urdu","Hindi"],mode:"text",jsonPreview:false,unfinishedCursor:-1};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const rows=()=>state.data?.sourceTables?.translation?.rows||[];
 function notify(s){$("toast").textContent=s;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2200)}
-function keyFor(r){return String(r.id??r.ayatId)}
-function load(data,name="source"){if(!data?.sourceTables?.translation?.rows)throw Error("This is not a QuranDB translation export.");state.data=data;state.draftKey="kanzul-iman:"+name;state.ayatMap=Object.fromEntries((data.sourceTables.aayaat?.rows||[]).map(x=>[x.ayatId,x]));state.surahMap=Object.fromEntries((data.sourceTables.surah?.rows||[]).map(x=>[x.surahId,x]));const saved=localStorage.getItem(state.draftKey);let old={};try{old=saved?JSON.parse(saved):data.editor||{}}catch{}const drafts=new Map((old.entries||data.editor?.entries||[]).map(x=>[`${x.translationId??x.id}:${x.ayatId}`,x]));state.entries=rows().map(r=>{const d=drafts.get(`${r.id}:${r.ayatId}`);return{translationId:r.id,ayatId:r.ayatId,text:d?.text||"",status:d?.status||(d?.text?"translated":"todo"),updatedAt:d?.updatedAt||""}});state.current=0;$("welcome").hidden=true;$("toolbar").hidden=false;$("saveDraft").disabled=false;$("export").disabled=false;$("exportMarkdown").disabled=false;render();notify(`Loaded ${state.entries.length} ayat`)}
+function currentText(e){return (e.translations&&e.translations[state.lang])||""}
+function setCurrentText(e,v){e.translations=e.translations||{}; e.translations[state.lang]=v}
+function ayahJsonTemplate(e){ return { translationId:e.translationId, ayatId:e.ayatId, "Roman Urdu": e.translations?.["Roman Urdu"]||"", "Hindi": e.translations?.["Hindi"]||"" }; }
+function schemaTemplate(e){ return { translationId:e.translationId, ayatId:e.ayatId, "Roman Urdu":"", "Hindi":"" }; }
+function load(data,name="source"){
+  if(!data?.sourceTables?.translation?.rows)throw Error("This is not a QuranDB translation export.");
+  state.data=data; state.draftKey="kanzul-iman:"+name;
+  state.ayatMap=Object.fromEntries((data.sourceTables.aayaat?.rows||[]).map(x=>[x.ayatId,x]));
+  state.surahMap=Object.fromEntries((data.sourceTables.surah?.rows||[]).map(x=>[x.surahId,x]));
+  const saved=localStorage.getItem(state.draftKey);
+  let old={}; try{ old=saved?JSON.parse(saved):(data.editor||{}); }catch{}
+  const draft = old.entries ? old : (old.editor || data.editor || {});
+  const drafts=new Map((draft.entries||[]).map(x=>[`${x.translationId??x.id}:${x.ayatId}`,x]));
+  state.languages=["Roman Urdu","Hindi"];
+  state.lang=state.languages.includes(draft.activeLanguage||draft.lang) ? (draft.activeLanguage||draft.lang) : "Roman Urdu";
+  state.entries=rows().map(r=>{
+    const d=drafts.get(`${r.id}:${r.ayatId}`);
+    const translations={};
+    const src=(d&&d.translations)||{};
+    for(const l of state.languages){ if(typeof src[l]==="string") translations[l]=src[l]; }
+    if(!translations[state.lang] && d && typeof d.text==="string") translations[state.lang]=d.text;
+    return {translationId:r.id, ayatId:r.ayatId, translations, updatedAt:(d&&d.updatedAt)||""};
+  });
+  state.current=0; state.mode="text"; state.unfinishedCursor=-1;
+  $("welcome").hidden=true; $("toolbar").hidden=false; $("saveDraft").disabled=false; $("export").disabled=false; $("exportMarkdown").disabled=false;
+  renderLangs(); render(); notify(`Loaded ${state.entries.length} ayat`);
+}
+function renderLangs(){$("langSelect").innerHTML=state.languages.map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join("");$("langSelect").value=state.lang}
 function meta(i){const e=state.entries[i],a=state.ayatMap[e?.ayatId]||{},s=state.surahMap[a.surahId]||{};return{e,a,s,no:`${a.surahId??"?"}:${a.ayatNumber??"?"}`,name:s.roman_name||s.surahName||"Surah"}}
-function filtered(){const q=$("search").value.trim().toLowerCase(),f=$("statusFilter").value;return state.entries.map((e,i)=>({e,i})).filter(({e,i})=>{const m=meta(i),hay=`${m.no} ${m.name} ${m.a.arabicText||""} ${e.text} ${rows()[i]?.translation||""}`.toLowerCase();return(!q||hay.includes(q))&&(f==="all"||f==="done"&&e.status==="translated"||f==="review"&&e.status==="review"||f==="todo"&&e.status!=="translated")})}
-function updateStats(){const done=state.entries.filter(e=>e.status==="translated").length;$("count").textContent=`${done}/${state.entries.length} translated`;$("progress").style.width=(done/(state.entries.length||1)*100)+"%"}
-function render(){state.filtered=filtered();updateStats();$("listCount").textContent=state.filtered.length?`· ${state.filtered.length}${state.filtered.length>300?" (first 300 shown)":""}`:"";const shown=state.filtered.slice(0,300);$("entries").innerHTML=shown.length?shown.map(({e,i})=>{const m=meta(i);return`<button class="entry ${i===state.current?"active ":""}${e.status==="translated"?"done":""}" data-i="${i}"><small>Ayat ${m.no}</small><span>${esc(m.name)}</span><span>${esc(e.text||rows()[i].translation).slice(0,55)}</span></button>`}).join(""):`<div class="empty">No matching entries.</div>`;$("entries").querySelectorAll(".entry").forEach(b=>b.onclick=()=>{saveCurrent();state.current=+b.dataset.i;render()});renderEditor()}
-function renderEditor(){if(!state.entries.length)return;const m=meta(state.current),e=m.e;const source=rows()[state.current]?.translation||"";$("editor").innerHTML=`<div class="editor-head"><div><h2>${esc(m.name)} · Ayat ${esc(m.no)}</h2><p>ayatId ${esc(e.ayatId)} · translation row ${esc(e.translationId)}</p></div><div class="nav"><button class="btn" id="back">←</button><button class="btn" id="forward">→</button></div></div><div class="panes"><div class="pane"><div class="label">Urdu source <button id="copySource">Copy</button></div><div class="source" lang="ur">${esc(source)}</div><div class="label" style="margin-top:18px">Quranic Arabic</div><div class="arabic" lang="ar">${esc(m.a.arabicText||"")}</div></div><div class="pane"><div class="label">Your translation <span id="charCount">${e.text.length} characters</span></div><textarea class="translation" id="translation" dir="auto" placeholder="Write Roman Urdu, English, or another translation…">${esc(e.text)}</textarea><div class="hint">Keep the meaning, reverence, and ayat boundaries. This editor never changes the source text.</div></div></div><div class="status"><label>Status</label><select id="entryStatus"><option value="todo">Not translated</option><option value="translated">Translated</option><option value="review">Needs review</option></select><span class="saved" id="saved">${e.updatedAt?"Saved "+new Date(e.updatedAt).toLocaleTimeString():"Not saved yet"}</span></div>`;$("entryStatus").value=e.status;$("translation").oninput=()=>{e.text=$("translation").value;e.updatedAt=new Date().toISOString();$("saved").textContent="Unsaved changes";$("charCount").textContent=`${e.text.length} characters`;updateStats();schedulePersist()};$("entryStatus").onchange=()=>{e.status=$("entryStatus").value;e.updatedAt=new Date().toISOString();persist();render()};$("copySource").onclick=()=>navigator.clipboard?.writeText(source).then(()=>notify("Urdu source copied"));$("back").onclick=()=>move(-1);$("forward").onclick=()=>move(1);$("translation").focus()}
-function saveCurrent(){const t=$("translation");if(t&&state.entries[state.current]){state.entries[state.current].text=t.value;state.entries[state.current].updatedAt=new Date().toISOString()}}
-function schedulePersist(){if(state.saveTimer)clearTimeout(state.saveTimer);state.saveTimer=setTimeout(()=>{persist(false)},700)}
-function persist(message=true){if(!state.data)return;state.data.editor={...state.data.editor,editorVersion:1,entries:state.entries,lastSaved:new Date().toISOString()};localStorage.setItem(state.draftKey,JSON.stringify(state.data));if(message)notify("Draft saved in this browser")}
-function move(delta){saveCurrent();const p=state.filtered.findIndex(x=>x.i===state.current),n=state.filtered[p+delta];if(n){state.current=n.i;render()}else notify(delta>0?"Last visible ayat":"First visible ayat")}
-function download(name,text,type){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();URL.revokeObjectURL(a.href)}
-function exportJson(){saveCurrent();persist(false);const out=JSON.parse(JSON.stringify(state.data));out.editor={...out.editor,entries:state.entries,exportedAt:new Date().toISOString()};download("kanzul-iman-translation.json",JSON.stringify(out,null,2)+"\n","application/json")}
-function exportMd(){saveCurrent();const out=state.entries.map((e,i)=>{const m=meta(i),r=rows()[i];return`## ${m.name} ${m.no}\n\n\`Metadata: ayatId=${e.ayatId}; translationId=${e.translationId}; surah=${m.a.surahId}; ayat=${m.a.ayatNumber}\`\n\n**Urdu source:** ${r.translation}\n\n**Translation:** ${e.text||"[not translated]"}`}).join("\n\n---\n\n");download("kanzul-iman-translation.md","# Kanz-ul-Iman Translation\n\n"+out+"\n","text/markdown")}
+function filtered(){const q=$("search").value.trim().toLowerCase();return state.entries.map((e,i)=>({e,i})).filter(({e,i})=>{if(!q)return true;const m=meta(i);const hay=`${m.no} ${m.name} ${m.a.arabicText||""} ${(e.translations&&e.translations["Roman Urdu"])||""} ${(e.translations&&e.translations["Hindi"])||""} ${rows()[i]?.translation||""}`.toLowerCase();return hay.includes(q)})}
+function updateStats(){const done=state.entries.filter(e=>currentText(e).trim()).length;$("count").textContent=`${done}/${state.entries.length} done in ${state.lang}`;$("progress").style.width=(done/(state.entries.length||1)*100)+"%"}
+function render(){state.filtered=filtered();updateStats();$("listCount").textContent=state.filtered.length?`· ${state.filtered.length}${state.filtered.length>300?" (100 finished + 200 unfinished shown)":""}`:"";const unfinishedPos=state.filtered.findIndex(({e})=>!currentText(e).trim());const anchor=unfinishedPos<0?state.filtered.length:unfinishedPos;const windowStart=Math.max(0,Math.min(anchor-100,state.filtered.length-300));const shown=state.filtered.slice(windowStart,windowStart+300);$("entries").innerHTML=shown.length?shown.map(({e,i})=>{const m=meta(i);const done=currentText(e).trim();return `<button class="entry ${i===state.current?"active ":""}${done?"done":""}" data-i="${i}"><small>Ayat ${m.no}</small><span>${esc(m.name)}</span><span>${esc(currentText(e)||rows()[i].translation).slice(0,55)}</span></button>`}).join(""):`<div class="empty">No matching entries.</div>`;$("entries").querySelectorAll(".entry").forEach(b=>b.onclick=()=>{saveCurrent();state.current=+b.dataset.i;render()});renderEditor()}
+function renderEditor(){
+  if(!state.entries.length)return;
+  const m=meta(state.current),e=m.e; const source=rows()[state.current]?.translation||""; const text=currentText(e);
+  const ru = (e.translations&&e.translations["Roman Urdu"])||"";
+  const hi = (e.translations&&e.translations["Hindi"])||"";
+  const preview = state.jsonPreview ? `<div class="preview" id="jsonPreview"><div class="block"><div class="lang">Roman Urdu</div><div class="txt" dir="auto">${esc(ru||"—")}</div></div><div class="block"><div class="lang">Hindi</div><div class="txt" dir="auto">${esc(hi||"—")}</div></div></div>` : ``;
+  const right = state.mode==="json"
+    ? `<div class="label"><div class="left"><span>JSON (this ayah)</span><div class="mode-tabs"><button class="btn small" id="textModeBtn">Text</button><button class="btn small active" id="jsonModeBtn">JSON</button></div></div><div class="left"><button id="copySchema">Copy schema</button><button id="togglePreview">${state.jsonPreview?"Hide preview":"Preview"}</button></div></div>
+       <textarea class="jsonbox" id="jsonEditor" spellcheck="false" placeholder='{"translationId": ${e.translationId}, "ayatId": ${e.ayatId}, "Roman Urdu": "...", "Hindi": "..."}'></textarea>
+       <div class="hint">Paste both languages for this ayah, then click <strong>Apply JSON</strong>. Use <strong>Copy schema</strong> for an empty template. <strong>Preview</strong> shows both languages in text format.</div>
+       <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" id="applyAyatJson">Apply JSON</button></div>
+       ${preview}`
+    : `<div class="label"><div class="left"><span>Your translation (${esc(state.lang)})</span><div class="mode-tabs"><button class="btn small active" id="textModeBtn">Text</button><button class="btn small" id="jsonModeBtn">JSON</button></div></div><span id="charCount">${text.length} characters</span></div>
+       <textarea class="translation" id="translation" dir="auto" placeholder="Write ${esc(state.lang)} translation here…">${esc(text)}</textarea>
+       <div class="hint">Any saved text is counted as done for the selected language. Use <strong>JSON</strong> mode to paste Roman Urdu + Hindi together for this ayah.</div>`;
+  $("editor").innerHTML=`<div class="editor-head"><div><h2>${esc(m.name)} · Ayat ${esc(m.no)}</h2><p>ayatId ${esc(e.ayatId)} · translation row ${esc(e.translationId)} · language: ${esc(state.lang)}</p></div><div class="nav"><button class="btn" id="back">←</button><button class="btn" id="forward">→</button></div></div><div class="panes"><div class="pane"><div class="label"><span>Urdu source</span><button id="copySource">Copy</button></div><div class="source" lang="ur">${esc(source)}</div><div class="label" style="margin-top:18px"><span>Quranic Arabic</span></div><div class="arabic" lang="ar">${esc(m.a.arabicText||"")}</div></div><div class="pane">${right}</div></div><div class="status"><span class="saved" id="saved">${e.updatedAt?"Saved "+new Date(e.updatedAt).toLocaleTimeString():"Not saved yet"}</span></div>`;
+  $("textModeBtn").onclick=()=>{ if(state.mode==="json") applyAyatJson(true); state.mode="text"; renderEditor(); };
+  $("jsonModeBtn").onclick=()=>{ saveCurrent(); state.mode="json"; renderEditor(); };
+  if(state.mode==="json"){
+    $("applyAyatJson").onclick=()=>applyAyatJson(false);
+    $("copySchema").onclick=()=>copyText(JSON.stringify(schemaTemplate(e),null,2),"JSON schema copied");
+    $("togglePreview").onclick=()=>{state.jsonPreview=!state.jsonPreview; renderEditor();};
+  } else {
+    $("translation").oninput=()=>{setCurrentText(e,$("translation").value); e.updatedAt=new Date().toISOString(); $("saved").textContent="Unsaved changes"; $("charCount").textContent=`${$("translation").value.length} characters`; updateStats(); schedulePersist()};
+  }
+  $("copySource").onclick=()=>copyText(source,"Urdu source copied");
+  $("back").onclick=()=>move(-1); $("forward").onclick=()=>move(1);
+  const focusEl=$("translation")||$("jsonEditor"); if(focusEl) focusEl.focus();
+}
+function copyText(text,msg){navigator.clipboard?.writeText(text).then(()=>notify(msg)).catch(()=>notify("Copy failed"))}
+function applyObjectToEntry(e,obj){
+  if(!obj||typeof obj!=="object"||Array.isArray(obj)) return false;
+  let changed=false;
+  for(const l of state.languages){ if(typeof obj[l]==="string"){ e.translations=e.translations||{}; e.translations[l]=obj[l]; changed=true; } }
+  const map={"roman urdu":"Roman Urdu","romanurdu":"Roman Urdu","hindi":"Hindi"};
+  for(const [k,v] of Object.entries(obj)){ const lang=map[String(k).toLowerCase().trim()]; if(lang && typeof v==="string"){ e.translations=e.translations||{}; e.translations[lang]=v; changed=true; } }
+  return changed;
+}
+function applyAyatJson(silent){
+  const e=state.entries[state.current]; const box=$("jsonEditor"); if(!e||!box) return false;
+  const raw=box.value.trim(); if(!raw) return false;
+  try{
+    const obj=JSON.parse(raw);
+    const changed=applyObjectToEntry(e,obj);
+    if(changed){ e.updatedAt=new Date().toISOString(); persist(false); updateStats(); const s=$("saved"); if(s) s.textContent="Saved "+new Date(e.updatedAt).toLocaleTimeString(); if(!silent) notify("Ayah JSON applied"); }
+    else if(!silent) notify("No Roman Urdu/Hindi fields found");
+    return changed;
+  }catch(err){ if(!silent) notify("Invalid JSON: "+err.message); return false; }
+}
+function saveCurrent(){
+  if(state.mode==="json"){ applyAyatJson(true); return; }
+  const t=$("translation"); if(t&&state.entries[state.current]){setCurrentText(state.entries[state.current],t.value.trimEnd()); state.entries[state.current].updatedAt=new Date().toISOString();}
+}
+function schedulePersist(){if(state.saveTimer)clearTimeout(state.saveTimer); state.saveTimer=setTimeout(()=>{persist(false)},700)}
+function persist(message=true){
+  if(!state.data)return;
+  const editor={editorVersion:3,entries:state.entries,languages:state.languages,activeLanguage:state.lang,lastSaved:new Date().toISOString()};
+  try{
+    localStorage.setItem(state.draftKey,JSON.stringify(editor));
+    state.data.editor=editor;
+    if(message)notify("Draft saved in this browser");
+    return true;
+  }catch(err){
+    notify("Could not save draft in browser storage. Use Export translation.");
+    return false;
+  }
+}
+function move(delta){saveCurrent(); const p=state.filtered.findIndex(x=>x.i===state.current), n=state.filtered[p+delta]; if(n){state.current=n.i; render()} else notify(delta>0?"Last visible ayat":"First visible ayat")}
+function download(name,text,type){const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([text],{type})); a.download=name; a.click(); URL.revokeObjectURL(a.href)}
+function exportJson(){saveCurrent(); persist(false); const out=JSON.parse(JSON.stringify(state.data)); out.editor={editorVersion:3,entries:state.entries,languages:state.languages,activeLanguage:state.lang,exportedAt:new Date().toISOString()}; download("kanzul-iman-translation.json", JSON.stringify(out,null,2)+"\n","application/json")}
+function exportMd(){
+  saveCurrent();
+  const out=state.entries.map((e,i)=>{const m=meta(i),r=rows()[i]; const t=currentText(e).trim()||"[not translated]"; return `## ${m.name} ${m.no}\n\n\`Metadata: ayatId=${e.ayatId}; translationId=${e.translationId}; surah=${m.a.surahId}; ayat=${m.a.ayatNumber}; language=${state.lang}\`\n\n**Urdu source:** ${r.translation}\n\n**${state.lang} translation:** ${t}`}).join("\n\n---\n\n");
+  const slug=state.lang.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'translation';
+  download(`kanzul-iman-${slug}.md`, `# Kanz-ul-Iman Translation (${state.lang})\n\n`+out+"\n", "text/markdown");
+}
 async function read(file){return JSON.parse(await file.text())}
-$("openSource").onclick=()=>$("sourceFile").click();$("sourceFile").onchange=async e=>{try{load(await read(e.target.files[0]),e.target.files[0].name)}catch(x){notify(x.message)}e.target.value=""};
-$("openDraft").onclick=()=>$("draftFile").click();$("draftFile").onchange=async e=>{try{load(await read(e.target.files[0]),e.target.files[0].name)}catch(x){notify(x.message)}e.target.value=""};
-$("saveDraft").onclick=()=>{saveCurrent();persist()};$("export").onclick=()=>{exportJson();notify("Schema-preserving JSON exported")};$("exportMarkdown").onclick=()=>{exportMd();notify("Markdown exported")};$("search").oninput=render;$("statusFilter").onchange=render;$("prevUnfinished").onclick=()=>{const n=state.entries.findIndex((e,i)=>i>state.current&&e.status!=="translated");if(n<0)notify("All later entries are translated");else{saveCurrent();state.current=n;render()}};document.addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="s"){e.preventDefault();saveCurrent();persist()}if(e.altKey&&e.key==="ArrowRight")move(1);if(e.altKey&&e.key==="ArrowLeft")move(-1);if((e.ctrlKey||e.metaKey)&&e.key==="Enter"&&state.entries[state.current]){state.entries[state.current].status="translated";persist();render()}});
-window.addEventListener("beforeunload",()=>saveCurrent());window.exportMd=exportMd;
+$("openSource").onclick=()=>$("sourceFile").click();
+$("sourceFile").onchange=async e=>{try{load(await read(e.target.files[0]),e.target.files[0].name)}catch(x){notify(x.message)} e.target.value=""};
+$("openDraft").onclick=()=>$("draftFile").click();
+$("draftFile").onchange=async e=>{try{load(await read(e.target.files[0]),e.target.files[0].name)}catch(x){notify(x.message)} e.target.value=""};
+$("saveDraft").onclick=()=>{saveCurrent();persist()};
+$("export").onclick=()=>{exportJson();notify("Schema-preserving JSON exported")};
+$("exportMarkdown").onclick=()=>{exportMd();notify("Markdown exported")};
+$("search").oninput=render;
+$("langSelect").onchange=()=>{saveCurrent(); state.lang=$("langSelect").value; state.unfinishedCursor=-1; render()};
+function entryRange(from,to){
+  const a=Math.max(1, Math.min(parseInt(from||1,10), state.entries.length||1));
+  const b=Math.max(1, Math.min(parseInt(to||a,10), state.entries.length||1));
+  const start=Math.min(a,b)-1, end=Math.max(a,b)-1;
+  return state.entries.slice(start,end+1);
+}
+function bulkSchema(){
+  return entryRange($("bulkFrom").value,$("bulkTo").value).map(e=>schemaTemplate(e));
+}
+function bulkCurrent(){
+  return entryRange($("bulkFrom").value,$("bulkTo").value).map(e=>ayahJsonTemplate(e));
+}
+function bulkSource(){
+  const range=entryRange($("bulkFrom").value,$("bulkTo").value);
+  const ids=new Set(range.map(e=>e.ayatId));
+  const transIds=new Set(range.map(e=>e.translationId));
+  const aayaat=(state.data?.sourceTables?.aayaat?.rows||[]).filter(r=>ids.has(r.ayatId));
+  const surahIds=new Set(aayaat.map(r=>r.surahId));
+  const surah=(state.data?.sourceTables?.surah?.rows||[]).filter(r=>surahIds.has(r.surahId));
+  const translation=(state.data?.sourceTables?.translation?.rows||[]).filter(r=>transIds.has(r.id));
+  return {
+    schemaVersion: state.data?.schemaVersion ?? 1,
+    sourceFile: state.data?.sourceFile,
+    sourceTables: {
+      translation: { columns: state.data?.sourceTables?.translation?.columns||[], rows: translation },
+      aayaat: { columns: state.data?.sourceTables?.aayaat?.columns||[], rows: aayaat },
+      surah: { columns: state.data?.sourceTables?.surah?.columns||[], rows: surah },
+      translation_type: state.data?.sourceTables?.translation_type || {columns:[],rows:[]}
+    },
+    query: { ...(state.data?.query||{}), range:{from:Number($("bulkFrom").value), to:Number($("bulkTo").value)} },
+    exportedAt: new Date().toISOString()
+  };
+}
+function refreshBulkLabel(){
+  const max=state.entries.length||1;
+  const a=Math.max(1, Math.min(parseInt($("bulkFrom").value||1,10), max));
+  const b=Math.max(1, Math.min(parseInt($("bulkTo").value||a,10), max));
+  const start=Math.min(a,b), end=Math.max(a,b);
+  $("bulkRangeLabel").textContent = `${end-start+1} ayah(s) selected (of ${state.entries.length}) · ${state.lang}`;
+}
+function openBulk(){
+  if(!state.entries.length) return;
+  $("bulkFrom").max=String(state.entries.length); $("bulkTo").max=String(state.entries.length);
+  // Continue after the last translated ayah in the selected language.
+  // If every ayah is complete, keep the range at the final five ayahs.
+  let lastTranslated=-1;
+  state.entries.forEach((e,i)=>{if(currentText(e).trim())lastTranslated=i;});
+  let start=lastTranslated+1;
+  if(start>=state.entries.length) start=Math.max(0,state.entries.length-5);
+  $("bulkFrom").value = String(start+1);
+  $("bulkTo").value = String(Math.min(state.entries.length,start+5));
+  $("bulkJsonBox").value = "";
+  refreshBulkLabel();
+  $("bulkModal").style.display="flex";
+}
+function closeBulk(){ $("bulkModal").style.display="none"; }
+function applyBulkJson(){
+  saveCurrent();
+  let parsed;
+  try{ parsed=JSON.parse($("bulkJsonBox").value); }catch(err){ notify("Invalid JSON: "+err.message); return; }
+  if(parsed && !Array.isArray(parsed) && Array.isArray(parsed.entries)) parsed=parsed.entries;
+  if(parsed && !Array.isArray(parsed) && parsed.sourceTables?.translation?.rows){
+    parsed=parsed.sourceTables.translation.rows.map(row=>({
+      translationId:row.translationId??row.id,
+      ayatId:row.ayatId,
+      "Roman Urdu":row["Roman Urdu"]??row.romanUrdu??row.roman_urdu,
+      Hindi:row.Hindi??row.hindi
+    }));
+  }
+  const items = Array.isArray(parsed) ? parsed : (parsed && typeof parsed==="object" ? Object.entries(parsed).map(([k,v])=>({translationId:k,...(v||{})})) : null);
+  if(!items){ notify("JSON must be an array or object."); return; }
+  const byTrans=new Map(state.entries.map(e=>[String(e.translationId),e]));
+  const byAyat=new Map(state.entries.map(e=>[String(e.ayatId),e]));
+  let count=0;
+  for(const item of items){
+    if(!item||typeof item!=="object"||Array.isArray(item)) continue;
+    const e = byTrans.get(String(item.translationId??item.id)) || byAyat.get(String(item.ayatId));
+    if(!e) continue;
+    const values={...item,...(item.translations||{})};
+    if(values["Roman Urdu"]===undefined) values["Roman Urdu"]=values.romanUrdu??values.roman_urdu??values.roman_urdu_translation;
+    if(values.Hindi===undefined) values.Hindi=values.hindi??values.hindi_translation;
+    if(applyObjectToEntry(e,values)){ e.updatedAt=new Date().toISOString(); count++; }
+  }
+  if(!count){ notify("No matching ayahs or language fields found. Use translationId/ayatId with Roman Urdu and/or Hindi."); return; }
+  const saved=persist(false);
+  if(!saved){ return; }
+  render();
+  closeBulk();
+  notify(`Applied and saved JSON to ${count} ayah(s)`);
+}
+$("bulkJsonBtn").onclick=openBulk;
+$("bulkClose").onclick=closeBulk;
+$("bulkCopySchema").onclick=()=>{refreshBulkLabel(); copyText(JSON.stringify(bulkSchema(),null,2),"Bulk schema copied");};
+$("bulkCopyCurrent").onclick=()=>{refreshBulkLabel(); copyText(JSON.stringify(bulkCurrent(),null,2),"Bulk current JSON copied");};
+$("bulkCopySource").onclick=()=>{refreshBulkLabel(); copyText(JSON.stringify(bulkSource(),null,2),"Source JSON copied");};
+$("bulkApply").onclick=applyBulkJson;
+$("bulkFrom").oninput=refreshBulkLabel;
+$("bulkTo").oninput=refreshBulkLabel;
+$("bulkModal").addEventListener("click",e=>{ if(e.target.id==="bulkModal") closeBulk(); });
+$("lastUnfinished").onclick=()=>{
+  // Each click advances to the next unfinished ayah in Quran order.
+  const n=state.entries.findIndex((e,i)=>i>state.unfinishedCursor&&!currentText(e).trim());
+  if(n<0){notify(`All ayahs are done in ${state.lang}`);return;}
+  saveCurrent(); state.unfinishedCursor=n; state.current=n; render();
+  requestAnimationFrame(()=>document.querySelector(`.entry[data-i="${n}"]`)?.scrollIntoView({block:"center",behavior:"smooth"}));
+};
+$("prevUnfinished").onclick=()=>{const n=state.entries.findIndex((e,i)=>i>state.current&&!currentText(e).trim()); if(n<0)notify(`All later entries are done in ${state.lang}`); else{saveCurrent(); state.current=n; render()}};
+document.addEventListener("keydown",e=>{
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="s"){e.preventDefault(); saveCurrent(); persist()}
+  if(e.altKey&&e.key==="ArrowRight")move(1);
+  if(e.altKey&&e.key==="ArrowLeft")move(-1);
+  if(e.key==="Escape") closeBulk();
+});
+window.addEventListener("beforeunload",()=>{saveCurrent(); persist(false)});
 </script>
 </body>
 </html>

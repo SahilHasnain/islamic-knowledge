@@ -18,6 +18,7 @@ export type BookSection = { sectionNo?: number; slug?: string; title?: string; t
 export type Book = {
   slug: string;
   title: string;
+  display?: boolean;
   author?: string;
   language?: string;
   subtitle?: string;
@@ -35,7 +36,7 @@ function readBooksFrom(directory: string): Book[] {
   return readdirSync(directory)
     .filter((file) => file.endsWith(".json"))
     .map((file) => JSON.parse(readFileSync(path.join(directory, file), "utf8")) as Book)
-    .filter((book) => book.slug && book.title);
+    .filter((book) => book.slug && book.title && book.display !== false);
 }
 
 export function getBooks(): Book[] {
@@ -48,7 +49,7 @@ export function getBook(slug: string): Book | undefined {
     const candidate = path.join(directory, `${slug}.json`);
     if (existsSync(candidate)) {
       const book = JSON.parse(readFileSync(candidate, "utf8")) as Book;
-      if (book.slug === slug) return book;
+      if (book.slug === slug && book.display !== false) return book;
     }
   }
   return getBooks().find((book) => book.slug === slug);

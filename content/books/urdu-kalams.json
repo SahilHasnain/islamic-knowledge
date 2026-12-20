@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "slug": "urdu-kalams",
-  "title": "اردو کلام",
+  "title": "Hadaiq e Bakhshish",
   "language": "Urdu",
   "sourceFile": "scripts/parsed_final.json",
   "extractedWith": "Generated from parsed_final.json; consecutive Urdu misras paired into sher blocks",

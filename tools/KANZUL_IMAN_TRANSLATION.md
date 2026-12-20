@@ -6,11 +6,21 @@ Open `tools/kanzul-iman-translation-editor.html` directly in a browser. Export
 the desired source batch first, then use **Open source JSON**. The editor has:
 
 - a read-only Urdu source and Quranic Arabic pane;
-- a large translation pane for Roman Urdu, English, or any other language;
-- search, status filters, ayat navigation, and progress tracking;
-- browser autosave and resumable drafts;
-- schema-preserving JSON export and Markdown export;
-- keyboard shortcuts: `Ctrl/⌘+S`, `Alt+←/→`, and `Ctrl/⌘+Enter`.
+- a large translation pane for **Roman Urdu** and **Hindi** (fixed languages);
+- **JSON mode** for bulk copy-paste: apply one ayat JSON or paste an array/object for many ayat at once;
+- search, ayat navigation, and per-language progress tracking;
+- browser autosave and resumable drafts (saved text is marked done automatically);
+- schema-preserving JSON export and Markdown export (selected language);
+- keyboard shortcuts: `Ctrl/⌘+S` and `Alt+←/→`.
+
+JSON paste format examples:
+
+```json
+[
+  {"translationId": 1, "ayatId": 1, "Roman Urdu": "...", "Hindi": "..."},
+  {"translationId": 2, "ayatId": 2, "Roman Urdu": "...", "Hindi": "..."}
+]
+```
 
 `kanzul_iman_translation.py` extracts the Quran text and a selected Kanz-ul-Iman
 translation from `db/qurandb.db`. The JSON export preserves the original
