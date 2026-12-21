@@ -11,6 +11,7 @@ import {
   type ReactNode,
 } from "react";
 import Link from "next/link";
+import { ScriptAwareText } from "./formatted-text";
 
 type Props = { slug: string; topics?: ReaderTopic[]; children: ReactNode };
 type ReaderTopic = { id: string; number: string; title: string };
@@ -475,7 +476,7 @@ export default function ReaderExperience({ slug, topics = [], children }: Props)
                   aria-current={topic.id === activeTopicId ? "location" : undefined}
                   onClick={() => setTopicsOpen(false)}>
                   <span>{topic.number}</span>
-                  <span>{topic.title}{topic.id === activeTopicId ? <small>Currently reading</small> : null}</span>
+                   <span><ScriptAwareText text={topic.title} />{topic.id === activeTopicId ? <small>Currently reading</small> : null}</span>
                 </a>
               )) : <p className="reader-topics-empty">No topics are available for this book.</p>}
             </div>

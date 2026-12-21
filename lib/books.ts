@@ -15,6 +15,8 @@ export type BookBlock = {
   printedPage?: number;
 };
 export type BookSection = { sectionNo?: number; slug?: string; title?: string; titleRuns?: TextRun[]; blocks?: BookBlock[] };
+export type BookSectionSummary = Pick<BookSection, "sectionNo" | "slug" | "title" | "titleRuns"> & { index: number; file: string };
+export type BookManifest = { slug: string; title: string; sections: BookSectionSummary[] };
 export type Book = {
   slug: string;
   title: string;
@@ -40,7 +42,13 @@ function readBooksFrom(directory: string): Book[] {
 }
 
 export function getBooks(): Book[] {
+  const seenSlugs = new Set<string>();
   return booksDirectories.flatMap(readBooksFrom)
+    .filter((book) => {
+      if (seenSlugs.has(book.slug)) return false;
+      seenSlugs.add(book.slug);
+      return true;
+    })
     .sort((a, b) => a.title.localeCompare(b.title));
 }
 
@@ -53,6 +61,28 @@ export function getBook(slug: string): Book | undefined {
     }
   }
   return getBooks().find((book) => book.slug === slug);
+}
+
+export function getBookManifest(slug: string): BookManifest | undefined {
+  const manifestPath = path.join(process.cwd(), "public/book-data", slug, "manifest.json");
+  if (existsSync(manifestPath)) {
+    return JSON.parse(readFileSync(manifestPath, "utf8")) as BookManifest;
+  }
+
+  const book = getBook(slug);
+  if (!book) return undefined;
+  return {
+    slug: book.slug,
+    title: book.title,
+    sections: (book.sections ?? []).map((section, index) => ({
+      index,
+      sectionNo: section.sectionNo,
+      slug: section.slug,
+      title: section.title,
+      titleRuns: section.titleRuns,
+      file: `sections/${String(index + 1).padStart(3, "0")}.json`,
+    })),
+  };
 }
 
 export function getBookDescription(book: Book): string {

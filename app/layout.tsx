@@ -1,7 +1,22 @@
 import type { Metadata } from "next";
 import type { Viewport } from "next";
+import { Noto_Serif_Devanagari, Source_Serif_4 } from "next/font/google";
 import PwaRegistration from "./pwa-registration";
 import "./globals.css";
+
+const sourceSerif = Source_Serif_4({
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+  display: "swap",
+  variable: "--font-source-serif",
+});
+
+const notoSerifDevanagari = Noto_Serif_Devanagari({
+  subsets: ["devanagari"],
+  weight: ["400", "600", "700"],
+  display: "swap",
+  variable: "--font-hindi",
+});
 
 export const metadata: Metadata = {
   title: "Darul Kutub — The Digital Islamic Library",
@@ -29,7 +44,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
-      <body className="min-h-full flex flex-col">
+      <body className={`${sourceSerif.variable} ${notoSerifDevanagari.variable} min-h-full flex flex-col`}>
         {children}
         <PwaRegistration />
       </body>

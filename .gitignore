@@ -18,6 +18,8 @@ out
 
 # production
 /build
+/generated/
+/public/book-data/
 /public/covers/
 
 # misc
