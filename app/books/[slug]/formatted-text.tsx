@@ -33,10 +33,14 @@ function safeHref(href: string): string | undefined {
 
 function RunText({ text }: { text: string }) {
   const lines = text.split("\n");
+  if (lines.length === 1) return <>{lines[0]}</>;
   return <>{lines.map((line, index) => <span key={index}>{index > 0 && <br />}{line}</span>)}</>;
 }
 
 export function ScriptAwareText({ text }: { text: string }) {
+  const pureScript = blockScriptClass(text);
+  if (pureScript) return <span className={pureScript}><RunText text={text} /></span>;
+
   const parts = text.split(/([\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufeff\u0900-\u097f]+)/g);
   return <>{parts.map((part, index) => {
     const className = scriptClass(part);

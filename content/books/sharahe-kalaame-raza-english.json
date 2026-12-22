@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "slug": "sharahe-kalaame-raza-english",
-  "title": "Sharahe Kalaame Raza",
+  "title": "Sharahe Kalame Raza (English)",
   "subtitle": "Standard English translation with each poem verse linked to its Roman Urdu source.",
   "author": "Al Hafiz Al Qari Ghulam Hasan Qadri",
-  "language": "English and Roman Urdu",
+  "language": "English",
   "sourceFile": "publishing/sharahe-kalaame-raza-english/manuscript/ + source/roman-urdu/",
   "extractedWith": "Section-wise export from the translated manuscript; poem couplets paired to their Roman Urdu source blocks.",
   "frontMatterPdfPages": 0,

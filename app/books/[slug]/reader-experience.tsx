@@ -118,6 +118,7 @@ export default function ReaderExperience({ slug, topics = [], children }: Props)
   const allowSaving = useRef(false);
   const scrubbingRef = useRef(false);
   const progressValueRef = useRef(0);
+  const maxScrollRef = useRef(0);
   const saveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
@@ -156,7 +157,9 @@ export default function ReaderExperience({ slug, topics = [], children }: Props)
     return () => window.clearTimeout(timer);
   }, [slug]);
 
-  const getMaxScroll = useCallback(() => Math.max(0, document.documentElement.scrollHeight - window.innerHeight), []);
+  const refreshMaxScroll = useCallback(() => {
+    maxScrollRef.current = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  }, []);
 
   const updateActiveTopic = useCallback(() => {
     if (!topics.length) return;
@@ -175,14 +178,13 @@ export default function ReaderExperience({ slug, topics = [], children }: Props)
   }, [topics]);
 
   const updateProgress = useCallback(() => {
-    const maxScroll = getMaxScroll();
+    const maxScroll = maxScrollRef.current;
     const currentProgress = maxScroll > 0 ? clampProgress((window.scrollY / maxScroll) * 100) : 0;
 
     if (!scrubbingRef.current) {
       progressValueRef.current = currentProgress;
-      setProgress(currentProgress);
+      setProgress((previous) => (previous === currentProgress ? previous : currentProgress));
     }
-    updateActiveTopic();
 
     if (!restoring.current && allowSaving.current) {
       if (saveTimer.current) clearTimeout(saveTimer.current);
@@ -194,7 +196,17 @@ export default function ReaderExperience({ slug, topics = [], children }: Props)
         }
       }, 350);
     }
-  }, [getMaxScroll, slug, updateActiveTopic]);
+  }, [slug]);
+
+  useEffect(() => {
+    if (!topics.length) return;
+    const observer = new IntersectionObserver(() => updateActiveTopic(), { rootMargin: "200px 0px 200px 0px" });
+    for (const topic of topics) {
+      const element = document.getElementById(topic.id);
+      if (element) observer.observe(element);
+    }
+    return () => observer.disconnect();
+  }, [topics, updateActiveTopic]);
 
   useEffect(() => {
     let frame = 0;
@@ -203,16 +215,23 @@ export default function ReaderExperience({ slug, topics = [], children }: Props)
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(updateProgress);
     };
+    refreshMaxScroll();
+    const resizeObserver = new ResizeObserver(() => {
+      refreshMaxScroll();
+      if (!restoring.current && !scrubbingRef.current) updateProgress();
+    });
+    resizeObserver.observe(document.body);
     frame = requestAnimationFrame(updateProgress);
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
     return () => {
       cancelAnimationFrame(frame);
+      resizeObserver.disconnect();
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
       if (saveTimer.current) clearTimeout(saveTimer.current);
     };
-  }, [updateProgress]);
+  }, [refreshMaxScroll, updateProgress]);
 
   useEffect(() => {
     if (!settingsOpen) return;
@@ -291,13 +310,14 @@ export default function ReaderExperience({ slug, topics = [], children }: Props)
       progressValueRef.current = target;
       setProgress(target);
 
-      const maxScroll = getMaxScroll();
+      refreshMaxScroll();
+      const maxScroll = maxScrollRef.current;
       if (maxScroll > 0) {
         allowSaving.current = true;
         jumpToY((target / 100) * maxScroll);
       }
     },
-    [getMaxScroll, jumpToY]
+    [jumpToY, refreshMaxScroll]
   );
 
   const progressFromPointer = useCallback((event: ReactPointerEvent<HTMLDivElement>) => {

@@ -15,7 +15,7 @@ export type BookBlock = {
   printedPage?: number;
 };
 export type BookSection = { sectionNo?: number; slug?: string; title?: string; titleRuns?: TextRun[]; blocks?: BookBlock[] };
-export type BookSectionSummary = Pick<BookSection, "sectionNo" | "slug" | "title" | "titleRuns"> & { index: number; file: string };
+export type BookSectionSummary = Pick<BookSection, "sectionNo" | "slug" | "title" | "titleRuns"> & { index: number; file: string; continuationFiles?: string[] };
 export type BookManifest = { slug: string; title: string; sections: BookSectionSummary[] };
 export type Book = {
   slug: string;
@@ -85,9 +85,14 @@ export function getBookManifest(slug: string): BookManifest | undefined {
   };
 }
 
+function firstSectionText(section?: BookSection): string | undefined {
+  return section?.blocks?.find((block) => block.text?.trim())?.text;
+}
+
 export function getBookDescription(book: Book): string {
-  const firstText = book.sections?.flatMap((section) => section.blocks ?? []).find((block) => block.text?.trim())?.text;
-  return firstText?.replace(/\s+/g, " ").trim().slice(0, 150) || `${book.language || "A treasured work"} · ${book.pageCount ? `${book.pageCount} pages` : "Read in the library"}`;
+  const sections = book.sections ?? [];
+  const text = firstSectionText(sections[1]) ?? firstSectionText(sections[0]);
+  return text?.replace(/\s+/g, " ").trim().slice(0, 150) || `${book.language || "A treasured work"} · ${book.pageCount ? `${book.pageCount} pages` : "Read in the library"}`;
 }
 
 export function getBookCover(book: Book): string | undefined {

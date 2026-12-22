@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "slug": "sirat-ul-jinan-urdu-tafseer",
-  "title": "Sirat-ul-Jinan (Urdu Tafseer)",
+  "title": "Siratul Jinan (Quran Tafseer)",
   "language": "Urdu",
   "sourceFile": "db/qurandb.db",
   "sourceTable": "tafseer",

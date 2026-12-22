@@ -17,7 +17,36 @@ function readBooksFrom(directory) {
     .filter((book) => book.slug && book.title && book.display !== false);
 }
 
-function sectionSummary(section, index) {
+const MAX_SECTION_BYTES = 280 * 1024;
+
+function byteSize(value) {
+  return Buffer.byteLength(JSON.stringify(value), "utf8");
+}
+
+function chunkBlocks(blocks) {
+  if (!Array.isArray(blocks) || blocks.length === 0) return [blocks ?? []];
+  const chunks = [];
+  let current = [];
+  let currentBytes = 2; // []
+
+  for (const block of blocks) {
+    const blockBytes = byteSize(block);
+    const separator = current.length > 0 ? 1 : 0;
+    if (current.length > 0 && currentBytes + separator + blockBytes > MAX_SECTION_BYTES) {
+      chunks.push(current);
+      current = [block];
+      currentBytes = 2 + blockBytes;
+      continue;
+    }
+    current.push(block);
+    currentBytes += separator + blockBytes;
+  }
+
+  if (current.length > 0 || chunks.length === 0) chunks.push(current);
+  return chunks;
+}
+
+function sectionSummary(section, index, continuationFiles = []) {
   return {
     index,
     sectionNo: section.sectionNo,
@@ -25,7 +54,46 @@ function sectionSummary(section, index) {
     title: section.title,
     titleRuns: section.titleRuns,
     file: `sections/${String(index + 1).padStart(3, "0")}.json`,
+    ...(continuationFiles.length > 0 ? { continuationFiles } : {}),
   };
+}
+
+function writeSectionFiles(sectionsDirectory, index, section) {
+  const baseName = String(index + 1).padStart(3, "0");
+  const blocks = Array.isArray(section.blocks) ? section.blocks : null;
+  if (!blocks) {
+    const file = `sections/${baseName}.json`;
+    fs.writeFileSync(path.join(sectionsDirectory, `${baseName}.json`), JSON.stringify(section), "utf8");
+    return { file, continuationFiles: [] };
+  }
+
+  const totalBytes = byteSize(section);
+  if (totalBytes <= MAX_SECTION_BYTES || blocks.length <= 1) {
+    const file = `sections/${baseName}.json`;
+    fs.writeFileSync(path.join(sectionsDirectory, `${baseName}.json`), JSON.stringify(section), "utf8");
+    return { file, continuationFiles: [] };
+  }
+
+  const chunks = chunkBlocks(blocks);
+  const continuationFiles = [];
+  fs.writeFileSync(
+    path.join(sectionsDirectory, `${baseName}.json`),
+    JSON.stringify({ ...section, blocks: chunks[0] ?? [] }),
+    "utf8",
+  );
+
+  for (let chunkIndex = 1; chunkIndex < chunks.length; chunkIndex += 1) {
+    const part = String(chunkIndex + 1).padStart(2, "0");
+    const fileName = `${baseName}.part${part}.json`;
+    continuationFiles.push(`sections/${fileName}`);
+    fs.writeFileSync(
+      path.join(sectionsDirectory, fileName),
+      JSON.stringify({ blocks: chunks[chunkIndex] }),
+      "utf8",
+    );
+  }
+
+  return { file: `sections/${baseName}.json`, continuationFiles };
 }
 
 const books = [];
@@ -53,15 +121,11 @@ for (const book of books) {
   fs.mkdirSync(sectionsDirectory, { recursive: true });
 
   const sections = book.sections ?? [];
-  const summaries = sections.map(sectionSummary);
+  const summaries = [];
 
   for (let sectionIndex = 0; sectionIndex < sections.length; sectionIndex += 1) {
-    const file = summaries[sectionIndex].file;
-    fs.writeFileSync(
-      path.join(bookDirectory, file),
-      JSON.stringify(sections[sectionIndex]),
-      "utf8",
-    );
+    const { continuationFiles } = writeSectionFiles(sectionsDirectory, sectionIndex, sections[sectionIndex]);
+    summaries.push(sectionSummary(sections[sectionIndex], sectionIndex, continuationFiles));
   }
 
   fs.writeFileSync(

@@ -4,6 +4,7 @@
   "title": "Bahaare Shariat (Part 1)",
   "author": "Allama Mufti Amjad Ali Aazmi",
   "language": "Roman Urdu",
+  "display" : false,
   "sourceFile": "404- Bahaare Shariat (1).pdf",
   "extractedWith": "PyMuPDF with TOC-guided logical-section boundaries",
   "extractedAt": "2026-10-21T11:46:25.979761+00:00",

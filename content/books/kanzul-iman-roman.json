@@ -1,9 +1,10 @@
 {
   "schemaVersion": 2,
   "slug": "kanzul-iman-roman",
-  "title": "Kanzul Imaan Roman",
+  "title": "Kanzul Iman (Roman Urdu)",
   "author": "Imam Ahmad Raza Khan Barelvi",
   "language": "Roman Urdu",
+  "display": false,
   "sourceFile": "Kanzul Imaan Roman Full.pdf",
   "extractedWith": "PyMuPDF; migrated to logical book schema v2",
   "extractedAt": "2026-10-22T08:05:24.093861+00:00",
