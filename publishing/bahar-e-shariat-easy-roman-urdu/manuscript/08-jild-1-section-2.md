@@ -727,3 +727,244 @@ tafseel aayegi.
 
 Hawalaat: Fatawa Hindiyyah, jild 1, pages 28–29; Fatawa Tatar Khaniyyah,
 jild 1, page 234; Ad-Durr-ul-Mukhtar, jild 1, page 475.
+
+<!-- source_table=volume_one | jild=1 | section=2 | page_number=351 -->
+## [Jild 1 | Section 2 | Page 351]
+
+Agar paani Aabaadi ya Aabaadi ke qareeb mil jaye to Namaz dobara padhna hogi.
+
+**Mas'alah 13:** Agar saathi ke paas paani ho aur ghalib gumaan ho ke maangne par
+de dega, to maangne se pehle Tayammum jaiz nahi. Agar baghair maange Tayammum karke
+Namaz padh li, phir Namaz ke baad maanga aur us ne paani de diya, ya us ne khud
+de diya, to Wuzu karke Namaz dobara padhna lazim hai. Agar maanga aur us ne nahi
+diya to Namaz ho gayi. Agar baad mein bhi na maanga aur us ne khud bhi na diya,
+to Namaz ho gayi.
+
+Agar paani dene ka ghalib gumaan na ho, tab bhi agar baad mein paani mil jaye to
+Wuzu karke Namaz dobara padhni hogi; warna Namaz ho gayi.
+
+**Mas'alah 14:** Namaz padhte hue kisi ke paas paani nazar aaye aur ghalib gumaan
+ho ke woh de dega, to Namaz tod kar us se paani maangna chahiye. Agar na maanga
+aur Namaz poori kar li, phir us ne khud ya maangne par paani de diya, to Namaz
+dobara padhna lazim hai; na diya to Namaz ho gayi. Agar paani dene ka gumaan na
+tha, phir Namaz ke baad us ne khud ya maangne par paani de diya, tab bhi Namaz
+dobara padhe. Agar us ne khud na diya aur is ne bhi na maanga, to Namaz ho gayi.
+
+Agar Namaz ke dauran kisi Muslim ne kaha, “Paani lo aur Wuzu kar lo,” to Namaz
+toot gayi aur use todna Farz hai. Agar kehne wala Kafir ho to Namaz na tode.
+Phir agar Namaz ke baad us ne paani de diya to Wuzu karke Namaz dobara padhe.
+
+**Mas'alah 15:** Agar ghalib gumaan ho ke ek meel ke andar paani nahi, lekin ek
+meel se kuch zyada door mil jayega, to Namaz ko Mustahab aakhri waqt tak der karna
+Mustahab hai. Yani Asr, Maghrib aur Isha mein itni der na kare ke waqt-e-karaahat
+aa jaye. Agar der na ki aur Tayammum karke Namaz padh li to Namaz ho gayi.
+
+**(3)** Itni sakht sardi ho ke nahane se jaan jaane ya beemar hone ka mazboot
+andesha ho, aur nahane ke baad odhne ke liye lihaf waghera na ho, na aag ho jis
+se sardi se bacha ja sake, to Tayammum jaiz hai.
+
+**(4)** Dushman ka khauf ho ke dekh lega to maar dalega ya maal cheen lega; ya
+qarzkhwah is ghareeb ko qaid karwa dega; ya us taraf saanp, sher, ya koi badkaar
+shakhs ho aur is aurat ya mard ko apni be-izzati ka sahih andesha ho, to Tayammum
+jaiz hai.
+
+Hawaalaat: Ad-Durr-ul-Mukhtar wa Radd-ul-Muhtar, jild 1, page 467; Fatawa
+Hindiyyah, jild 1, page 29; Khulasat-ul-Fatawa, jild 1, page 33.
+
+<!-- source_table=volume_one | jild=1 | section=2 | page_number=352 -->
+## [Jild 1 | Section 2 | Page 352]
+
+**Mas'alah 16:** Agar aisa dushman ho jo aam taur par kuch na kahe, magar yeh
+keh de ke Wuzu ke liye paani loge to maar dunga ya qaid karwa dunga, to Tayammum
+karke Namaz padh le. Jab mauqa mile to Wuzu karke Namaz dobara padhe.
+
+**Mas'alah 17:** Qaid ko qaidkhane wale Wuzu na karne dein to Tayammum karke
+Namaz padhe aur baad mein dobara padhe. Agar dushman ya qaidkhane wale Namaz bhi
+na padhne dein to ishare se Namaz padhe, phir dobara padhe.
+
+**(5)** Jungle mein dol aur rassi na ho ke paani bhar sake, to Tayammum jaiz hai.
+
+**Mas'alah 18:** Agar saathi ke paas dol aur rassi ho aur woh kahe, “Thehar jao,
+main paani bhar kar farigh hokar tumhein dunga,” to intezar karna Mustahab hai.
+Agar intezar na kiya aur Tayammum karke Namaz padh li to Namaz ho gayi.
+
+**Mas'alah 19:** Rassi chhoti ho aur paani tak na pahunchti ho, lekin koi kapra
+(rumal, Amaamah, dupatta waghera) ho jise jorne se paani mil sakta ho, to
+Tayammum jaiz nahi.
+
+**(6)** Pyaas ka khauf bhi Tayammum ka uzr hai. Paani maujood ho, lekin Wuzu ya
+Ghusl mein kharch karne se khud, koi doosra Musalman, ya apna ya doosre ka jaanwar
+(chahe woh paalne ke jaiz kutte hi kyun na ho) pyaasa reh jayega, aur abhi ya
+ainda pyaas ka sahih andesha ho ke raaste mein door tak paani na milega, to
+Tayammum jaiz hai.
+
+**Mas'alah 20:** Paani maujood ho lekin aata goondhne ke liye zaruri ho, tab bhi
+Tayammum jaiz hai. Shorba banane ki zarurat ke liye Tayammum jaiz nahi.
+
+**Mas'alah 21:** Badan ya kapra itna Najis ho ke Namaz jaiz na ho, aur paani
+sirf itna ho ke ya Wuzu kar sakta ho ya use paak kar sakta ho, dono kaam na ho
+sakte hon, to pehle paani se Najasat door kare, phir Tayammum kare. Agar pehle
+Tayammum kiya aur baad mein Najasat door ki, to ab dobara Tayammum kare; pehla
+Tayammum sahih nahi hua.
+
+Hawaalaat: Ad-Durr-ul-Mukhtar wa Radd-ul-Muhtar, jild 1, page 444; Fatawa
+Hindiyyah, jild 1, page 28.
+
+<!-- source_table=volume_one | jild=1 | section=2 | page_number=353 -->
+## [Jild 1 | Section 2 | Page 353]
+
+**Mas'alah 22:** Musafir ko raaste mein kahin rakha hua paani mile, to agar wahan
+koi shakhs ho us se pooche. Agar woh kahe ke paani sirf peene ke liye hai, to
+Tayammum kare, Wuzu jaiz nahi, chahe paani kitna hi ho. Agar kahe ke peene aur
+Wuzu dono ke liye hai, to Tayammum jaiz nahi. Agar batane wala koi na ho aur
+paani kam ho to Tayammum kare, zyada ho to Wuzu kare.
+
+**(7)** Paani ki qeemat aam qeemat se do guna maangi ja rahi ho to Tayammum jaiz
+hai. Agar itna farq na ho to Tayammum jaiz nahi.
+
+**Mas'alah 23:** Paani khareedna pade aur zaruri kharch se zyada paise na hon,
+to Tayammum jaiz hai.
+
+**(8)** Yeh andesha ho ke paani dhoondhne mein qafila nazron se ojhal ho jayega
+ya rail chhoot jayegi, to Tayammum jaiz hai.
+
+**(9)** Yeh andesha ho ke Wuzu ya Ghusl karne se Eidain ki Namaz chhoot jayegi,
+chahe Imam Namaz se farigh ho jayega ya Zawaal ka waqt aa jayega, dono surat mein
+Tayammum jaiz hai.
+
+**Mas'alah 24:** Eidain ki Namaz Wuzu se padh raha tha aur Namaz ke dauran Wuzu
+toot gaya. Agar Wuzu karega to waqt nikal jayega ya Jamaat khatam ho jayegi, to
+Tayammum karke Namaz poori kare.
+
+**Mas'alah 25:** Namaz-e-Kusoof ya Khusoof ke liye bhi Tayammum jaiz hai jab
+Wuzu karne se grahan khatam ho jane ya Jamaat chhoot jane ka andesha ho.
+
+Hawaalaat: Fatawa Khaniyyah, jild 1, page 29; Fatawa Hindiyyah, jild 1,
+pages 29–31; Ad-Durr-ul-Mukhtar wa Radd-ul-Muhtar, jild 1, pages 456–458.
+
+<!-- source_table=volume_one | jild=1 | section=2 | page_number=354 -->
+## [Jild 1 | Section 2 | Page 354]
+
+**Mas'alah 26:** Wuzu karne mein Zohar, Maghrib, Isha ya Jumu'ah ki aakhri
+Sunnatein, ya Namaz-e-Chaasht ka waqt nikal jayega, to Tayammum karke Namaz padhe.
+
+**(10)** Ghair-Wali ko Namaz-e-Janazah chhoot jane ka khauf ho to Tayammum jaiz
+hai. Wali ko jaiz nahi, kyun ke log us ka intezar karenge. Agar log us ki ijazat
+ke baghair Namaz-e-Janazah padh bhi lein, to Wali dobara padh sakta hai.
+
+**Mas'alah 27:** Wali ne jis shakhs ko Namaz padhane ki ijazat di ho, us ke liye
+Tayammum jaiz nahi. Wali ko is surat mein Tayammum jaiz hai jab Namaz ke chhootne
+ka khauf ho. Isi tarah agar doosra Wali pehle Wali se zyada haqdar maujood ho to
+us ke liye bhi Tayammum jaiz hai. Namaz ke chhootne ka matlab yeh hai ke chaaron
+Takbeerein chhoot jane ka andesha ho. Agar yaqeen ho ke ek Takbeer bhi mil jayegi,
+to Tayammum jaiz nahi.
+
+**Mas'alah 28:** Ek Janazah ke liye Tayammum karke Namaz padh li. Phir doosra
+Janazah laya gaya. Darmiyan mein itna waqt mila tha ke Wuzu kar sakta tha lekin
+Wuzu nahi kiya, aur ab Wuzu karega to doosre Janazah ki Namaz khatam ho jayegi,
+to dobara Tayammum kare. Agar Wuzu karne jitna waqt hi na mila ho to pehla
+Tayammum kaafi hai.
+
+**Mas'alah 29:** Salaam ka jawab dene, Durood Shareef ya doosre Wazaaif padhne,
+sone, Be-Wuzu ko Masjid mein jaane, ya zabaan se Quran padhne ke liye Tayammum
+jaiz hai, chahe paani par qudrat ho.
+
+**Mas'alah 30:** Jis par Ghusl Farz ho, use baghair zarurat Masjid mein jaane ke
+liye Tayammum jaiz nahi. Haan, majboori ho, jaise dol aur rassi Masjid mein ho
+aur laane wala koi na ho, to Tayammum karke Masjid mein jaye, jaldi se cheez le
+aur bahar aa jaye.
+
+Imam Ahmad Raza Khan علیہ رحمۃ الرحمن ne farmaya: “Paani na hone ki surat mein
+Be-Wuzu shakhs ka Masjid mein Zikr ke liye baithna, balki Masjid mein sona bhi
+(jabke woh asal mein Ibadat nahi), ya paani maujood hote hue Sajdah-e-Tilawat,
+Sajdah-e-Shukr, Mushaf ko chhoona, waqt kushada hote hue paanchon Namazein ya
+Jumu'ah, ya Junub ka Quran padhna, in sab ke liye Tayammum bekaar, batil aur
+na-jaiz hoga, kyun ke in mein se koi cheez be-badal nahi chhoot rahi thi. Isi
+tarah Tahajjud, Chaasht ya Chand Grahan ki Namaz ke liye bhi, agarche un ka waqt
+ja raha ho, Tayammum bekaar hai, kyun ke yeh Nafl hain, Sunnat-e-Muakkadah nahi.
+Paani maujood hote hue Qabron ki Ziyarat, mareez ki Iyadat ya sone ke liye
+Tayammum to aur bhi zyada bekaar hoga.”
+
+Hawaalaat: Ad-Durr-ul-Mukhtar wa Radd-ul-Muhtar, jild 1, page 457; Fatawa
+Hindiyyah, jild 1, page 31; Fatawa Razviyyah, jild 1, page 791.
+
+<!-- source_table=volume_one | jild=1 | section=2 | page_number=355 -->
+## [Jild 1 | Section 2 | Page 355]
+
+**Mas'alah 31:** Masjid mein soya tha aur Ghusl ki zarurat ho gayi, to aankh
+khulte hi jahan soya tha wahin foran Tayammum karke bahar aa jaye. Der karna
+Haram hai.
+
+**Mas'alah 32:** Quran-e-Majeed chhoone, Sajdah-e-Tilawat ya Sajdah-e-Shukr ke
+liye, jab paani par qudrat ho, Tayammum jaiz nahi.
+
+**Mas'alah 33:** Waqt itna kam ho gaya ke Wuzu ya Ghusl karega to Namaz Qaza ho
+jayegi, to Tayammum karke Namaz padhe, phir Wuzu ya Ghusl karke Namaz dobara
+padhna lazim hai.
+
+**Mas'alah 34:** Aurat Haiz ya Nifaas se paak hui ho aur paani par qudrat na ho,
+to Tayammum kare.
+
+**Mas'alah 35:** Mayyit ko Ghusl na de sakte hon, chahe paani na hone ki wajah se
+ya is wajah se ke us ke badan ko chhoona jaiz na ho, jaise Na-Mahram aurat ya
+apni biwi ke inteqal ke baad, to use Tayammum karaya jaye. Ghair-Mahram mard
+agar aurat ko Tayammum karaye, to kapra beech mein hona chahiye.
+
+**Mas'alah 36:** Junub, Haiz wali aurat, Mayyit aur Be-Wuzu sab ek jagah hon, aur
+kisi ne itna paani la kar kaha ke jis ka dil chahe kharch kare, to behtar hai
+Junub us se Ghusl kare, Mayyit ko Tayammum karaya jaye aur baqi log bhi Tayammum
+karein. Agar kaha ke sab ka is mein hissa hai aur har ek ko itna hissa mila jo
+us ke kaam ke liye kaafi nahi, to sab apna apna hissa Mayyit ke Ghusl ke liye
+de dein aur sab Tayammum karein.
+
+**Mas'alah 37:** Do shakhs baap aur beta hon, aur kisi ne itna paani diya ho ke
+ek ka Wuzu ho sakta ho, to woh paani baap ke liye istemal kiya jaye.
+
+Hawaalaat mein yeh bhi hai ke Masjid ke bilkul kinare par soya hua shakhs, jaise
+darwaze ya Hujre ke paas, agar Ehtilaam kar le ya Janabat yaad na rahe, to foran
+ek qadam bahar nikal jaye. Is surat mein Masjid se guzarna nahi kaha jayega.
+Jab tak Tayammum poora na ho, Janabat ki haalat mein Masjid mein thehrna jaari
+rahega.
+
+Hawaalaat: Fatawa Hindiyyah, jild 1, pages 26, 30, 31; Fatawa Razviyyah,
+jild 1, pages 479, 480, 791; Ad-Durr-ul-Mukhtar wa Radd-ul-Muhtar, jild 1,
+pages 449, 474.
+
+<!-- source_table=volume_one | jild=1 | section=2 | page_number=356 -->
+## [Jild 1 | Section 2 | Page 356]
+
+**Mas'alah 38:** Aisi jagah ho jahan na paani mile na paak mitti, to Namaz ke
+waqt Namaz ki si surat bana kar saari harkatein kare, lekin Namaz ki Niyyat na
+kare.
+
+**Mas'alah 39:** Kisi ko Wuzu karne se Peshaab ke qatre tapakte hon, lekin
+Tayammum karne se na tapkein, to us par Tayammum karna lazim hai.
+
+**Mas'alah 40:** Itna paani mile jis se Wuzu ho sakta ho, lekin Ghusl ki zarurat
+ho, to us paani se Wuzu kare aur Ghusl ke liye Tayammum kare.
+
+**Mas'alah 41:** Tayammum ka tareeqa yeh hai: Dono haathon ki ungliyan khol kar
+zameen ki jins ki kisi cheez par haath maarein, phir haath hata lein. Zyada gard
+lagi ho to jhaad lein aur us se poore chehre ka Masah karein. Phir doosri martaba
+usi tarah haath maar kar dono haathon ka naakhun se kohniyon samet Masah karein.
+
+**Mas'alah 42:** Wuzu aur Ghusl, dono ka Tayammum ek hi tarah hota hai.
+
+Tayammum ke teen Farz hain:
+
+**(1) Niyyat:** Kisi ne mitti par haath maar kar chehre aur haathon par pher liya
+magar Niyyat na ki, to Tayammum nahi hua.
+
+**Mas'alah 44:** Kafir ne Islam lane ke liye Tayammum kiya, to is se Namaz jaiz
+nahi, kyun ke us waqt woh Niyyat ka ahl nahi tha. Agar paani par qudrat na ho to
+Islam lane ke baad Tayammum kare.
+
+**Mas'alah 45:** Us Tayammum se Namaz jaiz hogi jo paak hone ki Niyyat se, ya
+aisi maqsood Ibadat ke liye kiya gaya ho jo Taharat ke baghair jaiz na ho. Agar
+Masjid mein jaane ya nikalne, Quran-e-Majeed chhoone, Azaan ya Iqaamat, Salaam
+karne ya jawab dene, Qabron ki Ziyarat, Mayyit ko Dafn karne, ya Be-Wuzu ke
+Quran padhne ke liye Tayammum kiya, to us se Namaz jaiz nahi, kyun ke in kaamon
+ke liye Taharat shart nahi.
+
+Hawaalaat: Fatawa Hindiyyah, jild 1, pages 26, 30–31; Fatawa Tatar Khaniyyah,
+jild 1, page 255; Al-Jauharat-un-Nayyirah, page 28.

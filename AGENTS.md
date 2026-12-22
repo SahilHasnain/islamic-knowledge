@@ -1,5 +1,11 @@
 ﻿# Islamic Knowledge — AGENTS.md
 
+## File modification rule
+
+Do not change, create, move, or delete project files unless the user explicitly
+instructs us to do so. Reading, inspecting, validating, and reporting are
+allowed without such instruction.
+
 ## Translation rules
 
 Preserve Arabic script from the source exactly as-is. Do NOT romanize/transliterate Arabic terms, Quranic phrases, or Islamic terms. Keep them in the original Arabic script (e.g., المُوتَفِکَة, not al-Mu'tafika).
