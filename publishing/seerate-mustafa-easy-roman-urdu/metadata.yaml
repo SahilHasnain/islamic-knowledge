@@ -1,0 +1,11 @@
+title: "Seerate Mustafa — Easy Roman Urdu (Compressed)"
+source_title: "Seerate Mustafa"
+author: "Allama Abdul Mustafa Aazmi"
+language: "Easy Roman Urdu"
+project_type: "Compressed easy-language adaptation"
+source_of_truth: "../../content/books/seerate-mustafa.json"
+source_format: "Extracted book JSON"
+source_pages: 757
+source_sections: 742
+garbled_text_policy: "Ignore garbled Urdu and Arabic-script text; do not reconstruct it"
+status: "Project setup"

@@ -6,7 +6,7 @@
     "predev": "node scripts/build_web_content.mjs",
     "dev": "next dev",
     "prebuild": "node scripts/build_web_content.mjs",
-    "build": "node scripts/prepare-web-assets.mjs && next build",
+    "build": "node scripts/prepare-web-assets.mjs && next build && node scripts/generate-sw.mjs",
     "start": "next start",
     "lint": "eslint",
     "build:published-books": "node scripts/build_published_books.mjs",

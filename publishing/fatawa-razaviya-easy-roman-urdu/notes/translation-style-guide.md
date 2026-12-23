@@ -2,9 +2,11 @@
 
 ## Adaptation Method
 
-- Rewrite the complete Urdu source in simple, natural Roman Urdu.
-- Preserve every ruling, explanation, example, quotation, reference, and section boundary.
-- Do not summarize, omit, or add independent commentary.
+- This is a compressed Easy Roman Urdu edition, not a complete line-by-line adaptation.
+- Preserve the central rulings, arguments, distinctions, examples, essential quotations,
+  references, and section boundaries.
+- Repetitive debate, duplicated reasoning, and extended polemical wording may be compressed.
+- Do not change the source's ruling, certainty, or meaning, and do not add independent commentary.
 - Break long Urdu sentences into shorter sentences when the meaning remains exact.
 
 ## Source and Traceability
@@ -31,6 +33,13 @@
 - Use `Ambiya`, not `Anbiya`.
 - Avoid difficult words such as `tehband`, `mahetat`, `mufeed`, `naadim`, and `miyaanah-rawi`; record replacements in the glossary before reuse.
 
+## Manuscript Length
+
+- There is no 1,000-line limit for manuscript files.
+- Continue appending to the current manuscript file across batches.
+- Create a new manuscript file only at a genuine logical boundary or when explicitly instructed.
+
 ## Review
 
-Check every batch for completeness, source ordering, citation fidelity, Arabic preservation, honorifics, accidental Urdu prose, and consistent terminology.
+Check every batch for source-range coverage, source ordering, citation fidelity, Arabic
+preservation, honorifics, accidental Urdu prose, and consistent terminology.

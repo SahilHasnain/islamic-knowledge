@@ -855,3 +855,125 @@ aata hai. Is ke chhe asbab hain:
 In surat mein zahiri qaul ko chhorna Imam ki mukhalifat nahi, balke Imam ke
 usi usooli aur zaruri qaul par amal hai. Agar yeh surat Imam ke zamane mein
 paida hoti to woh bhi isi hukm ko ikhtiyar farmate.
+
+## Source Records 17350–17359 | Hadith Nos. 217–226
+
+### Asah aur Sahih ka Farq
+
+Agar do riwayaton mein ek ko **asah** (zyada sahih) kaha gaya ho aur doosri ko
+sirf sahih, to ulama ke aqwal mukhtalif hain: Khairiyyah mein asah par fatwa
+ka zikr hai, Sharh al-Muniyah mein sahih par, aur Bahr al-Raiq mein mufti ke
+ikhtiyar ka. Lekin jab sirf ek qaul ko asah kaha jaye aur doosre ki quwwat ka
+zikr na ho, to zahir yahi hai ke pehla qaul rajih aur mu'tamad hai.
+
+Fuqaha ke alfaaz, jaise “yeh ahwat hai” ya “yeh arfaq hai”, aksar tarjih
+batate hain. Khairiyyah mein hai ke jab asah sabit ho jaye to us se hatna
+durust nahi. Sharh Uqud mein bhi hai ke do aqwal mein ek ki tasheeh ho to wahi
+mu'tamad hai aur usi par fatwa diya jayega; use ashbah, azhar, mukhtar ya
+aujah kaha gaya ho to us ki pairwi hogi.
+
+### Tarjih aur Ikhtiyar
+
+Is baat par bahs hui ke “asah” kehne se kya doosra qaul bhi sahih rehta hai
+aur mufti ko ikhtiyar hota hai. Behtar tafseel yeh hai ke agar ek qaul ko
+asah aur doosre ko sirf sahih kaha gaya ho to tarjih-shuda qaul liya jayega.
+Agar dono ki tasheeh ho aur kisi ek ko wazeh tarjih na ho, to pehle bayan ki
+gayi usooli tartib dekhi jayegi.
+
+Majhool risale se naql ko bila-tahqiq hujjat nahi banaya ja sakta. Asal kitab
+ki mukammal ibarat dekhni chahiye, kyunki naql karne wala mu'tamad ho tab bhi
+mukhtasar naql se zaruri qaid chhoot sakti hai.
+
+Sab se badi qaid yeh hai ke agar do aqwal mein se ek Imam-e-Azam ka ho to aam
+tor par ikhtiyar nahi rahega; qaul-e-Imam muqaddam hoga. Sharh Uqud mein bhi
+hai ke dono aqwal mein kisi ki tarjih na ho to Imam ka qaul liya jayega.
+
+### Qaul-e-Imam Sab se Mazboot Murajjih
+
+Agar tamam mu'tamad murajjihin Imam ke qaul ke khilaf doosre qaul par muttahid
+ho jayen to us surat ki alag tafseel hogi. Lekin qaul-e-Imam hone ki wajah se
+milne wali tarjih ka koi muqabla nahi. Baad ki kitabon mein in murajjihat ka
+zikr hai:
+
+1. Tashih ka zyada mazboot hona.
+2. Ek qaul ka mutun mein aur doosre ka shuruh mein hona.
+3. Ek ka shuruh mein aur doosre ka fatawa mein hona.
+4. Ek ki wajah bayan ki jana aur doosre ki na jana.
+5. Istihsan par mabni hona.
+6. Zahir-ul-riwayah hona.
+7. Waqf ke liye zyada mufeed hona.
+8. Aksar ulama ka qaul hona.
+9. Apne zamane ke logon ke liye zyada munasib hona.
+10. Zyada wajih hona.
+
+Is ke ilawa ahwat, arfaq aur alayhil-amal bhi tarjih ki wajahen hain. Lekin
+in mein se koi bhi qaul-e-Imam ki bunyadi tarjih se zyada mazboot nahi. Mutun
+Imam ka mazhab naql karne ke liye likhe gaye hain; is liye aam tor par mutun
+mein qaul-e-Imam ko chhorna durust nahi.
+
+Waqf ke liye zyada nafa' hona, zamane ke liye zyada munasib hona, ya asani
+paida karna tab mu'assir hoga jab chhe usooli asbab mein se koi sabab maujood
+ho. Ahwat tab mu'assir hai jab doosre qaul par amal se fasad ka andesha ho.
+Istihsan zarurat ya urf-o-ta'amul ki wajah se ho to us ka lihaz kiya ja sakta
+hai. Sirf dalil ki bunyad par istihsan ya kisi qaul ka zyada wajih hona ahl-e-
+nazar ke liye hai.
+
+Aam muqallid apne Imam ka qaul kisi doosre qaul ki wajah se nahi chhor sakta,
+chahe doosra qaul zahiri tor par zyada dalil wala maloom ho. Imam ke
+muqallidin aur mazhab ke mujtahidin mein se kisi ko Imam se zyada sahih daleel
+samajhne wala sabit kiye baghair aisa karna durust nahi.
+
+### Qiyas, Istihsan aur Misal
+
+Kamzor istihsan ki wajah se mazboot qiyas ko nahi chhora ja sakta, khaas taur
+par jab ek istihsan ke muqable mein us se bhi zyada bareek istihsan maujood ho.
+Fasid shirkat ke ek mas'ale mein Imam Muhammad ka qaul fatwa ke liye mukhtar
+bataya gaya, jabke Imam Abu Yusuf ke qaul ko istihsan kaha gaya. Is se maloom
+hota hai ke baad ke aqwal ki tarjih bhi usooli qawaid aur mu'tamad tafseel ke
+mutabiq hoti hai, na ke har muqallid ke zaati andaze se.
+
+## Source Records 17360–17365 | Hadith Nos. 227–232
+
+### Fatwa ki Tarjih aur Doosri Murajjihat
+
+Jis qaul par fatwa ho, woh sirf istihsan, ta'lil, ya “zyada munasib” hone
+wali tarjih par muqaddam hota hai. Fatwa sab se wazeh aur mazboot tarjih hai.
+Isi tarah zarurat ki bunyad par diya gaya qaul ta'lil wale qaul se muqaddam
+hoga.
+
+Asr aur Isha ke auqat ke masail mein Imam ke qaul ke khilaf ta'amul aur baaz
+logon ne Isha mein aam Sahaba ke amal ka dawa bhi kiya, lekin phir bhi Imam ke
+qaul se baghair zarurat hatna durust nahi mana gaya. Matun ko bhi baad ki
+kisi fatwa-nawis tasheeh par muqaddam kiya ja sakta hai, kyunki matun mazhab
+ke sahib Imam ka mazhab naql karne ke liye likhe gaye hain.
+
+Is usool ki chand misalein hain:
+
+- Kuen mein mara hua janwar mile aur girne ka waqt maloom na ho to us ki halat
+  ke mutabiq ek ya teen din se pani najis mana jayega.
+- Kisi muayyan shakhs ke liye waqf ki hui sadaqah us ke inteqal ke baad waqif
+  ke warison ko lautne ya faqiron ko milne ke mas'ale mein matun ke qaul ko
+  baad ki ek fatwa se muqaddam kiya gaya.
+- Nashe ki halat ki talaq, nikah ki wilayat, deendari ki kafa'at, teen martaba
+  “ikhtiyar kar” kehne aur kam hissa rakhne wale ki taqseem ke chand masail
+  mein bhi matun aur Imam ke mu'tamad qaul ko dekha gaya.
+
+In misalon se maloom hota hai ke sirf “fatwa hai” ya “tasheeh ki gayi hai”
+likha hona kafi nahi. Imam ka qaul, zahir-ul-riwayah, bunyadi matun aur
+mu'tamad ulama ki tasheeh sab ko samajhna zaruri hai.
+
+### Qaul-e-Zaruri ka Tatbeeq
+
+Qaul-e-Imam hone ki wajah se milne wali tarjih sab se mazboot hai. Jab do
+aqwal mein tarjih ka ikhtilaf ho aur ek Imam ka ho, to usi par bharosa kiya
+jayega. Agar kisi taraf tarjih na ho tab bhi qaul-e-Imam muqaddam rahega.
+
+Agar tamam ulama doosre qaul ki tarjih par muttahid hon, to us surat ko pehle
+bayan ki gayi chhe wajah ke usool ke mutabiq samjha jayega. Yani zarurat,
+haraj, urf ki tabdeeli, logon ka musalsal amal, deeni maslahat ya fasad ko
+door karna paida hua ho to woh Imam ka qaul-e-zaruri hoga, chahe qaul-e-suri
+ke lafz zahiran mukhtalif hon.
+
+Yeh bhi zaruri nahi ke doosra qaul Sahibain mein se kisi ek ka ho. Hukm ka
+daromadar paida hone wale halaat par hai; halaat jahan le jayen, usi ke
+mutabiq Imam ke qaul-e-zaruri ko samjha jayega.

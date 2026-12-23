@@ -22,6 +22,7 @@
 | `08-jild-1-section-2.md` | `volume_one`, pages 341–350 | 10 pages | draft complete | Complete source JSON: `source/38-volume-1-section-2-pages-341-350.json`; readable source: `source-readable/38-volume-1-section-2-pages-341-350.md`; internal source-content check completed for this batch. |
 | `08-jild-1-section-2.md` and `09-jild-1-section-2.md` | `volume_one`, pages 351–360 | 10 pages | draft complete | Complete source JSON: `source/39-volume-1-section-2-pages-351-360.json`; readable source: `source-readable/39-volume-1-section-2-pages-351-360.md`; internal source-content check completed for this batch. |
 | `09-jild-1-section-2.md` | `volume_one`, pages 361–380 | 20 pages | draft complete | Parallel drafts were combined after separate source extraction: pages 361–370 (`source/40-volume-1-section-2-pages-361-370.json`) and pages 371–380 (`source/41-volume-1-section-2-pages-371-380.json`); internal coverage and page-order check completed. |
+| `09-jild-1-section-2.md` and `10-jild-1-section-2.md` | `volume_one`, pages 381–400 | 20 pages | draft complete | Parallel drafts were combined after separate source extraction: pages 381–390 (`source/42-volume-1-section-2-pages-381-390.json`) and pages 391–400 (`source/43-volume-1-section-2-pages-391-400.json`); entries were split only at page boundaries to keep manuscript files below 1,000 lines. |
 
 Page-to-source references for later checking are maintained in `notes/manual-verification-log.md`.
 
