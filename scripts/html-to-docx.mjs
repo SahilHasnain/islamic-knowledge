@@ -93,10 +93,10 @@ export default async function htmlToDocx(html, theme) {
     if (tag === "section" && cls.includes("title-page")) {
       const title = $el.find("h1");
       if (title.length) children.push(mkHeading(1, 48, t.accentWarm, collectRuns(title[0])));
-      $el.find(".subtitle, .author, .translator, .edition-note, .draft-mark").each((_, e) => {
+      $el.find(".title-arabic, .subtitle, .author, .translator, .edition-note, .draft-mark").each((_, e) => {
         const $e = $(e);
         const runs = collectRuns(e);
-        const hp = $e.hasClass("subtitle") ? 20 : $e.hasClass("author") ? 22 : $e.hasClass("draft-mark") ? 14 : 18;
+        const hp = $e.hasClass("title-arabic") ? 30 : $e.hasClass("subtitle") ? 20 : $e.hasClass("author") ? 22 : $e.hasClass("draft-mark") ? 14 : 18;
         children.push(new Paragraph({
           alignment: AlignmentType.CENTER,
           spacing: { before: 160, after: 160 },
@@ -184,12 +184,14 @@ export default async function htmlToDocx(html, theme) {
       return;
     }
 
-    if (tag === "ul") {
-      $el.find("li").each((_, li) => {
+    if (tag === "ul" || tag === "ol") {
+      $el.find("li").each((i, li) => {
+        const runs = collectRuns(li);
+        if (tag === "ol") runs.unshift({ text: `${i + 1}. `, font: t.bodyFont, size: t.bodySize });
         children.push(new Paragraph({
-          bullet: { level: 0 },
+          bullet: tag === "ul" ? { level: 0 } : undefined,
           spacing: { before: Math.round(px2hp(4, t)), after: Math.round(px2hp(4, t)) },
-          children: toRuns(collectRuns(li)),
+          children: toRuns(runs),
         }));
       });
       return;
@@ -218,7 +220,7 @@ export default async function htmlToDocx(html, theme) {
     return Math.round((px / 15) * t.bodySize);
   }
 
-  $("main.book > section, main.book > p, main.book > h1, main.book > h2, main.book > h3, main.book > blockquote, main.book > div, main.book > ul, main.book > hr, .publishing-note").each((_, el) => {
+  $("main.book > section, main.book > p, main.book > h1, main.book > h2, main.book > h3, main.book > blockquote, main.book > div, main.book > ul, main.book > ol, main.book > hr, .publishing-note").each((_, el) => {
     processElement(el);
   });
 

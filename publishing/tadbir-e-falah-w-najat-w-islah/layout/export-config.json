@@ -1,0 +1,40 @@
+{
+  "theme": "warm-amber.css",
+  "title_arabic": "تَدْبِيرُ فَلَاحٍ وَنَجَاتٍ وَإِصْلَاحٍ",
+  "author": "Imam Ahmad Raza Khan Barelvi",
+  "formats": ["html", "digital-pdf", "epub", "docx", "json"],
+  "pdf": {
+    "format": "A5",
+    "margin": {
+      "top": "17mm",
+      "right": "15mm",
+      "bottom": "18mm",
+      "left": "15mm"
+    },
+    "tagged": true,
+    "outline": true
+  },
+  "editions": [
+    {
+      "id": "english",
+      "manuscript": "english/manuscript",
+      "outputStem": "tadbir-e-falah-w-najat-w-islah-english",
+      "title": "The Remedy for Success, Salvation and Reform",
+      "manuscriptTitle": "Tadbir-e-Falah, Najat aur Islah",
+      "subtitle": "An English Translation from Fatawa Razaviyyah",
+      "language": "en",
+      "contentsHeading": "Contents",
+      "documentTitle": "The Remedy for Success, Salvation and Reform — Digital English Edition"
+    },
+    {
+      "id": "easy-roman-urdu",
+      "manuscript": "easy-roman-urdu/manuscript",
+      "outputStem": "tadbir-e-falah-w-najat-w-islah-easy-roman-urdu",
+      "title": "Falah, Nijat aur Islah ki Tadbeer",
+      "subtitle": "Aasan Roman Urdu — Fatawa Razaviyyah se",
+      "language": "ur-Latn",
+      "contentsHeading": "Fihrist",
+      "documentTitle": "Falah, Nijat aur Islah ki Tadbeer — Aasan Roman Urdu Edition"
+    }
+  ]
+}

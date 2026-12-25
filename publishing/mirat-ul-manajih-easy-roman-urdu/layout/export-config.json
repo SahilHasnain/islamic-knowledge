@@ -1,0 +1,37 @@
+{
+  "title": "Mirat-ul-Manajih — Jild Awwal",
+  "title_arabic": "مرآۃ المناجیح شرح مشکوٰۃ المصابیح",
+  "manuscriptTitles": [
+    "Mirat-ul-Manajih Easy Roman Urdu",
+    "مرآۃ المناجیح شرح مشکوٰۃ المصابیح"
+  ],
+  "subtitle": "Aasan Roman Urdu — Hadith 1 se 290 tak",
+  "author": "Mufti Ahmad Yar Khan Naeemi",
+  "theme": "warm-amber.css",
+  "formats": ["html", "digital-pdf", "epub", "docx", "json"],
+  "pdf": {
+    "format": "A5",
+    "margin": {
+      "top": "17mm",
+      "right": "15mm",
+      "bottom": "18mm",
+      "left": "15mm"
+    },
+    "tagged": true,
+    "outline": true
+  },
+  "editions": [
+    {
+      "id": "easy-roman-urdu",
+      "slug": "mirat-ul-manajih-easy-roman-urdu-volume-1",
+      "manuscript": "manuscript",
+      "outputStem": "mirat-ul-manajih-easy-roman-urdu-volume-1",
+      "title": "Mirat-ul-Manajih — Jild Awwal",
+      "subtitle": "Aasan Roman Urdu — Hadith 1 se 290 tak",
+      "language": "ur-Latn",
+      "jsonLanguage": "Roman Urdu",
+      "contentsHeading": "Fihrist",
+      "documentTitle": "Mirat-ul-Manajih — Aasan Roman Urdu (Jild Awwal)"
+    }
+  ]
+}
