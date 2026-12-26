@@ -9,4 +9,6 @@
 | 04 | Source sections 26–35; PDF pages 59–77; printed pages 55–73 | 10 source sections; merged logical entries | Draft complete; verification required | `manuscript/seerate-mustafa-easy-roman-urdu.md` |
 | 05 | Source sections 36–45; PDF pages 77–89; printed pages 73–85 | 10 source sections; Sections 37–38 merged | Draft complete; narrative review required | `manuscript/seerate-mustafa-easy-roman-urdu.md` |
 | 06 | Source sections 46–55; PDF pages 90–103; printed pages 86–99 | 10 source sections; Sections 46–48 and 54–55 merged | Draft complete; narrative review required | `manuscript/seerate-mustafa-easy-roman-urdu.md` |
+| 07 | Source sections 56–65; PDF pages 103–112; printed pages 99–108 | 10 source sections; Sections 58–60 and 62–65 merged | Draft complete; narrative review required | `manuscript/seerate-mustafa-easy-roman-urdu.md` |
+| 08 | Source sections 66–75; PDF pages 112–128; printed pages 108–124 | 10 source sections; Sections 66–68, 71–72 merged | Draft complete; narrative review required | `manuscript/seerate-mustafa-easy-roman-urdu.md` |
 
