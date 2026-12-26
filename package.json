@@ -19,7 +19,11 @@
     "export:tadbir:english": "node publishing/tadbir-e-falah-w-najat-w-islah/tools/export-editions.mjs --edition=english",
     "export:tadbir:easy-roman-urdu": "node publishing/tadbir-e-falah-w-najat-w-islah/tools/export-editions.mjs --edition=easy-roman-urdu",
     "export:mirat": "node publishing/mirat-ul-manajih-easy-roman-urdu/tools/export-editions.mjs",
-    "export:mirat:easy-roman-urdu": "node publishing/mirat-ul-manajih-easy-roman-urdu/tools/export-editions.mjs --edition=easy-roman-urdu"
+    "export:mirat:easy-roman-urdu": "node publishing/mirat-ul-manajih-easy-roman-urdu/tools/export-editions.mjs --edition=easy-roman-urdu",
+    "export:bahar": "node publishing/bahar-e-shariat-easy-roman-urdu/tools/export-editions.mjs",
+    "export:bahar:part-1": "node publishing/bahar-e-shariat-easy-roman-urdu/tools/export-editions.mjs --edition=easy-roman-urdu",
+    "export:sharahe-kalaame-raza": "node publishing/sharahe-kalaame-raza-english/tools/export-editions.mjs",
+    "export:sharahe-kalaame-raza:english": "node publishing/sharahe-kalaame-raza-english/tools/export-editions.mjs --edition=english"
   },
   "dependencies": {
     "adm-zip": "^0.5.17",

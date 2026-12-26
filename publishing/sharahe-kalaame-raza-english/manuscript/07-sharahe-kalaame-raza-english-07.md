@@ -13,6 +13,10 @@
 What generosity and kindness are yours, O King of Batha!  
 You never turn away the one who comes to ask.
 
+<small><em>Roman Urdu:<br>
+Wah Kya Jood O Karam Hai Shahe Bat’ha Tera<br>
+Nahi Sunta Hi Nahi Maangne Waala Tera</em></small>
+
 **Difficult words**
 
 - Jood-o-karam = Generosity and kindness
@@ -30,6 +34,10 @@ O Messenger of Allah ﷺ, what can be said of your generosity, kindness, and giv
 Rivers of gifts flow from you—what you give as a drop becomes a sea;  
 Stars of generosity bloom from you—what you give as a speck lights the sky.
 
+<small><em>Roman Urdu:<br>
+Dhaare Chalte Hain Ataa Ke Wo Hain Qatraa Tera<br>
+Taare Khilte Hain Sakha Ke Wo Hai Zarra Tera</em></small>
+
 **Difficult words**
 
 - Dhaare = Streams; water flowing down from a height
@@ -45,6 +53,10 @@ O Messenger of Allah ﷺ, such is the greatness of your giving: what you grant a
 O King of Tasneem, how wondrous is the blessing that flows from you!  
 Your river seeks the thirsty, searching for those it can refresh.
 
+<small><em>Roman Urdu:<br>
+Faiz Hai Shah E Tasneem Nirala Tera<br>
+Aap Pyaaso’n Ke Tajassus Me Hai Darya Tera</em></small>
+
 **Difficult words**
 
 - Tasneem = A river of Paradise
@@ -59,6 +71,10 @@ O Master of the River of Paradise, your gifts are truly wondrous: your ocean, wh
 
 Even the wealthy thrive at your door—such is the bounty you give;  
 The pure-hearted count it a blessing to walk that road upon their heads.
+
+<small><em>Roman Urdu:<br>
+Aghniya Palte Hain Dar Se Wo Hai Baada Tera<br>
+Asfiya Chalte Hain Sar Se Wo Hai Raasta Tera</em></small>
 
 **Difficult words**
 
@@ -76,6 +92,10 @@ O Messenger of Allah ﷺ, not only the poor but the wealthy too are generously f
 
 Earth-dwellers cannot know the height of your majesty;  
 O Sovereign, your banner flies high above the Throne.
+
+<small><em>Roman Urdu:<br>
+Farsh Waale Teri Shaukat Ka U’loo Kya Jaane<br>
+Khusrawa Arsh Pe Udta Hai Pharera Tera</em></small>
 
 **Difficult words**
 
@@ -96,6 +116,10 @@ O Messenger of Allah ﷺ, the banners of your greatness are flying above the Thr
 The sky is your spread, the earth your spread, and all time is your guest;  
 O Host of the house, whose title is this? Yours, yours!
 
+<small><em>Roman Urdu:<br>
+Aasmaan Khwaan Zameen Khwaan Zamana Mehmaan<br>
+Sahib E Khana Laqab Kiska Hai Tera Tera</em></small>
+
 **Difficult words**
 
 - Khwaan = A spread laid out for a meal
@@ -112,6 +136,10 @@ O Messenger of Allah ﷺ, the earth and sky are like your spread, upon which all
 I shall call you Master, for you are the Beloved of the Master;  
 Between Beloved and Lover, there is no “mine” and “yours.”
 
+<small><em>Roman Urdu:<br>
+Main To Malik Hi Kahunga Ke Ho Malik Ke Habeeb<br>
+Yaani Mehboob Ho Muhibb Me Nahi Mera Tera</em></small>
+
 **Meaning**
 
 O Messenger of Allah ﷺ, I shall call you Master. It is established that between the Beloved and the one who loves him, there is no distinction of “mine” and “yours”: what belongs to the Beloved belongs to the Lover, and what belongs to the Lover belongs to the Beloved. Allah Almighty is the Master of all, and by Allah's gift you are master of everything besides Allah.
@@ -122,6 +150,10 @@ O Messenger of Allah ﷺ, I shall call you Master. It is established that betwee
 
 One who has seen your blessed feet—why would he look elsewhere?  
 Who could please his eyes after seeing the sole of your sandal?
+
+<small><em>Roman Urdu:<br>
+Tere Qadmo’n Me Jo Hai Ghair Ka Munh Kya<br>
+Dekhe Kon Nazro’n Pe Chade Dekh Ke Talwa Tera</em></small>
 
 **Difficult words**
 
@@ -141,6 +173,10 @@ O Messenger of Allah ﷺ, how could those who serve at your feet turn toward wor
 I am a seeker of the sea, not one who thirsts beside a well;  
 One drop from your ocean is enough to quench my heart.
 
+<small><em>Roman Urdu:<br>
+Behr E Saail Ka Hoon Saail Na Kunwe Ka Pyaasa<br>
+Khud Bujha Jaaye Kaleja Mera Cheenta Tera</em></small>
+
 **Difficult words**
 
 - Behr = Sea; ocean
@@ -155,6 +191,10 @@ O Messenger of Allah ﷺ, why should I go to a river or sea to quench my thirst?
 
 Thieves hide from the ruler, fleeing from his authority;  
 The wonder of your generosity is that thieves hide in your mantle.
+
+<small><em>Roman Urdu:<br>
+Chor Haakim Se Chupa Karte Hain Yaan Uske<br>
+Khilaf Tere Daaman Me Chupe Chor Anokha Tera</em></small>
 
 **Difficult words**
 
@@ -172,6 +212,10 @@ Throughout the world, thieves and criminals try to hide from officers and the po
 Eyes are refreshed, hearts renewed, and souls are quenched;  
 You are the true sun that lights and gladdens every heart.
 
+<small><em>Roman Urdu:<br>
+Aankhien Thandi Ho Jigar Taaza Ho Jaanien<br>
+Sairaab Sacche Suraj Wo Dil Aara Hai Ujala Tera</em></small>
+
 **Difficult words**
 
 - Eyes refreshed = Worries removed
@@ -188,6 +232,10 @@ O Messenger of Allah ﷺ, you are the true sun of Prophethood and Messengership.
 
 My heart flutters like a leaf from needless fear;  
 My deeds may weigh little, but my trust in you weighs heavily.
+
+<small><em>Roman Urdu:<br>
+Dil A’bas Khauf Se Patta Sa Udaa Jaata Hai<br>
+Palla Halka Hi Sahi Bhari Hai Bharosa Tera</em></small>
 
 **Difficult words**
 
@@ -207,6 +255,10 @@ O Messenger of Allah ﷺ, on the Day of Resurrection my heart trembles like a le
 What are my sins worth, and what is their true measure?  
 One gesture from you is enough for ten million sinners like me.
 
+<small><em>Roman Urdu:<br>
+Ek Main Kya Meri I’siyaan Ki Haqeeqat Kitni<br>
+Mujh Se Sau Laakh Ko Kaafi Hai Ishaara Tera</em></small>
+
 **Difficult words**
 
 - I'siyaan = Sins; disobedience
@@ -221,6 +273,10 @@ O Messenger of Allah ﷺ, whatever my sins may be, what worth do they have befor
 
 You raised me without cost, so I never learned to work;  
 Now they ask for deeds—alas, how useless I have become!
+
+<small><em>Roman Urdu:<br>
+Muft Paala Tha Kabhi Kaam Ki Aadat Na Padi<br>
+Ab Amal Poochte Hain Haaye Nikamma Tera</em></small>
 
 **Difficult words**
 
@@ -238,6 +294,10 @@ O Messenger of Allah ﷺ, you gave me Allah's blessings without my having done a
 I live on your crumbs—do not leave me to be kicked at another's door;  
 Where would I go to be scolded, after leaving your charity?
 
+<small><em>Roman Urdu:<br>
+Tere Tukdo’n Pe Pale Ghair Ki Thokar Pe Na Daal<br>
+Jhidkiyaa’n Khaaye Kahaan Chor Ke Sadqa Tera</em></small>
+
 **Difficult words**
 
 - Ghair = A stranger; someone else
@@ -253,6 +313,10 @@ O Messenger of Allah ﷺ, we live on what you give. Save us from being driven aw
 
 I am disgraced, ill, at fault, and steeped in sin;  
 My Master, your titles raise the fallen, heal the ill, and intercede for sinners.
+
+<small><em>Roman Urdu:<br>
+Khwaar O Beemar Khatawaar Gunahgaar Hoon<br>
+Mai Raafe’ Naafe’ O Shaafe’ Laqab Aaqa Tera</em></small>
 
 **Difficult words**
 
@@ -273,6 +337,10 @@ O Messenger of Allah ﷺ, even if I am disgraced and sinful, you are the one who
 If my fate is ill, make it good—you hold the register of what is erased and established;  
 You have my destiny in your grasp; setting it right is easy for you.
 
+<small><em>Roman Urdu:<br>
+Meri Taqdeer Buri Ho To Bhali Karde Ke Hai<br>
+Mehv O Isbat Ke Daftar Pe Katoda Tera</em></small>
+
 **Difficult words**
 
 - Taqdeer = Fate; destiny
@@ -290,6 +358,10 @@ O Messenger of Allah ﷺ, if my destiny is bad, you are the one who sets things 
 If you will, the grime on my heart can be washed away at once;  
 Allah has never allowed your own heart to become stained.
 
+<small><em>Roman Urdu:<br>
+Tu Jo Chahe To Abhi Mail Mere Dil Ki Dhule<br>
+Ke Khuda Dil Nahi Karta Kabhi Maila Tera</em></small>
+
 **Difficult words**
 
 - Mail = Dirt; stain
@@ -306,6 +378,10 @@ O Messenger of Allah ﷺ, through your kindness the dirt of sin can be cleansed 
 Whom else should I look to? Where should I go, and to whom should I tell my grief?  
 Let this one you have nurtured perish at your feet—accept him.
 
+<small><em>Roman Urdu:<br>
+Kis Ka Munh Takiye Kahan Jaayiye Kis Se Kahiye<br>
+Tere Hi Qadmo’n Pe Mit Jaaye Ye Paala Tera</em></small>
+
 **Difficult words**
 
 - Takna = To look toward
@@ -319,6 +395,10 @@ O Messenger of Allah ﷺ, leaving a caretaker like you, where could I turn my lo
 
 You brought me into Islam and into the community of the saved;  
 O Generous One, would anyone ever take back your gift?
+
+<small><em>Roman Urdu:<br>
+Tu Ne Islam Tu Ne Jama’at Me Liya<br>
+Tu Kareem Ab Koi Phirta Hai Attiya Tera Mushkl Alfaz :- Jama’at = Murad Ahle Sunnat Wa Jama’at Phirta Hai = Wapis Hota Hai Attiya = Ina’am</em></small>
 
 **Difficult words**
 
@@ -336,6 +416,10 @@ O Messenger of Allah ﷺ, what a great favour you have done by accepting me into
 
 I hear that death is bitter, like pure poison;  
 Who will bring me the water that washed your blessed feet?
+
+<small><em>Roman Urdu:<br>
+Maut Sunta Hoon Talkh Hai Zehraab E Naab<br>
+Kaun Laa De Mujhe Talwo’n Ka Ghasaala Tera</em></small>
 
 **Difficult words**
 
@@ -355,6 +439,10 @@ O Messenger of Allah ﷺ, I have heard that death is a great hardship, like pure
 Who knows what hardship awaits a sinner far from your door?  
 Let your helpless, lonely servant pass away at your door alone.
 
+<small><em>Roman Urdu:<br>
+Door Kya Jaaniye Badkaar Pe Kaise Guzre<br>
+Tere Hi Dar Pe Mare Bekas O Tanha Tera</em></small>
+
 **Difficult words**
 
 - Dar = Door; court
@@ -368,6 +456,10 @@ O Messenger of Allah ﷺ, who knows what hardship I would face if I were far fro
 
 For your sake, one drop of your overflowing cup will be enough for me;  
 On the day the righteous receive it, let me have just that much.
+
+<small><em>Roman Urdu:<br>
+Tere Sadqe Me Mujhe Ik Boond Bohat Hai Teri<br>
+Jis Din Accho’n Ko Mile Jaam Chalakta Tera</em></small>
 
 **Difficult words**
 
@@ -384,6 +476,10 @@ O Messenger of Allah ﷺ, through you, on the day your righteous servants receiv
 
 Makkah, Madina, Baghdad—wherever your gaze may turn,  
 Your light appears there, shining forth in every place.
+
+<small><em>Roman Urdu:<br>
+Haram O Taiba O Baghdad Jidhar Kijiye Nigah<br>
+Jaut Padhti Hai Tere Noor Hai Cheenta Tera</em></small>
 
 **Difficult words**
 
@@ -402,6 +498,10 @@ O Messenger of Allah ﷺ, whether one looks toward Makkah, Madina, Baghdad, or a
 
 Raza brings him to your court to plead for him, O Intercessor—  
 He is my Ghaus, and your cherished, beloved son.
+
+<small><em>Roman Urdu:<br>
+Teri Sarkar Me Laata Hai Raza Usko Shafi’<br>
+Jo Mera Ghaus Hai Aur Laadla Beta Tera</em></small>
 
 **Difficult words**
 
@@ -426,6 +526,9 @@ That very Lord made you a complete embodiment of generosity;
 He showed us the way to your threshold, so we might beg for your bounty.  
 To You alone belongs all praise, O Allah!
 
+<small><em>Roman Urdu:<br>
+Wahi Rab Hai Jisne Tujhko Hamatan Karam Banaya Humien Bheek Maangne Ko Tera Aastaan Bataya Tujhe Hamd Hai Khudaya</em></small>
+
 **Difficult words**
 
 - Hamatan = Completely; in every way
@@ -443,6 +546,9 @@ O our Master ﷺ, our Sustainer alone is the Lord who made you wholly generosity
 You are the ruler over all creation; You distribute every gift;  
 By Allah's command You repel calamities and intercede for sins—  
 Who has ever come like you?
+
+<small><em>Roman Urdu:<br>
+Tumhin Haakim E Baraayaa Tumhin Qaasim E ‘Ataaya Tumhin Daaf’ E Balaaya Tumhin Shaaf’ E Khataaya Koi Tum Sa Kaun Aaya</em></small>
 
 **Difficult words**
 
@@ -466,6 +572,9 @@ The pure, unmarried Maryam, and the breath breathed into her—
 What a wondrous, mighty sign! Yet Amina's son came,  
 And came as the most excellent of all.
 
+<small><em>Roman Urdu:<br>
+Woh Kunwaari Pak Maryam Woh Nafakhtofeeh Ka Dam Hai Ajab Nishaan E Azam Magar Aamina Ka Jaaya Wohi Sab Se Afzal Aaya</em></small>
+
 **Difficult words**
 
 - Maryam = The mother of Isa (peace be upon him)
@@ -487,6 +596,9 @@ So spoke the one of Sidra: “I searched every circle in the garden of the world
 I found no station equal to your rank—  
 The One, without partner, made you unique.”
 
+<small><em>Roman Urdu:<br>
+Yahi Bole Sidra Waale Chaman E Jahaan Ke Thaale Sabhi Maine Chaan Dhaale Tere Paaye Ka Na Paaya Tujhe Yak Ne Yak Banaya</em></small>
+
 **Difficult words**
 
 - Sidra-waale = Jibril (peace be upon him)
@@ -507,6 +619,9 @@ Even the chief of the angels called out that he had searched through the whole w
 Those you made your beggars are waiting: rise, the time of giving has come;  
 Distribute the gifts of destiny.
 
+<small><em>Roman Urdu:<br>
+Fa Izaa Farghta Fansab Ye Mila Hai Tum Ko Mansab Jo Gadaa Bana Chuke Ab Uttho Waqt E Bakhsish Aaya Karo Qismat E ‘Ataaya</em></small>
+
 **Difficult words**
 
 - فَإِذَا فَرَغْتَ فَانْصَبْ = “So when you are free, stand for worship.”
@@ -526,6 +641,9 @@ In the Qur'an, Allah Almighty grants His Beloved ﷺ the exalted instruction: �
 Everyone looks to you, so spread your shelter over them;  
 Become the Intercessor for our sins.
 
+<small><em>Roman Urdu:<br>
+Wa Ilalilaahi Farghab Karo Arz Sab Ke Matlab Ke Tumhin Ko Takte Hai Sab Karo Un Par Apna Saaya Bano Shaaf’ E Khataaya</em></small>
+
 **Difficult words**
 
 - Wa ilallaahi farghab = Turn eagerly and direct yourself toward Allah
@@ -544,6 +662,9 @@ O servants of Allah, search for my heart—where has it gone?
 It was with me just a moment ago; what happened, O Allah?  
 No one came, and no one left.
 
+<small><em>Roman Urdu:<br>
+Are Aye Khuda Ke Bando’n Koi Mere Dil Ko Dhundoo Mere Paas Tha Abhi To Abhi Kya Huwa Khudaaya Naa Koi Gaya Na Aaya Mushkil :- Khudaaya = Ya Allah</em></small>
+
 **Difficult words**
 
 - Khudaaya = O Allah
@@ -557,6 +678,9 @@ O servants of Allah, please find out what has happened to my heart. Where has it
 At times it smiles beneath its breath; at times it weeps through the night;  
 At times grief, at times ecstasy—  
 I cannot understand the reason, and it has told me nothing.
+
+<small><em>Roman Urdu:<br>
+Kabhi Khandah Zer Lab Hai Kabhi Girya Saari Shab Hai Kabhi Gham Kabhi Tarab Hai Na Sabab Samajh Me Aaya Na Usi Ne Kuch Bataya</em></small>
 
 **Difficult words**
 
@@ -577,6 +701,9 @@ At times it lies in the dust; at times the sky is beneath its feet;
 At times it stands before the blessed door, bowing in devotion;  
 Then it reaches above the Throne, lost in thoughts of the Mi'raj.
 
+<small><em>Roman Urdu:<br>
+Kabhi Khaak Par Pada Hay Sar E Charkh Zer E Paa Hai Kabhi Pesh E Dar Khada Hai Sar E Bandagi Jhukaaya To Qadam E Arsh Paaya</em></small>
+
 **Difficult words**
 
 - Sar-e-charkh = Above the sky
@@ -594,6 +721,9 @@ Sometimes my love-struck heart rolls in the dust; sometimes it begins to soar ab
 At times pain's heat makes it blaze; at times its tears fall like rain;  
 At times its cries gather like a mass of clouds—  
 Its anguish surges with tremendous force.
+
+<small><em>Roman Urdu:<br>
+Kabhi Wo Tapak Ke Aatish Kabhi Wo Tapak Ke Baarish Kabhi Wo Hujoom E Naalish Koi Jaane Abr Chaaya Bari Joshishon Se Aaya</em></small>
 
 **Difficult words**
 
@@ -614,6 +744,9 @@ At times, because of pain, the heart writhes until it seems to become fire; at o
 At times it chirps like a nightingale; at times it scents the air like a flower;  
 At times it blooms as the Garden of Paradise—  
 The blessed flower sways in its full bloom.
+
+<small><em>Roman Urdu:<br>
+Kabhi Wo Chehek Ke Bulbul Kabhi Wo Mehak Ke Khud Gul Kabhi Wo Lehak Ke Bilkul Chaman E Jinaan Khilaaya Gul E Quds Lehlaaya</em></small>
 
 **Difficult words**
 
@@ -637,6 +770,9 @@ At times it longs for life; at times it yearns for a new passing;
 Life would be sacrificed for that modest passing, and the lifeless gain life;  
 The soul says: “It has revived me!”
 
+<small><em>Roman Urdu:<br>
+Kabhi Zindagi Ke Armaan Kabhi Margh E Nau Ka Khwaahaan Wo Haya Ke Marg Qurbaan Wo Mawaa Ke Zeest Laaya Kahe Rooh Haan Jilaaya</em></small>
+
 **Difficult words**
 
 - Armaan = Desire; longing
@@ -655,6 +791,9 @@ Sometimes the heart longs to remain alive; at other times it constantly yearns f
 At times sorrow appears; at times it blazes with fever;  
 At times it cries softly; at times it cannot draw a breath—  
 Then the soul reveals its hidden work.
+
+<small><em>Roman Urdu:<br>
+Kabhi Gham Kabhi ‘Iyaan Hai Kabhi Sard Gah Tapaan Hai Kabhi Zer E Lab Faghaan Hai Kabhi Chup Ke Dam Na Thaaya Rukh Ke Kaam Jaan Dikhaya</em></small>
 
 **Difficult words**
 
@@ -678,6 +817,9 @@ What are these false imaginings before You? Nothing is beyond Your power;
 Your power is perfect—make them true, O Allah;  
 I have brought Your Beloved as my intercessor.
 
+<small><em>Roman Urdu:<br>
+Ye Tasawwuraat E Baatil Tere Aage Kya Hain Mushkil Teri Qudratien Hai Kaamil Unhien Raast Kar Khudaya Main Unhien Shafee’ Laaya</em></small>
+
 **Difficult words**
 
 - Tasawwuraat-e-baatil = False thoughts; unreal imaginings
@@ -694,6 +836,9 @@ O my Allah, what is difficult or far-fetched before Your perfect power? Turn the
 Raza, we discovered where your heart was, though we searched with great difficulty:  
 We saw it standing before the blessed Rauda—  
 Do not ask what state we found it in.
+
+<small><em>Roman Urdu:<br>
+Humien Aye Raza Tere Dil Ka Pata Chala Ba Mushkil Dar E Roza Ke Muqabil Wo Hamien Nazar To Aaya Ye Na Pooch Kaisa Paaya</em></small>
 
 **Difficult words**
 
@@ -717,6 +862,10 @@ O Raza, we searched hard for your heart and found it in the world of imagination
 In Allah's Word are the sun and the morning brightness—I swear by your radiant face;  
 The secret in the oath “by the dark night” was this: I swear by your Beloved's tresses, folded in two.
 
+<small><em>Roman Urdu:<br>
+Hai Kalaam E Ilahi Me Shams O Dhuhaa Tere Chehra E Noor Fiza Ki Qasam<br>
+Qasam E Shab E Taar Me Raaz Ye Tha Ke Habeeb Ke Zulf E Do Taa Ki Qasam</em></small>
+
 **Difficult words**
 
 - Kalaam-e-Ilahi = The Speech of Allah Almighty; the Qur'an
@@ -737,6 +886,10 @@ O my radiant Master ﷺ, in the Qur'an Allah Almighty swears by “By the sun”
 The Almighty called your character magnificent and made your creation beautiful;  
 No one like you has ever been, nor ever will be, O King—  
 I swear by the Creator of your beauty and grace.
+
+<small><em>Roman Urdu:<br>
+Tere Khulq Ko Haq Ne Azeem Kaha Tere Khalq Ko Haq Ne Jameel Kiya<br>
+Koi Tujh Sa Huwa Hai Na Hoga Shaha Tere Khaliq E Husn O Ada Ki Qasam</em></small>
 
 **Difficult words**
 
@@ -759,6 +912,10 @@ O merciful Master ﷺ, Allah declared your character to be magnificent, and your
 Allah gave you a station that no one else has received or ever will receive;  
 The Glorious Qur'an swore by your city, your blessed speech, and your lasting life.
 
+<small><em>Roman Urdu:<br>
+Wo Khuda Ne Hai Martaba Tujh Ko Diya Na Kisi Ko Mile Na Kisi Ko Mila<br>
+Ke Kalam E Majeed Ne Khaayi Shaha Teri Shehr O Kalaam O Baqaa Ki Qasam</em></small>
+
 **Difficult words**
 
 - Baqaa = Lasting life; permanence
@@ -773,6 +930,10 @@ O my beloved Master ﷺ, your Lord granted you a rank unlike that of anyone else
 The Throne of the Most High is your seat of honour; the Trustworthy Spirit shares your intimacy;  
 You are the sovereign of both worlds, O King—  
 I swear that none is like you.
+
+<small><em>Roman Urdu:<br>
+Tera Masnad E Naaz Hai Arsh E Baree Tera Mahram E Naaz Hai Rooh E Ameen<br>
+Tu Hi Sarwar E Har Do Jahaan Hai Shaha Tera Misl Nahi Hai Khuda Ki Qasam</em></small>
 
 **Difficult words**
 
@@ -790,6 +951,10 @@ O Prophet ﷺ of exalted greatness, who can measure your rank? The Throne of All
 This is my plea to the Creator of earth and sky: “I am Your servant, and he is Your Beloved;  
 For his sake, grant me a place beside him, in this world and the next—  
 I swear by the purity of that place, which even Paradise would honour.”
+
+<small><em>Roman Urdu:<br>
+Yahi Arz Hai Khaliq E Ardh O Samaa Wo Rasool Hai Tere Main Banda Tera<br>
+Mujhe Unke Jawaar Me De Wo Jagah Ke Hai Khuld Ko Jis Ki Safaa Ki Qasasm</em></small>
 
 **Difficult words**
 
@@ -810,6 +975,10 @@ You alone show kindness and generosity to Your servants; I trust in You and pray
 Show me the blessed vision of Your Messenger—  
 I swear by Your own honour and exaltedness.
 
+<small><em>Roman Urdu:<br>
+Tu Hi Bando Pe Karta Hai Lutf O Karam Hai Tujhi Pe Bharosa Tujhi Se Dua<br>
+Mujhe Jalwa E Pak Rasool Dikha Tujh Apne Hi Izz O Ulaa Ki Qasam</em></small>
+
 **Difficult words**
 
 - Lutf-o-ata = Kindness and gracious gifts
@@ -824,6 +993,10 @@ O Allah, there is no doubt that You alone show kindness to Your servants and set
 My sins are beyond measure, yet my hope in You has no end;  
 You are Most Merciful, and his generosity bears witness to it—  
 I swear by Your gracious gift.
+
+<small><em>Roman Urdu:<br>
+Mere Gharche Gunah Hai Had Se Siwa Magar Un Se Ummed Hai Tujh Se Raja<br>
+Tu Rahim Hai Unka Karam Hai Gawaa Wo Kareem Hain Teri Ata Ki Qasam</em></small>
 
 **Difficult words**
 
@@ -841,6 +1014,10 @@ O Allah, I admit that my sins are countless. Yet I have not lost hope in Your me
 So sing the nightingales in Paradise's garden:  
 “In Hind, no one praises the King of Guidance as eloquently as I, Raza”—  
 I swear by Raza's bold poetic nature.
+
+<small><em>Roman Urdu:<br>
+Yahi Kehti Hai Bulbule Baaghe Jinaa Ke Raza Ki Tarah Koi Sehr Bayaan<br>
+Nahi Hind Me Wasif E Shah E Huda Mujhe Shokhiye Tab’ E Raza Ki Qasam</em></small>
 
 **Difficult words**
 

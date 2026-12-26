@@ -12,6 +12,9 @@
 Is his face the day, or heaven's sun? Neither this nor that;  
 Are his tresses night, or Khutan musk? Neither this nor that.
 
+<small><em>Roman Urdu:<br>
+Rukh Din Hai Ya Mehr E Sama Ye Bhi Nahi Wo Bhi Nahi Shab Zulf Ya Mushk E Khuta Ye Bhi Nahi Wo Bhi Nahi</em></small>
+
 **Difficult words**
 
 - Rukh = Face
@@ -30,6 +33,9 @@ Should I call the face of my beloved Prophet ﷺ the day, or the sun in the sky?
 What power can a created being hold? What servitude belongs to the Necessary Being?  
 I stand amazed: neither this nor that describes him.
 
+<small><em>Roman Urdu:<br>
+Mumkin Me Ye Qudrat Kaha Wajib Me A'bdiyyat Kaha Hairaan Hoon Ye Bhi Hai Khata Ye Bhi Nahi Wo Bhi Nahi Mushkil Alfaaz :- Mumkin = Jis Ka Hona Na Hona Barabar Ho Qudrat = Taqat Wajib = Jiska Hona Zaroori Ho Aur Na Hona Mahaal A'bdiyyat = Bandagi Khata = Bhool</em></small>
+
 **Difficult words**
 
 - Mumkin = A contingent being; something that may or may not exist
@@ -46,6 +52,9 @@ Our Master ﷺ possesses extraordinary powers—such as splitting the moon and t
 
 The truth: Allah's special servant, and king of created realms;  
 A veil, a link, a secret of Allah—neither this nor that.
+
+<small><em>Roman Urdu:<br>
+Haq Ye Ke Hai A'bde Ila Aur Aalam E Imkaan Ke Shah Barzakh Hai Wo Sirre Khuda Ye Bhi Nahi Wo Bhi Nahi</em></small>
 
 **Difficult words**
 
@@ -65,6 +74,9 @@ The truth is that the Prophet ﷺ is Allah's special servant and the king of the
 
 The nightingale called him a rose; the dove, a cypress, life-giving;  
 Wonder scolded them: he is neither this nor that.
+
+<small><em>Roman Urdu:<br>
+Bulbul Ne Gul Unko Kahan Qumree Ne Se Sarwe Jaan Fiza Hairat Ne Jhunjhlakar Kaha Ye Bhi Nahi Wo Bhi Nahi</em></small>
 
 **Difficult words**
 
@@ -86,6 +98,9 @@ When the nightingale saw the Crown of Madina ﷺ and comforter of the Ummah, it 
 How brightly the sun blazed; how brightly the moon shone;  
 When his unveiled face appeared, neither could compare.
 
+<small><em>Roman Urdu:<br>
+Khursheed Tha Kis Zor Par Kya Bad Ke Chamka Tha Qamar Be Parda Jab Wo Rukh Huwa Ye Bhi Nahi Wo Bhi Nahi</em></small>
+
 **Difficult words**
 
 - Khursheed = Sun
@@ -102,6 +117,9 @@ The sun rose in all its brilliance and lit the whole world. The moon shone with 
 Would punishment for my sins come now, or on the Day of Recompense?  
 His mercy called out, “Neither here nor there.”
 
+<small><em>Roman Urdu:<br>
+Dar Tha Ke I'siyaan Ki Saza Ab Hogi Ya Roz E Jaza Dee Unki Rehmat Ne Sada Ye Bhi Nahi Wo Bhi Nahi</em></small>
+
 **Difficult words**
 
 - I'siyaan = Sins; disobedience
@@ -116,6 +134,9 @@ I feared greatly: with so many sins amassed, who knows whether their punishment 
 
 Does one boast of piety, or use fine repentance as a shield?  
 Here, only Your grace avails—neither this nor that.
+
+<small><em>Roman Urdu:<br>
+Koi Hai Nazaan Zohd Par Ya Husn E Tauba Hai Sipar Yaan Hai Faqat Teri Ata Ye Bhi Nahi Wo Bhi Nahi</em></small>
 
 **Difficult words**
 
@@ -137,6 +158,9 @@ Some take pride in their piety, while for others repentance becomes a shield. O 
 You waste your day in play; at night, asleep you lie;  
 You show neither shame before the Prophet nor fear of Allah.
 
+<small><em>Roman Urdu:<br>
+Din Lahv Me Khona Tujhe Shab Zulf Tak Sona Tujhe Sharm E Nabi Khauf E Khuda Ye Bhi Nahi Wo Bhi Nahi</em></small>
+
 **Difficult words**
 
 - Lahv = Play; idle amusement
@@ -153,6 +177,9 @@ O heedless Muslim, you spend your days in play and amusement, then pass your nig
 
 You eat the sustenance Allah gives, yet evade His commands;  
 You show neither gratitude nor fear of punishment.
+
+<small><em>Roman Urdu:<br>
+Rizq E Khuda Khaaya Kiye Farman E Haq Taala Kiye Shukr E Khuda Tarse Saza Ye Bhi Nahi Wo Bhi Nahi</em></small>
 
 **Difficult words**
 
@@ -171,6 +198,9 @@ O servant of Allah, you eat the sustenance Allah Almighty provides, yet you do n
 
 Am I a colourful nightingale, or a parrot singing songs?  
 The truth: I am neither this nor that; I only praise you.
+
+<small><em>Roman Urdu:<br>
+Hai Bulbul E Rangeen Raza Ya Tuti'e Naghma Sara Haq Ye Ke Wasif Hai Tera Ye Bhi Nahi Wo Bhi Nahi</em></small>
 
 **Difficult words**
 
@@ -196,6 +226,10 @@ O my beloved Master ﷺ, your door's beggar, Ahmad Raza, might call himself a co
 The Prophet's ﷺ beauty is so perfect, no flaw can even be imagined;  
 This flower is untouched by thorns; this lamp gives no smoke.
 
+<small><em>Roman Urdu:<br>
+Wo Kamaal E Husn E Huzoor Hai Ke Gumaan E Naqs Jahaan Nahi<br>
+Yahi Phool Khaar Se Door Hai Yahi Shama’ Hai Ke Dhuwaan Nahi</em></small>
+
 **Difficult words**
 
 - Naqs = Flaw; defect
@@ -212,6 +246,10 @@ Allah Almighty granted the Master of both worlds ﷺ such perfect beauty that no
 The best of both worlds, every wish of heart and soul fulfilled—  
 What blessing is missing here? Only that he never says “No.”
 
+<small><em>Roman Urdu:<br>
+Do Jahaan Ki Behtariyaan Nahi Ke Amaniye Dil o Jaan Nahi<br>
+Kaho Kya Hai Wo Jo Yahaan Nahi Magar Ik Nahin Ki Wo Haan Nahi</em></small>
+
 **Difficult words**
 
 - Amani = Comfort; peace; cherished wishes
@@ -224,6 +262,10 @@ The good of both worlds, peace in this life and the Hereafter, and fulfilment of
 
 I would give myself for your speech—who has not been given a tongue?  
 Your words are beyond objection; none can describe their eloquence.
+
+<small><em>Roman Urdu:<br>
+Main Nisaar Tere Kalam Par Mili Yun To Kisko Zubaan Nahi<br>
+Wo Sukhan Hain Jis Mein Sukhan Na Ho Wo Bayaan Hai Jiska Bayaan Nahi</em></small>
 
 **Difficult words**
 
@@ -242,6 +284,10 @@ O my beloved Master ﷺ, many people in the world have been granted eloquence an
 By Allah, this is the true door—there is no other refuge or escape;  
 Whoever comes from there comes here; if not here, then nowhere.
 
+<small><em>Roman Urdu:<br>
+Bakhuda Khuda Ka Yahi Hai Dar Nahin Aur Koi Mafar Maqar<br>
+Jo Wahaan Se Ho Yahin Aake Ho Jo Yahaan Nahi To Wahaan Nahi</em></small>
+
 **Difficult words**
 
 - Bakhuda = By Allah; I swear by Allah
@@ -258,6 +304,10 @@ By Allah, this is a firm truth: the door of Allah is the door of Mustafa ﷺ. Ap
 
 Let his insults and bold insolence be exposed for all to see;  
 “Am I not Muhammadi?”—No: you are not; no, you are not.
+
+<small><em>Roman Urdu:<br>
+Kare Mustafa Ki Ihaanatien Khule Band Us Pe Ye Jurra’tien<br>
+Ke Main Kya Nahi Hoon Muhammadi ? Are Haan Nahin Arey Haan Nahi</em></small>
 
 **Difficult words**
 
@@ -276,6 +326,10 @@ It is strange for a Muslim to insult the honour of the Noble Prophet ﷺ, whose 
 Before you, eloquent Arab speakers tremble, ashamed and tongue-tied;  
 They seem to have no tongue in their mouths—or even life in their bodies.
 
+<small><em>Roman Urdu:<br>
+Tere Aage Yoon Hai Dabe Lachey Fusahaa Arab Ke Bade Bade<br>
+Koi Jaane Munh Me Zubaan Nahi , Nahi Balke Jism Me Jaan Nahi</em></small>
+
 **Difficult words**
 
 - Dabe-lache = Ashamed; intimidated
@@ -291,6 +345,10 @@ Great, eloquent speakers and preachers—people whose sermons and poetry are cel
 
 His honour severs every comparison; his generosity brings him closest;  
 Tell hope and despair alike: where is he absent, where is he not?
+
+<small><em>Roman Urdu:<br>
+Wo Sharaf Ke Qat’a Hai Nisbatien Wo Karam Ke Sab Se Qareeb Hain<br>
+Koi Keh Do Yaas O Ummed Se Wo Kaheen Nahin Wo Kahaan Nahi</em></small>
 
 **Difficult words**
 
@@ -310,6 +368,10 @@ Considering the Prophet's ﷺ greatness and rank, what comparison can anyone mak
 It is not that Paradise lacks goodness, beauty, or honour;  
 But the heart Madina's longing fills has no equal there.
 
+<small><em>Roman Urdu:<br>
+Yeh Nahin Ke Khuld Na Ho Neko Wo Nekoi Ki Bhee Hay Abroo<br>
+Magar Aye Madina Ki Aarzoo Jise Chahe To Wo Samaan Nahi</em></small>
+
 **Difficult words**
 
 - Khuld = Paradise
@@ -327,6 +389,10 @@ I do not deny that Paradise is beautiful. Rather, I say that Paradise's beauty i
 
 All things appear through his light; within his radiance all else is veiled;  
 Dawn shines before the sun, yet even its light draws strength from him.
+
+<small><em>Roman Urdu:<br>
+Hay Unhi Ke Noor Se Sab A’yaan Hai Unhi Ke Jalwa Me Sab Nihaan<br>
+Bane Subhe Taabisg Mehr Se Rahe Pesh Mehr Ye Jaan Hain</em></small>
 
 **Difficult words**
 
@@ -348,6 +414,10 @@ Everything came into manifestation through the light of our Master ﷺ, and befo
 He is the Light of the Real, the shadow of the Lord; all belong to him, all come through him;  
 The sky, the earth, all time are his—nothing lies outside his realm.
 
+<small><em>Roman Urdu:<br>
+Wahi Noor E Haq Wahi Zill E Rab Hain Unhi Ke Sab Hay Unhi Se Sab<br>
+Nahin Un Ki Milk Me Aasmaan Ke Zameen Nahi Ke Zamaan Nahi</em></small>
+
 **Difficult words**
 
 - Zil = Shadow
@@ -364,6 +434,10 @@ Our Master ﷺ is the very light of the Divine, meaning Allah created his light 
 He dwells in the realm beyond place, enthroned above the Throne;  
 He is the Prophet who has these abodes; Allah has no abode.
 
+<small><em>Roman Urdu:<br>
+Wahi La Makaan Ke Makeen Huwe Sare Arsh Takht Nasheen Huwe<br>
+Woh Nabi Hai Jiske Hain Ye Makaan Wo Khuda Hai Jiska Makaan Nahi</em></small>
+
 **Difficult words**
 
 - La-makaan = That to which place or dwelling cannot be ascribed
@@ -379,6 +453,10 @@ The realm beyond place is also a station of the Prophet ﷺ, and he appeared abo
 
 Your path reaches above the Throne; your gaze rests upon the heart on earth;  
 In the angelic and earthly realms, nothing is hidden from you.
+
+<small><em>Roman Urdu:<br>
+Sare Arsh Par Hai Teri Guzar Dil E Farsh Par Hai Teri Nazar<br>
+Malakoot O Mulk Me Koi Shayi Nahi Wo Jo Tujh Pe A’yaan Nahi</em></small>
 
 **Difficult words**
 
@@ -397,6 +475,10 @@ The one who walks through Madina's lanes also comes and goes above the Throne by
 I would offer my life for your blessed name—not one life alone;  
 I would give both worlds, yet yearn for countless worlds more.
 
+<small><em>Roman Urdu:<br>
+Karoon Tere Naam Pe Jaan Fida Na Bas Ek Jaan Do Jahaan Fida<br>
+Do Jahaan Se Bhi Nahi Jee Bhara Karoon Kya Karoro Jahaan Nahi</em></small>
+
 **Difficult words**
 
 - Fida = Offered in sacrifice; devoted
@@ -410,6 +492,10 @@ O my beloved Prophet ﷺ, my heart wishes to sacrifice my life for your blessed 
 
 Your stature is without equal in this age—show me one comparison;  
 No rose branch in any garden, no cypress, matches you.
+
+<small><em>Roman Urdu:<br>
+Tere Qaf Ko Naadire Daher Hai Koi Misl To Misaal<br>
+De Nahi Gul Ke Paudo Me Daaliya Ke Chaman Me Saro Chamaan Nahi</em></small>
 
 **Difficult words**
 
@@ -431,6 +517,10 @@ O Messenger of Allah ﷺ, Allah Almighty has made your blessed stature so unique
 No one has ever had a colour like his, nor ever will;  
 Should I call him a rose, when gardens hold roses in their thousands?
 
+<small><em>Roman Urdu:<br>
+Nahi Jis Ke Rang Ka Doosra Na To Ho Koi Na Kabhi Huwa<br>
+Kahu Us Ko Gul Kahe Koi Ke Gulo’n Ka Dher Kahaan Nahi</em></small>
+
 **Difficult words**
 
 - Gulo'n = Flowers; roses
@@ -446,6 +536,10 @@ O my beloved Master ﷺ, no one like you has ever been born, nor will anyone lik
 
 Raza, should I praise wealthy rulers and take on this trouble? No, never;  
 I am a beggar at my Generous Master's door; my faith is not a crumb of bread.
+
+<small><em>Roman Urdu:<br>
+Karun Madh E Ahle E Duwal Raza Pade Is Balaa Me Meri Balaa<br>
+Main Gadaa Hun Apne Kareem Ka Mera Deen Paara E Naan Nahi</em></small>
 
 **Difficult words**
 
@@ -473,6 +567,10 @@ Ahmad Raza has dedicated his pen solely to praising the Messenger ﷺ. As for pr
 When we describe his radiant face, we do no forbidden or ordinary thing;  
 We explain the Sun and the Morning's light, praising him whom Allah praised.
 
+<small><em>Roman Urdu:<br>
+Wasf E Rukh Unka Kiya Karte Hain Sharah E Wash Shams O Dhuha Karte Hain<br>
+Unki Hum Madh O Sana Karte Hain Jinko Mehmood Kaha Karte Hain</em></small>
+
 **Difficult words**
 
 - Wasf-e-rukh = Description of the face
@@ -491,6 +589,10 @@ When we praise the radiant face of our Master ﷺ, we are doing nothing forbidde
 See the moon split apart; see the sun return, trembling, from its setting;  
 See Mustafa's ﷺ power—what a wondrous miracle he performs!
 
+<small><em>Roman Urdu:<br>
+Mah E Shaq Gashta Ki Soorat Dekho Kaanp Kar Mehr Ki Raja’t Dekho<br>
+Mustafa Pyare Ki Qudrat Dekho Kaise Ae'jaz Huwa Karte Hain</em></small>
+
 **Difficult words**
 
 - Mah-e-shaq-gashta = The moon split into two
@@ -505,6 +607,10 @@ O deniers of Mustafa's ﷺ greatness, look at how my Master ﷺ split the moon i
 
 You are the sun of Prophethood, Beloved; the stars vanish in your light;  
 The other Prophets are moons, receiving their light from you.
+
+<small><em>Roman Urdu:<br>
+Tu Hai Khursheed E Risaalat Pyaare Chup Gaye Teri Ziya Me Taare<br>
+Ambiya Aur Hai Sab Mah Pare Tujh Se Hi Noor Liya Karte Hain</em></small>
 
 **Difficult words**
 
@@ -523,6 +629,10 @@ O my beloved Master ﷺ, you are the sun in the sky of Prophethood; the stars di
 O unbelievers, what a calamity your folly is—you deny the truth;  
 When witness is needed, the tongueless speak: moon, sun, stones, and trees.
 
+<small><em>Roman Urdu:<br>
+Aye Balaa Be Khirdi E Kuffar Rakhte Hain Aise Ke Haq Me Inkaar<br>
+Ke Gawaahi Ho Gar Usko Darkaar Be Zubaan Bol Utha Karte Hain</em></small>
+
 **Difficult words**
 
 - Be-khiridi = Foolishness; lack of reason
@@ -538,6 +648,10 @@ Alas, what a great calamity foolishness and ignorance are! The unbelievers deny 
 
 My Master has such majestic rank that even animals honour him;  
 Stones greet him with respect; trees bow in prostration before him.
+
+<small><em>Roman Urdu:<br>
+Apne Moula Ki Hai Bas Shaan E Azeem ,Jaanwar Bhi Kare Jinki Tazeem<br>
+Sang Karte Hain Adab Se Tasleem Ped Sajde Me Gira Karte Hain</em></small>
 
 **Difficult words**
 
@@ -555,6 +669,10 @@ Look at the station of the Imam of the Prophets ﷺ: even animals honour him. St
 
 Your renown is exalted; both worlds resound with your praise;  
 After praising Allah, the angels bless and salute you.
+
+<small><em>Roman Urdu:<br>
+Rifa’te Zikr Hai Tera Hissa, Dono’n Aalam Me Hai Tera Charcha<br>
+Margh E Firdous Pas Az Hamd E Khuda, Teri Hi Madh O Sana Karte Hain</em></small>
 
 **Difficult words**
 
@@ -574,6 +692,10 @@ My Master ﷺ, who can measure your exalted rank? The heavens and earth resound 
 Those tender, lovely fingers of our Master let rivers of generosity flow;  
 When he shows compassion to his servants, he quenches the thirsty from mercy's stream.
 
+<small><em>Roman Urdu:<br>
+Ungliyaan Paayi Wo Pyaari Pyaari Jinse Darya E Karam Hai Jaari<br>
+Josh Par Aati Hai Jab GhamKhwaari Tishne Sairaab Huwa Karte Hain</em></small>
+
 **Difficult words**
 
 - Josh = Force; intensity
@@ -591,6 +713,10 @@ What a wondrous station our Master's ﷺ tender, lovely fingers held: through th
 
 Here the birds bring their pleas; here the doe seeks justice;  
 Here, grieving camels lay their pain and sorrow before him.
+
+<small><em>Roman Urdu:<br>
+Haan Yahin Karti Hain Chidiyaan Faryad, Yahin Se Chahti Hai Harni Daad<br>
+Isi Dar Pe Shutraan E Nashaad Gil E Ranj O ‘Anaa Karte Hain</em></small>
 
 **Difficult words**
 
@@ -612,6 +738,10 @@ My Master ﷺ's blessed court is such that even birds come there to plead, and t
 The Mercy to all worlds rolls up his sleeve and stands ready on the Bridge;  
 He draws the falling clear from Hell's ravine and leads them to Paradise.
 
+<small><em>Roman Urdu:<br>
+Aasteen Rehmat E Aalam Ulteh Kamar E Pak Pe Daaman Baandhe<br>
+Girne Walo’n Ko Koocha E Dozakh Se Saaf Alag Kheench Liya Karte Hain</em></small>
+
 **Difficult words**
 
 - Aasteen = Sleeve; shirt sleeve
@@ -626,6 +756,10 @@ My Master and Patron ﷺ has raised his sleeve and stands ready on the Bridge of
 
 When Madina's breeze comes here, every bud bursts into joyful bloom;  
 Flowers leave their robes and sing the praise of his radiant beauty.
+
+<small><em>Roman Urdu:<br>
+Jab Saba Aati Hai Taiba Se Idhar, Khilkhilaa Padti Hai Kaliyaan Yaksar<br>
+Phool Jaamah Se Nikal Kar Baahar Rukh E Rangeen Ki Sana Karte Hain</em></small>
 
 **Difficult words**
 
@@ -644,6 +778,10 @@ When the fragrant, cool breeze comes from Madina towards the garden, the buds sw
 
 You are the sovereign of all creation; the angels of the seven heavens, at every moment,  
 Pray to your Master for your honour and exalted rank—sending blessings upon you.
+
+<small><em>Roman Urdu:<br>
+Tu Hai Wo Baadhsha E Kouno Makaan Ki Malake Haft Falak Ke Har Aan<br>
+Tere Moula Se Shah E Arsh ‘Aywan Teri Daulat Ki Dua Karte Hain</em></small>
 
 **Difficult words**
 
@@ -664,6 +802,10 @@ O Master of all the worlds ﷺ, all the radiant angels of the seven heavens cons
 The mountain of Uhud still shines through his radiance—the mine of light is his mantle;  
 Let us too be sacrificed for that moon, and polish our dark, stony hearts.
 
+<small><em>Roman Urdu:<br>
+Jiske Jalwe Se Uhad Haibataan, Ma’dan E Noor Hai Uska Daaman<br>
+Hum Bhi Us Chaand Pe Ho Kar Qurbaan,Dil E Sangeen Ki Jila Karte Hain</em></small>
+
 **Difficult words**
 
 - Ma'dan-e-noor = Mine and source of light
@@ -679,6 +821,10 @@ The mountain of Uhud continues to shine through the radiance of that Master ﷺ,
 
 Why should the crown not befit you? All its splendour comes through you;  
 Angels, jinn, and humankind—and the pure maidens of Paradise—give their lives for you.
+
+<small><em>Roman Urdu:<br>
+Kyu Na Zeba Ho Tujhse Taajwari Tere Hi Dam Ki Hai Sab Jalwa Gari<br>
+Malak O Jinno Bashar Hoor O Pari Sab Jaan Tujh Pe Fida Karte Hain</em></small>
 
 **Difficult words**
 
@@ -699,6 +845,10 @@ O Crowned One of Intercession ﷺ, true sovereignty belongs to you, for all the 
 Calamities fall upon those who find no helper; from every side, exhausted and full of hope,  
 They turn at last and shelter beneath his mantle.
 
+<small><em>Roman Urdu:<br>
+Toot Parrti Hain Balaayien Jin Par,Jinko Milta Nahin Koi Yaawar<br>
+Har Taraf Se Wo Pur Armaan Phir Kar Unke Daaman Me Chupa Karte Hain</em></small>
+
 **Difficult words**
 
 - Yaawar = Helper; supporter
@@ -714,6 +864,10 @@ Those who leave the shelter of your generosity ﷺ are struck by troubles and af
 
 When his honoured name reaches our lips, rare, pure honey melts in the mouth;  
 In rapture, Beloved, we kiss our own lips.
+
+<small><em>Roman Urdu:<br>
+Lab Pe Aajata Hai Jab Naam E Janab, Munh Me Ghul Jaata Hai Shahad E Naayaab<br>
+Wajd Me Hoke Hum Hai Aye Jaan Betaab Apne Lab Choom Liya Karte Hain</em></small>
 
 **Difficult words**
 
@@ -734,6 +888,10 @@ O my beloved Master ﷺ, what perfections must your person hold! When your honou
 How can we speak our love's grief, when our own pain is too great to tell?  
 We would give ourselves at the feet of those who gave themselves at his door.
 
+<small><em>Roman Urdu:<br>
+Lab Pe Kis Munh Se Gham E Ulfat Layien Kya Balaa Dil Hay Alam Jiska Sunaien<br>
+Hum To Unke Kafe Paa Par Mit Jaye Unke Dar Par Jo Mita Karte Hain</em></small>
+
 **Difficult words**
 
 - Gham-e-ulfat = The sorrow of love
@@ -750,6 +908,10 @@ Why should we tell you ﷺ our troubles and distress, and cause you sorrow? What
 
 We entrust our hearts to him for their peace; we place all our affairs in his care;  
 Our longing is fixed on that door—Raza's grief is treated by its healers.
+
+<small><em>Roman Urdu:<br>
+Apne Dil Ka Unhi Se Hai Aaram Sonpe Hai Apne Unhi Ko Sab Kaam<br>
+Lau’ Lagi Hain Ke Ab Us Dar Ke Ghulam Charaye Dard E Raza Karte Hain</em></small>
 
 **Difficult words**
 

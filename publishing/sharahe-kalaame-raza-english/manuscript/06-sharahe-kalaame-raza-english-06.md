@@ -13,6 +13,10 @@
 The earth and all of time are yours; every dwelling and all who dwell there are yours;  
 All things, in every form—the two worlds were made for you.
 
+<small><em>Roman Urdu:<br>
+Zameen O Zamaan Tumhare Liye Makeen O Makaan Tumhare Liye<br>
+Chuneen O Chunaan Tumhare Liye Bane Do Jahaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Zamaan = Time; the age
@@ -27,6 +31,10 @@ O Messenger of Allah ﷺ, all the earth is for your sake, and all time belongs t
 
 The tongue in our mouths is for you; the life within our bodies is for you;  
 We came into this world for you, and we will rise in the Hereafter for you.
+
+<small><em>Roman Urdu:<br>
+Dahan Me Zubaan Tumhare Liye Badan Me Hai Jaan Tumhare Liye<br>
+Hum Aaye Yahaan Tumhare Liye Uthien Bhi Wahaan Tumhare Liye</em></small>
 
 **Difficult words**
 
@@ -45,6 +53,10 @@ O my Master ﷺ, our tongues are in our mouths to praise you, and the life in ou
 
 Angels are your servants; Messengers and Prophets are your well-wishers; all communities are servants of your generosity;  
 Being and non-being, the new and the ancient—all that appears in the world is through you.
+
+<small><em>Roman Urdu:<br>
+Farishte Khidam Rasool O Hisham Tamaam E Umam Ghulaam E Karam<br>
+Wujood O A’dam Hudoos O Qidam Jahaan Me ‘Iyaan Tumhare Liye</em></small>
 
 **Difficult words**
 
@@ -65,6 +77,10 @@ O my beloved Prophet ﷺ, the angels serve you, the Prophets and Messengers wish
 
 Musa, Nooh, Isa and Adam; Ibrahim, Ismail—all the Messengers and Prophets;  
 Abu Bakr, Umar, Usman and Ali—all praise you with their tongues.
+
+<small><em>Roman Urdu:<br>
+Kaleem O Najeeh,Maseeh O Safi Khaleel O Razi,Rasool O Nabi<br>
+Ateeq O Wasi Ghani O Ali Sanaa Ki Zubaan Tumahre Liye</em></small>
 
 **Difficult words**
 
@@ -90,6 +106,10 @@ Whether it is Musa Kaleemullah, Noah Najiullah, Ibrahim Khaleelullah, Adam Safiu
 All foundations, all leadership, all sovereignty and authority belong to you;  
 All dominion, all rule and all spiritual authority—Allah granted them to you.
 
+<small><em>Roman Urdu:<br>
+Isaalat E Kul Imaamat E Kul Siyaadat E Kul Imaarat E Kul<br>
+Hukoomat E Kul Wilaayat E Kul Khuda Ke Yahaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Isaalat = Foundation; being the source
@@ -109,6 +129,10 @@ Allah Almighty granted you ﷺ the foundation of all creation and leadership ove
 
 Your brilliance shines, your radiance glows, your glimpse flashes, your fragrance spreads;  
 On earth and sky, among stars and fish, your seal and sign are stamped.
+
+<small><em>Roman Urdu:<br>
+Tumhari Chamak Tumhari Dhamak Tumhari Jhalak Tumhari Mahak<br>
+Zameen O Falak Simaak O Samak Mein Sikkah Nishaan Tumhare Liye</em></small>
 
 **Difficult words**
 
@@ -133,6 +157,10 @@ O my radiant Master ﷺ, your light brightens every wall and door; it is so bril
 The hidden treasure, the light poured forth, the “Be!” that brought creation to light;  
 This gathering of creation, each body and soul, the gardens of Paradise—all are yours.
 
+<small><em>Roman Urdu:<br>
+Wo Kanz E Nihaan Ye Noor E Fashaan Wo Kun Se ‘Iyaan Ye Bazm E Fakaan<br>
+Ye Har Tan O Jaan Ye Baagh E Jinaan Ye Saara Samaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Kanz-e-nihaan = Hidden treasure
@@ -154,6 +182,10 @@ The hidden treasures and manifest displays, the realm brought into being by the 
 The coming forth of all things, the world's standing firm; leaders bow, and kings prostrate;  
 The acts of humility here, the prayers there—who are they for? For you, all for you.
 
+<small><em>Roman Urdu:<br>
+Zuhoor E Nihaan Qayaam E Jahaan Rukoo’ E Mihaan Sujood E Shahaan<br>
+Niyaazien Yahaan Namazien Wahaan Ye Kis Ke Liye Haan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Zuhoor-o-nihaan = The hidden becoming manifest
@@ -173,6 +205,10 @@ All things that come into manifestation, and the world's being established and s
 
 Sun and moon, evening and morning; leaves and trees, gardens and fruit;  
 Swords and shields, crown and girdle—the world's command runs for you.
+
+<small><em>Roman Urdu:<br>
+Ye Shams O Qamar Ye Shaam O Sahar Ye Bargh O Shajar Ye Baagh O Samar<br>
+Ye Taigh O Sipar Ye Taj O Kamar Ye Hukm E Rawaan Tumhare Liye</em></small>
 
 **Difficult words**
 
@@ -196,6 +232,9 @@ Yes, listen: the moon's shining and the sun's brilliance, the darkness of night 
 You gave such blessings, such generosity, that the world lives by your name;  
 The gifts the world has received from you are all yours to give.
 
+<small><em>Roman Urdu:<br>
+Ye Faiz Diye Wo Jood Kiye Ke Naam Liye Zamana Jiye Jahaan Ne Liye Tumhare Diye Ye Ikraamiyaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Faiz = Benefit; blessing
@@ -209,6 +248,9 @@ Here you grant the people of the earth the benefit of your light; there, on the 
 
 You sent clouds of generosity, so the age may drink the water of blessings;  
 You mended the tears we carried and covered our faults—this shelter is yours.
+
+<small><em>Roman Urdu:<br>
+Sahaab E Karam Rawaana Kiye Ke Aab Ni’am Zamaana Piye Jo Rakhte The Hum Wo Chaak Siye Ye Sitr E Badaan Tumhare Liye</em></small>
 
 **Difficult words**
 
@@ -230,6 +272,9 @@ Our Master ﷺ sent forth such clouds of generosity that, through him, people wi
 The signs of praise, the showering of light; the sun and moon, all your affection and care;  
 Your shade shelters every rank, and all the hosts are yours.
 
+<small><em>Roman Urdu:<br>
+Sanaa Ka Nishaan Wo Noor Fashaan Ke Mehr Wa Shaan Ba Aanhamah Shaan Ba Saaya Kashaan Mawakib Shaan Yeh Naam O Nishaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Sana = Praise
@@ -250,6 +295,9 @@ Whether they are signs of praise, gifts of light to the world, or the moon and s
 Countless gifts that ease our sorrow, wondrous blessings granted without asking;  
 I swear by the Lord of all worlds: this mercy reaches us through you, O Beloved.
 
+<small><em>Roman Urdu:<br>
+‘Ataa E Arab Jala E Karab Fuyooz E ‘Ajab Baghair E Talab Ye Rehmat E Rab Hai Kis Ke Sabab Ba Rabb E Jahaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Arab = One hundred million; here, countless hundreds of millions
@@ -269,6 +317,9 @@ Even now, countless gifts and favours from our Master ﷺ remove people's sorrow
 
 Sins are consumed, faults become nothing; hearts grow clear, great troubles pass;  
 These gifts remove our grief and pain, restoring life to heart and soul—all through you.
+
+<small><em>Roman Urdu:<br>
+Zunoob Fanaa ‘Uyoob E Habaa Quloob E Safaa Khutoob E Rawaa Ye Khoob E ‘Ataa Kuroob E Zudaa Paye Dil O Jaan Tumhare Liye</em></small>
 
 **Difficult words**
 
@@ -291,6 +342,9 @@ Consider the gifts that come from the Beloved of Allah ﷺ: sins are burned away
 Jinn and humankind are not alone: angels stand ready at your door at every hour;  
 Not only forehead and head—their hearts and souls bow in prostration for you.
 
+<small><em>Roman Urdu:<br>
+Nah Jinn O Bashar Ke Aathon Paher Malaik Dar Pe Bastah Kamar Nah Jubbah O Sar Ke Qalb O Jigar Hain Sajda Kunaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Aath paher = At all times
@@ -311,6 +365,9 @@ O servants of Mustafa ﷺ, look at the rank of your Master's blessed resting pla
 Neither Jibril, the lofty Throne, nor the Preserved Tablet knows;  
 No one knows the hidden secrets of eternity unveiled to you.
 
+<small><em>Roman Urdu:<br>
+Nah Rooh E Ameen Nah ‘Arsh E Bari Nah Lawh E Mubeen Koi Bhi Kaheen Khabar Hi Nahi Jo Ramzien Khuleen Azal Ki Nihaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Rooh-e-Ameen = Jibril (peace be upon him)
@@ -329,6 +386,9 @@ O my Master ﷺ, the hidden matters disclosed to you on the Night of Ascension w
 
 Gardens within Paradise, flowers within gardens, fragrance and colour within flowers, and heavenly brides;  
 Even as punishment brings hardship, such favours and peace are yours for your sinful followers.
+
+<small><em>Roman Urdu:<br>
+Jinaan Me Chaman,Chaman Me Saman,Saman Me Phaban,Phaban Me Dulhan Sazaa E Mihan Pe Aise Minan Ye Amn O Amaan Tumhare Liye</em></small>
 
 **Difficult words**
 
@@ -351,6 +411,9 @@ Gardens of Paradise, gardens filled with flowers, flowers adorned with the fragr
 
 The perfection of chiefs, the majesty of kings, the beauty of the beautiful—all are manifest through you;  
 At the world's creation, all the worlds received their reflection of beauty from you.
+
+<small><em>Roman Urdu:<br>
+Kamal E Mihaan Jalaal E Shihaan Jamaal E Hisaan Me Tum Ho ‘Iyaan Ke Saare Jahaan Ba Roz E Fakaan Zil E Aaina Saan Tumhare Liye</em></small>
 
 **Difficult words**
 
@@ -376,6 +439,9 @@ The splendour and excellence of great leaders, the awe and authority of great ki
 Where is Mount Tur, and where the shield of the sky? Even the Highest Throne remains far away;  
 Beyond all directions, you attained the meeting—this exalted station is yours.
 
+<small><em>Roman Urdu:<br>
+Ye Toor Kuja Sipar To Kya Ke Arsh E Ulaa Bhi Door Raha Jihat Se Wara Wisaal Mila Ye Rifa’t E Shaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Toor = Mount Tur
@@ -398,6 +464,9 @@ Where was the Mount of Musa (peace be upon him), and where the sky? Even the lof
 Ibrahim, Noah, Isa and Adam were asked; did any plea succeed with them?  
 Creation, bewildered, wandered from place to place—then sought you.
 
+<small><em>Roman Urdu:<br>
+Khaleel O Naji, Maseeh O Safi, Sabhi Se Kahi Kaheen Bhi Bani Ye Be Khabari Ke Khalq Phiri Kahan Se Kahaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Khaleel = Ibrahim (peace be upon him)
@@ -419,6 +488,9 @@ On the Plain of Resurrection, all creation sought intercession from the Prophets
 At the great announcement, all was prepared; Sidra rose from its place, and the Throne bowed;  
 The ranks of heaven prostrated when the announcement of your arrival rang out.
 
+<small><em>Roman Urdu:<br>
+Bafowr E Sadaa Samaan Ye Bandha Ye Sidra Uttha Wo Arsh Jhuka Sufoof E Samaa Ne Sajda Kiya Huwi Jo Azaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Bafowr = Suddenly; all at once
@@ -436,6 +508,9 @@ When my Master ﷺ arrived in the upper world on the Night of Ascension, an anno
 
 These favours never stop, though our weak minds keep their sinful habits and ways;  
 We sin, yet our sins are covered; Paradise's homes are filled for us through you.
+
+<small><em>Roman Urdu:<br>
+Ye Marhmatien Ke Kacchi Matien Na Chore Latein Na Apni Gatien Qusoor Karien Aur Unse Bharien Qusoor E Jinaan Tumhare Liye Mushkl Alfaz :- Marhamatien = Nawaazishien Matien = Kamzor Aql Waale,Jinki Mat Maari Gayi Hai Lateen = Buri Aadat , Lat Pad Jaana Gunah Ki Gatien = Haalat,Zillat Uthane Waali Haalat Qusoor = Gunah Qusoor = Mehal Jinaan = Jannatien</em></small>
 
 **Difficult words**
 
@@ -458,6 +533,10 @@ We are foolish and cannot give up our bad habits; we keep committing sin after s
 Our passing away is at your door; our life is in your mantle; from both sides,  
 Like two arcs around your radiant head—O centre of all, you are the centre.
 
+<small><em>Roman Urdu:<br>
+Fanaa Badarat Baqaa Ba Barat Ze Har Do Jihat Bagird E Sarat<br>
+Hay Markaziyat Tumhari Sifat Ke Dono Kamaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Ba-darat = At your door
@@ -479,6 +558,10 @@ Whether it is passing away and death, or life in the intermediate realm, all are
 At your gesture, the moon split; the sun that had set turned back on its own path;  
 The day that had passed returned to the time of Asr—such strength is yours.
 
+<small><em>Roman Urdu:<br>
+Ishaare Se Chaand Cheer Diya Chupe Huwe Khur Ko Pher Liya<br>
+Gaye Huwe Din Ko ‘Asr Kiya Ye Taab O Tawaan Tumhare Liye</em></small>
+
 **Difficult words**
 
 - Cheer diya = Split in two
@@ -495,6 +578,10 @@ At your gesture ﷺ, the moon split in two. Through your prayer, the sun that ha
 
 May such a breeze blow that gardens bear fruit and flowers bloom; may our fortunes too blossom;  
 When you emerge beneath the Banner of Praise, may Raza's tongue open to praise you.
+
+<small><em>Roman Urdu:<br>
+Sabaa Wo Chale Ke Bagh Phale Wo Phool Khile Ke Din Ho Bhale<br>
+Liwaa Ke Tale Sanaa Me Khule Raza Ki Zubaan Tumhare Liye</em></small>
 
 **Difficult words**
 
@@ -523,6 +610,10 @@ May a breeze blow that makes the gardens bear fruit and flowers bloom—and may 
 No eye has ever seen your equal; no one like you has ever come to be;  
 The crown of all the worlds rests upon your head, O sovereign of both realms.
 
+<small><em>Roman Urdu:<br>
+Lam Yaati Nazeeruka Fee Nazarin Mithle To Na Shud Paida Jaana<br>
+Jag Raaj Ko Taaj Tore Sarso Hai Tujhko Shahe Do Saraa Jaana</em></small>
+
 **Difficult words**
 
 - “Lam yaati nazeeruka fee nazarin” = No one has ever seen your like
@@ -539,6 +630,10 @@ O Messenger of Allah ﷺ, no one like you has ever been seen, nor will anyone li
 
 The sea towers high, its waves rage; helpless, I am caught in a mind-shattering storm;  
 I am trapped in the whirlpool, the wind against me—O Master, bring my boat safely ashore.
+
+<small><em>Roman Urdu:<br>
+Al Bahru A’laa Wal Mauju Taghaa Mann Bekas O Toofan Hosh Ruba<br>
+Manjdhaar Me Hoon Bigdi Hai Hawa Mori Nayya Paar Laga Jaana</em></small>
 
 **Difficult words**
 
@@ -558,6 +653,10 @@ The sea of bad deeds and false belief is raging like a storm, and I am alone, su
 O sun, you have seen my night; when you pass through Madina, tell my Beloved of my state;  
 Your light has filled the world, yet my night still knows no dawn.
 
+<small><em>Roman Urdu:<br>
+Ya Shamsu Nazarti Ilaa Lailee Chu Ba Taiba Rasi ‘Arz E Ba Kuni<br>
+Tori Jowt Ki Jhaljhal Jag Me Rachi Mori Shab Ne Na Din Hona Jaana</em></small>
+
 **Difficult words**
 
 - “Ya shamsu nazarti ilaa lailee” = O sun, you have seen my night
@@ -575,6 +674,10 @@ O midday sun, you have seen the night of my hardships: even while you shine, it 
 
 Your beautiful face rises like the full moon; your blessed beard forms its halo, your tresses clouds of fate;  
 Your sandalwood-like face bears this sign: let the downpour of mercy begin!
+
+<small><em>Roman Urdu:<br>
+Laka Badrun Fil Wajhil Ajmal Khat Haala E Mah Zulf Abr E Ajil<br>
+Tore Chandan Chandar Paro Kundal Rahmat Ki Bharan Barsaa Jaana</em></small>
 
 **Difficult words**
 
@@ -594,6 +697,10 @@ O my Master ﷺ, your beautiful face resembles the full moon, and your blessed b
 I thirst, while your generosity is perfect; O pure tresses, O cloud of kindness,  
 You who shower a gentle drizzle, let two drops fall here as well.
 
+<small><em>Roman Urdu:<br>
+Ana Fi Atashin Wa Sakha Ka Atam Aay Gesuye Pak Aye Abre Karam<br>
+Barsan Hare Rimjhim Rimjhim Do Boond Idhar Bhi Gira Jaana</em></small>
+
 **Difficult words**
 
 - “Ana fi atashin wa sakha ka atam” = I am thirsty, while your generosity is complete
@@ -609,6 +716,10 @@ O my Master ﷺ, I am dying of thirst in the pain of separation from you. There 
 
 O caravan, stay a little longer; have mercy on these lips, parched with longing;  
 My heart pounds and trembles—do not yet tell me you are leaving Madina.
+
+<small><em>Roman Urdu:<br>
+Ya Qafilatee Zeede Ajalak Rahme Bar Hasrate Tishna Labak<br>
+Mora Jiyara Larje Darak Darak Taiba Se Abhi Na Sunaa Jaana</em></small>
 
 **Difficult words**
 
@@ -628,6 +739,10 @@ O my companions in the caravan, for Allah's sake, extend your stay in Madina. Wh
 Alas, the few moments of being present in the Beloved's court have passed;  
 When I remember that painful journey to Madina, my heart aches.
 
+<small><em>Roman Urdu:<br>
+Wa Aahan Lisooway’aatin Zahabat Aan Ahad E Huzoor Baar E Gahat<br>
+Jab Yaad Awat Mohe Kar Na Parat Darda Wo Madina Ka Jaana</em></small>
+
 **Difficult words**
 
 - “Wa aahan lisooway'aatin zahabat” = Alas, those few moments have passed
@@ -645,6 +760,10 @@ Alas, I was given only a few moments to stay in Madina, and even those have pass
 
 My heart is wounded, my troubles countless; it cries out, my life is weak and faltering;  
 To whom can I tell my sorrow? Who do I have, Beloved, besides you?
+
+<small><em>Roman Urdu:<br>
+Al Qalbu Shajin Wal Hammu Shujoon Dil Zaar Chunaa Jaan Zer O Chunoo<br>
+Pat Apni Bipat Mai Kaa Se Kahoo Mera Kaun Hai Tere Siwa Jaana</em></small>
 
 **Difficult words**
 
@@ -664,6 +783,10 @@ O my Master ﷺ, my heart is restless in separation from you, and on top of that
 My soul is sacrificed for you—make love's fire blaze once more;  
 I have burned my body, heart, and wealth; Beloved, burn this life too.
 
+<small><em>Roman Urdu:<br>
+Arruhu Fidaaka Fazid Harqaa Yak Sho’la Digar Barzan ‘Ishqaa<br>
+Mora Tan Man Dhan Sab Phoon Diya Ye Jaan Bhi Pyaare Jalaa Jaana</em></small>
+
 **Difficult words**
 
 - “Ar-ruhu fidaaka, fazid harqaa” = May my soul be sacrificed for you; increase the burning
@@ -681,6 +804,10 @@ My soul is sacrificed for you, O Master ﷺ. The fire of your love has already b
 
 Raza's weak pen, his voice—this style and colour are not truly his;  
 His friends' loving insistence made him take this path, compelled to fulfil their request.
+
+<small><em>Roman Urdu:<br>
+Bas Khaamae Khaam E Nawaa E Raza Na Ye Tarz Meri Na Ye Rang Mera<br>
+Irshaad E Ahibba Naatiq Tha Naachaar Is Raah Parra Jaana</em></small>
 
 **Difficult words**
 
@@ -707,6 +834,10 @@ I am not worthy of writing poetry in four languages. My friends made a loving, p
 Lift the veil and reveal your face—the Creator's Light is veiled;  
 The world grows dark: the sun has long been hidden.
 
+<small><em>Roman Urdu:<br>
+Utha Do Parda Dikha Do Chehra Ke Noor E Baari Hijaab Me Hai<br>
+Zamana Tareek Ho Raha Hai Ke Mehr Kab Se Niqaab Me Hai</em></small>
+
 **Difficult words**
 
 - Baari = The Creator
@@ -723,6 +854,10 @@ O Messenger of Allah ﷺ, if your blessed face remains behind the veil, it is as
 
 A faint, scorched fragrance rises from the ardour in your blessed eyes;  
 No venison kebab has the savour of my heart, roasted in love.
+
+<small><em>Roman Urdu:<br>
+Jali Jali Bu Se Uski Paida Hai Sozish E Ishq E Chashme Waala<br>
+Kabaab E Aahu Me Bhi Na Paaya Mazah Jo Dil Ke Kabaab Me Hai</em></small>
 
 **Difficult words**
 
@@ -742,6 +877,10 @@ The faint scent of my heart burning in the fire of love and separation from the 
 Their fragrance is the jasmine's treasure; their radiance fills every garden;  
 They perfume every bower, and every rose takes its colour from them.
 
+<small><em>Roman Urdu:<br>
+Unheen Ki Bu Maaya E Saman Hai Unheen Ka Jalwa Chaman Chaman Hai<br>
+Unheen Se Gulshan Mehak Rahe Hai Unheen Ki Rangat Gulaab Me Hai</em></small>
+
 **Difficult words**
 
 - Bu = Fragrance
@@ -757,6 +896,10 @@ The fragrance of my Master ﷺ is the precious essence of the jasmine flower. Th
 
 O moon of Madina, beneath your care the crescent of life and death appears;  
 The lives of souls ride in your stirrup; your enemies' deaths are in your grasp.
+
+<small><em>Roman Urdu:<br>
+Teri Julu Hai Maah E Taiba Hilaal Har Marg O Zindagi Hai<br>
+Hayaat Jaan Ka Rikaab Me Hai Mamaate Aa’da Ka Daab Me Hai</em></small>
 
 **Difficult words**
 
@@ -780,6 +923,10 @@ O Master ﷺ, moon of Madina, the frail crescent of life and death rises beneath
 Those clothed in black in this world, and those robed in green in the highest heaven—  
 All thirst for your generosity; this blessing flows from your court.
 
+<small><em>Roman Urdu:<br>
+Siyaah Libaasaan E Daar Duniya Wa Sabz Poshaan E Arsh E Aa’laa<br>
+Har Ik Hai Unke Karam Ka Pyaasa Ye Faiz Unke Janaab Me Hai</em></small>
+
 **Difficult words**
 
 - Libaas-poshaan = Those clothed; those wearing garments
@@ -797,6 +944,10 @@ Whether they are people clothed in black in this world or angels wearing green i
 His delicate lips are a flower, from which thousands of blossoms fall;  
 O nightingale, you have seen roses in gardens—now see a garden within the rose.
 
+<small><em>Roman Urdu:<br>
+Wo Gul Hai Labhaaye Naazuk Unke Hazaaro’n Jhadte Hain Phool Jinse<br>
+Gulaab Gulshan Me Dekhe Bulbul Ye Dekh Gulshan Gulaab Me Hai</em></small>
+
 **Difficult words**
 
 - Gul = Flower
@@ -811,6 +962,10 @@ The blessed lips of the Master of both worlds ﷺ are softer and more delicate t
 
 My heart burns with longing, and my soul yearns for the blessed vision;  
 Show me those lips whose words give the delight of the Water of Life.
+
+<small><em>Roman Urdu:<br>
+Jail Hai Soz E Jigar Se Jaan Tak Hai Taalib E Jalwa E Mubaarak<br>
+Dikha Do Wo Lab Ke Aab E Haiwaan Ke Lutf Jinke Khitaab Me Hai</em></small>
 
 **Difficult words**
 
@@ -830,6 +985,10 @@ O my Master ﷺ, my soul has burned with longing for your radiant appearance. Gr
 Munkar and Nakeer stand above me; I have no protector, no helper;  
 Come, my Prophet, tell me how to answer these terribly hard questions.
 
+<small><em>Roman Urdu:<br>
+Khade Hain Munkar Nakeer Sar Par Na Koi Haami Na Koi Yaawar<br>
+Bata Do Aakar Mere Payambar Ke Sakht Mushkil Jawaab Me Hai</em></small>
+
 **Difficult words**
 
 - Haami = Protector; supporter
@@ -845,6 +1004,10 @@ O my Master ﷺ, in the dark, narrow chamber of my grave, the angels of the grav
 
 Allah, the All-Dominant, displays His wrath; the records of sins lie open;  
 Come save your servant from punishment, O Intercessor on the Day of Gathering.
+
+<small><em>Roman Urdu:<br>
+Khuda E Qahhar Hai Ghazab Par Khule Hai Badkaariyo’n Ke Daftar<br>
+Bacha Lo Aakar Shafi’ E Meshar Tumhaara Banda ‘Azaab Me Hai</em></small>
 
 **Difficult words**
 
@@ -862,6 +1025,10 @@ O my Master ﷺ, Allah Almighty is displaying the full majesty of His might and 
 What a generous Master we have been given—hands outstretched, treasures overflowing;  
 O needy ones, tell me: why is your heart still anxious?
 
+<small><em>Roman Urdu:<br>
+Kareem Aisa Mila Ke Jiske Khule Hain Haath Aur Bhare Khazaane<br>
+Batao Aye Mufliso Ke Phir Kyun Tumhara Dil Izteraab Me Hai</em></small>
+
 **Difficult words**
 
 - Muflis = One in need; destitute
@@ -877,6 +1044,10 @@ Allah, the Most Generous, has granted us such a generous Prophet ﷺ, whose hand
 
 The darkness of sin surrounds me; black clouds have gathered and surged;  
 O Sun of Prophethood, show mercy—this helpless speck is distressed.
+
+<small><em>Roman Urdu:<br>
+Gunah Ki Taareekiyaam Ye Chaayi Umand Ke Kaali Ghataayien Aain<br>
+Khuda Ke Khursheed Mehr Farma Ke Zarra Bas Izteraab Me Hai</em></small>
 
 **Difficult words**
 
@@ -895,6 +1066,10 @@ O my Master ﷺ, embodiment of mercy, the darkness of my sins has surrounded me.
 
 O Generous One, for the sake of your generosity, do not shame this worthless wretch;  
 Do not call Raza to account—is Raza even worthy of being reckoned?
+
+<small><em>Roman Urdu:<br>
+Kareem Apne Karam Ka Sadqa La Eeme Be Qadr Ko Na Sharma<br>
+Tu Aur Raza Se Hisaab Lena Raza Bhi Koi Hisaab Me Hai</em></small>
 
 **Difficult words**
 

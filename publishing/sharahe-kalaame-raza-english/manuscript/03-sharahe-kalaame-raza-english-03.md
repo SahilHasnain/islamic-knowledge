@@ -12,6 +12,10 @@
 His garden sways toward the tulip groves;  
 O Spring, your true season comes—your days are drawing near.
 
+<small><em>Roman Urdu:<br>
+Wo Su'ey Laalah Zaar Phirte Hain<br>
+Tere Din Aye Bahaar Phirte Hain</em></small>
+
 **Difficult words**
 
 - Su'ey = Toward; in the direction of
@@ -28,6 +32,10 @@ O springtime, look: my Master's ﷺ garden is moving in every direction, laden w
 Whoever leaves Your door unsuccessful is lost;  
 From door to door, disgraced and scorned, wandering.
 
+<small><em>Roman Urdu:<br>
+Jo Tere Dar Se Yaar Phirte Hain<br>
+Dar Ba Dar Yun Hi Khaar Phirte Hain</em></small>
+
 **Difficult words**
 
 - Dar-ba-dar = From one door to another
@@ -41,6 +49,10 @@ O my beloved Master ﷺ, whoever returns unsuccessful from Your door can never p
 
 We spent yesterday in ease, heedless of what lay ahead;  
 Today they roam the Resurrection plain, restless with despair.
+
+<small><em>Roman Urdu:<br>
+Aah Kal A'ysh To Kiye Humne<br>
+Aaj Wo Be Qaraar Phirte Hain</em></small>
 
 **Difficult words**
 
@@ -58,6 +70,10 @@ In the world, they remained heedless, living in pleasure without caring for the 
 At His sign, the reins of both gardens are in His care;  
 Night's steeds and those of day ride onward through the air.
 
+<small><em>Roman Urdu:<br>
+Unke Eemaa Se Dono'n Baagho'n Par<br>
+Khayl E Layl O Nahaar Phirte Hain</em></small>
+
 **Difficult words**
 
 - Eemaa = A sign; a gesture
@@ -73,6 +89,10 @@ The reins of the horses of night and day are in His hands; they move at His comm
 
 At every tomb-lamp, angels circle, moth-like, in the air;  
 Around His radiant resting place, they flutter in prayer.
+
+<small><em>Roman Urdu:<br>
+Har Chiragh E Mazar Par Qudsi<br>
+Kaise Parwaana Waar Phirte Hain</em></small>
 
 **Difficult words**
 
@@ -90,6 +110,10 @@ Look: angels are present at the radiant resting place of my Master ﷺ. With the
 I am a beggar of the lane where mighty kings repair;  
 They, too, go seeking alms from the Sovereign of that fair.
 
+<small><em>Roman Urdu:<br>
+Us Gali Ka Gada Hoon Main Jis Me<br>
+Maangte Tajdaar Phirte Hain</em></small>
+
 **Difficult words**
 
 - Gada = Beggar
@@ -102,6 +126,10 @@ I am no beggar at an ordinary door. I am a beggar in the lane of the Master of b
 
 He is the soul of all life—how can the soul be seen?  
 Why roam around the cave, O foes, when He is hidden from your sight?
+
+<small><em>Roman Urdu:<br>
+Jaan Hai Jaan Kya Nazar Aaye<br>
+Kyun A'du Gird O Ghaar Phirte Hain</em></small>
 
 **Difficult words**
 
@@ -120,6 +148,10 @@ On the night of the Hijrah, while the Prophet ﷺ was staying in the Cave of Tha
 What flowers could I behold? Madina's thorns are there;  
 They fill my eyes with love beyond compare.
 
+<small><em>Roman Urdu:<br>
+Phool Kya Dekhun Meri Aankhon Me<br>
+Dasht E Taiba Ke Khaar Phirte Hain</em></small>
+
 **Difficult words**
 
 - Dasht-e-Taiba = The wilderness of Madina
@@ -136,6 +168,10 @@ O flowers, forgive me: I cannot look at you, because the thorns of Madina have t
 Thousands of holy angels serve, each with a share;  
 Thousands circle the blessed tomb, swaying in prayer.
 
+<small><em>Roman Urdu:<br>
+Laakho'n Qudsi Hai Kaam Khidmat Par<br>
+Laakho'n Gird E Mazaar Phirte Hain</em></small>
+
 **Difficult words**
 
 - Kaam-khidmat = Assigned duty; service
@@ -149,6 +185,10 @@ A crowd of angels is always present in the court of the Master of Madina ﷺ. Ea
 
 The angels proclaim His grace and mercy at His door;  
 Light-clad riders guard His city, patrolling evermore.
+
+<small><em>Roman Urdu:<br>
+Wardiyaan Bolte Hain Har Kaarey<br>
+Pehra Dete Sawaar Phirte Hain</em></small>
 
 **Difficult words**
 
@@ -166,6 +206,10 @@ Many angels outside the Prophet's ﷺ court recite declarations of Prophethood a
 Keep us, for we were born within Your home, Your care;  
 Faultless, prized folk roam the markets—while the blemished wander there.
 
+<small><em>Roman Urdu:<br>
+Rakhiye Jaise Hain Khaana Zaad Hain Hum<br>
+Mol Ke Ayb Daar Phirte Hain</em></small>
+
 **Difficult words**
 
 - Khaana-zaad = A servant born in the household
@@ -181,6 +225,10 @@ O Messenger of Allah ﷺ, keep us at Your door, however useless or unworthy we m
 Alas, heedless sleeper, see what passes everywhere:  
 Five set out; four return—the fifth is borne away.
 
+<small><em>Roman Urdu:<br>
+Haaye Ghafil Wo Kya Jaga Hai Jahaan<br>
+Paanch Jaate Hai Chaar Phirte Hain</em></small>
+
 **Meaning**
 
 O foolish one, sleeping heedlessly though death is near—wake up! Do you not look around? Five funeral processions pass through the streets, heading toward the graveyard. As the verse says, five go, but only four return: one has died and is carried away in the funeral, while the four living companions return.
@@ -192,6 +240,10 @@ O foolish one, sleeping heedlessly though death is near—wake up! Do you not lo
 Traveler, hear me: do not take the left-hand way;  
 Robbers in disguise lie in wait to steal your treasure there.
 
+<small><em>Roman Urdu:<br>
+Bayen Raaste Na Ja Musaafir Sun<br>
+Maal He Raah Maar Phirte Hain</em></small>
+
 **Meaning**
 
 O traveller in this short worldly life, if your heart holds the treasure of love for the Messenger ﷺ, do not take the left-hand road. Thieves and robbers disguise themselves there; beware they do not steal the treasure of your love for the Messenger ﷺ.
@@ -200,6 +252,10 @@ O traveller in this short worldly life, if your heart holds the treasure of love
 
 Wake—the forest is deserted, night has come; beware;  
 Wolves are roaming through the dark, hunting prey in their lair.
+
+<small><em>Roman Urdu:<br>
+Jaage Sunsaan Ban Hai Raat Aaye<br>
+Gurg Behr E Shikaar Phirte Hain</em></small>
 
 **Difficult words**
 
@@ -219,6 +275,10 @@ O heedless person, be alert: you are in the desolate forest of the world, where 
 Tyrant lower self, what trick is this you prepare?  
 You wreck great homes; your crafty schemes are laid bare.
 
+<small><em>Roman Urdu:<br>
+Nafs Ye Koo Chaal Hai Zaalim<br>
+Jaise Khaase Bajaar Phirte Hain</em></small>
+
 **Difficult words**
 
 - Khaase = The good; the finest
@@ -234,6 +294,10 @@ O deceitful lower self, this seems to be another of your tricks: you have ruined
 
 Why ask after you, Raza?  
 Thousands of dogs roam Madina's streets.
+
+<small><em>Roman Urdu:<br>
+Koi Kyun Pooche Teri Baat Raza<br>
+Tujhse Kutte Hazaar Phirte Hain</em></small>
 
 **Meaning**
 
@@ -252,6 +316,10 @@ O Ahmad Raza, what are you, and what is your true worth? Thousands of dogs wande
 Our Prophet is the finest, highest of all;  
 Loftiest and most exalted: our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Sab Se Aula O Aala Hamara Nabi<br>
+Sab Se Baala O Waala Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Aula = The best; foremost
@@ -267,6 +335,10 @@ Our Master ﷺ is superior to, higher than, and more exalted than all creation.
 
 The Beloved of his Master, our Prophet;  
 The Bridegroom of both worlds, our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Apne Moula Ka Pyara Hamara Nabi<br>
+Dono Aalam Ka Dulha Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -285,6 +357,10 @@ Our Master ﷺ is especially beloved to his Lord. Think of him as the Bridegroom
 The lamp that lights the final gathering is he;  
 The first Light's manifestation, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Bazm E Aakhir Ka Shama' Farozaan Huwa<br>
+Noor E Awwal Ka Jalwa Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Bazm-e-aakhir = The final gathering
@@ -302,6 +378,10 @@ Our Master ﷺ came last in the gathering of this world. And when the gathering 
 The one worthy to be seated upon Allah's Throne;  
 The mighty Sultan enthroned there, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Jis Ko Shayaan Hai Arsh E Khuda Par Juloos<br>
+Hai Wo Sultan E Waala Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Shayaan = Worthy; befitting
@@ -316,6 +396,10 @@ Since our Master ﷺ holds such an exalted rank, the most fitting place for him 
 
 Before his lamp, every other torch was dimmed;  
 The lamp he brought to the world, our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Bujh Gayi Jiske Aage Sabhi Mash'ale<br>
+Shama' Wo Lekar Aaya Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -332,6 +416,10 @@ The Noble Prophet ﷺ brought the lamp of the true religion, Islam. Before its l
 The water that washed his blessed feet is life's own stream;  
 The very life of the Messiah, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Jin Ke Talwo'n Ka Dhowan Hai Aab E Hayaat<br>
+Hai Wo Jaan E Maseeha Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Dhowan = Water used for washing
@@ -346,6 +434,10 @@ The water that falls from the blessed feet of the Master ﷺ during ablution gra
 
 The Throne and Footstool were adorned like mirrored halls;  
 When he set forth toward the Truth, our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Arsh O Kursi Ko Thi Aaina Bandiyaan<br>
+Suye Haq Jab Sudhara Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -363,6 +455,10 @@ When the Noble Prophet ﷺ became the Bridegroom of the Night of Mi'raj, Allah A
 From all creation to saints, from saints to Messengers;  
 Higher than all the Messengers, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Khalq Se Auliya Auliya Se Rusul<br>
+Aur Rasoolo'n Se Aala Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Khalq = Creation; all created beings
@@ -378,6 +474,10 @@ Of all creation, humankind is the most excellent. Among humankind, the saints ar
 By the salt of whose beauty, Beauty itself swears;  
 The Beloved, heart-charming, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Husn Khata Jis Ke Namak Ki Qasam<br>
+Wo Maleeh E Dil Aara Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Maleeh = So lovely and sweet that one never tires of gazing
@@ -392,6 +492,10 @@ The beauty of Mustafa ﷺ is so sweet and charming that beauty itself swears by 
 
 All mention tastes bland until his name is recalled;  
 With beauty sweet as salt, our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Zikr Sab Pheeke Jab Tak Na Mazkoor Ho<br>
+Namkeen Husn Waala Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -409,6 +513,10 @@ Just as food without salt is bland and tasteless, so too, if Allah is remembered
 Two drops of Kawthar and Salsabil are his;  
 An ocean of mercy, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Jis Ke Do Boond Hai Kausar O Salsabeel<br>
+Hai Wo Rehmat Ka Darya Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Boond = Drop
@@ -424,6 +532,10 @@ All creation will drink from the Pool of Kawthar, yet its water will not diminis
 As all have one God, so all have one Prophet—  
 To these and those, to you and us—our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Jaise Sab Ka Khuda Ek Hai Waise Hi<br>
+Inka Unka Tumhara Hamara Nabi</em></small>
+
 **Meaning**
 
 Just as Allah Almighty alone is God, the Beloved of Allah is the one Messenger for all creation. Allah is without equal in being God, and Mustafa ﷺ is without equal in being the Messenger. He is everyone's God, and this is everyone's Prophet.
@@ -434,6 +546,10 @@ Just as Allah Almighty alone is God, the Beloved of Allah is the one Messenger f
 
 Through ages, Prophets came and took their leave;  
 From the clouds, the moon emerged, our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Qarno Badli Rasoolo'n Ki Hoti Rahi<br>
+Chaand Badli Ka Nikla Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -449,6 +565,10 @@ From Prophet Adam عليه السلام to Prophet Isa عليه السلام, Pr
 Who gives? One need only open one's hands to ask;  
 The true Giver, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Kon Deta Hain Dene Ko Munh Chahiye<br>
+Dene Waala Hai Saccha Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Dene ko = To give; to bestow
@@ -461,6 +581,10 @@ Who besides Huzoor ﷺ grants each petitioner more than that person asks for? He
 
 How many stars have shone and then disappeared;  
 He never set, nor shall he set, our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Kya Khabar Kitne Taare Khile Chup Gaye<br>
+Par Na Doobe Na Dooba Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -478,6 +602,10 @@ Who knows how many Prophets shone like stars in the sky of Prophethood in their 
 Prophets are crowned kings in both worlds;  
 The King above all those kings, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Mulk E Kounain Me Ambiya Taajdar<br>
+Taajdaaro'n Ka Aaqa Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Kawnain = The two worlds
@@ -491,6 +619,10 @@ The noble Prophets are kings of both worlds, and the rank of our Master ﷺ is s
 
 His radiance reaches even the realm beyond all place;  
 The light of every realm, our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+La Makaan Tak Ujala Hai Jiska Wo Hai<br>
+Har Makaan Ka Ujala Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -508,6 +640,10 @@ The light of the moon and sun is limited, but the radiance of the Moon of Taiba 
 The finest of all the finest—who could be deemed so?  
 Better than even that finest, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Saare Accho'n Me Accha Samjhiye Jise<br>
+Hai Us Acche Se Accha Hamara Nabi</em></small>
+
 **Meaning**
 
 Of all the finest and best people in the world, you will find our Master ﷺ finer and better than every one of them.
@@ -517,6 +653,10 @@ Of all the finest and best people in the world, you will find our Master ﷺ fin
 The loftiest among the loftiest—who could be deemed so?  
 Higher than even that lofty one, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Saare Ooncho'n Me Ooncha Samjhiye Jise<br>
+Hai Us Oonche Se Ooncha Hamara Nabi</em></small>
+
 **Meaning**
 
 Whomever you call exalted and high in rank in both worlds, my Master ﷺ is higher and more exalted than that person.
@@ -525,6 +665,10 @@ Whomever you call exalted and high in rank in both worlds, my Master ﷺ is high
 
 O chiefs of the Prophets, if I may address you:  
 “Is your Prophet also ours?”—our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Ambiya Se Karun Arz Kyun Maaliko<br>
+Kya Nabi Hai Tumhara Hamara Nabi</em></small>
 
 **Meaning**
 
@@ -536,6 +680,10 @@ On the Day of Resurrection, when all the noble Prophets are present and we are t
 
 He split the moon in two—that wondrous sign was his;  
 A ray of the Light of Unity, our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Jisne Tukde Kiye Qamar Ke Wo Hai<br>
+Noor E Wahdat Ka Tukda Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -550,6 +698,10 @@ Only our Master ﷺ is the one who split the moon in two. And yes, our Prophet �
 
 All bright things shone brightly in their own time;  
 In darkened mirrors shone our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Sab Chamak Waale Ujlo'n Me Chamka Kiye<br>
+Andhe Sheesho'n Me Chamka Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -567,6 +719,10 @@ The noble Prophets appeared among learned and righteous people. But our Prophet 
 He gave dead hearts life that lasts forever;  
 The very life of the Messiah, our Prophet ﷺ.
 
+<small><em>Roman Urdu:<br>
+Jisne Murda Dilo'n Ko Di Umr E Abad<br>
+Hai Wo Jaan E Maseeha Hamara Nabi</em></small>
+
 **Difficult words**
 
 - Umr-e-abad = Everlasting life
@@ -581,6 +737,10 @@ Our Master ﷺ sang such a song of Divine Unity that dead hearts received everla
 
 Give glad tidings, Raza, to every grief-struck heart;  
 The refuge of the helpless, our Prophet ﷺ.
+
+<small><em>Roman Urdu:<br>
+Ghamzado'n Ko Raza Muzdah Dijiye Ke Hain<br>
+Bekaso'n Ka Sahara Hamara Nabi</em></small>
 
 **Difficult words**
 
@@ -603,6 +763,10 @@ O Raza, give glad tidings to sorrowful hearts, those distressed over their bad d
 We hear that on Resurrection Day he alone has access;  
 If he can reach, then our cause is already won.
 
+<small><em>Roman Urdu:<br>
+Sunte Hain Ki Mehshar Me Sirf Unki Rasaai Hain<br>
+Gar Unki Rasaai Hai Lo Jab To Ban Aayi Hain</em></small>
+
 **Difficult words**
 
 - Rasaai = Access; reaching
@@ -617,6 +781,10 @@ O sinner, we have learned that on the plain of Resurrection only Huzoor ﷺ has 
 
 Mercy's raised my hope, and now I will not yield;  
 What grace is yours, O sinner—how fortune has turned!
+
+<small><em>Roman Urdu:<br>
+Machla Hai Ke Rehmat Ne Ummed Bandhaayi<br>
+Hain Kya Baat Teri Mujrim Kya Baat Ban Aayi Hain</em></small>
 
 **Difficult words**
 
@@ -634,6 +802,10 @@ O sinner, you have become stubborn because His mercy has given you hope that He 
 All called us out from the ranks on Resurrection's plain;  
 O Master of the helpless, now we appeal to You.
 
+<small><em>Roman Urdu:<br>
+Sab Ne Saf E Mehshar Me Lalkaar Diya Humko<br>
+Aye Bekaso'n Ke Aaqa Ab Teri Duhaayi Hain</em></small>
+
 **Difficult words**
 
 - Lalkaar = To rebuke; call out
@@ -647,6 +819,10 @@ All the noble Prophets rebuked us and sent us from their ranks on the plain of R
 
 All things are his—but ask my heart what it holds;  
 These broken hearts are his own special treasure.
+
+<small><em>Roman Urdu:<br>
+Yoon To Sab Unhi Ka Hai Par Dil Ki Agar Poocho<br>
+Ye Toote Huwe Dil Hi Khaas Unki Kamaayi Hain</em></small>
 
 **Difficult words**
 
@@ -662,6 +838,10 @@ Everything belongs to the Master ﷺ, for every blessing has come through him. B
 
 Beloved, the visitors left long ago; daylight is fading;  
 Rise, go alone—why delay your journey?
+
+<small><em>Roman Urdu:<br>
+Zaair Bhi Gaye Kab Ke Din Dhalne Pe Hain Pyaare<br>
+Uth Mere Akele Chal Kya Der Lagaayi Hain</em></small>
 
 **Difficult words**
 
@@ -679,6 +859,10 @@ O Ahmad Raza, those who came to visit Madina have already departed, yet you are 
 In the marketplace of deeds, my trade brought no return;  
 O Master, Your generosity has room for flaws like mine.
 
+<small><em>Roman Urdu:<br>
+Bazaar E Amal Me To Sauda Na Bana Apna<br>
+Sarkar Karam Tujh Me A'ibi Ki Samaayi Hain</em></small>
+
 **Difficult words**
 
 - Sauda = Trade; reckoning
@@ -693,6 +877,10 @@ O our beloved Master ﷺ, in terms of deeds I am useless: I have no good deed an
 
 Glad tidings to those who fall—our Master has bowed in prayer;  
 Weeping, he has begun the prelude to intercession.
+
+<small><em>Roman Urdu:<br>
+Girte Huwo'n Ko Muzdah Sajda Me Gire Maula<br>
+Ro Ro Ke Shafa'at Ki Tamheed Uthaayi Hain</em></small>
 
 **Difficult words**
 
@@ -710,6 +898,9 @@ O sinners, congratulations! The Master ﷺ has placed his radiant head in prostr
 O heart, why smoulder slowly? If you must burn, blaze up;  
 The tyrant's smoke is choking—what a fire you have kindled!
 
+<small><em>Roman Urdu:<br>
+Aye Dil Ye Sulagna Kya Jalna Hai Jal Bhi Uth Dam Ghutne Laga Zaalim Kya Dhooni Ramaayi Hain</em></small>
+
 **Difficult words**
 
 - Sulagna = To keep burning inwardly
@@ -723,6 +914,9 @@ O heart, I do not like your habit of smouldering inwardly. If you must burn, the
 
 Friends, do not shame the sinner; cover him with his shroud;  
 What good is looking at his face? Let it stay veiled.
+
+<small><em>Roman Urdu:<br>
+Mujrim Ko Na Sharmao Ahbaab Kafan Dhak Do Munh Dekh Ke Kya Hoga Parde Me Bhalaayi Hain</em></small>
 
 **Difficult words**
 
@@ -740,6 +934,9 @@ O friends, why do you keep uncovering my face after I have died again and again?
 Only You can set our affairs right;  
 I squandered all I earned in games and passing amusements.
 
+<small><em>Roman Urdu:<br>
+Ab Aap Hi Sambhaale To Kaam Apne Sambhaal Jaaye Hum Ne To Kamaayi Sab Khelo'n Me Gawaayi Hain</em></small>
+
 **Difficult words**
 
 - Kamaayi = Earnings; effort
@@ -753,6 +950,9 @@ O beloved Master ﷺ, only if You show us kindness can our matter be settled. Ot
 
 O Love, I owe you thanks: your burning came at a small price;  
 The fire that you lit has put out another fire.
+
+<small><em>Roman Urdu:<br>
+Aye Ishq Tere Sadqe Jalne Se Chute Saste Jo Aag Bujha Degi Wo Aag Lagaayi Hain</em></small>
 
 **Difficult words**
 
@@ -768,6 +968,10 @@ O love of Mustafa ﷺ, I would sacrifice myself for you. You kindled within our 
 
 O heart, indulge your greed and do your worst;  
 You are not the only stranger—the whole world is alien.
+
+<small><em>Roman Urdu:<br>
+Hirs O Hawas Bad Se Dil Tu Bhi Sitam Karle<br>
+Tu Hi Nahi Begana Duniya Hi Paraayi Hain</em></small>
 
 **Difficult words**
 
@@ -785,6 +989,9 @@ O heart, do as much harm as you can with your evil greed, because the whole worl
 We are hearts aflame—whose hand cast these sparks of strife?  
 Why should one breath not turn them to ash—what a fire!
 
+<small><em>Roman Urdu:<br>
+Hum Dil Jale Hain Kis Ke Hat Fitnoo Ke Parkale Kyun Phoonk Doon Ik Uff Se Kya Aag Lagaayi Hain</em></small>
+
 **Difficult words**
 
 - Hat = Move away; step back
@@ -799,6 +1006,9 @@ O opponent, yes, we are lovers with burning hearts—but you know whose love has
 
 Taiba may not be superior; Makkah may be greater, O ascetic;  
 We are servants of love—why boast over us?
+
+<small><em>Roman Urdu:<br>
+Taiba Na Sahi Afzal Makkah Hi Bada Zaahid Hum Ishq Ke Bande Hain Kyun Baat Badaayi Hain</em></small>
 
 **Difficult words**
 
@@ -815,6 +1025,10 @@ O worshipper, why argue with us over whether Makkah is greater or Madina? Very w
 
 There is no doubt in the opening verse—by Allah, Raza, by Allah;  
 Only he has access, only he has access.
+
+<small><em>Roman Urdu:<br>
+Matla' Me Ye Shak Tha Wallah Raza Wallah<br>
+Sirf Unki Rasaai Hain Sirf Unki Rasaai Hain</em></small>
 
 **Difficult words**
 

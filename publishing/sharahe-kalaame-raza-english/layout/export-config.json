@@ -1,0 +1,33 @@
+{
+  "author": "Al Hafiz Al Qari Ghulam Hasan Qadri",
+  "theme": "warm-amber.css",
+  "formats": ["html", "digital-pdf", "epub", "docx", "json"],
+  "pdf": {
+    "format": "A5",
+    "margin": {
+      "top": "17mm",
+      "right": "15mm",
+      "bottom": "18mm",
+      "left": "15mm"
+    },
+    "tagged": true,
+    "outline": true
+  },
+  "manuscriptTitles": [
+    "Sharahe Kalaame Raza"
+  ],
+  "editions": [
+    {
+      "id": "english",
+      "slug": "sharahe-kalaame-raza-english",
+      "manuscript": "manuscript",
+      "outputStem": "sharahe-kalaame-raza-english",
+      "title": "Sharahe Kalaame Raza",
+      "subtitle": "Standard English Translation of the Explanatory Text",
+      "language": "en",
+      "jsonLanguage": "English",
+      "contentsHeading": "Contents",
+      "documentTitle": "Sharahe Kalaame Raza — Standard English Translation"
+    }
+  ]
+}

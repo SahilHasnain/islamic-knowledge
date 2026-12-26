@@ -12,6 +12,10 @@
 Why roam lane to lane, taking every blow, laid waste—why?  
 If God grants the heart its reason, why leave Your lane—why?
 
+<small><em>Roman Urdu:<br>
+Phir Ke Gali Gali Tabha Thokarien Sab Ki Khaaye<br>
+Kyun Dil Ko Jo Aql De Khuda Teri Gali Se Jaaye Kyun</em></small>
+
 **Difficult words**
 
 - Tabah = Ruined; laid waste
@@ -25,6 +29,9 @@ Why should we wander from lane to lane, disgraced by worldly attachments? If All
 
 Why let the caravan's departure cry rouse us from our swoon?  
 We sleep beneath His shade; why should anyone wake us—why?
+
+<small><em>Roman Urdu:<br>
+Rukhsat E Qafila Ka Shor Ghash Se Humien Uthaaye Kyun Sote Hain Unke Saaye Me Koi Humein Jagaaye Kyun</em></small>
 
 **Difficult words**
 
@@ -44,6 +51,9 @@ Why should the noise of the caravan departing from Madina disturb our peaceful s
 The Beloved never found the poor a burden, though poor;  
 Why grieve our lot and lose our peace now—why?
 
+<small><em>Roman Urdu:<br>
+Baar Na The Habeeb Ko Paalte Hi Ghareeb Ko Royien Jo Ab Naseeb Ko Chain Kaho Ganwaaye Kyun</em></small>
+
 **Difficult words**
 
 - Baar = Burden
@@ -61,10 +71,17 @@ Our Master ﷺ is gracious to the poor and cares for His servants. If, by our fa
 By the memory of Huzoor ﷺ, how cruel is heedless ease!  
 We are well within grief's captivity; why would we seek release—why?
 
+<small><em>Roman Urdu:<br>
+Yaad E Huzoor Ki Qasam Ghaflat E A'ish Hai Sitam Khoob Hai Qaid E Gham Me Hum Koi Humien Churraaye Kyun</em></small>
+
 ### Kalam — project translation
 
 Why should anyone free us from this prison we call love?  
 Let no one wake us from our grief; why should they—why?
+
+<small><em>Roman Urdu:<br>
+Khoob Hai Qaid E Gham Me Hum<br>
+Koi Humien Churraaye Kyun</em></small>
 
 **Difficult words**
 
@@ -85,6 +102,9 @@ O our beloved Master ﷺ, by the memory of how You wept for Your Ummah and praye
 Seeing the Generous One, even beggars spread out wide;  
 Their encampment fills the plain; why leave before Resurrection—why?
 
+<small><em>Roman Urdu:<br>
+Dekh Ke Hazrath E Ghani Phail Pade Faqeer Bhi Chaayi Hai Ab To Chaaoni Hashr Hi Aa Na Jaaye Kyun</em></small>
+
 **Difficult words**
 
 - Hazrat = A venerable person
@@ -102,6 +122,9 @@ Seeing the generosity and kindness of Huzoor ﷺ, the beggars gathered at His sa
 May Allah increase each day my life: Mustafa's love;  
 Whoever savours its pain, why should they crave a cure—why?
 
+<small><em>Roman Urdu:<br>
+Jaan Hai Ishq E Mustafa Roz Fazoo Kare Khuda Jisko Ho Dard Ka Maza Naaz E Dawa Uthaaye Kyun</em></small>
+
 **Difficult words**
 
 - Fazoo = Increase; abundance
@@ -116,6 +139,9 @@ The love of the Master of both worlds ﷺ is our very life; may Allah Almighty b
 
 Our hearts are wounded, my Beloved; laughter does not suit us;  
 Why stir the spring's flowers and make us weep blood—why?
+
+<small><em>Roman Urdu:<br>
+Hum To Hain Aap Dil Figaar Gham Me Hansi Hi Na Gawaar Ched Ke Gul Ko Nau Bahaar Khoon Humein Rulaaye Kyun</em></small>
 
 **Difficult words**
 
@@ -133,6 +159,9 @@ O springtime, our hearts are already wounded by separation from the Beloved ﷺ.
 
 Must we go on yearning, or be freed by that very snare?  
 Why beg another's kindness, waiting for their pity—why?
+
+<small><em>Roman Urdu:<br>
+Yaa To Yunhi Tadap Ke Jaayien Ya Wahi Daam Se Churaayien Minnat E Ghair Kyun Uthayien Koi Taras Jataaye Kyun</em></small>
 
 **Difficult words**
 
@@ -152,6 +181,9 @@ The captivity in which we are caught—the separation from the Messenger ﷺ—w
 The moon bears the mark of His majesty upon its heart;  
 Why erase the scar that love has placed upon its wound—why?
 
+<small><em>Roman Urdu:<br>
+Unke Jalal Ka Asar Dil Se Lagaye Hain Qamar Jo Ke Ho Laut Zakhm Par Daagh E Jigar Mitaaye Kyun</em></small>
+
 **Difficult words**
 
 - Jalal = Grandeur; majesty
@@ -167,6 +199,9 @@ The dark mark on the moon is a sign of my Master's ﷺ awe and majesty. Yet the 
 
 Nightingale, may you rejoice in the rose; the thorn of Madina is mine;  
 Why envy your flower, when my thorn is my prize—why?
+
+<small><em>Roman Urdu:<br>
+Khush Rahe Gul Pe Andaleeb Khaare Haram Mujhe Naseeb Meri Balaa Bhi Zikr Per Phool Ke Khaar Khaaye Kyun</em></small>
 
 **Difficult words**
 
@@ -186,6 +221,9 @@ O nightingale, the flower is yours; rejoice in it. I neither envy you nor feel j
 If grief's dust were washed away and my heart's bud could bloom,  
 Why would lightning burn my eyes, or laughter follow my tears—why?
 
+<small><em>Roman Urdu:<br>
+Gard E Malaal Agar Dhule Dil Ki Kali Agar Khile Barq Se Aankh Kyun Jale Rone Pe Muskuraaye Kyun</em></small>
+
 **Difficult words**
 
 - Gard-e-malaal = The dust of sorrow
@@ -204,6 +242,9 @@ May the dust of sorrow be washed away by the water of love for the Messenger ﷺ
 Who told the traveller to sleep so soundly, fate in hand?  
 If dawn's alarm was feared, why not let evening bring death—why?
 
+<small><em>Roman Urdu:<br>
+Jaan E Safar Naseeb Ko Kis Ne Kaha Maze Se So Khatka Agar Sehar Ka Ho Shaam Se Mout Aaye Kyun</em></small>
+
 **Difficult words**
 
 - Naseeb = Fate; destiny
@@ -220,6 +261,9 @@ Having prepared to travel to Madina, what sense is there in going to sleep so pe
 
 Do not turn me back now, O generous one—this dog's ways have changed;  
 My noble Master first fed me a moist morsel; why leave me dry now—why?
+
+<small><em>Roman Urdu:<br>
+Ab To Na Rok Aye Ghani Aa'dat E Sag Bigad Gayi Mere Kareem Pehle Hi Luqma E Tar Khilaaye Kyun</em></small>
 
 **Difficult words**
 
@@ -238,6 +282,9 @@ O my generous Master ﷺ, seeing the vastness of Your mercy and the heights of Y
 What lack is there in the Prophet's path? We can spread a carpet of our eyes;  
 Why lay a dusty, soiled shadow-cloak beneath His feet—why?
 
+<small><em>Roman Urdu:<br>
+Raah E Nabi Me Kya Kami Farsh Biyaadh E Deedah Ki Chadar E Zil Mulgaji Zere Qadam Bhichaaye Kyun</em></small>
+
 **Difficult words**
 
 - Farsh = A carpet; a floor covering
@@ -255,6 +302,9 @@ The author offers a rational explanation for the teaching that the Noble Messeng
 May Allah grant us no patience away from the threshold of Huzoor ﷺ;  
 Our heads have gone there already; why should the heart find peace—why?
 
+<small><em>Roman Urdu:<br>
+Sang E Dar E Huzoor Se Hum Ko Khuda Na Sabr De Jaana Hai Sar Ko Jaa Chuke Dil Ko Qaraar Aaye Kyun</em></small>
+
 **Difficult words**
 
 - Sang-e-dar = The stone of a threshold
@@ -270,6 +320,9 @@ O Allah, grant my prayer: let me spend my life restless at the threshold of Your
 
 Raza, it would be sheer cruelty if, ashamed of our sins, we wept,  
 Why should someone play a joyful tune instead of grief's melody—why?
+
+<small><em>Roman Urdu:<br>
+Hai To Raza Nira Sitam Jurm Pe Gar Lajaayein Hum Koi Bajaaye Soz E Gham Saaz E Tarab Bajaaye Kyun</em></small>
 
 **Difficult words**
 
@@ -298,6 +351,10 @@ O Raza, what a terrible injustice it would be if we wept, ashamed of our sins, a
 His fragrance made the buds within our hearts unfold;  
 Wherever He walked, the lanes bloomed along the way.
 
+<small><em>Roman Urdu:<br>
+Unki Mehak Ne Dil Ke Ghunche Khila Diya Hain<br>
+Jis Raah Chal Gaye Hain Kooche Basa Diye Hain</em></small>
+
 **Difficult words**
 
 - Mehak = Gentle fragrance
@@ -317,6 +374,10 @@ What a great rank my Master ﷺ possesses! Wherever He passed, the fragrance of 
 When mercy surged within His eyes, its waves swept wide;  
 The burning were quenched; grief turned to joy that day.
 
+<small><em>Roman Urdu:<br>
+Jab Aagayi Hai Josh E Rehmat Pe Unki Aankhien<br>
+Jalte Bujha Diye Hain Rote Hansa Diya Hain</em></small>
+
 **Difficult words**
 
 - Josh = Surging force; intensity
@@ -333,6 +394,10 @@ Such is the reach of my Master's ﷺ mercy: when its ocean surges—that is, whe
 What is one heart's ache beside the pains He healed?  
 You brought the walking dead to life today.
 
+<small><em>Roman Urdu:<br>
+Ik Dil Hamara Kya Hain Aazaar Uska Kitna<br>
+Tum Ne To Chalte Phirte Murde Jila Diye Hain</em></small>
+
 **Difficult words**
 
 - Aazaar = Pain; affliction
@@ -346,6 +411,10 @@ O my Master ﷺ, healing the illness and pain in our hearts is a small matter fo
 
 Who could fail to offer themselves to Him, whatever grief they bear?  
 At the memory of Him, every sorrow fades away.
+
+<small><em>Roman Urdu:<br>
+Unke Nisaar Koi Kaise Hi Ranj Me Ho<br>
+Jab Yaad Aagaye Sab Gham Bhula Diye Hain</em></small>
 
 **Difficult words**
 
@@ -362,6 +431,10 @@ My Master ﷺ, why should we not be devoted to Your remembrance? Whatever troubl
 Even beggars like us need wander at no other door;  
 We have found the Generous One, and there we stay.
 
+<small><em>Roman Urdu:<br>
+Hum Se Faqeer Bhi Ab Pheri Ko Ut the Hongey<br>
+Ab To Ghani Pe Dar Par Bistar Jama Diye Hain</em></small>
+
 **Difficult words**
 
 - Pheri = To go around seeking alms
@@ -376,6 +449,10 @@ We beggars, however lowly, need not make rounds at anyone else's door for alms. 
 
 When, on the Night Journey, He passed the angelic hosts,  
 They stood to greet Him; banners bowed along the way.
+
+<small><em>Roman Urdu:<br>
+Asra Me Guzre Jis Dam Berey Pe Qudsiyon Ke<br>
+Hone Lagi Salami Parcham Jhuka Diye Hain</em></small>
 
 **Difficult words**
 
@@ -395,6 +472,10 @@ On the blessed Night of Asra and Mi'raj, when the Bridegroom of that night ﷺ r
 Let me come—or cast me down; my course is set for You;  
 I cut the anchor-rope; my vessel sails Your way.
 
+<small><em>Roman Urdu:<br>
+Aane Do Ya Duboo Do Ab To Tumhari Jaanib<br>
+Kashti Tumhi Pe Chori Langar Utha Diye Hain</em></small>
+
 **Difficult words**
 
 - Duboo = Sink; drown
@@ -411,6 +492,10 @@ O my Master ﷺ, I have boarded the ship bound for Madina and it has set sail; t
 
 Tell the Bridegroom: “Beloved, slow Your mount awhile”;  
 Your wedding train is caught where thorns bar the way.
+
+<small><em>Roman Urdu:<br>
+Dulha Se Itna Keh Do Pyaare Suwaari Roko<br>
+Mushkil Me Hai Baraati Pur Khaar Baadiye Hain</em></small>
 
 **Difficult words**
 
@@ -430,6 +515,10 @@ O angels, convey my request to the Bridegroom of the Night Journey ﷺ: “O Mes
 O Allah, is Hell not cooled for them even now?  
 Mustafa ﷺ wept rivers for them day after day.
 
+<small><em>Roman Urdu:<br>
+Allah Kya Jahannum Ab Bhi Na Sard Hoga<br>
+Ro Ro Ke Mustafa Ne Darya Baha Diye Hain</em></small>
+
 **Meaning**
 
 O Allah, has Your Hell still not been cooled for the Ummah of Your Beloved? You know that Your Beloved wept before You and made countless prayers for the forgiveness of his Ummah, until it was as if rivers of tears were flowing.
@@ -438,6 +527,10 @@ O Allah, has Your Hell still not been cooled for the Ummah of Your Beloved? You 
 
 If someone asked my Generous Master for a single drop,  
 He gave pearls beyond all price that day.
+
+<small><em>Roman Urdu:<br>
+Mere Kareem Se Agar Qatra Kisi Ne Maanga<br>
+Darya Baha Diye Hain Durbe Baha Diye Hain</em></small>
 
 **Difficult words**
 
@@ -454,6 +547,10 @@ My generous Master ﷺ is such that if someone asks Him for a drop, the one aski
 
 Raza, the sovereignty of the realm of verse is yours;  
 Wherever you arrived, your fame spread far away.
+
+<small><em>Roman Urdu:<br>
+Mulk E Sukhan Ki Shaahi Tum Ko Raza Musallam<br>
+Jis Simt Aagaye Ho Sikke Bitha Diye Hain</em></small>
 
 **Difficult words**
 
@@ -481,6 +578,10 @@ As an acknowledgement of his gift, Ahmad Raza is told: “You are a king in the 
 Carry us across the Bridge, so not even the pathway knows;  
 Spread Gabriel's wings beneath our feet, that even they may not know.
 
+<small><em>Roman Urdu:<br>
+Pul Se Utaro Rah Guzar Ko Khabar Na Ho<br>
+Jibreel Par Bichaaye To Par Ko Khabar Na Ho</em></small>
+
 **Difficult words**
 
 - Utaro = Carry across; help down
@@ -494,6 +595,10 @@ O my beloved Master ﷺ, grant this favour to Your Ummah: when Your followers cr
 
 Draw from my heart the thorn of worldly care, so gently,  
 That neither heart nor liver feels it leave, nor may they know.
+
+<small><em>Roman Urdu:<br>
+Kaanta Mere Jigar Se Gham E Rozgaar Ka<br>
+Yun Kheench Lijiye Ke Jigar Ko Khabar Na Ho</em></small>
 
 **Difficult words**
 
@@ -510,6 +615,9 @@ O my beloved Prophet ﷺ, remove from my heart the thorn of worldly sorrows and 
 
 When a follower cries for help, broken by distress,  
 How could the Best of Creation hear and not know?
+
+<small><em>Roman Urdu:<br>
+Faryad Ummati Jo Kare Haal E Zaar Me Mumkin Nahi Ke Khair E Bashar Ko Khabar Na Ho</em></small>
 
 **Difficult words**
 
@@ -528,6 +636,9 @@ How could it be that a follower of Yours, caught in hardship, calls upon You wit
 Buraq spoke to its own swift pace: “Go gently, go with care;”  
 Travel so softly that even the dust of the road may not know.
 
+<small><em>Roman Urdu:<br>
+Kehti Thi Ye Buraq Se Uski Sabak Ravi Yun Jayiye Ke Gard E Safar Ko Khabar Na Ho</em></small>
+
 **Difficult words**
 
 - Buraq = The mount of the Prophet ﷺ on the Night of Mi'raj
@@ -542,6 +653,10 @@ On the Night of Mi'raj, when our Master ﷺ appeared upon Buraq, Buraq's swift p
 
 “These two,” He says, “are leaders of both worlds;”  
 O Murtaza, let Abu Bakr and Umar not know.
+
+<small><em>Roman Urdu:<br>
+Farmate Hain Ye Dono Hain Sardare E Do Jahaan<br>
+Aye Murtaza! Ateeq O Umar Ko Khabar Na Ho</em></small>
 
 **Difficult words**
 
@@ -559,6 +674,10 @@ The meaning of a blessed Hadith is being conveyed: “O Ali, Abu Bakr and Umar a
 O Allah, make us so absorbed in love for them,  
 That we search for our own selves, yet may not know.
 
+<small><em>Roman Urdu:<br>
+Aisa Ghuma De Unki Wila Me Khuda Humien<br>
+Dhoonda Kare Par Apni Khabar Ko Khabar Na Ho</em></small>
+
 **Difficult words**
 
 - Wila = Love; devotion
@@ -571,6 +690,9 @@ We pray to Allah Almighty to make us so completely absorbed in love for the Prop
 
 O heart, today slip past those who would bar the Sacred Lane;  
 Rise so quietly that neither side nor breast may know.
+
+<small><em>Roman Urdu:<br>
+Aa Dil Haram Ko Rokne Waalo'n Se Chup Ke Aaj Yoon Uth Chalien Ke Pehlu O Bar Ko Khabar Na Ho</em></small>
 
 **Difficult words**
 
@@ -588,6 +710,9 @@ Today, we will outwit those who try to prevent us from visiting the Prophet's �
 This is a bird of the Sanctuary—let no bond arise;  
 Look so that even the pupil of your eye may not know.
 
+<small><em>Roman Urdu:<br>
+Tair E Haram Hai Ye Kahin Rishta Bapaa Na Hon Yoon Dekhiye Ke Taar E Nazar Ko Khabar Na Ho</em></small>
+
 **Difficult words**
 
 - Tair-e-Haram = A bird of the Sanctuary
@@ -602,6 +727,10 @@ Lest we form a friendship with the birds of the Prophet's ﷺ Sanctuary, let us 
 
 O thorn of Taiba, do not let my hem grow wet with tears;  
 Enter my heart, where Madina dwells, so my tearful eye may not know.
+
+<small><em>Roman Urdu:<br>
+Aye Khaar E Taiba Dekh Ke Daaman Na Bheeg Jaaye<br>
+Yun Dil Me Aa Ke Deedah E Tar Ko Khabar Na Ho</em></small>
 
 **Difficult words**
 
@@ -619,6 +748,10 @@ O thorn of Madina, take care that my eyes do not fall upon you and that no tear 
 O longing heart, if bowing to them is not permitted,  
 Then bow in such a way that even your head may not know.
 
+<small><em>Roman Urdu:<br>
+Aye Shauq E Dil Ye Sajda Gar Unko Rawaa Nahi<br>
+Accha Wo Sajda Kijiye Ke Sar Ko Khabar Na Ho</em></small>
+
 **Difficult words**
 
 - Shauq = Longing; yearning
@@ -634,6 +767,10 @@ In Islamic law, prostrating to anyone as an act of reverence is not permissible.
 
 Raza, none in all the world can stand as our support besides Him;  
 Let the son pass before his father, and the father may not know.
+
+<small><em>Roman Urdu:<br>
+Unke Siwa Raza Koi Hami Nahi Jahaan<br>
+Guzra Kare Pisar Pe Pidar Ko Khabar Na Ho Pisar = Beta Pidar = Baap</em></small>
 
 **Difficult words**
 

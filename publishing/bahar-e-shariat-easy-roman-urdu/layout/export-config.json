@@ -1,0 +1,35 @@
+{
+  "title_arabic": "بہارِ شریعت",
+  "author": "Sadr-ush-Shariah",
+  "theme": "warm-amber.css",
+  "formats": ["html", "digital-pdf", "epub", "docx", "json"],
+  "pdf": {
+    "format": "A5",
+    "margin": {
+      "top": "17mm",
+      "right": "15mm",
+      "bottom": "18mm",
+      "left": "15mm"
+    },
+    "tagged": true,
+    "outline": true
+  },
+  "manuscriptTitles": [
+    "Bahar-e-Shariat",
+    "Bahar-e-Shariat — Part 1"
+  ],
+  "editions": [
+    {
+      "id": "easy-roman-urdu",
+      "slug": "bahar-e-shariat-easy-roman-urdu-part-1",
+      "manuscript": "manuscript",
+      "outputStem": "bahar-e-shariat-easy-roman-urdu-part-1",
+      "title": "Bahar-e-Shariat — Part 1",
+      "subtitle": "Easy Roman Urdu — Jild 1, Section 1",
+      "language": "ur-Latn",
+      "jsonLanguage": "Roman Urdu",
+      "contentsHeading": "Fihrist",
+      "documentTitle": "Bahar-e-Shariat — Part 1"
+    }
+  ]
+}

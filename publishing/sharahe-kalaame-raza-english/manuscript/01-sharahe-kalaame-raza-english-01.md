@@ -11,6 +11,10 @@
 From Allah's Court, Glad-tidings Of Intercession, He Will Be Announcing  
 While For Us He Will Be Weeping, Through Him We Will Be Smiling
 
+<small><em>Roman Urdu:<br>
+Peshe Haq Muzda Shafa'at Ka Sunate Jayengey<br>
+Aap Rote Jayengey Hum Ko Hansaate Jayengey</em></small>
+
 **Difficult words**
 
 - Peshe Haq = In the presence of Allah
@@ -28,6 +32,10 @@ On the Day of Resurrection, our Master ﷺ will announce the life-giving glad ti
 Oh! Thinking Of This Scenario, My Heart Should Be Erupting  
 For Thirsty Ones Like Us, From His Sacred Eyes, Rivers Will Be Flowing
 
+<small><em>Roman Urdu:<br>
+Dil Nikal Jaane Ki Ja Hai Aah Kin Aankho'n Se<br>
+Woh Hum Se Pyaaso'n Ke Liye Darya Bahate Jayengey</em></small>
+
 **Difficult words**
 
 - Ja = Place
@@ -42,6 +50,10 @@ Why would our hearts not burst (when we imagine this scene): our Master ﷺ will
 
 Those Who Are Fading Due To The Heat, On The Day Of Reckoning  
 The Soul Of The Messiah, Through His Mantle's Cool Breeze, Is Reviving
+
+<small><em>Roman Urdu:<br>
+Kusthgaane Garmi E Mehshar Ko Wo Jaan E Maseeh<br>
+Aaj Daaman Ki Hawaa De Kar Jilaate Jayengey</em></small>
 
 **Difficult words**
 
@@ -60,6 +72,10 @@ Allah! Allah! In the scorching heat of the Day of Resurrection, when bodies have
 Today, Through His Sweet Breeze, The Buds Of Salvation Will Be Blossoming  
 We Will Enter Weeping Tears Of Blood And We Will Depart Happily Smiling
 
+<small><em>Roman Urdu:<br>
+Gul Khile Ga Aaj Ye Un Ki Naseem E Faiz Se<br>
+Khoon Rote Aayengey Hum Muskurate Jayengey</em></small>
+
 **Difficult words**
 
 - Naseem e Faiz = The fragrant breeze of blessing
@@ -76,6 +92,10 @@ When the cool, fragrant breeze of the Beloved Master's ﷺ blessings and generos
 Come On O Grief-stricken Ones! Today Is That Special Day, I Am Hearing  
 It Was Foretold, Manifesting Brightly, To Bless Us All, He Will Be Appearing
 
+<small><em>Roman Urdu:<br>
+Haan Chalo Hasrat Zado'n Sunte Hain Wo Din Aaj<br>
+Hai Thi Khabar Jiski Ke Wo Jalwa Dikhate Jayengey</em></small>
+
 **Difficult words**
 
 - Hasrat zada = Grief-stricken and deprived
@@ -89,6 +109,10 @@ O grief-stricken ones! O helpless ones! We had read, and you had heard, about th
 
 Today Is 'The Eid Of The Lovers' If Almighty Allah Is So Willing  
 Like Joint Eyebrows, His Nearness To Us, He Will Be Displaying
+
+<small><em>Roman Urdu:<br>
+Aaj Eid E Aashiqaan Hain Gar Khuda Chahe Ke<br>
+Woh Abru E Paywasta Ka Aalam Dikhate Jayengey</em></small>
 
 **Difficult words**
 
@@ -106,6 +130,10 @@ Yes, yes! Today is the true Eid of the lovers of the Messenger ﷺ. In the world
 O Mendicants! Have You Realised, That Today Is That Day Of His Blessing  
 When The Bounties Of Paradise, Upon Us He Will Be Generously Showering
 
+<small><em>Roman Urdu:<br>
+Kuch Khabar Bhi Hai Faqeero'n Aaj Wo Din Hai<br>
+Ke Woh Ne'mat E Khuld Apne Sadqe Me Lutate Jayengey</em></small>
+
 **Difficult words**
 
 - Ne'mat e Khuld = The blessings of Paradise
@@ -118,6 +146,10 @@ In this world, the Master ﷺ continued to give glad tidings of Paradise. But to
 
 O Those Lying In The Dust In Distress! Very Soon He Will Be Coming  
 He Will Himself Fall Into Prostration, While You, He Will Be Elevating
+
+<small><em>Roman Urdu:<br>
+Khaak Uftaado'n Bas Unke Aane Hi Ke Dair Hai<br>
+Khud Woh Gir Ka Sajda Me Tum Ko Utha Te Jayengey</em></small>
 
 **Difficult words**
 
@@ -134,6 +166,10 @@ O people lying in the dust! The time has come to raise you from the dust and tak
 Such Vastness Allah Has Given, In The Depth Of The Beloved's Blessing  
 While Our Sins Will Be Opening, Each One Of Them He Will Be Concealing
 
+<small><em>Roman Urdu:<br>
+Wusa'tien Dee Hain Khuda Ne Daaman E Mehboob<br>
+Ko Jurm Khulte Jayengey Aur Woh Chupate Jayengey</em></small>
+
 **Difficult words**
 
 - Wusa'tien = Vastness; room and capacity
@@ -146,6 +182,10 @@ Allah has made the mantle of generosity of the Master of Madina ﷺ so vast that
 
 Look, There He Comes, Walking Towards Us Sinners, Beautifully Smiling  
 As He Burns The Harvests Of Our Sins, With Bolts Of His Powerful Lightning
+
+<small><em>Roman Urdu:<br>
+Lo Woh Aaye Muskurate Hum Aseero'n Ki Taraf<br>
+Khirman E I'siyaan Pe Ab Bijli Giraate Jayengey</em></small>
 
 **Difficult words**
 
@@ -165,6 +205,10 @@ O people of Resurrection, all of you stand up! Look, the Master ﷺ has arrived,
 Wake Up O Grief-stricken Ones! Look, For You He Has Come Weeping  
 From The Tablet Of Your Heart, The Signs Of Your Grief He Will Be Erasing
 
+<small><em>Roman Urdu:<br>
+Aankh Kholo Ghamzado'n Dekho Wo Giryaa'n Aaye Hai<br>
+Loh Dil Se Naqsh E Gham Ke Ab Mitate Jayengey</em></small>
+
 **Difficult words**
 
 - Aankh kholo = Come to your senses
@@ -183,6 +227,10 @@ O sinners, come to your senses! Look—our Master ﷺ is weeping in the court of
 Showering His Abundant Mercy, He Has Come Towards Souls Which Are Burning  
 With The Heavenly Water Kawthar, The Flaming Hearts He Will Be Extinguishing
 
+<small><em>Roman Urdu:<br>
+Sokhta Jaano'n Pe Wo Pur Josh E Rehmat Aaye<br>
+Hain Aab E Kausar Se Lagi Dil Ki Mitate Jayengey</em></small>
+
 **Difficult words**
 
 - Sokhta = Burned
@@ -199,6 +247,10 @@ O sinners! If the fire of sins has scorched your hearts, do you not see that the
 Only His Radiant And Majestic Sun Will Be Brightly Glowing  
 While In The Strong Winds Of Agony The Lamps Of Others Will Be Flickering
 
+<small><em>Roman Urdu:<br>
+Aaftab Unka Hi Chamkega Jab Auron Ke Chiraagh<br>
+Sar Sar E Josh E Balaa Se Jhilmilate Jayengey</em></small>
+
 **Difficult words**
 
 - Aaftab = The sun
@@ -213,6 +265,10 @@ The other noble Prophets will also shine, but in the storms of distress and cala
 
 We Will Sprint Across The Bridge Of Siraat, As His Voice We Will Be Hearing  
 Upon His Declaration Of 'Rab'bi Sallim', Ecstatically, We Will Be Crossing
+
+<small><em>Roman Urdu:<br>
+Paaye Kubaan Pul Se Guzrengey Teri Awaaz Par<br>
+Rabbi Sallim Ki Sada Par Wajd Laate Jayengey</em></small>
 
 **Difficult words**
 
@@ -231,6 +287,10 @@ O my beloved Master ﷺ, when You pray to Allah that we sinners may cross the Br
 O King Of This Deen! Please Aid Your Weak Servants Who Are Stumbling  
 O My Master, Until When, To Our Evil Desires & Shaitaan Will We Be Falling?
 
+<small><em>Roman Urdu:<br>
+Sarwar E Deen Lijiye Apne Naatwaano Ki Khabar<br>
+Nafs O Shaitaan Sayyada Kab Tak Dabaate Jayengey</em></small>
+
 **Difficult words**
 
 - Sarwar e Deen = The chief of the faith
@@ -245,6 +305,10 @@ O Beloved ﷺ, be gracious to us and protect us from the evil of the lower self 
 
 We Will Splendidly Celebrate Our Master's Birth, Until The Day Of Reckoning  
 Like The Arcades Of Persia, The Fortresses Of Najd We Will Be Demolishing
+
+<small><em>Roman Urdu:<br>
+Hashr Tak Daalenegey Hum Paidaish E Moula Ki<br>
+Dhoom Misl E Faaras Najd Ke Qile' Giraate Jayengey</em></small>
 
 **Difficult words**
 
@@ -262,6 +326,10 @@ We will continue speaking of the blessed birth of our pure Beloved ﷺ, and this
 
 O Raza! Let The Enemies Turn To Dust In Their Hostility Burning  
 But Until Our Last Breath, His Grand Praises We Will Continue Chanting
+
+<small><em>Roman Urdu:<br>
+Khaak Ho jayein A'duu Jal Kar Magar Hum To<br>
+Raza Dam Me Jab Tak Dam Hai Zikr Unka Sunate Jayengey</em></small>
 
 **Difficult words**
 
@@ -285,6 +353,10 @@ O enemies of the remembrance of Mustafa ﷺ, may you burn to ashes! But as long 
 From You, All The Radiant Ones Acquire Their Illumination  
 Also Illuminate My Heart, O Bestower Of Illumination
 
+<small><em>Roman Urdu:<br>
+Chamak Tujhse Paate Hain Sab Paane Waale<br>
+Mera Dil Bhi Chamka De Chamkaane Waale</em></small>
+
 **Difficult words**
 
 - Chamak = Radiance; luminosity
@@ -299,6 +371,10 @@ O Messenger of Allah ﷺ, whoever shines in the world shines only through your l
 
 Your Grand Mercy Descends, Without Any Prejudice Or Restriction  
 Shower Your Mercy Upon The Sinners As Well, O Patron Of Benediction
+
+<small><em>Roman Urdu:<br>
+Barasta Nahi Dekh Kar Abre Rehmat<br>
+Bado'n Par Bhi Barsaade Barsaane Waale</em></small>
 
 **Difficult words**
 
@@ -315,6 +391,10 @@ O my Master ﷺ, although our deeds are very bad, perhaps the cloud of mercy doe
 O Surroundings Of Madina! May Allah Save You From Erosion  
 In You, May The Poor Mendicants Always Attain Admission
 
+<small><em>Roman Urdu:<br>
+Madine Ki Khitte Khuda Tujhko Rakkhe<br>
+Ghareebo Faqeero'n Ke Tehraane Waale</em></small>
+
 **Difficult words**
 
 - Khitte = Districts; tracts of land
@@ -330,6 +410,10 @@ O Madina of our Master ﷺ, may Allah Almighty keep you safe until the Day of Re
 By Allah! You Are Alive, You Are Alive By Allah's Permission  
 You Are Only Hidden From My Weak Worldly Vision
 
+<small><em>Roman Urdu:<br>
+Tu Zinda Hai Wallah Tu Zinda Hai Wallah<br>
+Mere Chashme Aalam Se Chhup Jaane Waale</em></small>
+
 **Difficult words**
 
 - Wallah = By Allah
@@ -343,6 +427,10 @@ O Messenger of Allah ﷺ! By Allah, you are alive; you are only hidden from our 
 
 I Am An Offender O My Master, Take Me Under Your Supervision  
 For Everywhere On The Path, The Authorities Are On Inspection
+
+<small><em>Roman Urdu:<br>
+Main Mujrim Hoon Aaqa Mujhe Saath Lelo<br>
+Ki Raaste Me Hain Ja Ba Ja Thaane Waale</em></small>
 
 **Difficult words**
 
@@ -362,6 +450,10 @@ I am a sinner and guilty. Just as police officers are always after criminals, Al
 How Can I Walk On My Feet, On Such Sacred Land; It Is An Intrusion  
 You Should Walk There On Your Head, O Those Going To The Holy Station
 
+<small><em>Roman Urdu:<br>
+Haram Ki Zameen Aur Qadam Rakh Ke Chalna<br>
+Are Sar Ka Mauqa Hai O Jaane Waale</em></small>
+
 **Difficult words**
 
 - Haram = The sacred lands of Makkah and Madina
@@ -376,6 +468,10 @@ The land of the Two Holy Sanctuaries is so sacred that, if it were possible, one
 
 Rise & Rub Your Forehead, On The Grand Patron's Sacred Station  
 O My Spiritually Absorbed Ones! This Is The Gateway Of Compassion
+
+<small><em>Roman Urdu:<br>
+Chal Uth Jabah Farsa Ho Saaqi Ke Dar Per<br>
+Dar E Jood Aye Mere Mastaane Waale</em></small>
 
 **Difficult words**
 
@@ -395,6 +491,10 @@ O lovers of my Master ﷺ, go to His court. The door of mercy is open, and the b
 They Oppose Your Loyal Servants, Yet They Eat From Your Provision  
 Appalling Are These Rejecters, Who Snarl After Eating To Their Satisfaction
 
+<small><em>Roman Urdu:<br>
+Tera Khaaye Tere Ghulamo'n Se Uljhe<br>
+Hain Munkir Ajab Khaane Ghurraane Waale</em></small>
+
 **Difficult words**
 
 - Uljhein = To quarrel
@@ -412,6 +512,10 @@ O my Master ﷺ! Those who deny your greatness are a strange breed. They eat fro
 His Distinctive Praises Will Remain Like This, Without Annihilation  
 While The Envious Will Turn To Dust In Their Envy & Frustration
 
+<small><em>Roman Urdu:<br>
+Rahega Yunhi Unka Charcha Rahega<br>
+Pade Khaak Hojaaye Jal Jaane Waale</em></small>
+
 **Difficult words**
 
 - Charcha = Mention; renown
@@ -425,6 +529,10 @@ O deniers, burn as you hear the Master's mention, or perish, consumed by your bu
 
 Soon That Moment Will Come, That Grand Moment Of Intercession  
 Compose Yourself For A While, O My Apprehensive Nation
+
+<small><em>Roman Urdu:<br>
+Ab Aayi Shafa'at Ki Saa'at Ab Aayi<br>
+Zara Chain Le Mere Ghabraane Waale</em></small>
 
 **Difficult words**
 
@@ -441,6 +549,10 @@ O my heart, why are you anxious? The moment of intercession for you is about to 
 
 O Raza! The Evil Inner-self Is Your Enemy, Do Not Be Caught In Its Deception  
 Where Have You Ever Got To See, Such Notorious Masters Of Deception
+
+<small><em>Roman Urdu:<br>
+Raza Nafs Dushman Hai Dam Me Na Aana<br>
+Kahan Tumne Dekhe Hain Chandraane Waale</em></small>
 
 **Difficult words**
 
@@ -464,6 +576,10 @@ O Ahmad Raza! Do not fall for the deceptions and tricks of the lower self. Where
 Wherever the Majestic One went, blessings poured that day;  
 The mercy-scribe followed, pen-case in hand, along the way.
 
+<small><em>Roman Urdu:<br>
+Ne'matien Bant Ta Jis Simt Wo Zeeshan Gaya<br>
+Saath Hi Munshi E Rehmat Ka Qalamdaan Gaya</em></small>
+
 **Difficult words**
 
 - Ne'matien = Gifts; blessings
@@ -480,6 +596,10 @@ Wherever our majestic, glorious Master ﷺ set out, the angel who records mercie
 
 Hurry to my aid—my thoughts have turned astray;  
 My Master, my Beloved, I give my life away.
+
+<small><em>Roman Urdu:<br>
+Le Khabar Jald Ke Ghairon Ki Taraf Dhyaan Gaya<br>
+Mere Moula Mere Aaqa Tere Qurbaan Gaya</em></small>
 
 **Difficult words**
 
@@ -498,6 +618,10 @@ O my Master ﷺ, who comes to my aid, help me quickly, lest my lower self lead m
 Alas, my eyes could not attain the vision for which they pray;  
 Alas, my heart left Your door with its hopes held at bay.
 
+<small><em>Roman Urdu:<br>
+Aah Woh Aankh Ke Nakaam E Tamanna Hi Rahi<br>
+Haaye Wo Dil Jo Tere Dar Se Pur Armaan Gaya</em></small>
+
 **Difficult words**
 
 - Aah = Alas
@@ -512,6 +636,9 @@ Alas! My eyes could not fully enjoy the sight of You, and the longings of my hea
 
 That heart is a heart indeed when Your remembrance in it will stay;  
 That head is a head indeed when offered at Your feet, come what may.
+
+<small><em>Roman Urdu:<br>
+Dil Hai Wo Dil Jo Teri Yaad Se Ma'moor Raha Sar Hai Wo Sar Jo Tere Qadmo'n Pe Qurbaan Gaya</em></small>
 
 **Difficult words**
 
@@ -529,6 +656,9 @@ Only that is truly a heart which remains filled with remembrance of the beloved 
 I knew Him, believed in Him, and turned from all else away;  
 Praise be to Allah, as a Muslim I leave the world today.
 
+<small><em>Roman Urdu:<br>
+Unhien Jaana Unhien Maana Na Rakkha Ghair Se Kaam Lillahil Hamd Me Duniya Se Musalmaan Gaya</em></small>
+
 **Meaning**
 
 We know and believe in Huzoor ﷺ alone—what concern have we with anyone else? Praise be to Allah, holding firmly to this creed, I am leaving this world as a Muslim.
@@ -537,6 +667,10 @@ We know and believe in Huzoor ﷺ alone—what concern have we with anyone else?
 
 Though my Master showed you no favour, so you say;  
 O Najdis, you have forgotten the Kalima He taught you to say.
+
+<small><em>Roman Urdu:<br>
+Aur Tum Par Mere Aaqa Ki Inaayat Na Sahi<br>
+Najdiyo'n Kalma Padhane Ka Bhi Ehsaan Gaya</em></small>
 
 **Difficult words**
 
@@ -554,6 +688,10 @@ O Najdis, who deny the exalted rank of the Messenger ﷺ! Let us accept, for the
 Seek His shelter today; ask His help without delay;  
 If you wait to believe on Resurrection Day, it will not avail you that day.
 
+<small><em>Roman Urdu:<br>
+Aaj Le Unki Panah Aaj Madad Maang Unse<br>
+Phir Na Maanengey Qiyamat Me Agar Maan Gaya</em></small>
+
 **Difficult words**
 
 - Panah = Shelter; protection
@@ -566,6 +704,10 @@ O denier! If you wish to escape Allah's punishment on the Day of Resurrection, c
 
 Alas, O denier—such fierce bigotry on display!  
 In the crowd, by his own hand, that wretched man's faith slipped away.
+
+<small><em>Roman Urdu:<br>
+Uff Re Munkir Ye Bada Josh E Ta'ssub Aakhir<br>
+Bheed Me Haath Se Kam Bakht Ke Emaan Gaya</em></small>
 
 **Difficult words**
 
@@ -584,6 +726,10 @@ O denier, you show such fierce zeal in taking others' side, and you act with suc
 
 Your soul, heart, senses, reason—all reached Madina on their way;  
 You stayed behind, Raza, while your whole being travelled away.
+
+<small><em>Roman Urdu:<br>
+Jaan O Dil Hosh O Khirad Sab To Madine Pahunche<br>
+Tum Ne Nahi Chalte Raza Saara To Saaman Gaya</em></small>
 
 **Difficult words**
 
@@ -607,6 +753,10 @@ O Raza, you are a strange sort of man! Through your thoughts of Madina, your sou
 From head to foot, the Sultan of the Age is a flower;  
 His lips, mouth, chin, and every limb—each a flower.
 
+<small><em>Roman Urdu:<br>
+Sar Ta Ba Qadam Hai Tane Sultane Zaman Phool<br>
+Lab Phool Dahan Phool Zaqan Phool Badan Phool</em></small>
+
 **Difficult words**
 
 - Sar ta ba qadam = From head to foot
@@ -627,6 +777,10 @@ The Crown of the Age ﷺ is a flower, from His radiant head to His feet. His lip
 For Your sake, not gardens alone—even wild woods bloom;  
 With one gracious sign, let my heart's bud become a flower.
 
+<small><em>Roman Urdu:<br>
+Sadqe Me Tere Bagh To Kya Laaye Ban Phool<br>
+Is Ghuncha E Dil Ko Bhi Emaa Ho Ke Ban Phool</em></small>
+
 **Difficult words**
 
 - Ban = A forest and its wild-growing trees
@@ -643,6 +797,10 @@ Through Your favour, flowers have bloomed not only in gardens but even on wild-g
 
 I cannot move even a straw; I have no strength of my own;  
 At Your wish, a mountain of grief may soften like a flower.
+
+<small><em>Roman Urdu:<br>
+Tinka Bhi Humare To Hilaaye Nahi Hilta<br>
+Tum Chaho To Ho Jaaye Abhi Kohe Mihan Phool</em></small>
 
 **Difficult words**
 
@@ -661,6 +819,10 @@ We do not have the strength to move even a straw. But if my Master ﷺ so wishes
 By Allah, if my Beloved's blessed perspiration touched a bride,  
 She'd seek no perfume and would desire no flower.
 
+<small><em>Roman Urdu:<br>
+Wallah Jo Mal Jaaye Mere Gul Ka Paseena<br>
+Mange Na Kabhi Itr Na Phir Chahe Dulhan Phool</em></small>
+
 **Difficult words**
 
 - Wallah = By Allah
@@ -674,6 +836,10 @@ By Allah, if a bride were to apply the blessed perspiration of Huzoor ﷺ, she w
 
 Neither closed, blood-marked, nor lacking fragrance or grace;  
 Why call my Master's mouth a bud? It is a flower.
+
+<small><em>Roman Urdu:<br>
+Dil Basta O Khoon Gashta Na Khusboo Na Lataafat<br>
+Kyun Ghuncha Kahun Hain Mere Aaqa Ka Dahan Phool</em></small>
 
 **Difficult words**
 
@@ -692,6 +858,10 @@ Why should we call the blessed mouth of our Master ﷺ a bud? A bud is closed, b
 At night, those teeth came to mind, like dew at dawn's first ray;  
 Spring's blossoms glisten in the sun, each a flower.
 
+<small><em>Roman Urdu:<br>
+Shab Yaad Thi Kin Daanto'n Ki Shabnam Ke Dam<br>
+E Subah Shokhan E Bahaari Ke Juraoo Hain Kiran Phool</em></small>
+
 **Difficult words**
 
 - Dam e subah = At dawn
@@ -706,6 +876,10 @@ In the solitude of night, those blessed teeth came to mind. They seemed like dew
 
 His teeth, lips, locks, and face inspire love in every treasure;  
 Aden's pearls, Yemen's rubies, Khutan's musk—all cherish the flower.
+
+<small><em>Roman Urdu:<br>
+Dandaan O Lab O Zulf O Rukh E Shah Ke Fidaayi<br>
+Hain Durr E A'dan , La'al E Yaman,Mushk E Khutan Phool</em></small>
 
 **Difficult words**
 
@@ -727,6 +901,10 @@ Our Master ﷺ is such that pearls of Aden are devoted to His blessed teeth, red
 All fragrance vanished in the radiance of the King's face;  
 Now each beauty's mouth blooms as a flower.
 
+<small><em>Roman Urdu:<br>
+Boo Ho Ke Nihaan Hogaye Taab E Rukh E Shah<br>
+Me Lo Ban Gaye Hain Ab To Haseeno Ke Dahan Phool</em></small>
+
 **Difficult words**
 
 - Boo = Fragrance
@@ -744,6 +922,10 @@ In the presence of our Master ﷺ, the beauty and charm of all the world's beaut
 
 May the burden of my sins not shame my kin who bear my bier;  
 For Allah's sake, O soul of the garden, make my corpse a flower.
+
+<small><em>Roman Urdu:<br>
+Ho’n Baar E Gunah Se Na Khajal Dosh E Azeezaan<br>
+Lillah Meri Na'ash Kar Aye Jaan E Chaman Phool</em></small>
 
 **Difficult words**
 
@@ -766,6 +948,9 @@ O my beloved Prophet ﷺ, by Your grace make my corpse as light as a flower, so 
 My heart too adores that nail of the blessed foot;  
 O ancient sky, your crescent cannot rival that flower.
 
+<small><em>Roman Urdu:<br>
+Dil Apna Bhi Shaidaayi Hai Us Naakhun E Paa Ka Itna Bhi Mah E Nau Pe Na Aye Charkh E Kohan Phool</em></small>
+
 **Difficult words**
 
 - Shaidaayi = Devoted; enamoured
@@ -781,6 +966,9 @@ O old sky, when a new moon appears above you, you swell with pride. But do you n
 
 Open your heart; weep blood for grief at the Beloved's face;  
 Let those tears bloom, your longing fulfilled in a flower.
+
+<small><em>Roman Urdu:<br>
+Dil Khol Ke Khoon Ro Le Gham E Aariz E Shah Me Nikle To Kahin Hasrat E Khoon Na Ba Shadan Phool</em></small>
 
 **Difficult words**
 
@@ -801,6 +989,9 @@ O my eyes! Soon you will have to leave Madina's spring gardens and depart from h
 What rouge has Madina's dust bestowed, that you shine so bright?  
 Your fresh bloom wears the beauty of Resurrection, O flower.
 
+<small><em>Roman Urdu:<br>
+Kya Ghaazah Mila Gard E Madina Ka Jo Hay Aaj Nikhre Huye Joban Me Qiyamat Ki Phaban Phool</em></small>
+
 **Difficult words**
 
 - Ghaazah = Scented cosmetic powder
@@ -820,6 +1011,10 @@ O flowers, why do you look so youthful and beautiful today? Have you obtained so
 Resurrection's heat puts thorns upon the body, parching each tongue;  
 O Cupbearer, give wine and milk to your nightingale, O flower.
 
+<small><em>Roman Urdu:<br>
+Garmi E Qiyamat Hai Ke Kaante Hai Badan Par<br>
+Bulbul Ko Bhi Aye Saaqi Sehba O Laban Phool</em></small>
+
 **Difficult words**
 
 - Saaqi = One who gives drink; Cupbearer
@@ -836,6 +1031,10 @@ When the heat of the Day of Resurrection dries our tongues until they are like t
 
 Who will come to weep or recite al-Fatihah at my grave?  
 May Your mercy's heavy rain lift the helpless like a flower.
+
+<small><em>Roman Urdu:<br>
+Hain Kon Ke Girya Kare Ya Fatiha Ko Aaye<br>
+Bekas Ko Uthaaye Teri Rehmat Ke Bharan Phool</em></small>
 
 **Difficult words**
 
@@ -855,6 +1054,10 @@ Who will come to my grave, weep, and recite something to convey its reward to me
 Grief hems your heart; may Allah light it with the Beloved's glow;  
 May the sun itself, in your beam, become a flower.
 
+<small><em>Roman Urdu:<br>
+Dil Gham Tujhe Ghere Hain Khuda Tujhko Wo Chamaakye<br>
+Suraj Tere Khirman Ko Bane Teri Kiran Phool</em></small>
+
 **Difficult words**
 
 - Ghere hain = Have surrounded; hemmed in
@@ -870,6 +1073,10 @@ O my sorrowful heart, grief has surrounded you so greatly. May Allah grant you a
 
 What can be said of that garden of grace, Raza?  
 Zahra is its bud; Hasan and Husayn—each a flower.
+
+<small><em>Roman Urdu:<br>
+Kya Baat Raza Us Chamanistan E Karam Ki<br>
+Zahra Hai Kali Jis Me Hussain Aur Hasan Phool</em></small>
 
 **Difficult words**
 
