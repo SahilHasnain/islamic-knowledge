@@ -6,3 +6,5 @@ This register tracks completed work in the one-file-per-kalam manuscript.
 |---|---|---|---|
 | 001 | `manuscript/kalam-001.md` | Complete | Source blocks and order checked |
 | 002 | `manuscript/kalam-002.md` | Complete | Source blocks and order checked |
+| 003 | `manuscript/kalam-003.md` | Complete | Source blocks and order checked; Quranic quotations normalized |
+| 004 | `manuscript/kalam-004.md` | Complete | Source blocks and order checked; Quranic quotations normalized |

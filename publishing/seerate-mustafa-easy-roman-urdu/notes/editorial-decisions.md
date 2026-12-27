@@ -24,6 +24,8 @@ section number and page metadata are retained for traceability.
 - No garbled passage may be repaired, transliterated, quoted, or replaced from memory.
 - Readable Roman Urdu surrounding a garbled passage may be used when its meaning is
   independently clear.
+- Garbled-text explanations are internal editorial information only. They must not
+  appear as notes or commentary in the reader-facing manuscript.
 
 ## Manuscript metadata
 
@@ -50,6 +52,10 @@ be changed or split unless the user explicitly instructs that change.
 
 Preserve `ﷺ` and respectful wording for the Prophet ﷺ. Do not use diminishing language
 or attribute death directly to the Prophet ﷺ.
+
+All honorifics in the manuscript are written in Arabic script. Romanized forms such as
+`radiyallaho ta'ala anho`, `radiyallaho ta'ala anha`, and `Alaihissalam` must be
+converted to their Arabic equivalents.
 
 ## Narrative voice
 

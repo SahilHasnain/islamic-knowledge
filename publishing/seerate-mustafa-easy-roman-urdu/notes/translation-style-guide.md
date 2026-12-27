@@ -39,6 +39,10 @@
 ## Adab
 
 - Preserve `ﷺ` wherever it appears in readable source text.
+- Write all honorifics in Arabic script. Use Arabic honorifics such as `رضی الله
+  تعالی عنہ`, `رضی الله تعالی عنہا`, `رضی الله تعالی عنہما`, `علیہ السلام`,
+  `علیہا السلام`, `علیہ الرحمہ`, and `رحمۃ الله تعالی علیہ` rather than
+  Romanized honorifics.
 - Never use diminishing or irreverent wording for the Prophet ﷺ.
 - Use `passed away`, `departed`, or `was called back` rather than attributing death
   directly to the Prophet ﷺ.

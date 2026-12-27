@@ -15,7 +15,8 @@ manuscript.
 
 ## Formatting
 
-- Keep one heading for each kalam.
+- Use the kalam title as the manuscript heading; omit separate type/number
+  metadata headings such as `نعت شریف (۲)`.
 - Preserve the original kalam order.
 - Keep each verse in its poetic line structure.
 - Keep `حلِ لغات` separate from the commentary.
@@ -48,3 +49,17 @@ wording, or sequence of explanation.
 Preserve genuine Arabic quotations and terms in Arabic script. Preserve
 honorifics, including `ﷺ`, `رضی اللہ عنہ`, and `رحمۃ اللہ علیہ`, wherever they
 occur in the source.
+
+## Arabic verification
+
+Never trust Arabic OCR as authoritative.
+
+- Verify every Quranic quotation against the Arabic text in
+  `db/qurandb.db`.
+- Correct Quranic spelling, diacritics, and quotation text according to the
+  QuranDB record.
+- Correct hadith and other Arabic quotations independently using established
+  Arabic wording and reliable knowledge; do not preserve an OCR reading merely
+  because it appears in the source.
+- Record uncertain quotations or citations in `editorial-decisions.md` for
+  later review.

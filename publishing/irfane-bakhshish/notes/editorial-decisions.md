@@ -32,6 +32,9 @@ source.
    not a complete repeated block in the source OCR JSON. The later manuscript
    copy was removed.
 7. Source PDF page headings and page metadata are omitted from the manuscript.
+8. Arabic OCR is never treated as authoritative. Quranic quotations must be
+   checked against `db/qurandb.db`; hadith and other Arabic quotations must be
+   independently corrected rather than copied from the OCR without verification.
 
 ## Kalam 002
 
@@ -44,3 +47,34 @@ source.
 4. The damaged Quranic citation on source page 129 was restored as
    `إِنَّا خَلَقْنَاهُمْ مِنْ طِينٍ لَازِبٍ` and should receive source-text
    verification before export.
+
+## Kalam 003
+
+1. Clear OCR fragments and spacing errors were corrected, including repeated
+   fragments in verse lines and damaged glossary entries.
+2. The first Quranic citation was restored as the ending of Surah al-Tawbah
+   9:128 and must be checked against QuranDB before export.
+3. The citation beginning `ولوانهم` was retained as the beginning of Surah
+   al-Nisa 4:64 and should be completed or verified before export.
+4. The citation `فلنوليينك قبلة ترضها` was corrected to the QuranDB wording
+   `فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا` (al-Baqarah 2:144).
+5. The Arabic phrases `لا تغسلها البحار` and `لا يقرب البوار` were corrected
+   independently rather than copied from the OCR.
+
+## Kalam 004
+
+1. The first verse in the source heading was restored before the following
+   verse block, and the separate type/number heading was omitted.
+2. Repeated OCR fragments and broken glossary ordering were cleaned while
+   retaining the complete verse and commentary sequence.
+3. Quranic quotations were normalized to QuranDB wording, including
+   `مَنْ يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ`, the closing of Surah
+   al-Ahzab 33:40, `وَالضُّحَىٰ وَاللَّيْلِ إِذَا سَجَىٰ`, and Surah al-Nisa
+   4:64.
+4. The hadith quotations concerning the Prophet's ﷺ light and the seal of
+   prophethood were corrected independently from the OCR.
+5. Several poetic readings remain candidates for review against a printed
+   edition, especially the line containing `کم خوابی` and the
+   Arabic/Persian phrases near the closing verses. The closing verse was
+   corrected to `رضائے خستہ! جوشِ بحرِ عصیاں سے نہ گھبرانا` after comparison
+   with a typed reference.
