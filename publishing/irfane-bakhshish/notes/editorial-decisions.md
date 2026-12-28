@@ -7,7 +7,9 @@ source.
 
 1. The output language remains Urdu.
 2. Markdown is the canonical manuscript format.
-3. Each complete kalam is maintained in one separate manuscript file.
+3. Exactly one complete kalam section is maintained in one separate manuscript
+   file. If one OCR source file contains multiple separate sections, use
+   order-preserving suffixed files rather than combining them.
 4. The source JSON files are read-only references.
 5. A future export script will generate JSON from the Markdown manuscript.
 6. Uncertain OCR readings must be recorded here rather than silently guessed.
@@ -78,3 +80,32 @@ source.
    Arabic/Persian phrases near the closing verses. The closing verse was
    corrected to `رضائے خستہ! جوشِ بحرِ عصیاں سے نہ گھبرانا` after comparison
    with a typed reference.
+
+## Kalam 005
+
+1. The source contains two connected sections; both were retained in the same
+   kalam file.
+2. Repeated OCR fragments such as the duplicate `نقد اپنا دام`, the repeated
+   `مٹتے مٹتے نام`, and stray fragments in later multilingual verses were
+   omitted.
+3. Quranic quotations were normalized against QuranDB, including the verses
+   about مقامِ محمود, جنات الفردوس, كل نفس ذائقة الموت, تبديل السيئات,
+   استغفار المؤمنين, and إدراك الموت.
+4. The multilingual section contains Urdu, Persian, Arabic, and Hindi
+   expressions. Clear OCR spacing and word errors were corrected, but several
+   mixed-language poetic readings remain candidates for comparison with a
+   printed edition.
+5. The Arabic quotation beginning `يا أكرم الخلق` was independently corrected
+   rather than copied from the OCR.
+6. The OCR file `kalam-005.json` contains two separate naat sections. They are
+   now split into `manuscript/kalam-005.md` and
+   `manuscript/kalam-005-2.md`.
+7. The line `جگ راج کو تاج تورے سر سوہے تجھ کو شہِ دوسرا جانا` was checked
+   against `content/books/urdu-kalams.json`; the OCR readings `لج` and the
+   missing `تجھ` were corrected.
+8. All 15 verse blocks in `kalam-005-2.md` were cross-checked against
+   `content/books/urdu-kalams.json`. The corrections included `علا`,
+   `ہوش ربا`, `نیّا`, `لرجے`, `کر نہ پرت`, `مرا`, and `فزد`.
+9. The available `urdu-kalams.json` entry for the first section contains six
+   complete verse blocks and they were also checked against
+   `manuscript/kalam-005.md`; no substantive verse correction was required.

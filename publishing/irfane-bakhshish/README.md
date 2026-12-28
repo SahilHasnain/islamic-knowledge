@@ -8,11 +8,17 @@ by a dedicated export script and must not be edited manually.
 
 ## Manuscript
 
-The manuscript uses one Markdown file per complete kalam:
+The manuscript uses exactly one Markdown file per complete kalam:
 
 `manuscript/kalam-001.md`
 
-Do not split a kalam across files. Do not combine two kalams in one file.
+Each kalam section must have its own corresponding file:
+`kalam-001.json` → `manuscript/kalam-001.md`.
+
+Normally, one source kalam maps to one file. If one OCR source file contains
+multiple separate kalam sections, split them into separate files using a
+numeric suffix, such as `kalam-005.md` and `kalam-005-2.md`. Do not combine
+separate kalam sections in one file.
 
 ## Source
 
