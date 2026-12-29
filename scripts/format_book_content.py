@@ -3,6 +3,8 @@ import json
 import re
 from pathlib import Path
 
+from normalize_book_linebreaks import normalize_prose_linebreaks
+
 
 def slugify(value: str) -> str:
     value = value.casefold()
@@ -164,7 +166,7 @@ def format_sections(book: dict, toc: list[dict], page_offset: int, book_header: 
                 {
                     "pageNumber": page_number,
                     "printedPageNumber": page_number - page_offset,
-                    "text": cleaned_text,
+                    "text": normalize_prose_linebreaks(cleaned_text),
                     "paragraphs": paragraphs,
                 }
             )

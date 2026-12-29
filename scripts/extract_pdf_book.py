@@ -7,6 +7,8 @@ from pathlib import Path
 
 import fitz
 
+from normalize_book_linebreaks import normalize_prose_linebreaks
+
 
 def clean_text(text: str) -> str:
     text = text.replace("\u00a0", " ")
@@ -318,7 +320,11 @@ def build_sections(
                         "blockType": block["blockType"],
                         "pdfPage": block["pdfPage"],
                         "printedPage": block["printedPage"],
-                        "text": "\n".join(block["lines"]).strip(),
+                        "text": (
+                            normalize_prose_linebreaks("\n".join(block["lines"]))
+                            if block["blockType"] in {"content", "commentary", "explanation"}
+                            else "\n".join(block["lines"]).strip()
+                        ),
                     }
                     for index, block in enumerate(blocks)
                 ],

@@ -19,3 +19,4 @@
 | 13 | Source sections 116–125; PDF pages 176–187; printed pages 172–183 | 10 source sections; Sections 118–120 and 123–125 merged | Draft complete; narrative review required | `manuscript/seerate-mustafa-easy-roman-urdu.md` |
 
 | 14 | Source sections 126–145; PDF pages 187–201; printed pages 183–197 | 20 source sections; Sections 132–133, 134–135, 136–140, and 142–143, 144–145 merged | Draft complete; narrative review required | `manuscript/seerate-mustafa-easy-roman-urdu.md` |
+| 15 | Source sections 146–165; PDF pages 201–215; printed pages 197–211 | 20 source sections; Sections 146–150, 156–160, 161–164 merged | Draft complete; narrative review required | `manuscript/seerate-mustafa-easy-roman-urdu.md` |

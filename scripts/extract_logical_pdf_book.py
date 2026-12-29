@@ -8,6 +8,8 @@ from pathlib import Path
 
 import fitz
 
+from normalize_book_linebreaks import normalize_prose_linebreaks
+
 
 CATALOGUE_PATTERN = re.compile(
     r"our books in roman urdu|our other publications|publisher'?s catalogue|"
@@ -466,7 +468,7 @@ def build_sections(pages: list[dict], toc: list[dict], locations: list[tuple[int
                     "blockType": "content",
                     "pdfPage": page_no,
                     "printedPage": page.get("printedPage"),
-                    "text": fragment,
+                    "text": normalize_prose_linebreaks(fragment),
                 }
             )
 

@@ -5,6 +5,7 @@
     "subtitle": "Easy Roman Urdu",
     "author": "Sadr-ush-Shariah",
     "language": "Roman Urdu",
+    "display": false,
     "sourceType": "publishing-markdown",
     "sections": [
         {

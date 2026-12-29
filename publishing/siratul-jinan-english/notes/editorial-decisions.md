@@ -14,6 +14,12 @@ or literal Roman Urdu projects.
   `trans_type='3'`. The English Kanz-ul-Irfan row (`trans_type='8'`) is not the source for this
   project.
 
+## Narrative Voice
+
+- Do not write “the source says”, “according to the source”, “cited in the source”, or similar
+  translator-facing wording in the manuscript. Narrate the information directly and identify the
+  report, scholar, book, or citation itself where appropriate.
+
 ## Missing Tafseer
 
 When an aayat has no Sirat-ul-Jinan tafseer row, create a separate entry containing only its

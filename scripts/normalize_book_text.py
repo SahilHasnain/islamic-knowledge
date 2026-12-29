@@ -4,6 +4,8 @@ import re
 from pathlib import Path
 from typing import Any
 
+from normalize_book_linebreaks import normalize_book
+
 
 STRICT_SALAWAT_PATTERN = re.compile(
     r"(?:مَ\s*ی\s*)?"
@@ -192,7 +194,7 @@ def main() -> None:
     ) + len(
         ROMAN_SALAWAT_PATTERN.findall(original)
     )
-    book = normalize_item(json.loads(original))
+    book = normalize_book(normalize_item(json.loads(original)))
     args.output.write_text(json.dumps(book, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Normalized {match_count} salawat occurrences in {args.output}")
 

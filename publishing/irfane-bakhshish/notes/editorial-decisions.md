@@ -109,3 +109,13 @@ source.
 9. The available `urdu-kalams.json` entry for the first section contains six
    complete verse blocks and they were also checked against
    `manuscript/kalam-005.md`; no substantive verse correction was required.
+
+## Kalam 006
+
+1. Clear OCR spacing, repeated fragments, and glossary ordering were corrected
+   while preserving the complete verse and commentary sequence.
+2. The Quranic quotation `لَأَمْلَأَنَّ جَهَنَّمَ مِنَ الْجِنَّةِ وَالنَّاسِ
+   أَجْمَعِينَ` was restored independently from the damaged OCR.
+3. The hadith and Arabic citation concerning the excellence of the burial place
+   was normalized independently and remains a candidate for verification against
+   the printed source.
