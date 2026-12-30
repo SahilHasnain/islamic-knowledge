@@ -137,3 +137,27 @@ fragmentary sections may be merged into the nearest coherent narrative. Sections
 - Printed pages: 197–211
 - Boundary decisions: Sections 146–150, 156–160, and 161–164 merged
 - Status: Draft complete; narrative and source-content verification required
+
+## Latest completed range
+
+- Source sections: 166–185
+- PDF pages: 215–230
+- Printed pages: 211–226
+- Boundary decisions: Sections 166–168, 176–180, 181–182, and 183–184 merged
+- Status: Draft complete; narrative and source-content verification required
+
+## Latest completed range
+
+- Source sections: 186–205
+- PDF pages: 230–251
+- Printed pages: 226–247
+- Boundary decisions: Sections 186–187, 188–190, 191–192, 201–202, and 203–204 merged
+- Status: Draft complete; narrative and source-content verification required
+
+## Latest completed range
+
+- Source sections: 206–225
+- PDF pages: 251–271
+- Printed pages: 247–267
+- Boundary decisions: Sections 206–207, 211–214, and 222–225 merged
+- Status: Draft complete; narrative and source-content verification required

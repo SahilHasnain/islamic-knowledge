@@ -15,10 +15,11 @@ The manuscript uses exactly one Markdown file per complete kalam:
 Each kalam section must have its own corresponding file:
 `kalam-001.json` → `manuscript/kalam-001.md`.
 
-Normally, one source kalam maps to one file. If one OCR source file contains
-multiple separate kalam sections, split them into separate files using a
-numeric suffix, such as `kalam-005.md` and `kalam-005-2.md`. Do not combine
-separate kalam sections in one file.
+Normally, one source kalam maps to one file. If one OCR source JSON contains
+two or more kalams, every kalam must be written in a separate Markdown file
+using an order-preserving numeric suffix, such as `kalam-005.md` and
+`kalam-005-2.md`. Never combine kalams from one JSON file in one manuscript
+file.
 
 ## Source
 

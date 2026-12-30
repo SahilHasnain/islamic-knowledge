@@ -7,9 +7,9 @@ source.
 
 1. The output language remains Urdu.
 2. Markdown is the canonical manuscript format.
-3. Exactly one complete kalam section is maintained in one separate manuscript
-   file. If one OCR source file contains multiple separate sections, use
-   order-preserving suffixed files rather than combining them.
+3. Exactly one complete kalam is maintained in one separate manuscript file.
+   If one OCR source JSON contains two or more kalams, every kalam is written
+   in a separate order-preserving suffixed file rather than combining them.
 4. The source JSON files are read-only references.
 5. A future export script will generate JSON from the Markdown manuscript.
 6. Uncertain OCR readings must be recorded here rather than silently guessed.
@@ -119,3 +119,17 @@ source.
 3. The hadith and Arabic citation concerning the excellence of the burial place
    was normalized independently and remains a candidate for verification against
    the printed source.
+
+## Kalam 007
+
+1. The kalam contains the Ramadan/قیامت section followed by the
+   `معروضہ بعدِ واپسیِ زیارتِ مطہرہ` section; both are retained in this one
+   manuscript file because they belong to the same source kalam.
+2. Clear OCR spacing, repeated fragments, and glossary ordering were corrected
+   while preserving every verse and commentary sequence.
+3. The source's malformed Quranic and Arabic citation fragments were not copied
+   as authoritative text. The final manuscript retains only normalized Arabic
+   where the intended quotation was clear; uncertain literary Arabic remains
+   subject to printed-edition verification.
+4. The two kalams contained in `kalam-007.json` were split into
+   `manuscript/kalam-007.md` and `manuscript/kalam-007-2.md`.

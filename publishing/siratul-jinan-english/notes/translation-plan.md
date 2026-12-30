@@ -177,3 +177,22 @@ split at a complete entry boundary.
   four source batches.
 - Next eligible surah, determined from the database's sorted eligible list: 61, As-Saff,
   14 aayaat.
+- The next four-surah session completed Surah 61, As-Saff, Surah 91, Ash-Shams, Surah 86,
+  At-Tariq, and Surah 49, Al-Hujurat. As-Saff is complete in
+  `manuscript/28-surah-as-saff/01-surah-as-saff-english-01.md` (221 lines), with all 14
+  aayaat; tafseer IDs 54017–54026 are covered and 61:2–3, 61:11–12 are standalone
+  `tafseerId=null` entries. Ash-Shams is complete in
+  `manuscript/29-surah-ash-shams/01-surah-ash-shams-english-01.md` (179 lines), with all
+  15 aayaat and tafseer IDs 54412–54417. At-Tariq is complete in
+  `manuscript/30-surah-at-tariq/01-surah-at-tariq-english-01.md` (202 lines), with all 17
+  aayaat and tafseer IDs 54356–54361. Al-Hujurat is complete across
+  `manuscript/31-surah-al-hujurat/01-surah-al-hujurat-english-01.md` through
+  `05-surah-al-hujurat-english-05.md`, with all 18 aayaat, tafseer IDs 53684–53700, and
+  49:8 as a standalone `tafseerId=null` entry. Independent reviews confirmed complete
+  source coverage, exact QuranDB Arabic and English Kanz-ul-Iman translations, metadata,
+  ordering, missing-tafseer handling, Prophet adab, script hygiene, and line limits.
+  The review corrected the omitted 49:2 entry, the 49:10 Arabic mismatch, three QuranDB
+  quotation mismatches in the final Al-Hujurat batch, and the stored Arabic line break for
+  As-Saff 61:9.
+- Next eligible surah, determined from the database's sorted eligible list: 82, Al-Infitar,
+  19 aayaat.

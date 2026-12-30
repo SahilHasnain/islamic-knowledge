@@ -25,8 +25,8 @@ Each source file contains one kalam with:
 
 Each source kalam normally maps to one manuscript file with the same numeric
 order, for example `kalam-005.json` maps to `manuscript/kalam-005.md`. If one
-OCR source file contains multiple separate kalam sections, use an
-order-preserving suffix, such as `kalam-005-2.md`.
+OCR source JSON contains two or more kalams, write every kalam in a separate
+file using an order-preserving suffix, such as `kalam-005-2.md`.
 
 Each page contains typed blocks:
 

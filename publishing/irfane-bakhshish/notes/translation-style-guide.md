@@ -13,9 +13,9 @@ maintained in each file:
 The file name must match the source order. For example,
 `kalam-005.json` is normally edited as `manuscript/kalam-005.md`.
 
-Never combine separate kalam sections in one file. If one OCR source JSON
-contains multiple separate kalam sections, split them into separate files with
-an order-preserving suffix, such as `kalam-005.md` and `kalam-005-2.md`.
+Never combine separate kalams in one file. If one OCR source JSON contains two
+or more kalams, each kalam must be written in a separate file with an
+order-preserving suffix, such as `kalam-005.md` and `kalam-005-2.md`.
 Do not split a single complete kalam section across files.
 
 JSON is a future export format. Do not manually maintain a parallel JSON

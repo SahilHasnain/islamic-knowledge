@@ -10,3 +10,4 @@ This register tracks completed work in the one-file-per-kalam manuscript.
 | 004 | `manuscript/kalam-004.md` | Complete | Source blocks and order checked; Quranic quotations normalized |
 | 005 | `manuscript/kalam-005.md`, `manuscript/kalam-005-2.md` | Complete | Source file contained two separate naat sections; split and checked |
 | 006 | `manuscript/kalam-006.md` | Complete | Source blocks and order checked; Arabic citation normalized |
+| 007 | `manuscript/kalam-007.md`, `manuscript/kalam-007-2.md` | Complete | Source JSON contained two kalams; split and checked |

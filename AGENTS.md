@@ -14,7 +14,7 @@ This preservation rule applies only to genuine Arabic text that the project requ
 
 For translated manuscripts, metadata must be written in the translated language and script style as well. In Easy Roman Urdu projects, render metadata labels and values such as lesson, chapter, sub-chapter, and source descriptions in Roman Urdu, while preserving IDs and exact Arabic source text unchanged.
 
-When translating زنا (zina/jina) as a general act, use “fornication,” not “adultery.” Use “adultery” only when the source explicitly refers to sexual relations involving a married person.
+When translating زنا as a general act, use **jina** in Urdu or Roman Urdu. Use **fornication** only in English. Use **adultery** only in English when the source explicitly refers to sexual relations involving a married person.
 
 ### Adab for the Prophet ﷺ in translations
 

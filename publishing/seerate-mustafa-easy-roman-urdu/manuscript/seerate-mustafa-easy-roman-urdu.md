@@ -2491,3 +2491,675 @@ Kuffar-e-Makka jab jang ke qaidi ban kar Madine laaye gaye to unhein dekhne ke l
 Huzoor ﷺ ne in qaidi logon ko Sahaba mein taqseem farmaya aur hukm diya ke inhein aaraam se rakha jaye. Do-do, chaar-chaar qaidi Sahaba ke gharon mein rahe. Sahaba ne un ke saath aisa husn-e-sulook kiya ke apni haisiyat ke mutabiq unhein gosht, roti aur behtareen khana khilate, jabke khud khajooron par guzara kar lete.
 
 Qaidiyon mein Huzoor ﷺ ke chacha Hazrat Abbas رضی الله تعالی عنہ bhi the. Un ke badan par qamees nahi thi aur qad lamba hone ki wajah se kisi ka qamees unhein theek nahi aata tha. Munafiqeen ke sardaar Abdullah bin Ubayy qad mein un ke barabar tha, is liye us ne apna qamees Hazrat Abbas ko pehna diya. Bukhari ki riwayat hai ke baad mein Huzoor ﷺ ne Abdullah bin Ubayy ke kafan ke liye apna qamees ata farmaya. Yeh us ke ehsan ka badla tha. *(Bukhari, 1/422.)*
+
+
+## Sections 166–168 — Jung-e-Badr ke Qaidiyon ka Anjaam
+
+**Source metadata:**  
+`source_section_no`: 166–168  
+`source_section_title`: Aseerane Jung Ka Anjam; Hazrat Abbas Ka Fidya; Hazrat Zainab Ka Haar  
+`source_pdf_pages`: 215–217  
+`source_printed_pages`: 211–213  
+`merged_sections`: Sections 166–168 ek hi silsile mein Jung-e-Badr ke qaidiyon, fidye aur un se muta'alliq waqiaat bayan karte hain.
+
+Huzoor ﷺ ne Badr ke qaidiyon ke bare mein Sahaba-e-Kiraam se mashwara farmaya. Hazrat Umar رضی الله تعالی عنہ ne arz kiya ke in dushmanon ko qatl kar diya jaye aur har shakhs apne qareebi rishtedaar ko apni talwar se saza de. Hazrat Abu Bakr Siddiq رضی الله تعالی عنہ ne mashwara diya ke yeh log apne hi azeez-o-aqarib hain; inhein fidya le kar riha kar diya jaye. Is se Musalmanon ki kamzor maali haalat ko sahara milega aur mumkin hai Allah Ta'ala inhein Islam ki taufeeq de.
+
+Huzoor Rahmat-e-Aalam ﷺ ne Hazrat Abu Bakr رضی الله تعالی عنہ ki sanjeeda raaye pasand farmayi. Qaidiyon se chaar-chaar hazaar dirham fidya liya gaya aur unhein riha kar diya gaya. Jo log muflisi ki wajah se fidya na de sakte the, unhein bila-fidya chhor diya gaya. Qaidiyon mein jo likhna jaante the, un mein se har ek ka fidya yeh tha ke woh Ansar ke das ladkon ko likhna sikha de.
+
+Ansar ne arz ki: “Ya Rasoolallah ﷺ! Hazrat Abbas رضی الله تعالی عنہ hamare bhanje hain, is liye hum un ka fidya maaf karte hain.” Huzoor ﷺ ne yeh darkhwast manzoor na farmayi, kyunki Hazrat Abbas رضی الله تعالی عنہ Quraish ke un das daulatmand sardaron mein se the jinhon ne lashkar-e-kuffar ke rashan ki zimmedari uthayi thi. Un ke paas bees uqiya sona bhi tha, jo un ki baari na aane ki wajah se abhi mehfooz tha. Huzoor ﷺ ne woh sona maal-e-ghanimat mein shamil farmaya aur Hazrat Abbas رضی الله تعالی عنہ se un ka, un ke dono bhanjon Aqeel bin Abi Talib aur Naufal bin Haris, aur un ke haleef Utba bin Amr Jahdami—chaar afraad—ka fidya ada karne ko farmaya.
+
+Hazrat Abbas رضی الله تعالی عنہ ne kaha ke un ke paas fidya dene ke liye koi maal nahi. Huzoor ﷺ ne farmaya: “Chacha jaan! Woh maal kahan hai jo aap Jung-e-Badr ke liye rawana hote waqt apni biwi Ummul Fazl ko de kar gaye the aur kaha tha ke agar main is jang mein maara jaaun to mere beton ko itna-itna de dena?”
+
+Yeh sun kar Hazrat Abbas رضی الله تعالی عنہ ne arz ki: “Us Khuda ki qasam jis ne aap ko haq ke saath bheja, aap yaqeenan Allah ke Rasool hain. Is maal ka ilm mere aur meri biwi Ummul Fazl ke siwa kisi ko nahi tha.” Unhon ne apna, dono bhanjon aur apne haleef ka fidya ada kiya aur riha hue. Is ke baad Hazrat Abbas, Hazrat Aqeel aur Hazrat Naufal رضی الله تعالی عنہم teeno Islam se musharraf hue.
+
+Jung-e-Badr ke qaidiyon mein Huzoor ﷺ ke damaad Abul Aas bin Rabi bhi the. Woh Hazrat Khadija رضی الله تعالی عنہا ki haqeeqi behen Haala ke bete the. Hazrat Khadija رضی الله تعالی عنہا ke mashware se un ka nikah Huzoor ﷺ ki sahibzadi Hazrat Zainab رضی الله تعالی عنہا se hua tha. Huzoor ﷺ ke elan-e-nubuwwat ke baad Hazrat Zainab رضی الله تعالی عنہا Islam le aayin, lekin Abul Aas Islam na laaye.
+
+Abul Aas ne Hazrat Zainab رضی الله تعالی عنہا ke paas fidya bhejne ko kaha. Hazrat Zainab رضی الله تعالی عنہا ne fidye ki raqam ke saath woh qeemti haar bhi bhej diya jo un ki walida Hazrat Khadija رضی الله تعالی عنہا ne unhein jahez mein diya tha. Jab Huzoor ﷺ ki nazar haar par padi to Hazrat Khadija رضی الله تعالی عنہا aur un ki muhabbat ki yaad se aap ﷺ ki aankhon mein aansu aa gaye. Aap ﷺ ne Sahaba se farmaya: “Agar tumhari marzi ho to meri beti ko us ki maa ki yeh yaadgaar wapas kar do.” Tamam Sahaba ne adab se sar jhuka diya, aur haar Makka bhej diya gaya.
+
+Abul Aas riha ho kar Makka pahunche aur Hazrat Zainab رضی الله تعالی عنہا ko Madina rawana kar diya. Baad mein woh tijarat ka maal le kar Shaam gaye. Wapsi par Musalman Mujahideen ne un ke qafile ka maal qabze mein le liya. Abul Aas chup kar Madina aaye aur Hazrat Zainab رضی الله تعالی عنہا ne unhein apne ghar mein panah di.
+
+Huzoor ﷺ ne Sahaba se farmaya: “Agar tumhari khushi ho to Abul Aas ka maal-o-asbaab unhein wapas kar do.” Ishara-e-Risalat milte hi Mujahideen ne sara maal wapas kar diya. Abul Aas Makka gaye, apne tamam tijarati shareekon ko un ke maal ka poora hisab diya aur un ka ek-ek haq ada kiya. Phir unhon ne elaan kiya ke ab woh Madina ja rahe hain, taake koi yeh na kahe ke unhon ne logon ka maal daba kar Islam qabool kiya. Is ke baad Abul Aas Madina aaye aur Hazrat Zainab رضی الله تعالی عنہا ke saath rehne lage.
+
+## Section 169 — Maqtool-e-Badr ka Maatam
+
+**Source metadata:**  
+`source_section_no`: 169  
+`source_section_title`: Maqtooleen-e-Badr ka Maatam  
+`source_pdf_pages`: 218  
+`source_printed_pages`: 214
+
+Badr mein Kuffar-e-Quraish ki shikast ki khabar Makka pahunchi to har ghar maatam-kada ban gaya. Lekin Abu Sufyan ne yeh keh kar poore shehar mein elaan karwa diya ke koi na roye, taake Musalman un par na hans saken.
+
+Aswad bin Muttalib ke do bete Aqeel aur Jam'a, aur ek nawasa Haris bin Jam'a Badr mein maare gaye the. Is sadme se Aswad ka dil toot gaya tha. Woh apne maqtoolon par khul kar rona chahta tha, lekin qaumi ghairat ke khayal se aansu rokta raha; gham andar hi andar itna badha ke us ki beenai bhi jaati rahi.
+
+Ek din us ne kisi aurat ke rone ki aawaz suni to apne ghulam ko bheja: “Dekho kaun ro raha hai? Kya Badr mein mare hue logon par rone ki ijazat mil gayi hai? Mere seene mein bhi gham ki aag jal rahi hai aur main rona chahta hoon.”
+
+Ghulam ne bataya ke ek aurat ka oont gum ho gaya hai aur woh isi gham mein ro rahi hai. Yeh sun kar Aswad, jo shayar tha, be-ikhtiyar kehne laga: “Agar woh aurat oont ke gum hone par ro kar be-khwabi mein apni neend kho sakti hai, to Badr par kyun na roye, jahan logon ki qismat ne saath na diya? Agar rona hai to Aqeel, Haris aur un bahadur maqtoolon par ro, jin ka koi hamsar na tha.”
+
+## Section 170 — Umair aur Safwan ki Khaufnaak Saazish
+
+**Source metadata:**  
+`source_section_no`: 170  
+`source_section_title`: Umair aur Safwan ki Khaufnaak Saazish  
+`source_pdf_pages`: 219–220  
+`source_printed_pages`: 215–216
+
+Ek din Umair aur Safwan Hateem-e-Kaaba mein baithe Badr ke maqtoolon ko yaad kar ke aansu baha rahe the. Safwan ne kaha: “Aye Umair! Mera baap aur Makka ke doosre sardaar Badr mein qatl hue. Unhein yaad karke mera seena tukde-tukde ho raha hai aur zindagi mein ab koi lutf nahi raha.”
+
+Umair ne kaha: “Tum sach kehte ho. Mere azeez bhi Badr mein be-dardi se qatl hue aur mera beta Musalmanon ki qaid mein hai. Khuda ki qasam! Agar main qarzdar na hota aur biwi-bachon ki fikr na hoti to abhi tez raftaar ghode par Madina jaata aur dhoke se Muhammad ﷺ ko qatl kar ke bhaag aata.”
+
+Safwan ne kaha: “Apne qarz aur bachon ki fikr na karo. Main Khuda ke ghar mein ahad karta hoon ke tumhara sara qarz ada karunga aur tumhare bachon ki parwarish ki zimmedari bhi loonga.”
+
+Is muahide ke baad Umair ghar gaya, zehar mein bujhi hui talwar li aur ghode par sawar ho kar Madina rawana hua. Masjide Nabawi ke qareeb Hazrat Umar رضی الله تعالی عنہ ne use pakad liya, gardan mazbooti se pakri aur Darbare Risalat mein le aaye.
+
+Huzoor ﷺ ne poocha: “Umair! Kis irade se aaye ho?”
+
+Us ne jawab diya: “Apne bete ko chhudane ke liye.”
+
+Huzoor ﷺ ne farmaya: “Kya tum ne Safwan ke saath Hateem-e-Kaaba mein baith kar mere qatl ki saazish nahi ki?”
+
+Umair yeh raaz sun kar sann reh gaya. Us ne arz ki: “Main gawahi deta hoon ke aap yaqeenan Allah ke Rasool hain. Khuda ki qasam! Is raaz ka ilm mere aur Safwan ke siwa kisi ko nahi tha.” Umair Islam le aaye.
+
+Makka mein Safwan, Huzoor ﷺ ke qatl ki khabar sunne ke liye beqarari se Umair ka intezar kar raha tha. Jab use achanak maloom hua ke Umair Musalman ho gaye hain to woh hairat se bad-hawas ho gaya.
+
+Hazrat Umair رضی الله تعالی عنہ Islam qabool kar ke Makka aaye. Jo shakhs pehle Musalmanon ke khoon ka pyasa tha, ab kuffar ki gumrahi door karne ke liye bahaduri se Islam ki dawat dene laga. Un ki dawat se Makka ke kai bade kuffar ke dil noor-e-iman se roshan hue, aur woh Huzoor ﷺ ke Sahabi Hazrat Umair رضی الله تعالی عنہ kehlaye.
+
+## Section 171 — Mujahideene Badr Ke Fazail
+
+**Source metadata:**
+- `source_section_no`: 171
+- `source_section_title`: Mujahideene Badr Ke Fazail
+- `source_pdf_pages`: 220–220
+- `source_printed_pages`: 216–216
+
+Jo Sahaba Junge Badr ke jihad mein shareek hue, woh tamam Sahaba mein khaas sharf ke saath mumtaz hain. Huzoore Akram ﷺ ne in sa'adatmand mujahideen ke bare mein farmaya: “Beshak Allah Ta'ala Ahle Badr se waqif hai aur Us ne farma diya hai ke tum ab jo amal chaho karo, bila-shuba tumhare liye Jannat wajib ho chuki hai.” Ek riwayat mein hai: “Maine tumhein bakhsh diya hai.”
+
+## Section 172 — Abu Lahab Ki Ibratnaak Maut
+
+**Source metadata:**
+- `source_section_no`: 172
+- `source_section_title`: Abu Lahab Ki Ibratnaak Maut
+- `source_pdf_pages`: 220–221
+- `source_printed_pages`: 216–217
+
+Abu Lahab Junge Badr mein shareek na ho saka. Jab Kuffare Quresh shikast kha kar Makka laute aur logon se Junge Badr ke halaat sune to use intehai ranj hua. Is ke baad woh chechak ki beemari mein mubtala hua; us ka poora badan gal gaya aur aathwein din us ki maut hui.
+
+Arab ke log chechak se bahut darte the aur is beemari se marne wale ko manhoos samajhte the. Isi liye Abu Lahab ke beton ne teen din tak us ki laash ko haath na lagaya. Phir logon ke taane ke khauf se ek gadha khod kar, lakdiyon se laash ko dhakelte hue le gaye, us mein gira diya aur upar mitti daal di. Baaz mu'arrikheen ne likha hai ke log door se itne patthar phenkte rahe ke laash pattharon ke neeche chhup gayi. *(Zurqani.)*
+
+## Section 173 — Ghazwa-e-Bani Qainuqa
+
+**Source metadata:**
+- `source_section_no`: 173
+- `source_section_title`: Ghazwa-e-Bani Qainuqa
+- `source_pdf_pages`: 221–222
+- `source_printed_pages`: 217–218
+
+Ramazan 2 Hijri mein Junge Badr se wapsi ke baad Huzoor ﷺ Madina tashreef laaye. Phir 15 Shawwal 2 Hijri ko Ghazwa-e-Bani Qainuqa ka waqia pesh aaya. Madina ke aas-paas Yahood ke teen bade qabeelay—Banu Qainuqa, Banu Nazeer aur Banu Quraiza—aabad the aur Musalmanon se un ka muahada tha. Junge Badr ke baad sab se pehle Banu Qainuqa ne ahad toda.
+
+Ek burqa-posh Arab aurat un ke bazaar mein aayi. Yahoodi dukandaron ne shararat se us ka parda hata kar use nanga kar diya aur sab hansne lage. Aurat ke chillane par ek Arab ne aa kar dukandar ko qatl kar diya. Is par Yahoodiyon aur Arabon mein ladai shuru ho gayi.
+
+Huzoor ﷺ ko khabar hui to aap ﷺ tashreef laaye aur Yahoodiyon ki is ghair-shareefana harkat par malamat farmayi. Banu Qainuqa ke badkirdar Yahoodi bigad kar bole: “Junge Badr ki fatah se maghroor na ho. Makke wale jung ke muamle mein be-dhangay the, is liye tum ne unhein maar liya. Agar hum se saamna hua to tumhein maloom ho jayega ke jung kis cheez ka naam hai aur ladne wale kaise hote hain!”
+
+Muahada todne par Huzoor ﷺ ne nisf Shawwal 2 Hijri, Sanichar ke din, un par hamla farmaya. Yahoodi jung ki taab na la sake aur apne qile ka fatak band karke andar band ho gaye. Pandrah din ke muhasare ke baad aakhir woh maghloob hue aur hathyar daal diye. Huzoor ﷺ ne Sahaba ke mashware se unhein shehar se nikal diya. Yeh ahad-shikan log Mulke Shaam ke maqam Azaraat mein ja kar abad hue.
+
+## Section 174 — Ghazwa-e-Saweeq
+
+**Source metadata:**
+- `source_section_no`: 174
+- `source_section_title`: Ghazwa-e-Saweeq
+- `source_pdf_pages`: 222–223
+- `source_printed_pages`: 218–219
+
+Junge Badr ke baad Makka ke har ghar mein Quraish ke sardaron ke qatl ka maatam tha. Apne maqtoolon ka badla lene ke liye Makka wale beqarar the. Ghazwa-e-Saweeq aur Junge Uhud isi josh-e-inteqam ka natija the.
+
+Utba aur Abu Jahl ke qatl ke baad Abu Sufyan Quraish ka sardare-aazam bana. Us ka sab se bada maqsad Badr ka badla lena tha. Us ne qasam khai ke jab tak Musalmanon se badla na le, na ghusl-e-janabat karega aur na sar mein tel dalega.
+
+Junge Badr ke do mahine baad, Zulhijja 2 Hijri mein, Abu Sufyan do sau oont-sawaron ka lashkar le kar Madina ki taraf chala. Use Yahoodiyon se Musalmanon ke muqable mein madad ki badi umeed thi. Pehle woh Huyayy bin Akhtab ke paas gaya, lekin us ne darwaza bhi na khola. Phir Banu Nazeer ke Yahoodiyon ke sardar aur un ke tijarati khazane ke zimmedar Salaam bin Mishkam se mila. Salaam ne us ka purjosh istiqbal kiya aur Huzoor ﷺ ke jangi raazon se Abu Sufyan ko aagah kar diya.
+
+Subah Abu Sufyan ne Madina se teen meel door Areez par hamla kiya. Us ne Ansari Sahabi Sa'd bin Amr ko shaheed kiya, kuchh darakht kaate aur Musalmanon ke chand gharon aur baghaat ko aag laga di. Huzoor-e-Aqdas ﷺ ko khabar hui to aap ﷺ ne us ka ta'aqub farmaya. Abu Sufyan badhawaas hokar itni tezi se bhaga ke lashkar ke rashan ke liye laayi hui sattu ki boriyan raaste mein phenkta gaya. Musalmanon ke haath aane wali in boriyon ki wajah se is ghazwe ka naam Saweeq pada, kyunki Arabi mein sattu ko saweeq kehte hain.
+
+## Section 175 — Hazrate Fatima Ki Shadi
+
+**Source metadata:**
+- `source_section_no`: 175
+- `source_section_title`: Hazrate Fatima Ki Shadi
+- `source_pdf_pages`: 223–224
+- `source_printed_pages`: 219–220
+
+Sanah 2 Hijri mein Huzoor ﷺ ki sab se pyari beti Hazrate Fatima ka nikah Khana-Aabadi Hazrate Ali ke saath nihayat waqaar aur saadgi se hua. Huzoor ﷺ ne Hazrate Anas ko hukm diya ke Hazraat Abu Bakr, Umar, Usman, Abdur Rahman bin Auf aur chand doosre Muhajireen wa Ansaar ko bulayein. Sahaba jama hue to Huzoor ﷺ ne khutba padha aur nikah kara diya.
+
+Shehanshahe Kaunain ﷺ ne Hazrate Fatima ko jahez mein ek kamli, baan ki charpai, chamde ka gadda jis mein rooyi ki jagah khajoor ki chhaal bhari thi, ek chhagal, ek mashk, do chakkiyan aur do mitti ke ghade diye. Hazrate Harisa bin Noman Ansari ne apna ek makaan Huzoor ﷺ ko nazr kar diya taake Hazrate Ali aur Hazrate Fatima us mein sukoonat farma saken.
+
+Jab Hazrate Fatima rukhsat hokar naye ghar mein gayin to Isha ki namaz ke baad Huzoor ﷺ tashreef laaye. Aap ﷺ ne ek bartan mein paani talab farmaya, us mein kulli ki aur Hazrate Ali ke seene aur bazuon par paani chhidka. Phir Hazrate Fatima ko bulaya, un ke sar aur seene par bhi paani chhidka aur dua farmayi:
+
+“Ya Allah! Main Ali, Fatima aur in ki aulaad ko Teri panaah mein deta hoon ke yeh sab Shaitan ke shar se mehfooz rahein.”
+
+## Sana 2 Hijri ke Mutafarriq Waqiyaat aur Junge Uhud ka Aaghaz
+
+**Source metadata:**
+- `source_section_no`: 176–180
+- `source_section_title`: Sana 2 Hijri Ke Mutafarriq Waqiyaat; Aathwaan Baab; Hijrat Ka Teesra Saal; Sana 3 Hijri; Junge Uhud
+- `source_pdf_pages`: 224–225
+- `source_printed_pages`: 220–221
+- `merged_sections`: Sections 177–179 sirf baab, saal aur zamane ke headings hain; inhein Section 176 ke Sana 2 Hijri ke waqiaat aur Section 180 ke Junge Uhud ke ibtidaai bayan ke saath ek muttasil entry mein shamil kiya gaya hai.
+
+### Sana 2 Hijri ke aham waqiaat
+
+Sana 2 Hijri mein Roze aur Zakaat ki farziyat ke ahkaam nazil hue. Is tarah Namaz ki tarah Roza aur Zakaat bhi Musalmanon par farz ho gaye. Isi saal Huzoor ﷺ ne pehli baar Eid-ul-Fitr ki Namaz Eidgah mein jamaat ke saath ada farmayi. Isi saal Sadqa-e-Fitr ka hukm jaari hua.
+
+10 Zulhijja ko Huzoor ﷺ ne Eid-ul-Azha ki Namaz ada farmayi aur Namaz ke baad do mendhon ki Qurbani farmayi. Isi saal Ghazwa-e-Qurat-ul-Kudr, Ghazwa-e-Bahraan aur chand doosre chhote Ghazwaat bhi pesh aaye. Huzoor ﷺ in mein shareek hue, lekin kisi mein jung nahi hui.
+
+### Hijrat ka teesra saal aur Junge Uhud
+
+Is ke baad Hijrat ka teesra saal shuru hua. Is saal ka sab se bada waqia **Junge Uhud** hai. Uhud Madina-e-Munawwara se taqreeban teen meel door ek pahaad ka naam hai. Haq aur batil ka yeh azeem ma'raka isi pahaad ke daaman mein pesh aaya, isi liye yeh **Ghazwa-e-Uhud** ke naam se mashhoor hua. Quran-e-Majeed ki mukhtalif aayaat mein bhi is waqie ka zikr farmaya gaya hai.
+
+## Sections 181–182 — Jang-e-Uhud ka sabab aur Madine par chadhai
+
+**Source metadata:** source sections 181–182; source section titles: “Jang E Uhud Ka Sabab”, “Madine Par Chadhai”; source PDF pages 225–227; source printed pages 221–223.
+
+Jang-e-Badr mein sattar Kuffar qatl hue aur sattar giraftar kiye gaye. Qatl hone walon mein Quraish ke aksar sardaar aur ba-asar log the. Is wajah se Makka ka har ghar maatam-kada bana hua tha aur Quraish ka bachcha bachcha inteqam ki aag mein Musalmanon se ladne ke liye beqarar tha. Arab, khaas taur par Quraish, apne har maqtool ke khoon ka badla lena qaumi farz samajhte the.
+
+Abu Jahl ke bete Ikrima, Umayya ke bete Safwan aur un tamam Quraishiyon ne, jin ke baap, bhai ya bete Badr mein qatl hue the, Abu Sufyan se kaha: “Musalmanon ne hamari qaum ke tamam sardaron ko qatl kar dala hai. In ka badla lena hamara qaumi fariza hai. Quraish ki mushtarika tijarat ka is saal ka sara munafa jang ke fund mein jama kiya jaye, behtareen hathiyar khareede jayein aur ek badi fauj ke saath Madine par chadhai karke Baaniye-Islam aur Musalmanon ko mita diya jaye.”
+
+Abu Sufyan ne yeh darkhwast manzoor kar li. Quraish ne Badr ke tajribe ki wajah se apni lashkari taqat badhane ke saath poore Arab mein inteqam ka josh paida karne ke liye mashhoor shayaron Amr Jamahi aur Musaafe ko muqarrar kiya. Dono ne apni shayari aur aatish-bayani se qabail mein aisa josh bhar diya ke bachcha bachcha “Khoon ka badla khoon” ka naara lagate hue marne-maarne par tayyar ho gaya. Mardon ke saath un gharanon ki auratein bhi fauj mein shamil ho gayin jin ke baap, bhai, bete ya shauhar Badr mein qatl hue the. Unhon ne qasam khai ke apne rishtedaron ke qatiloon ka khoon pee kar hi dam lengi.
+
+Huzoor ﷺ ke chacha Hazrate Hamza رضی الله تعالی عنہ ne Hind ke baap Utba aur Zubair bin Mut'im ke chacha ko Badr mein qatl kiya tha. Is liye Hind ne Zubair bin Mut'im ke ghulam Wahshi ko Hazrate Hamza رضی الله تعالی عنہ ke qatl par uksaya aur wada kiya ke agar woh yeh kaam kar de to use azaad kar diya jayega.
+
+Is zabardast tayyari ke baad Kuffar ka lashkar Makka se rawana hua. Abu Sufyan us ka sipah-salar bana. Huzoor ﷺ ke chacha Hazrate Abbas رضی الله تعالی عنہ, jo chupke se Islam la chuke the aur Makka mein rehte the, ne khufiya khat bhej kar Huzoor ﷺ ko Quraish ki lashkar-kashi ki khabar de di. 5 Shawwal, 3 Hijri ko Huzoor ﷺ ne Hazrate Adi bin Fuzala ke dono beton, Hazrate Anas aur Hazrate Mu'nis, ko jasoos bana kar rawana farmaya. Unhon ne laut kar bataya ke Abu Sufyan ka lashkar Madine ke bilkul qareeb aa gaya hai aur us ke ghodon ne Areez ke charagah ki tamam ghaas char li hai.
+
+## Sections 183–184 — Musalmanon ki tayyari aur Yahood ki madad
+
+**Source metadata:** source sections 183–184; source section titles: “Musalmano Ki Tayyari Aur Josh”, “Huzoor Ne Yahood Ki Imdaad Ko Thukra Diya”; source PDF pages 227–229; source printed pages 223–225.
+
+14 Shawwal, 3 Hijri, Jumuah ki raat Hazrate Sa'd bin Mu'az رضی الله تعالی عنہ, Hazrate Usaid bin Huzair رضی الله تعالی عنہ aur Hazrate Sa'd bin Ubadah رضی الله تعالی عنہ chand Ansariyon ke saath raat bhar Kashana-e-Nubuwwat ka pehra dete rahe. Madine ke aham raaston par bhi Ansar ka pehra laga diya gaya.
+
+Subah Huzoor ﷺ ne Ansar-o-Muhajireen ko jama karke mashwara farmaya: “Dushman ka muqabla shehar ke andar reh kar kiya jaye ya bahar nikal kar maidan mein?” Muhajireen aur Ansar ke buzurgon ki aam raaye thi ke auraton aur bachchon ko qilon mein mehfooz karke shehar ke andar se muqabla kiya jaye. Munafiqon ka sardaar Abdullah bin Ubayy ne bhi yahi mashwara diya. Lekin woh kam-umr naujawan jo Badr mein shareek na ho sake the, josh-e-jihad mein is baat par ad gaye ke maidan mein nikal kar dushman se faisla-kun jang ki jaye.
+
+Huzoor ﷺ ne sab ki raaye suni, phir andar tashreef le ja kar hathiyar pehne aur bahar aaye. Ab log shehar ke andar rehne par muttifaq ho chuke the. Huzoor ﷺ ne farmaya: “Nabi ke liye yeh munasib nahi ke hathiyar pehen kar utaar de, yahan tak ke Allah Ta'ala us ke aur dushmanon ke darmiyan faisla farma de. Allah ka naam le kar maidan mein niklo. Agar tum sabr ke saath maidan-e-jang mein date rahe to zaroor fatah paoge.” *(Madarij-un-Nubuwwat.)*
+
+Huzoor ﷺ ne Qabila-e-Aus ka jhanda Hazrate Usaid bin Huzair رضی الله تعالی عنہ ko, Qabila-e-Khazraj ka jhanda Hazrate Khabbab bin Munzir رضی الله تعالی عنہ ko aur Muhajireen ka jhanda Hazrate Ali رضی الله تعالی عنہ ko ata farmaya, phir ek hazaar ki fauj ke saath Madine se rawana hue.
+
+Shehar se nikalte hi ek fauj nazar aayi. Poochne par arz kiya gaya ke yeh Rayees-ul-Munafiqeen Abdullah bin Ubayy ke haleef Yahood ka lashkar hai, jo madad ke liye aa raha hai. Huzoor ﷺ ne farmaya: “In logon se keh do ke wapas laut jayein. Hum mushriko ke muqable mein mushriko se madad nahi lenge.” *(Madarij-un-Nubuwwat.)* Yahoodi lashkar wapas chala gaya.
+
+Abdullah bin Ubayy bhi teen sau aadmiyon ko le kar laut gaya aur kehne laga: “Muhammad ﷺ ne mera mashwara nahi maana aur meri raaye ke khilaf maidan mein nikal pade. Main in ka saath nahi dunga.” Us ki baat par Qabila-e-Khazraj ke Banu Salama aur Qabila-e-Aus ke Banu Harisa ne bhi lautne ka irada kiya, lekin Allah Ta'ala ne un ke dilon mein Islam ki muhabbat mazboot kar di aur un ke qadam jam gaye. Quran-e-Majeed mein irshad hua ke do girohon ne kamzori dikhane ka irada kiya tha, magar Allah un ka wali tha; aur Musalmanon ko Allah hi par bharosa karna chahiye. *(Aale-Imran: 122.)*
+
+Is tarah Huzoor ﷺ ke lashkar mein saat sau Sahaba رضی الله تعالی عنہم reh gaye, jin mein ek sau zirah-posh the. Kuffar ki fauj teen hazar ki thi: saat sau zirah-posh jawan, do sau ghode, teen hazar oont aur pandrah sau auratein. Huzoor ﷺ ne apni fauj ka muaina farmaya aur kam-umr logon ko wapas kar diya, kyunki haulnaak jang ke mauqe par bachchon ka kya kaam?
+
+## Section 185 — Bachchon ka josh-e-jihad
+
+**Source metadata:** source section no. 185; source section title: “Bachho Ka Joshe Jihad”; source PDF pages 229–230; source printed pages 225–226.
+
+Hazrate Raafi bin Khadeej رضی الله تعالی عنہ se kaha gaya ke tum bahut chhote ho, wapas chale jao. Woh foran anguthon ke bal tan kar khade ho gaye taake un ka qad zyada ooncha nazar aaye. Un ki yeh tarkeeb kaam kar gayi aur unhein fauj mein shamil kar liya gaya.
+
+Ek aur kam-umr naujawan, Hazrate Samurah رضی الله تعالی عنہ, ko bhi wapas kiya ja raha tha. Unhon ne arz ki: “Main Raafi bin Khadeej ko kushti mein pachhad leta hoon. Agar unhein fauj mein liya gaya hai to mujhe bhi jang mein shareek hone ki ijazat milni chahiye.” Dono ka muqabla karaya gaya aur Hazrate Samurah رضی الله تعالی عنہ ne waqai Hazrate Raafi bin Khadeej رضی الله تعالی عنہ ko zameen par de maara. Is tarah dono purjosh naujawanon ko Jang-e-Uhud mein shamil hone ki sa'adat naseeb hui.
+
+
+## Sections 186–187 — Uhud Mein Saf Bandi Aur Jung Ki Ibteda
+
+**Source metadata:**
+- `source_section_no`: 186–187
+- `source_section_title`: Tajdaare Do Aalam Maidane Jung Mein; Jung Ki Ibteda
+- `source_pdf_pages`: 230–233
+- `source_printed_pages`: 226–229
+- `merged_sections`: Sections 186–187 Uhud ki tayyari aur jung ke ibtidaai waqiaat ki ek hi muttasil riwayat hain.
+
+Mushrikeen 12 Shawwal, 3 Hijri, Budh ke din Madina ke qareeb Kohe Uhud par padau daal chuke the. Huzoor-e-Akram ﷺ 14 Shawwal ko Namaz-e-Jumuah ke baad Madina se rawana hue, raat Bani Najjar mein qiyam farmaya aur 15 Shawwal, Sanichar ke din Fajr ke waqt Uhud pahunche. Hazrate Bilal ne azaan di. Namaz ke baad Huzoor ﷺ ne lashkar ki saf bandi farmayi: Hazrate Uqqasha bin Mehsin رضی الله تعالی عنہ ko dahne baazu, Hazrate Abu Salama bin Abdul Asad رضی الله تعالی عنہ ko baen baazu, Hazrate Abu Ubaida bin Jarrah رضی الله تعالی عنہ aur Hazrate Saad bin Abi Waqqas رضی الله تعالی عنہ ko agle hisse aur Hazrate Miqdad bin Amr رضی الله تعالی عنہ ko pichhle hisse ka zimmedar banaya. Uhud ko lashkar ke pichhe aur Kohe Inain ko baen taraf rakha gaya.
+
+Pichhe ke tang darre se dushman Musalmanon ki safo ke pichhe se hamla kar sakta tha. Is liye Huzoor ﷺ ne pachaas teer-andazon ka dasta Hazrate Abdullah bin Zubair رضی الله تعالی عنہ ki qiyadat mein wahan muqarrar kiya aur hukm diya: “Tum apni jagah se hargiz na hatna, chahe hum ghalib hon ya maghloob, jab tak main tumhare paas kisi ko na bhejun.”
+
+Mushrikeen ne bhi apni safen durust ki. Un ke dahne baazu par Khalid bin Walid, baen baazu par Ikrima bin Abu Jahl aur sawaron ke daste par Safwan bin Umayya muqarrar the. Teer-andazon ka sardar Abdullah bin Rabiya tha aur poore lashkar ka parcham Talha bin Abu Talha ke paas tha. Talha ka talluq Bani Abduddaar se tha, is liye Huzoor ﷺ ne bhi Islami lashkar ka parcham Hazrate Musab bin Umair رضی الله تعالی عنہ ko ata farmaya, jo isi qabile se the.
+
+Sab se pehle Quraish ki auratein daf bajati hui aage badhin. Hind, Abu Sufyan ki biwi, un ke aage thi aur Quraish ke muazzaz gharanon ki chaudah auratein saath thin. Woh Badr mein mare gaye logon ka matam aur khoon ka badla lene ka josh dilati hui ga rahi thin:
+
+“Hum aasman ke taaron ki betiyan hain, qaleenon par chalne wali hain. Agar tum aage badh kar lado ge to hum tum se gale milenge, aur agar pichhe hate to tum se alag ho jayenge.”
+
+Mushrikeen ki saf se sab se pehle Abu Aamir Ausi nikla. Madina wale us ki ibadat aur parhezgari ki wajah se use Rahib kehte the, lekin Rasoolullah ﷺ ne us ka naam Fasiq rakha tha. Islam ke baad hasad mein jal kar woh Makka chala gaya aur Quraish ko jung par ubhara. Use yaqeen tha ke Ansar use dekh kar Huzoor ﷺ ka saath chhod denge. Maidan mein us ne pukara, “Aye Ansar! Kya tum mujhe pehchante ho? Main Abu Aamir Rahib hoon.”
+
+Ansar ne jawab diya, “Haan, hum tumhein khoob pehchante hain, aye Fasiq! Allah tumhein zaleel kare.” Abu Aamir yeh sun kar tilmila utha aur bola, “Mere baad meri qaum bilkul badal gayi.” Us ke saath Quraish ke kuchh logon ne Musalmanon par teer barsaye, lekin Ansar ne aisi sangbaari ki ke Abu Aamir aur us ke saathi bhaag nikle. *(Madarij-un-Nubuwwah.)*
+
+Phir Quraish ka alambardar Talha bin Abu Talha maidan mein aaya aur lalkaar kar kaha, “Kya tum mein koi hai jo mujhe Dozakh mein pahuncha de ya mere haath se Jannat mein chala jaye?” Hazrate Ali Shere Khuda رضی الله تعالی عنہ ne kaha, “Haan, main hoon.” Aap ne Zulfiqar ke ek hi waar se us ka sar phaad diya. Talha zameen par gira to us ki be-satri zahir ho gayi aur us ne maafi maangi. Hazrate Ali رضی الله تعالی عنہ ne sharm ki wajah se munh pher liya. Logon ne wajah poochi to aap ne yahi bataya. *(Madarij-un-Nubuwwah.)*
+
+Talha ke baad us ka bhai Usman bin Abu Talha maidan mein aaya aur alambardar ke farz par sher padhne laga: “Alambardar ka farz hai ke neze ko khoon mein rang de ya takra kar toot jaye.” Hazrate Hamza رضی الله تعالی عنہ us ke muqable mein nikle aur ek bharpoor waar se use gira diya. Aap ne kaha, “Main Hajiyon ko sairab karne wale Abdul Muttalib ka beta hoon.” Is ke baad aam jung shuru hui aur maidan-e-jung mein kushto-khoon ka bazaar garam ho gaya. *(Madarij-un-Nubuwwah.)*
+
+## Sections 188–190 — Abu Dujana, Hazrate Hamza Aur Hazrate Hanzala رضی الله تعالی عنہما
+
+**Source metadata:**
+- `source_section_no`: 188–190
+- `source_section_title`: Abu Dujana Ki Khush Naseebi; Hazrate Hamza Ki Shahadat; Hazrate Hanzala Ki Shahadat
+- `source_pdf_pages`: 233–236
+- `source_printed_pages`: 229–232
+- `merged_sections`: Sections 188–190 Uhud ki ek hi musalsal jung, shahadat aur dushman ki paspaai ka bayan hain.
+
+Huzoor ﷺ ke dast-e-mubarak mein ek talwar thi jis par yeh mazmun kanda tha: “Buzdili mein sharm hai, aage badh kar ladne mein izzat hai; aadmi buzdili karke taqdeer se nahi bach sakta.” Huzoor ﷺ ne farmaya, “Kaun hai jo is talwar ko le kar iska haq ada kare?” Bahut se Sahaba is sa'adat ke liye aage badhe, lekin yeh sharaf Hazrate Abu Dujana رضی الله تعالی عنہ ke naseeb mein tha. Tajdaare Do Aalam ﷺ ne talwar apne haath se unhein de di.
+
+Abu Dujana رضی الله تعالی عنہ ne arz ki, “Ya Rasoolallah ﷺ! Is talwar ka haq kya hai?” Huzoor ﷺ ne farmaya, “Is se kafiron ko qatl karte raho, yahan tak ke yeh tedhi ho jaye.” Abu Dujana رضی الله تعالی عنہ ne arz ki, “Main is talwar ko is ke haq ke saath leta hoon.” Phir sar par surkh rumal baandh kar fakhr aur josh ke saath maidan mein nikle aur dushman ki safo ko cheerne lage.
+
+Raste mein Abu Sufyan ki biwi Hind saamne aa gayi. Abu Dujana رضی الله تعالی عنہ ne talwar uthai, magar yeh soch kar rok li ke Rasoolullah ﷺ ki muqaddas talwar kisi aurat ka sar kaatne ke liye nahi. *(Zurqani, 2/29.)* Hazrate Hamza رضی الله تعالی عنہ aur Hazrate Ali رضی الله تعالی عنہ bhi dushman ki safo mein ghus gaye aur kafiron ko peeche dhakelne lage.
+
+Hazrate Hamza رضی الله تعالی عنہ do-dharii talwar se nihayat josh ke saath lad rahe the. Saba Ghabshani saamne aaya to aap ne use lalkaar kar kaha, “Aye auraton ka khatna karne wali aurat ke bete! Thehar, kahan ja raha hai? Tu Allah aur Rasool se jung karne aaya hai.” Aap ke waar se woh do tukde ho kar zameen par gir pada.
+
+Wahshi ek Habshi ghulam tha. Us ke aaqa Jubair bin Mut'am ne wada kiya tha ke agar woh Hazrate Hamza رضی الله تعالی عنہ ko shaheed kar de to use azaad kar dega. Wahshi chattan ke pichhe chhup kar aap ki taak mein raha. Jab Hazrate Hamza رضی الله تعالی عنہ qareeb pahunche to us ne door se neza phenka. Neza naaf se laga aur pusht ke paar nikal gaya. Is zakhm ke bawajood Hazrate Hamza رضی الله تعالی عنہ us ki taraf badhe, lekin zakhm ki taab na la sake aur gir kar shahadat se sarfaraz hue. *(Bukhari, Baab Qatle Hamza.)*
+
+Quraish ka parcham uthane wale ek ek karke gir rahe the, lekin har martaba koi doosra use utha leta. Sawaab naam ke ek aadmi ke dono haath talwar se kat gaye, phir bhi us ne parcham ko seene se lagaye rakha aur yeh kehta hua gira, “Maine apna farz ada kar diya.” Us ke girte hi Amrah naam ki ek bahadur aurat ne jhapat kar parcham utha liya. Yeh dekh kar Quraish ko naya josh mila; bikhri hui fauj phir jama hui aur un ke qadam dobara jam gaye. *(Madarij-un-Nubuwwah.)*
+
+Abu Aamir Rahib Quraish ki taraf se lad raha tha, jabke us ka beta Hazrate Hanzala رضی الله تعالی عنہ Islami parcham ke neeche jihad kar raha tha. Hazrate Hanzala رضی الله تعالی عنہ ne Bargahe Risalat mein arz ki, “Ya Rasoolallah ﷺ! Mujhe ijazat dijiye ke main apni talwar se apne baap Abu Aamir Rahib ka sar kaat kar laun.” Huzoor Rahmatullil Aalameen ﷺ ki rahmat ne yeh pasand na farmaya ke bete ki talwar baap ka sar kaate.
+
+Hazrate Hanzala رضی الله تعالی عنہ nihayat jaan-baazi se ladte hue dushman ke markaz tak pahunche aur Abu Sufyan par hamla kiya. Qareeb tha ke un ki talwar Abu Sufyan ka faisla kar deti ke Shaddad bin Aswad ne achanak waar rok kar Hazrate Hanzala رضی الله تعالی عنہ ko shaheed kar diya.
+
+Huzoor-e-Akram ﷺ ne farmaya, “Farishtay Hanzala ko ghusl de rahe hain.” Un ki biwi se sabab poocha gaya to unhon ne bataya ke Uhud ki raat Hanzala un ke saath the aur ghusl ki zaroorat thi. Jung ki nida sunte hi woh isi halat mein maidan ko rawana ho gaye. Huzoor ﷺ ne farmaya ke isi wajah se farishton ne unhein ghusl diya. Isi liye Hazrate Hanzala رضی الله تعالی عنہ ko **Ghaseel-ul-Malaika** kaha jata hai. *(Madarij-un-Nubuwwah.)*
+
+Ansar aur Muhajireen ke Mujahideen dileri se ladte rahe. Hazrate Ali رضی الله تعالی عنہ, Hazrate Abu Dujana رضی الله تعالی عنہ, Hazrate Saad bin Abi Waqqas رضی الله تعالی عنہ aur doosre Mujahideen ke hamlon ne Mushrikeen ki kamar tod di. Un ke alambardar Usman, Abu Saad, Masaafe aur Talha bin Abu Talha ek ek karke girte gaye. Kuffar ko shikast hui aur woh bhaagne lage. Jo auratein ash'aar ke zariye lashkar ko josh dila rahi thin, woh bhi bad-hawasi mein pahadon ki taraf bhaag gayin, jabke Musalman maidan mein dushman ko peeche dhakelne mein mashghool rahe.
+
+## Sections 191–192 — Nagahaan Jung Ka Paasa Palat Gaya; Hazrate Mus'ab Bin Umair Bhi Shaheed
+
+**Source metadata:** source sections 191–192; source section titles: “Nagahaan Jung Ka Paasa Palat Gaya”, “Hazrate Mus'ab Bin Umair Bhi Shaheed”; source PDF pages 236–240; source printed pages 232–236.
+
+Kuffar ki bhagdad aur Musalmano ki fatahana karwai dekh kar darre ki hifazat par muqarrar pachaas teer-andaz kehne lage, “Ghanimat looto, tumhari fatah ho gayi!” Un ke afsar Hazrate Abdullah bin Zubair رضی الله تعالی عنہ ne bahut roka, Huzoor ﷺ ka farman yaad dilaya aur mukhalafat se daraya, lekin unhon ne baat na maani aur apni jagah chhor di.
+
+Kuffar ka afsar Khalid bin Waleed pahaad se yeh dekh raha tha. Darra khaali hote hi woh apni fauj ke saath pichhe se toot pada. Hazrate Abdullah bin Zubair رضی الله تعالی عنہ aur chand jaanbaazon ne dilerana muqabla kiya, magar sab shaheed ho gaye. Kuffar ki bhagti fauj bhi palat aayi aur Musalman aage-pichhe dono taraf se gher liye gaye. Aisi badhawasi phaili ke apne aur paraye ki pehchan na rahi. Hazrate Huzaifa رضی الله تعالی عنہ ke walid Hazrate Yamaan رضی الله تعالی عنہ bhi ghalati se Musalmano ki talwar se shaheed ho gaye; Hazrate Huzaifa رضی الله تعالی عنہ pukarte rahe, “Aye Musalmano! Yeh mere baap hain!” lekin kisi ko hosh na tha.
+
+Isi afra-tafri mein lashkare Islam ke alam-bardar Hazrate Mus'ab bin Umair رضی الله تعالی عنہ par Ibn Qamia ne hamla kiya. Un ka daaya haath kat gaya to unhon ne parchame Islam ko baayein haath se thaam liya. Baaya haath bhi kat gaya, to dono bazu kate hone ke bawajood jhanda seene se lagaye khade rahe aur padhte rahe: “Aur Muhammad ﷺ Rasool hain; un se pehle bhi Rasool guzar chuke hain.” Aakhir Ibn Qamia ne teer maar kar unhein shaheed kar diya.
+
+Hazrate Mus'ab رضی الله تعالی عنہ ka chehra Huzoor ﷺ se mushabih tha. Unhein girta dekh kar kuffar ne afwah uda di ke Huzoor ﷺ shaheed ho gaye. Musalman ghabra gaye aur teen giroh ban gaye: kuchh Madina ke qareeb chale gaye, kuchh apni jagah ruk gaye, aur taqreeban baarah jaan-nisar Huzoor ﷺ ke saath sabit-qadam rahe. Hazrate Ali رضی الله تعالی عنہ dushmanon ki safen cheer rahe the, magar har taraf Huzoor ﷺ ko talash kar ke bechain ho rahe the.
+
+Hazrate Anas bin Nazr رضی الله تعالی عنہ ne kuchh mayoos Musalmano ko hathyar rakhte dekha to poocha, “Tum yahan kyun baithe ho?” Unhon ne kaha, “Jin ke liye lad rahe the, woh shaheed ho gaye; ab kya karein?” Aap رضی الله تعالی عنہ ne farmaya, “Agar Rasoolullah ﷺ ke bare mein aisi khabar ho bhi gayi ho, to un ke baad zinda reh kar kya karna? Chalo, hum bhi isi maidan mein apni jaan pesh karein.” Yeh keh kar dushmanon mein ghus gaye aur aakhir tak ladte rahe. Shahadat ke baad un ke jism par assi se zyada teer, talwar aur neze ke zakhm the. Chehra bhi bigaad diya gaya tha; un ki behen ne ungliyon se pehchana. *(Bukhari, Ghazwa-e-Uhud.)*
+
+Hazrate Sabit bin Dahdaah رضی الله تعالی عنہ ne mayoos Ansariyon se kaha, “Aye Ansar! Agar bilfarz Rasool-e-Akram ﷺ shaheed bhi ho gaye hon, to tum himmat kyun haarte ho? Tumhara Allah zinda hai. Utho aur Allah ke deen ke liye jihad karo.” Woh chand Ansariyon ko saath le kar kuffar par toot pade aur Khalid bin Waleed ke neze se shaheed hue.
+
+Jung jaari thi aur sab ki nigaahein Jamaal-e-Nubuwwat ko dhoond rahi thin. Aakhir Hazrate Ka'b bin Malik رضی الله تعالی عنہ ne Huzoor ﷺ ko dekh kar pukara, “Aye Musalmano! Idhar aao, Rasoolullah ﷺ yahan hain!” Jaan-nisaron mein jaan aa gayi aur woh daud kar jama hone lage. Kuffar ne bhi Huzoor ﷺ par hamla karne ke liye har taraf se zor lagaya, lekin Hazrate Ali رضی الله تعالی عنہ ki Zulfiqar ki bijli un ke hujoom ko cheer deti thi.
+
+## Section 193 — Hazrate Ziyaad Bin Sakan رضی الله تعالی عنہ Ki Shuja'at Aur Shahadat
+
+**Source metadata:** source section 193; source section title: “Ziyaad Bin Sakan Ki Shuja'at Aur Shahadat”; source PDF page 240; source printed page 236.
+
+Kuffar ka hujoom hamla-awar hua to Sarware Aalam ﷺ ne farmaya, “Kaun hai jo mere upar apni jaan qurban karta hai?” Hazrate Ziyaad bin Sakan رضی الله تعالی عنہ paanch Ansariyon ko saath le kar aage badhe. Ek-ek kar ke sab ne ladte hue apni jaan pesh kar di. Hazrate Ziyaad رضی الله تعالی عنہ zakhmon se nidhaal ho kar zameen par gir pade, magar jaan baqi thi.
+
+Huzoor ﷺ ne hukm diya ke unhein mere paas utha laao. Jab unhein Bargah-e-Risalat mein laya gaya to Hazrate Ziyaad رضی الله تعالی عنہ khisak kar Mahboob-e-Khuda ﷺ ke qadmon par apna chehra rakh diya. Isi haalat mein un ki rooh parwaaz kar gayi. Un ki aisi shahadat par laakhon zindagiyan qurban.
+
+## Section 194 — Khajoor Khate Khate Jannat Mein
+
+**Source metadata:** source section 194; source section title: “Khajoor Khate Khate Jannat Mein”; source PDF pages 240–241; source printed pages 236–237.
+
+Ghamasaan jang ke darmiyan ek bahadur Musalman be-parwai se khajoor kha rahe the. Aage badh kar arz kiya, “Ya Rasoolallah ﷺ! Agar main is waqt shaheed ho jaaun to mera thikana kya hoga?” Huzoor ﷺ ne irshad farmaya, “Tu Jannat mein jayega.”
+
+Basharat sun kar woh mastaana jazbe se kuffar ke hujoom mein kood pade. Aisi shuja'at se lade ke kafiron ke dil dahal gaye, aur ladte ladte shahadat se sarfaraz ho gaye.
+
+## Section 195 — Langdate Hue Bihisht Mein
+
+**Source metadata:** source section 195; source section title: “Langdate Hue Bihisht Mein”; source PDF pages 241–242; source printed pages 237–238.
+
+Hazrate Amr bin Jamooh Ansari رضی الله تعالی عنہ langde the. Ghar se nikalte waqt dua ki, “Ya Allah! Mujhe maidan-e-jung se apne ahl-o-ayal ke paas lautna naseeb na farma.” Un ke chaar bete bhi jihad mein the. Logon ne langda hone ki wajah se unhein rokna chaha, to woh Huzoor ﷺ ki Bargah mein girgira kar arz karne lage, “Ya Rasoolallah ﷺ! Mujhe jung mein ladne ki ijazat ata farmaiye. Meri tamanna hai ke main bhi langdata hua Bagh-e-Bihisht mein khirama-khirama chala jaaun.”
+
+Un ki beqarari aur girya-o-zari se Rahmat-e-Aalam ﷺ ka qalb-e-mubarak mutaassir hua aur aap ﷺ ne ijazat de di. Hazrate Amr رضی الله تعالی عنہ khushi se uchhal pade aur apne ek bete ke saath kuffar ke hujoom mein ghus gaye. Hazrate Abu Talha رضی الله تعالی عنہ kehte hain ke unhon ne maidan mein yeh kehte hue dekha, “Khuda ki qasam! Main Jannat ka mushtaq hoon.” Baap aur beta nihayat shuja'at se ladte rahe aur dono shahadat se sarfaraz hue.
+
+Jang khatam hone par un ki zawja Hind رضی الله تعالی عنہا apne bhai, shauhar aur bete ke jism ek oont par laad kar dafn ke liye Madina le jana chahti thin. Magar oont baar baar Uhud ki taraf bhaagta aur Madina ki taraf ek qadam na badhata. Hind ne Huzoor ﷺ se yeh maajra arz kiya. Aap ﷺ ne poocha, “Kya Amr bin Jamooh ne ghar se nikalte waqt kuchh kaha tha?” Hind ne bataya ke unhon ne dua ki thi: “Ya Allah! Mujhe maidan-e-jung se apne ahl-o-ayal ke paas lautna naseeb na farma.”
+
+Huzoor ﷺ ne irshad farmaya, “Isi wajah se oont Madina ki taraf nahi chal raha.”
+
+## Sections 196–197 — Tajdaare Do Aalam ﷺ Zakhmi aur Sahaba ka Joshe Jaan-Nisari
+
+**Source metadata:**
+- `source_section_no`: 196–197
+- `source_section_title`: Tajdaare Do Aalam Zakhmi; Sahaba Ka Joshe Jaan Nisari
+- `source_pdf_pages`: 242–246
+- `source_printed_pages`: 238–242
+- `merged_sections`: Dono sections Ghazwa-e-Uhud ke ek hi muttasil waqie—Huzoor ﷺ ke zakhmi hone aur Sahaba ki jaan-nisari—ka bayan hain.
+
+Isi saraseemgi aur pareshani ke daur mein, jab bikhre hue Musalman abhi Huzoor Rahmat-e-Aalam ﷺ ke paas jama bhi na hue the, Quraish ka mashhoor bahadur Abdullah bin Qamia ne aap ﷺ ko dekh liya. Woh bijli ki tarah safon ko cheer kar aaya aur aap ﷺ par qatilana hamla kiya. Talwar ke waar se khod ki do kadiyan Rukhe Anwar ﷺ mein chubh gayin. Ek doosre kafir ne pathar maara, jis se aap ﷺ ke do dandane mubarak shaheed hue aur nichla lab-e-mubarak zakhmi hua.
+
+Ubayy bin Khalaf bhi apne ghode par sawar aap ﷺ ko shaheed karne ke irade se badha. Huzoor ﷺ ne Hazrat Haaris bin Samma رضی الله تعالی عنہ se chhota sa neza liya aur Ubayy ki gardan par maara. Zakhm mamooli tha, lekin Ubayy beqarar ho kar apne lashkar mein laut gaya. Woh kehta tha: “Muhammad ﷺ ne ek baar kaha tha ke main tumhein qatl karunga. Mujhe yaqeen hai ke agar woh mujh par thook bhi dete to meri maut yaqini ho jati.”
+
+Ubayy ne Makka mein apne ghode ka naam Aud rakha tha aur logon se kehta tha ke isi par sawar ho kar Muhammad ﷺ ko qatl karega. Huzoor ﷺ ne us ki baat sun kar farmaya tha: “Insha Allah, main Ubayy bin Khalaf ko qatl karunga.” Uhud mein usi ghode par aane wala Ubayy neza lagne ke baad tadapta raha aur wapsi par Maqam-e-Saraf mein mar gaya.
+
+Abdullah bin Qamia, jis ne Huzoor ﷺ ke Rukhe Anwar par talwar chalai thi, par Khudawand-e-Qahhar ne ek pahadi bakra musallat kar diya. Us ne seeng maar maar kar use chhalni kar diya aur pahad se gira diya; us ki laash ke tukde zameen par bikhar gaye.
+
+Huzoor ﷺ zakhmi hue to Kuffar ne chaaron taraf se teer aur talwaron ke waar shuru kar diye. Aap ﷺ dushmanon ke narghe mein ghirne lage. Janisar Sahaba josh-e-aqeedat mein apni jaan hatheli par rakh kar aap ﷺ ko bachane ke liye aag mein kood pade aur gird halqa bana liya.
+
+Hazrat Abu Dujana رضی الله تعالی عنہ jhuk kar aap ﷺ ke liye dhaal ban gaye. Woh apni pusht par talwaron ke waar lete rahe aur kisi talwar ya neza ko Huzoor ﷺ tak na pahunchne diya. Hazrat Talha رضی الله تعالی عنہ ne bhi kafiron ke waar apne haath par roke; un ka ek haath shal ho gaya aur badan par 35 ya 39 zakhm aaye. Hazrat Abu Talha رضی الله تعالی عنہ ne aap ﷺ ko apni peeth ke pichhe bitha liya. Jab aap ﷺ dushmanon ko dekhne ke liye gardan uthate to woh arz karte: “Ya Rasoolallah ﷺ! Mere maa-baap aap par qurban, gardan na uthaiye. Aap meri peeth ke pichhe hi rahen; mera seena aap ke liye dhaal hai.”
+
+Hazrat Qatada bin Nu'man Ansari رضی الله تعالی عنہ apna chehra dushmanon ki taraf karke Huzoor ﷺ ke Chehra-e-Anwar ko bacha rahe the. Ek teer un ki aankh mein laga aur aankh nikal kar rukhsar par aa gayi. Huzoor ﷺ ne apne Daste Mubarak se aankh utha kar us ke halqe mein rakh di aur dua farmayi: “Ya Allah! Qatada ki aankh bacha le, jis ne Tere Rasool ke chehre ko bachaya hai.” Mashhoor hai ke woh aankh doosri aankh se zyada roshan aur khoobsurat ho gayi. *(Zurqani.)*
+
+Hazrat Sa'd bin Abi Waqqas رضی الله تعالی عنہ teer-andazi mein kamal rakhte the. Woh Huzoor ﷺ ki mudafaat mein teer barsa rahe the aur aap ﷺ apne Daste Mubarak se teer utha utha kar unhein dete hue farmate: “Aye Sa'd! Teer barsate jao, tum par mere maa-baap qurban.” *(Bukhari, Ghazwa-e-Uhud.)* Kuffar ke teer baras rahe the, lekin aap ﷺ ki zabaan-e-mubarak par yeh dua thi: “Ya Allah! Meri qaum ko bakhsh de; woh mujhe jaante nahin hain.”
+
+Dandane mubarak ke sadme aur Chehra-e-Anwar ke zakhmon se aap ﷺ nidhaal ho rahe the. Aap ﷺ ek gadhe mein gir pade jo Abu Aamir Fasiq ne chhupa kar khod rakhe the. Hazrat Ali رضی الله تعالی عنہ ne aap ﷺ ka Daste Mubarak pakda aur Hazrat Talha bin Ubaidullah رضی الله تعالی عنہ ne aap ﷺ ko uthaya. Hazrat Abu Ubaida bin Jarrah رضی الله تعالی عنہ ne khod ki kadi ko apne daanton se kheench kar nikala; is koshish mein un ke do daant toot gaye.
+
+Huzoor ﷺ ke Chehra-e-Anwar se behne wala khoon Hazrat Abu Sa'eed Khudri رضی الله تعالی عنہ ke walid Hazrat Malik bin Sinan رضی الله تعالی عنہ ne josh-e-aqeedat mein choos liya aur ek qatra zameen par na girne diya. Huzoor ﷺ ne poocha: “Aye Malik bin Sinan! Kya tum ne mera khoon pee liya?” Unhon ne arz kiya: “Ji haan, Ya Rasoolallah ﷺ!” Aap ﷺ ne farmaya: “Jis ne mera khoon pee liya, Jahannam ki kya majaal ke use chhoo sake.” *(Zurqani.)*
+
+Phir Rasoolullah ﷺ apne janisaron ke saath pahad ki bulandi par tashreef le gaye, jahan Kuffar ka pahunchna mushkil tha. Abu Sufyan fauj ke saath pahad par chadha, lekin Hazrat Umar رضی الله تعالی عنہ aur doosre janisar Sahaba ne itne zor se pathar barsaye ke woh wapas utar gaya. Ek ghaati mein Huzoor ﷺ ke Chehra-e-Anwar se khoon beh raha tha. Hazrat Ali رضی الله تعالی عنہ dhaal mein paani bhar kar la rahe the aur Hazrat Fatima Zahra رضی الله تعالی عنہا apne haathon se khoon dho rahi thin. Khoon band na hua to khajoor ki chatai ka tukda jala kar us ki raakh zakhm par rakhi gayi; khoon foran tham gaya.
+
+## Section 198 — Abu Sufyan ka Naara aur Us ka Jawab
+
+**Source metadata:**
+- `source_section_no`: 198
+- `source_section_title`: Abu Sufyan Ka Naara Aur Us Ka Jawab
+- `source_pdf_pages`: 246–247
+- `source_printed_pages`: 242–243
+
+Jang ke baad Abu Sufyan ek pahadi par chadh kar pukarne laga: “Kya yahan Muhammad ﷺ hain?” Huzoor ﷺ ne Sahaba ko jawab dene se mana farmaya. Us ne phir poocha: “Kya tum mein Abu Bakr hain? Phir Umar hain?” Jab koi jawab na mila to woh ghamand se bola: “Yeh sab maare gaye. Agar zinda hote to zaroor jawab dete.” Hazrat Umar رضی الله تعالی عنہ se na raha gaya. Unhon ne pukar kar kaha: “Aye dushman-e-Khuda! Tu jhoota hai, hum sab zinda hain.”
+
+Abu Sufyan ne apne but Hubl ke liye naara lagaya. Huzoor ﷺ ne Sahaba se farmaya ke jawab mein Allah ki buzurgi ka naara lagao. Sahaba ne kaha: “Allah sab se badh kar buland-martaba aur bada hai.” Abu Sufyan ne kaha: “Hamare liye Uzza hai aur tumhare liye koi Uzza nahin.” Huzoor ﷺ ne farmaya ke kaho: “Allah hamara Madadgar hai aur tumhara koi Madadgar nahin.”
+
+Abu Sufyan ne fakhr se kaha: “Aaj ka din Badr ka badla aur jawab hai. Ladai mein kabhi fatah hoti hai aur kabhi shikast. Hamari fauj ne tumhare maqtoolon ke kaan aur naak kaat kar un ki sooratein bigaad di hain. Na main ne is ka hukm diya tha aur na mujhe is par ranj hai.” Yeh keh kar woh maidan se chala gaya.
+
+## Section 199 — Hind Jigar-Khwar
+
+**Source metadata:**
+- `source_section_no`: 199
+- `source_section_title`: Hind Jigar Khwar
+- `source_pdf_pages`: 247–248
+- `source_printed_pages`: 243–244
+
+Kuffar-e-Quraish ki auraton ne Junge Badr ka badla lene ke josh mein Shuhada-e-Kiraam ki laashon ke kaan, naak aur doosre aaza kaat kar un ki sooratein bigaad di. Abu Sufyan ki biwi Hind ne in aaza ka haar bana kar gale mein daal liya.
+
+Hind Hazrat Hamza رضی الله تعالی عنہ ki muqaddas laash talash karti rahi, kyunki Badr mein Hazrat Hamza رضی الله تعالی عنہ ne us ke baap Utba ko qatl kiya tha. Laash milne par us ne khanjar se pait cheer kar kaleja nikala aur chabane lagi, lekin halaq se na utar saka aur use ugal diya. Isi waqie ki bina par tareekh mein Hind ka laqab “Jigar-Khwar” mashhoor hua.
+
+Hind aur us ke shauhar Abu Sufyan ne Ramazan 8 Hijri mein Fath-e-Makka ke din Islam qabool kiya.
+
+## Section 200 — Sa'd bin Arabi Ki Wasiyyat
+
+**Source metadata:**
+- `source_section_no`: 200
+- `source_section_title`: Saad Bin Arrabi Ki Wasiyyat
+- `source_pdf_pages`: 248
+- `source_printed_pages`: 244
+
+Hazrat Zaid bin Sabit رضی الله تعالی عنہ bayan karte hain ke Huzoor ﷺ ke hukm se woh Hazrat Sa'd bin Arabi رضی الله تعالی عنہ ki laash talash karne nikle. Unhein Sa'd sakaraat ke aalam mein mile. Unhon ne kaha: “Rasoolullah ﷺ ko mera salam arz kar dena aur meri qaum ko bhi mera yeh paigham suna dena: Jab tak tum mein se ek aadmi bhi zinda hai, agar Rasoolullah ﷺ tak Kuffar pahunch gaye to Allah ke darbar mein tumhara koi uzr qabool na hoga.” Itna keh kar un ki rooh parwaaz kar gayi.
+
+## Sections 201–202 — Khawateen-e-Islam ke Karnaame aur Hazrate Umme Ammara ki Jaanisari
+
+**Source metadata:** source sections 201–202; source section titles: “Khawateene Islam Ke Karnaame”, “Hazrate Umme Ammara Ki Jaanisari”; PDF pages 248–249; printed pages 244–245; `merged_sections`: 201–202.
+
+Jung-e-Uhud mein auraton ne bhi mardon ki tarah bahaduri se hissa liya. Hazrate Bibi Aaisha, Hazrate Bibi Umme Sulaim aur Hazrate Bibi Umme Saleet paani ki mashkein bhar bhar kar laati aur mujahideen, khaas taur par zakhmiyon ko paani pilati thin. *(Bukhari, 2/582.)*
+
+Hazrate Bibi Umme Ammara, jin ka naam Naseeba tha, apne shauhar Hazrate Zaid bin Aasim aur dono beton Hazrate Ammara aur Hazrate Abdullah ke saath Uhud mein aayi thin. Pehle woh paani pilati rahin. Lekin jab Huzoor ﷺ par kuffar ki zor-daar yalgaar dekhi to mashk phenk kar khanjar liya aur seena-sipar ho kar khadi ho gayin. Teeron aur talwaron ke waar rokte rokte un ke sar aur gardan par terah zakhm aaye.
+
+Jab Ibne Qamia maloon ne Huzoor ﷺ par talwar chalayi to Umme Ammara ne apne badan par waar rok liya. Un ke kandhe par itna gehra zakhm laga ke ghaar pad gaya. Phir unhon ne Ibne Qamia ke kandhe par talwar maari, lekin woh dohari zirah ki wajah se bach gaya.
+
+Un ke bete Hazrate Abdullah bayan karte hain: “Ek kafir ne mujhe zakhmi kar diya aur khoon band nahi ho raha tha. Meri walida ne foran apna kapra phaad kar zakhm baandha aur kaha: ‘Bete, utho, khade ho jao aur jihad mein mashghool ho jao.’” Itne mein wahi kafir Huzoor ﷺ ke samne aa gaya. Aap ﷺ ne farmaya: “Aye Umme Ammara! Tere bete ko zakhmi karne wala yahi hai.” Umme Ammara ne jhapatt kar us ki taang par aisi talwar maari ke woh gir pada aur phir chal na saka; ghisatta hua bhaaga.
+
+Yeh dekh kar Huzoor ﷺ muskuraye aur farmaya: “Aye Umme Ammara! Allah ka shukr ada karo ke Us ne tumhein itni taaqat aur himmat di ke tum ne Us ki raah mein jihad kiya.” Umme Ammara ne arz ki: “Ya Rasoolallah! Dua farma dijiye ke humein Jannat mein aap ki khidmat ka sharaf mile.” Huzoor ﷺ ne un ke, un ke shauhar aur beton ke liye dua farmai: “Ya Allah! In sab ko Jannat mein mera rafeeq bana de.”
+
+Umme Ammara zindagi bhar kehti rahin: “Rasoolullah ﷺ ki is dua ke baad duniya mein badi se badi museebat bhi mujh par aa jaye to mujhe us ki parwa nahi.” *(Madarij-un-Nubuwwah.)*
+
+## Sections 203–204 — Hazrate Safiyya ka Hausla aur Ansari Aurat ka Sabr
+
+**Source metadata:** source sections 203–204; source section titles: “Hazrate Safiyya Ka Hausla”, “Ek Ansari Aurat Ka Sabr”; PDF pages 250; printed pages 246; `merged_sections`: 203–204.
+
+Huzoor ﷺ ki phuphi Hazrate Bibi Safiyya apne bhai Hazrate Hamza رضی الله تعالی عنہ ki shahadat ki jagah pahunchin. Huzoor ﷺ ne un ke bete Hazrate Zubair ko hukm diya ke phuphi ko un ke bhai ki haalat na dikhayein. Hazrate Safiyya ne kaha: “Mujhe apne bhai ke bare mein sab maloom ho chuka hai, lekin main is qurbani ko Allah ki raah mein koi badi qurbani nahi samajhti.”
+
+Huzoor ﷺ ki ijazat se woh Hazrate Hamza رضی الله تعالی عنہ ke paas gayin. Un ka jigar chaak tha aur kaan, naak aur aankh kaat diye gaye the. Yeh manzar dekh kar is sher-dil khatoon ne “Inna lillahi...” ke siwa kuchh na kaha aur un ki maghfirat ki dua karti hui wapas aa gayin.
+
+Ek Ansari aurat ka shauhar, baap aur bhai — teeno isi jung mein shaheed ho gaye. Logon ne use baari baari un ki shahadat ki khabar di, magar woh har baar poochti rahi: “Yeh batao, Rasoolullah ﷺ kaise hain?” Jab use bataya gaya ke Huzoor ﷺ zinda aur salamat hain to us ki zubaan se nikla:
+
+“**Tasalli hai panaah-e-be-kasaan zinda, salamat hai,
+Koi parwa nahi, saara jahan zinda, salamat hai.**”
+
+Us ke shauhar, baap aur bhai ki shahadat se dil par gham ke pahaad toot pade, lekin Huzoor ﷺ ki salamatī par woh mutma'in thi. Us ka haal yeh tha: “Main bhi aur baap bhi, shauhar bhi, baradar bhi fida — ae Shahe Deen! Tere hote hue kya cheez hain hum.”
+
+## Section 205 — Shuhada-e-Kiraam
+
+**Source metadata:** source section 205; source section title: “Shuhada-e-Kiraam”; PDF pages 250–251; printed pages 246–247.
+
+Jung-e-Uhud mein sattar Sahaba-e-Kiraam ne jaame shahadat nosh farmaya: chaar Muhajir aur chhiyaasath Ansar. Kuffar mein se bhi tees aadmi nihayat zillat ke saath qatl hue. *(Madarij-un-Nubuwwah.)*
+
+Musalmanon ki muflisi ka yeh haal tha ke shuhada ke kafan ke liye bhi kapda nahi tha. Hazrate Mus'ab bin Umair رضی الله تعالی عنہ ki shahadat ke waqt un ke badan par sirf ek chhoti kamli thi. Laash ko qabr mein lita kar agar sar dhanka jata to paon khul jate, aur paon dhanke jate to sar khul jata. Aakhir sar dhank diya gaya aur paon par izkhar ghaas daal di gayi.
+
+Shuhada ko khoon mein lath-pat haalat mein do do kar ek qabr mein dafn kiya gaya. Jis shaheed ko Quran zyada yaad hota, use qabr mein aage rakha jata.
+
+
+## Sections 206–207 — Uhud ke Shuhada ki Ziyarat aur un ki Hayaat
+
+**Source metadata:**
+- `source_section_no`: 206–207
+- `source_section_title`: Quboore Shuhada Ki Ziyarat; Hayaate Shuhada
+- `source_pdf_pages`: 251–252
+- `source_printed_pages`: 247–248
+- `merged_sections`: Sections 206–207 ek hi muttasil mazmun mein jore gaye hain.
+
+Huzoor ﷺ Shuhada-e-Uhud ki qabron ki ziyarat ke liye tashreef le jate the. Aap ﷺ ke baad Hazrat Abu Bakr Siddiq aur Hazrat Umar Farooq رضی الله تعالی عنہما ka bhi yahi amal raha. Ek martaba Huzoor ﷺ ne shuhada ki qabron par ja kar irshad farmaya: “Ya Allah! Tera Rasool gawah hai ke is jama'at ne Teri raza ki talab mein jaan di hai.” Phir farmaya ke Qiyamat tak jo Musalman in shuhada ki ziyarat karega aur unhein salam kahega, woh shuhada us salam ka jawab denge. *(Madarij-un-Nubuwwah.)*
+
+Hazrat Fatima Khuzaiya رحمۃ الله تعالی علیہا bayan karti hain ke ek din Uhud ke maidan se guzarte hue woh Hazrat Hamza رضی الله تعالی عنہ ki qabr par pahunchein aur arz ki: “Assalamo Alaika Ya Amma Rasoolillah!” Un ke kaanon mein salam ka jawab sunayi diya.
+
+Uhud ke kuchh shuhada ki qabrein 46 saal baad kholi gayin. Ahle Madina ne dekha ke un ke kafan salamat aur badan bilkul tar-o-taza the. Shuhada ne apne zakhmon par haath rakhe hue the; jab zakhm se haath uthaya gaya to taza khoon behne laga. *(Madarij-un-Nubuwwah.)*
+
+## Section 208 — Ka'b Bin Ashraf ka Qatl
+
+**Source metadata:**
+- `source_section_no`: 208
+- `source_section_title`: Kaab Bin Ashraf Ka Qatl
+- `source_pdf_pages`: 252–253
+- `source_printed_pages`: 248–249
+
+Yahudiyon mein Ka'b Bin Ashraf bahut daulatmand tha. Woh Yahudi ulama aur mazhabi peshwaon ko apne khazane se tankhwah deta tha. Sha'iri mein bhi kamaal rakhta tha, is liye Yahudiyon ke saath tamam Arab qabail par bhi us ka asar tha.
+
+Usay Huzoor ﷺ se sakht dushmani thi. Jung-e-Badr mein Musalmanon ki fatah aur Quraish ke sardaron ke qatl par use bahut ranj hua. Woh Quraish ki taziyat ke liye Makka gaya, un ke maqtoolon par purdard marsiye likhe aur unhein suna kar khud rota aur doosron ko rulata. Abu Sufyan ko Musalmanon se Badr ka badla lene par ubhara, phir Haram mein Quraish ke saath Kaabe ka ghilaf pakad kar ahad kiya ke Musalmanon se zaroor inteqam lenge.
+
+Madina laut kar us ne Huzoor ﷺ ki hajv likhi aur Shaan-e-Aqdas mein mukhtalif gustakhiyan aur be-adabiyan karne laga. Us ne Huzoor ﷺ ko chupke se qatl karne ka irada bhi kiya. Yeh sab us muahde ki khilaf-warzi thi jo Yahud aur Ansar ke darmiyan hua tha ke Musalmanon aur Quraish ki ladai mein Yahudi ghair-janibdar rahenge.
+
+Jab us ki harkaton se Islam ke Baani ﷺ ki jaan ko khatra paida ho gaya to Hazrat Muhammad Bin Muslima رضی الله تعالی عنہ ne Hazrat Abu Na'ila, Hazrat Abbad Bin Bishr, Hazrat Haris Bin Aus aur Hazrat Abu Abas رضی الله تعالی عنہم ko saath liya. Rabi-ul-Awwal 3 Hijri mein raat ke waqt woh Ka'b ke qile ke darwaze par pahunche aur use qatl kar diya. Subah us ka sar Huzoor ﷺ ki bargah mein pesh kiya gaya.
+
+Is dauran Hazrat Haris Bin Aus رضی الله تعالی عنہ talwar ki nok se zakhmi ho gaye the. Saathi unhein kandhon par utha kar Huzoor ﷺ ki bargah mein laaye. Aap ﷺ ne apna lu'aab-e-dahan un ke zakhm par lagaya aur usi waqt unhein mukammal shifa mil gayi.
+
+## Section 209 — Ghazwa-e-Ghatfaan
+
+**Source metadata:**
+- `source_section_no`: 209
+- `source_section_title`: Ghazwa-e-Ghatfaan
+- `source_pdf_pages`: 253–254
+- `source_printed_pages`: 249–250
+
+Rabi-ul-Awwal 3 Hijri mein Huzoor ﷺ ko khabar mili ke Najd ka mashhoor bahadur Dausur Bin Haris Muharibi Madina par hamle ke liye lashkar tayyar kar chuka hai. Aap ﷺ chaar sau Sahaba رضی الله تعالی عنہم ko saath le kar muqable ke liye rawana hue.
+
+Jab Dausur ko maloom hua ke Rasoolullah ﷺ us ke ilaqe mein tashreef la chuke hain to woh apne lashkar ke saath pahadon par chadh gaya. Us ki fauj ka ek aadmi Habban pakra gaya aur us ne foran Kalima padh kar Islam qabool kar liya.
+
+Us din zor ki barish hui. Huzoor ﷺ ek darakht ke neeche apne kapde sukha rahe the. Pahad se Dausur ne dekha ke Aap ﷺ Sahaba se door tanha hain. Woh bijli ki tarah neeche utara aur nangi talwar haath mein liye Aap ﷺ ke sar-e-anwar par talwar utha kar bola: “Ab aap ko mujh se kaun bacha sakta hai?”
+
+Huzoor ﷺ ne farmaya: “Mera Allah mujhe bacha lega.” Itne mein Jibreel علیہ السلام zameen par utare aur Dausur ke seene par aisa ghoonsa maara ke talwar us ke haath se gir gayi aur woh behosh ho gaya. Huzoor ﷺ ne talwar utha kar farmaya: “Ab tujhe meri talwar se kaun bachayega?” Dausur kaanpte hue bola: “Koi nahin.”
+
+Rahmatullil Aalameen ﷺ ne us ki haalat par rahm farmaya aur us ka qasoor maaf kar diya. Is akhlaq-e-Nubuwwat se mutaassir ho kar Dausur ne Kalima padha, Islam qabool kiya aur apni qaum mein Islam ki tableegh karne laga. Is ghazwe mein jang nahi hui. Huzoor ﷺ Madina se 11 ya 15 din bahar reh kar wapas tashreef laaye. *(Zurqani.)*
+
+Baaz muarrikheen ne talwar wala waqia Ghazwa-e-Zaaturriqa ke mauqe ka bataya hai, lekin sahih baat yeh hai ke tareekh-e-Nabawi mein is qisam ke do waqiaat hue. Ghatfaan mein talwar uthane wala Dausur Bin Haris Muharibi tha, jo Musalman hua aur apni qaum ke Islam ka sabab bana. Zaaturriqa mein talwar uthane wale ka naam Ghauras tha. Us ne Islam qabool nahi kiya, lekin yeh muahda kar liya ke Huzoor ﷺ se kabhi jang nahi karega. *(Zurqani.)*
+
+## Section 210 — Sana 3 Hijri ke Mutafarriq Waqiaat
+
+**Source metadata:**
+- `source_section_no`: 210
+- `source_section_title`: Sana 3 Hijri Ke Waqiyaate Mutaffarriqa
+- `source_pdf_pages`: 254–255
+- `source_printed_pages`: 250–251
+
+Hijrat ke teesre saal yeh waqiaat bhi pesh aaye:
+
+1. 15 Ramazan 3 Hijri ko Hazrat Imam Hasan رضی الله تعالی عنہ ki wiladat hui.
+
+2. Isi saal Huzoor-e-Aqdas ﷺ ne Hazrat Bibi Hafsa رضی الله تعالی عنہا se nikah farmaya. Hazrat Hafsa, Hazrat Umar Farooq رضی الله تعالی عنہ ki sahibzadi thin aur Jung-e-Badr ke zamane mein bewa ho gayi thin. Un ke tafseeli halaat Azwaj-e-Mutahharaat ke zikr mein aayenge.
+
+3. Isi saal Hazrat Usman-e-Ghani رضی الله تعالی عنہ ne Huzoor ﷺ ki sahibzadi Hazrat Umm-e-Kulsum رضی الله تعالی عنہا se nikah kiya.
+
+4. Isi saal meeraas ke ahkaam aur qawaneen naazil hue. Is se pehle Zawil-Arhaam (qaribi rishtedaron) ka koi muqarrar hissa nahi tha; un ke huqooq ka tafseeli bayan naazil hua.
+
+5. Is se pehle mushrik auraton se Musalman mardon ka nikah jaiz tha, lekin 3 Hijri mein is ki hurmat naazil hui aur hamesha ke liye mushrik auraton se nikah Musalmanon par haraam qarar diya gaya.
+
+## Hijrat Ka Chautha Saal aur Sariyyaat
+
+**Source metadata:**
+- `source_section_no`: 211–214
+- `source_section_title`: Nawaa'n Baab; Hijrat Ka Chautha Saal; Sariyya-e-Abu Salama; Sariyya-e-Abdullah Bin Anees
+- `source_pdf_pages`: 256–257
+- `source_printed_pages`: 252–253
+- `merged_sections`: Section 211 sirf baab ka unwan hai; Sections 212–214 ek hi musalsal bayan mein hain.
+
+Hijrat ka chautha saal bhi kuffar ke saath chhoti-badi ladaiyon mein guzra. Jung-e-Badr ki fatah se tamam qabail-e-Arab par Musalmanon ka rob baith gaya tha, is liye kuchh arse tak qabail khamosh rahe. Lekin Jung-e-Uhud mein Musalmanon ke jani nuqsan ki khabar phailne ke baad woh dobara Islam aur Musalmanon ko mitane ke liye uth khade hue. Musalmanon ko bhi apne difa ke liye in ladaiyon mein hissa lena pada.
+
+### Sariyya-e-Abu Salama
+
+1 Muharram, 4 Hijri ko khabar mili ke Tulaiha bin Khuwailid aur Salama bin Khuwailid, dono bhai, kuffar ka lashkar jama karke Madina par hamla karne nikle hain. Huzoor ﷺ ne Hazrat Abu Salama رضی الله تعالی عنہ ko 150 Mujahideen ke saath rawana farmaya. Is lashkar mein Hazrat Abu Sabra aur Hazrat Abu Ubaida رضی الله تعالی عنہما jaise muazzaz Muhajireen aur Ansar bhi shamil the.
+
+Musalmanon ke aane ki khabar sun kar dushman bahut se oont aur bakriyan chhor kar bhaag gaya. Mujahideen ne un janwaron ko maal-e-ghaneemat bana liya aur ladai ki naubat hi na aayi.
+
+### Sariyya-e-Abdullah Bin Anees
+
+Muharram, 4 Hijri mein ittila mili ke Khalid bin Sufyan Hazali Madina par hamla karne ke liye fauj jama kar raha hai. Huzoor ﷺ ne Hazrat Abdullah bin Anees رضی الله تعالی عنہ ko us ke muqable ke liye bheja. Unhon ne mauqa pa kar Khalid bin Sufyan Hazali ko qatl kiya aur us ka sar Madina la kar Tajdare Do Aalam ﷺ ke qadmon mein pesh kiya.
+
+Huzoor ﷺ un ki bahaduri aur jaanbaazi se khush hue aur unhein apna asa (chhadi) ata farmaya. Aap ﷺ ne irshad farmaya, “Tum isi asa ko haath mein le kar Jannat mein sair karoge.” Hazrat Abdullah bin Anees رضی الله تعالی عنہ ne arz kiya, “Ya Rasoolallah ﷺ! Qiyamat ke din yeh mubarak asa mere paas nishani ke taur par rahega.” Unhon ne wasiyyat ki ke inteqal ke waqt yeh asa un ke kafan mein rakh diya jaye. *(Zurqani)*
+
+## Hadisa-e-Rajee
+
+**Source metadata:**
+- `source_section_no`: 215
+- `source_section_title`: Hadisa-e-Rajee
+- `source_pdf_pages`: 257–259
+- `source_printed_pages`: 253–255
+
+Asfaan aur Makka ke darmiyan ek maqam Rajee kehlata hai. Hijrat ke chauthe saal yahan saat Sahaba-e-Kiraam رضی الله تعالی عنہم ka paak khoon baha; isi liye yeh waqia Sariyya-e-Rajee ke naam se mashhoor hua.
+
+Qabila-e-Azal aur Qaarah ke chand afraad Bargaahe Risalat ﷺ mein aaye aur arz kiya, “Hamare qabeele ke log Islam qabool kar chuke hain. Aap chand Sahaba-e-Kiraam ko hamare paas bhej dein, taake woh hamari qaum ko Islam ke aqeede aur aamaal sikha dein.” Un ki darkhwast par Huzoor ﷺ ne Hazrat Aasim bin Sabit رضی الله تعالی عنہ ki sarbarahi mein das muntakhab Sahaba ko rawana farmaya.
+
+Jab yeh paak qafila Rajee pahuncha to ghaddar kuffar ne ahd tod diya. Banu Lahyan ke 200 kafir un das Musalmanon par hamla karne ke liye jama ho gaye. Sahaba ek unche teele par chadh gaye aur apna difa karne lage. Kuffar ne teer chalaye, jabke Musalmanon ne teele ki bulandi se pathar barsaye.
+
+Jab kuffar samajh gaye ke hathiyaron se in Musalmanon ko khatam karna mushkil hai to dhoka diya: “Aye Musalmano! Hum tumhein aman dete hain aur apni panah mein lete hain. Teele se neeche utar aao.”
+
+Hazrat Aasim bin Sabit رضی الله تعالی عنہ ne farmaya, “Main kisi kafir ki panah mein aana pasand nahi karta.” Phir Allah Ta'ala se dua ki, “Ya Allah! Tu apne Rasool ﷺ ko hamare haal se muttala farma de.” Woh josh-e-jihad se teele se utare aur kuffar se dast-ba-dast ladte hue apne chhe saathiyon ke saath shaheed ho gaye.
+
+Jung-e-Badr mein Hazrat Aasim رضی الله تعالی عنہ ne bade-bade Kuffar-e-Quraish ko qatl kiya tha. Is liye jab Makka ke kuffar ko un ki shahadat ka pata chala to unhon ne kuchh aadmi Rajee bheje, taake un ke jism ka koi hissa kaat kar le ja saken aur yaqeen kar saken ke Aasim رضی الله تعالی عنہ qatl ho chuke hain. Lekin jab woh laash ki talash mein pahunche to Allah Ta'ala ki qudrat ka ajeeb nishan dekha: laakhon shehad ki makkhiyaan Hazrat Aasim رضی الله تعالی عنہ ki laash ke gird is tarah jama thin ke wahan pahunchna mumkin na tha. Kuffar nakaam laut gaye.
+
+Baqi teen Sahaba—Hazrat Khubaib, Hazrat Zaid bin Dasina aur Hazrat Abdullah bin Tariq رضی الله تعالی عنہم—dushman ke aman ke waade par bharosa karke neeche utare. Kuffar ne phir ahd tod diya aur unhein kamaanon ki taanton se baandhne lage. Hazrat Abdullah bin Tariq رضی الله تعالی عنہ ne kaha, “Yeh tumhari pehli bad-ahdi hai. Mere liye apne saathiyon ki tarah shaheed ho jana behtar hai.” Woh un kafiron se ladte hue shaheed ho gaye.
+
+Hazrat Khubaib aur Hazrat Zaid bin Dasina رضی الله تعالی عنہما ko baandh kar Makka le jaya gaya aur bech diya gaya. Hazrat Khubaib رضی الله تعالی عنہ ne Jung-e-Uhud mein Haris bin Aamir ko qatl kiya tha. Is liye Haris ke beton ne unhein khareeda, taake baap ke khoon ka badla le saken. Hazrat Zaid bin Dasina رضی الله تعالی عنہ ko Umayya ke bete Safwan ne qatl karne ke irade se khareeda.
+
+Kuffar ne Hazrat Khubaib رضی الله تعالی عنہ ko chand din qaid mein rakha. Phir unhein Hudood-e-Haram se bahar le ja kar sooli par chadhaane lage. Hazrat Khubaib رضی الله تعالی عنہ ne do rakat namaz padhne ki ijazat maangi. Ijazat milne par aap رضی الله تعالی عنہ ne mukhtasar do rakat ada ki aur farmaya, “Mera dil chahta tha ke main der tak namaz padhta rahun, kyunki yeh meri zindagi ki aakhiri namaz hai. Lekin mujhe khayal hua ke tum yeh na samajh lo ke main maut se dar raha hoon.”
+
+Phir aap رضی الله تعالی عنہ ne farmaya, “Jab main Musalman hokar qatl kiya ja raha hoon to mujhe is ki parwah nahi ke kis pahlu se qatl kiya jaunga. Yeh sab Allah ke liye hai. Agar Woh chahe to mere kate-pite jism ke tukdon par bhi barkat nazil farmayega.”
+
+Kuffar ne Hazrat Khubaib رضی الله تعالی عنہ ko sooli par chadha kar shaheed kar diya. Hazrat Zaid bin Dasina رضی الله تعالی عنہ ko bhi Umayya ke bete Safwan ne qatl kar diya. Haris bin Aamir ke bete Abu Sarua ne Hazrat Khubaib رضی الله تعالی عنہ ko qatl kiya tha, lekin Allah ki shaan dekhiye ke yahi Abu Sarua aur un ke dono bhai Uqba aur Hujair baad mein Islam la kar Sahabi hone ka sharaf pa gaye.
+
+## Hazrate Khubaib رضی الله تعالی عنہ Ki Qabr
+
+**Source metadata:**
+- `source_section_no`: 216
+- `source_section_title`: Hazrate Khubaib Ki Qabr
+- `source_pdf_pages`: 259–260
+- `source_printed_pages`: 255–256
+
+Allah Ta'ala ne Huzoor ﷺ ko wahi ke zariye Hazrate Khubaib رضی الله تعالی عنہ ki shahadat ki khabar di. Aap ﷺ ne Sahaba-e-Kiraam se farmaya: “Jo shakhs Khubaib ki laash ko sooli se utaar laaye, us ke liye Jannat hai.”
+
+Yeh basharat sun kar Hazrate Zubair bin Al-Awwam رضی الله تعالی عنہ aur Hazrate Miqdad bin Al-Aswad رضی الله تعالی عنہ raat ko safar karte aur din mein chhupte hue Maqam-e-Tan'eem pahunche. Chalees kuffar sooli ke pehredar bane so rahe the. Dono Sahaba ne Hazrate Khubaib رضی الله تعالی عنہ ki mubarak laash utaari aur ghode par rakh kar rawana ho gaye. Chalees din guzarne ke bawajood laash taaza thi aur zakhmon se taaza khoon tapak raha tha.
+
+Subah Quraish ke sattar sawar un ka peecha karte hue aa pahunche. Jab Sahaba ko andesha hua ke woh pakde ja sakte hain to unhon ne laash mubarak ghode se utaar kar zameen par rakh di. Allah ki shaan se zameen phat gayi, laash ko nigal gayi aur phir bilkul hamwar ho gayi; phatne ka nishan bhi baqi na raha. Isi wajah se Hazrate Khubaib رضی الله تعالی عنہ ka laqab **Bali-ul-Ard** (jinhein zameen ne nigal liya) mashhoor hua.
+
+Dono Sahaba ne Quraish se kaha: “Hum do sher hain jo apne jungle ki taraf ja rahe hain. Agar tum mein taqat ho to hamara rasta rok lo, warna apna rasta lo.” Quraish ko laash nazar na aayi, is liye woh Makka laut gaye. Jab dono Sahaba ne darbar-e-Risalat ﷺ mein poora waqia arz kiya to Hazrate Jibreel علیہ السلام bhi haazir the. Unhon ne arz kiya: “Ya Rasoolallah ﷺ! Humein farishton ki jamaat ko bhi in dono yaaron ke is karname par fakhr hai.” *(Madarij-un-Nubuwwah.)*
+
+## Hazrate Zaid رضی الله تعالی عنہ Ki Shahadat
+
+**Source metadata:**
+- `source_section_no`: 217
+- `source_section_title`: Hazrate Zaid Ki Shahadat
+- `source_pdf_pages`: 260–261
+- `source_printed_pages`: 256–257
+
+Hazrate Zaid bin Dasina رضی الله تعالی عنہ ko qatl karne ka tamasha dekhne ke liye Kuffar-e-Quraish badi tadaad mein jama hue. Un mein Abu Sufyan bhi the. Jab Zaid رضی الله تعالی عنہ ko sooli par chadhaya gaya aur qatil ne talwar uthai to Abu Sufyan ne taana dete hue poocha: “Aye Zaid! Sach kehna, agar is waqt tumhari jagah Muhammad ﷺ ko is tarah qatl kiya jaata to kya tum ise pasand karte?”
+
+Hazrate Zaid رضی الله تعالی عنہ jazbaat se bhar kar farmane lage: “Aye Abu Sufyan! Khuda ki qasam, main apni jaan qurban kar dena pasand karunga, lekin mere Pyare Rasool ﷺ ke muqaddas paon ke talwe mein ek kaanta bhi chubh jaaye, yeh mujhe kabhi gawara nahi.”
+
+Unhon ne yeh ash'aar bhi padhe:
+
+“Mujhe ho naaz qismat par agar naame Muhammad par yeh sar kat jaaye aur tera kafe-paa use thukraye. Yeh sab kuchh hai gawara, par yeh mujh se ho nahi sakta ke un ke paon ke talwe mein ik kaanta bhi chubh jaaye.”
+
+Abu Sufyan ne kaha: “Maine bade bade muhabbat karne walon ko dekha hai, magar Muhammad ﷺ ke aashiqon ki misaal nahi mil sakti.” Phir Safwan ke ghulam Nastaas ne talwar se Hazrate Zaid رضی الله تعالی عنہ ki gardan mubarak maar kar unhein shaheed kar diya.
+
+## Waqia-e-Be'r-e-Ma'una
+
+**Source metadata:**
+- `source_section_no`: 218
+- `source_section_title`: Waqia-e-Be'r-e-Ma'una
+- `source_pdf_pages`: 261–263
+- `source_printed_pages`: 257–259
+
+Safar 4 Hijri mein Be'r-e-Ma'una ka mashhoor waqia pesh aaya. Abu Bara Aamir bin Malik apni bahaduri ki wajah se **Mulaib-ul-Asinnah** (nezon se khelne wala) kehlate the. Woh bargah-e-Risalat ﷺ mein haazir hue. Huzoor ﷺ ne unhein Islam ki dawat di. Unhon ne na Islam qabool kiya, na inkar kiya; balke arz ki: “Aap apne chand muntakhab Sahaba ko hamare ilaqe mein bhej dijiye. Mujhe umeed hai ke woh Islam ki dawat qabool kar lenge.” Huzoor ﷺ ne Najd ke kuffar se khatre ka izhar farmaya. Abu Bara ne kaha: “Main aap ke Sahaba ki jaan-o-maal ki hifazat ka zimmedar hoon.”
+
+Huzoor ﷺ ne sattar muntakhab Saleheen ko bheja, jo Qurra kehlate the. Jab woh Be'r-e-Ma'una pahunche to thehr gaye. Qafile ke sardar Hazrate Haram bin Milhan رضی الله تعالی عنہ Huzoor ﷺ ka khat le kar Abu Bara ke bhatije aur qabile ke sardar Aamir bin Tufail ke paas akele gaye. Aamir ne khat padha tak nahi, balke ek aadmi ko ishara kiya. Us ne peeche se neza maar kar Hazrate Haram رضی الله تعالی عنہ ko shaheed kar diya.
+
+Phir Aamir bin Tufail ne Raal, Zaqwan, Asiyya aur Banu Lahyan waghera qabail ko jama karke lashkar banaya. Sahaba-e-Kiraam Hazrate Haram رضی الله تعالی عنہ ki wapsi ka der tak intezar karte rahe. Jab bahut der ho gayi to aage badhe aur raste mein Aamir bin Tufail ki fauj se muqabla hua. Kuffar ne Hazrate Amr bin Umayya Zamri رضی الله تعالی عنہ ke siwa tamam Sahaba ko shaheed kar diya.
+
+Shuhada mein Hazrate Aamir bin Fuhaira رضی الله تعالی عنہ bhi the. Aamir bin Tufail ne bayan kiya ke qatl hone ke baad un ki laash buland hokar aasman tak pahunchi, phir zameen par aayi; baad mein laash talash karne par bhi na mili, kyunki farishton ne unhein dafn kar diya tha. Hazrate Amr bin Umayya Zamri رضی الله تعالی عنہ ko Aamir bin Tufail ne is wajah se azaad kar diya ke us ki maa ne ek ghulam azaad karne ki mannat maani thi. Us ne Hazrate Amr رضی الله تعالی عنہ ki choti ka baal kaat kar unhein chhod diya.
+
+Hazrate Amr bin Umayya رضی الله تعالی عنہ wapas aate hue Qarqarah mein ek darakht ke neeche thehre. Wahan Banu Kilab ke do aadmi so rahe the. Unhon ne dono ko qatl kar diya aur samjha ke Sahaba ke khoon ka badla le liya. Lekin unhein maloom na tha ke Huzoor ﷺ in dono ko aman de chuke the.
+
+Madina pahunch kar jab unhon ne poora haal arz kiya to Be'r-e-Ma'una ke shuhada ki khabar se Huzoor ﷺ ko aisa gehra ranj hua ke aap ﷺ ki poori zindagi mein is se bada sadma na aaya tha. Aap ﷺ ne ek mahine tak Fajr ki namaz mein Raal, Zaqwan, Asiyya aur Banu Lahyan qabail par lanat bheji. Hazrate Amr bin Umayya رضی الله تعالی عنہ ke haath jin do aadmiyon ka qatl hua tha, Huzoor ﷺ ne un ka khoon-baha ada karne ka elan farmaya. *(Bukhari, jild 1, safha 136.)*
+
+## Ghazwa-e-Banu Nazeer
+
+**Source metadata:**
+- `source_section_no`: 219
+- `source_section_title`: Ghazwa-e-Banu Nazeer
+- `source_pdf_pages`: 263–267
+- `source_printed_pages`: 259–263
+
+Hazrate Amr bin Umayya Zamri رضی الله تعالی عنہ ke haath Banu Kilab ke jin do aadmiyon ka qatl hua tha, un ka khoon-baha ada karne ke silsile mein Huzoor-e-Aqdas ﷺ Banu Nazeer ke Yahoodiyon ke paas tashreef le gaye. Un se muahida tha. Yahoodiyon ne zaahir mein achha bartao kiya, magar andar hi andar Huzoor ﷺ ke khilaf ek khatarnaak sazish banayi. Hazrate Abu Bakr, Hazrate Umar aur Hazrate Ali رضی الله تعالی عنہم bhi saath the. Yahoodiyon ne sab ko ek deewar ke neeche bithaya aur mashwara kiya ke chhat se ek bhaari patthar gira kar sab ko shaheed kar diya jaye. Amr bin Jahaash patthar girane ke liye chhat par chadh gaya.
+
+Allah Ta'ala ne apne Habeeb ﷺ ko wahi ke zariye is napaak sazish se muttala farmaya. Aap ﷺ foran wahan se uth kar saathiyon ke saath Madina tashreef le aaye aur Sahaba ko khabar di. Ansar-o-Muhajireen se mashwara karke Banu Nazeer ko paigham bheja gaya: “Tum ne qatilana sazish se muahida tod diya hai. Tumhein das din ki mohlat hai; is muddat mein Madina se nikal jao. Is ke baad jo yahan paya gaya, qatl kar diya jayega.”
+
+Banu Nazeer jila-watan hone par tayyar ho gaye the, lekin munafiqon ke sardaar Abdullah bin Ubayy ne unhein paigham bheja: “Madina se hargiz na niklo. Hum do hazaar aadmiyon se tumhari madad karenge. Banu Quraiza aur Banu Ghatfaan bhi tumhare saath hain.” Is sahare par Yahoodi diler ho gaye aur unhon ne kehla bheja: “Hum Madina nahi chhodenge. Aap jo chahein kar lijiye.”
+
+Huzoor ﷺ ne Masjide Nabawi ki imamat Hazrate Ibn Umme Maktoom رضی الله تعالی عنہ ke supurd farmayi aur Banu Nazeer ke qile ka muhasara kar liya. Muhasara pandrah din raha. Qile mein baahar se samaan aana jaana band ho gaya. Magar Abdullah bin Ubayy, Banu Quraiza aur Banu Ghatfaan mein se koi madad ke liye na aaya. Un ki misaal us shaitan jaisi thi jo aadmi ko kufr par ubharta hai, lekin jab woh kufr kar leta hai to kehta hai: “Main tum se alag hoon; main Allah, jo saare jahan ka Parwardigar hai, se darta hoon.” *(Al-Hashr: 16.)*
+
+Qile ke aas-paas kuchh khajoor ke darakht katwane par Musalmanon mein do rai hui. Kuchh ne kaha ke darakht na kaate jayein, fatah ke baad yeh maal-e-ghanimaat honge; doosron ne kaha ke Yahoodiyon ke chhupne ke thikane khatam karne ke liye unhein kaatna zaroori hai. Is par yeh aayat nazil hui:
+
+“Jo darakht tum ne kaate ya jinhein un ki jadon par qaim chhod diya, yeh sab Allah ke hukm se tha, taake Allah fasiqon ko ruswa kare.” *(Al-Hashr: 5.)*
+
+Yani darakht kaatne walon ka amal bhi durust tha aur na kaatne walon ki rai bhi, kyunki dono kaam Allah Ta'ala ke hukm aur ijazat se hue.
+
+Aakhir muhasare se tang aa kar Banu Nazeer is shart par Madina se nikalne ko tayyar hue ke jo maal woh oonton par laad sakte hain, le jayenge. Huzoor ﷺ ne yeh shart manzoor farmayi. Sab Yahoodi chhe sau oonton par apna samaan laad kar gaate-bajate hue nikle. Kuchh Khaibar chale gaye aur zyada log Mulke Shaam mein Azra'aat aur Uraira mein ja base. Un ke gharon ki talashi mein pachaas lohe ki topiyan, pachaas zireh aur teen sau talwaren milin, jo Huzoor ﷺ ke qabze mein aayin.
+
+Quran-e-Majeed ne is jila-watani ko yun bayan farmaya: “Allah wahi hai jis ne Kafir Kitabiyon ko un ke gharon se pehle hashr ke liye nikaala. Tumhein gumaan na tha ke woh niklenge aur woh samajhte the ke un ke qile unhein Allah se bacha lenge. Phir Allah ka hukm un ke paas wahan se aaya jahan se unhein gumaan bhi na tha, aur Allah ne un ke dilon mein khauf daal diya. Woh apne gharon ko khud bhi aur Musalmanon ke haathon bhi veeran kar rahe the. Aye nigah walon! Ibrat hasil karo.” *(Al-Hashr: 2.)*
+
+## Badr-e-Sughra
+
+**Source metadata:**
+- `source_section_no`: 220
+- `source_section_title`: Badr-e-Sughra
+- `source_pdf_pages`: 267
+- `source_printed_pages`: 263
+
+Jung-e-Uhud se lautte waqt Abu Sufyan ne kaha tha: “Agale saal Badr mein hamara tumhara muqabla hoga.” Sha'ban-Zul-Qa'dah 4 Hijri mein Huzoor ﷺ ne Madina ka intezam Hazrate Abdullah bin Rawaha رضی الله تعالی عنہ ke supurd farmaya aur lashkar ke saath Badr tashreef le gaye. Musalmanon ne aath din tak kuffar ka intezar kiya.
+
+Abu Sufyan bhi fauj le kar rawana hua, magar ek manzil chalne ke baad lashkar se kaha: “Yeh saal jung ke liye munasib nahi. Sakht qahat hai; na aadmiyon ke liye daana-paani hai, na janwaron ke liye ghaas-chaara.” Yeh keh kar woh Makka laut gaya.
+
+Musalman apne saath kuchh tijarati maal bhi laaye the. Jung na hone par unhon ne tijarat ki aur khoob nafa kamaya, phir Madina wapas aa gaye. *(Madarij-un-Nubuwwah.)*
+
+## Section 221 — Sana 4 Hijri Ke Mutafarriq Waqiyaat
+
+**Source metadata:**
+- `source_section_no`: 221
+- `source_section_title`: Sana 4 Hijri Ke Mutafarriq Waqiyaat
+- `source_pdf_pages`: 267–269
+- `source_printed_pages`: 263–265
+
+Ghazwa-e-Banu Nazeer ke baad Ansar ne arz ki: “Ya Rasoolallah ﷺ! Banu Nazeer se mile hue sab maal-e-ghanimat hamare Muhajir bhaiyon ko de dijiye; humein is mein se kuchh talab nahin.” Huzoor ﷺ ne khush ho kar dua farmayi: “Ya Allah! Ansar, Ansar ke beton aur un ke beton par rahm farma.”
+
+Isi saal Huzoor ﷺ ke nawase Hazrat Abdullah bin Usman Ghani رضی الله تعالی عنہ ki aankh mein murgh ne chonch maar di. Woh do raat tak takleef mein rahe aur wafat pa gaye. Huzoor ﷺ ki zawja-e-mutahhara Hazrat Bibi Zainab bint Khuzaima رضی الله تعالی عنہا ka bhi inteqal hua, aur Huzoor ﷺ ne Hazrat Umm-ul-Momineen Bibi Umm-e-Salama رضی الله تعالی عنہا se nikah farmaya.
+
+Hazrat Ali رضی الله تعالی عنہ ki walida Hazrat Bibi Fatima bint Asad رضی الله تعالی عنہا ne wafat paai. Huzoor ﷺ ne apna mubarak pairahan un ke kafan ke liye ata farmaya, un ki qabr mein utar kar apne Daste Mubarak se unhein qabr mein utara aur farmaya ke Fatima bint Asad ke siwa koi shakhs qabr ke dabao se nahin bacha. Hazrat Umar bin Abdul Aziz علیہ الرحمہ se riwayat hai ke sirf paanch khush-naseeb mayyatein aisi hain jin ki qabr mein Huzoor ﷺ khud utre: Hazrat Bibi Khadija رضی الله تعالی عنہا, un ka ek ladka, Hazrat Abdullah Muzani رضی الله تعالی عنہ jin ka laqab Zul-Bijadain tha, Hazrat Bibi Aisha رضی الله تعالی عنہا ki walida Hazrat Umm-e-Rooman رضی الله تعالی عنہا, aur Hazrat Fatima bint Asad رضی الله تعالی عنہا.
+
+4 Shaban, Sana 4 Hijri ko Hazrat Imam Husain رضی الله تعالی عنہ paida hue. Isi saal ek Yahudi mard ne Yahudi aurat ke saath jina kiya. Yahudiyon ne muqaddama Bargahe Nubuwwat mein pesh kiya, to Huzoor ﷺ ne Taurat aur Quran dono ke hukm ke mutabiq use sangsar karne ka faisla farmaya.
+
+Ta'ma bin Ubairaq, jo Musalman tha, ne chori ki. Huzoor ﷺ ne Quran ke hukm se us ka haath kaatne ka faisla farmaya. Woh bhaag kar Makka chala gaya. Wahan bhi us ne chori ki; phir Ahle Makka ne use qatl kar diya, ya us par deewar gir padi, ya use darya mein phenk diya—riwayaton mein yeh mukhtalif baatein aayi hain. Ek qaul yeh bhi hai ke woh murtad ho gaya tha.
+
+Baaz muarrikheen ke nazdeek sharab ki hurmat ka hukm bhi isi saal nazil hua; baaz kehte hain ke Sana 6 Hijri mein aur baaz ke nazdeek Sana 8 Hijri mein sharab haraam ki gayi.
+
+## Sections 222–225 — Duswan Baab: Hijrat Ka Paanchwan Saal aur Ghazwa-e-Zaaturriqa
+
+**Source metadata:**
+- `source_section_no`: 222–225
+- `source_section_title`: Duswan Baab; Hijrat Ka Paanchwan Saal; Sana 5 Hijri; Ghazwa-e-Zaaturriqa
+- `source_pdf_pages`: 270–271
+- `source_printed_pages`: 266–267
+- `merged_sections`: 222–225
+
+Jang-e-Uhud mein Musalmanon ke jaanī nuqsan ka charcha phailne aur Kuffar-e-Quraish aur Yahudiyon ki mushtarka sazishon se tamam qabail-e-kufr ka hausla badh gaya. Sab Madinah par hamla karne ke liye beqarar ho gaye. Is liye Sana 5 Hijri Kufr-o-Islam ke kai ma'rakon ka saal bani; in mein se pehla mashhoor waqia Ghazwa-e-Zaaturriqa hai.
+
+Qabaile Anmaar aur Sa'laba ne Madinah par chadhai ka irada kiya. Huzoor ﷺ 400 Sahaba-e-Kiraam رضی الله تعالی عنہم ko saath le kar 10 Muharram Sana 5 Hijri ko Madinah se rawana hue aur Maqam-e-Zaaturriqa tak tashreef le gaye. Kuffar ko aap ﷺ ki aamad ka pata chala to woh pahadon mein bhaag kar chhup gaye, is liye jung na hui. Mushrikeen ki chand auratein milin jinhein Sahaba ne giriftar kar liya.
+
+Us waqt Musalman bahut tangdast the. Hazrat Abu Musa Ash'ari رضی الله تعالی عنہ bayan karte hain ke chhe-chhe aadmiyon ke liye ek oont tha; sab baari baari us par sawar ho kar safar karte. Pahadi zameen par paidal chalne se qadam zakhmi ho gaye aur paon ke naakhun jhad gaye, is liye logon ne paon par kapron ke chithde lapet liye. Isi wajah se is ma'rake ko Ghazwa-e-Zaaturriqa, yani “paiwandon wala Ghazwa”, kaha gaya.
+
+Baaz muarrikheen kehte hain ke wahan ki zameen par safed aur siyah patthar is tarah mile hue the jaise ek doosre mein safed-siyah paiwand lage hon; isi liye yeh naam pada. Baaz ke nazdeek wahan ek darakht ka naam Zaaturriqa tha. Mumkin hai ke yeh sab baatein apni apni jagah durust hon. Mashhoor Imam-e-Seerat Ibn Sa'd رحمۃ الله تعالی علیہ ke mutabiq isi Ghazwe mein sab se pehle Huzoor ﷺ ne Salat-ul-Khauf ada farmayi.

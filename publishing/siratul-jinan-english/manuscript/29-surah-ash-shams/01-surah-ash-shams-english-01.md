@@ -84,7 +84,7 @@ The four things mentioned up to this point are, in reality, four qualities of th
 
 It is narrated from Sayyiduna Abdullah ibn Abbas رَضِیَ اللّٰہُ تَعَالٰی عَنْہُمَا that when the Messenger of Allah ﷺ reached these verses while reciting, “وَ نَفْسٍ وَّ مَا سَوّٰىهَاﭪ(۷) فَاَلْهَمَهَا فُجُوْرَهَا وَ تَقْوٰىهَا”, he would stop and then say:
 
-“اَللّٰهُمَّ آتِ نَفْسِیْ تَقْوَاهَا وَزَکِّهَا اَنْتَ خَیْرٌ مَّنْ زَکَّاهَا اَنْتَ وَلِیُّهَا وَمَوْلَاهَا”
+“اَللّٰہُمَّ آتِ نَفْسِیْ تَقْوَاہَا وَزَکِّہَا اَنْتَ خَیْرٌ مَّنْ زَکَّاہَا اَنْتَ وَلِیُّہَا وَمَوْلَاہَا”
 
 That is: “O Allah, grant my soul its piety and purify it. You are the best of those who purify it; You alone are its Guardian and Master.” (Al-Mu'jam al-Kabir, Amr ibn Dinar from Ibn Abbas, 11/87, Hadith 11191; Ruh al-Bayan, Ash-Shams, under verse 8, 10/443)
 

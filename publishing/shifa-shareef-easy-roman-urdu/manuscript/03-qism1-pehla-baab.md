@@ -476,7 +476,7 @@ Allah Ta'ala farmata hai:
 
 "Beshak humne tumhein haazir-o-naazir, khushkhabri dene wala aur dar sunane wala bana kar bheja" (Fateh: 8).
 
-Is aayat mein Huzoor ﷺ ki khoobiyan bayan ki gayi hain. Aap ﷺ apni ummat ke liye risalat ka paigham pahunchane wale gawah hain. Aap ﷺ farmanbardaron ko jannat ki khushkhabri dete hain, nafarmanon ko azaab se darte hain aur logon ko Tauheed aur ibadat ki taraf bulate hain.
+Is aayat mein Huzoor ﷺ ki khoobiyan bayan ki gayi hain. Aap ﷺ apni ummat ke liye risalat ka paigham pahunchane wale gawah hain. Aap ﷺ farmanbardaron ko jannat ki khushkhabri dete hain, nafarmanon ko azaab se darate hain aur logon ko Tauheed aur ibadat ki taraf bulate hain.
 
 Ibne Ata kehte hain ke Allah Ta'ala ne is Surah mein Huzoor ﷺ ke liye kai nematein jama kar di hain. Fatah-e-Mubeen, maghfirat, muhabbat ka izhar, nemat ko poora karna, khaas fazilat aur hidayat, ye sab Huzoor ﷺ ki buzurgi ki nishaniyan hain.
 
