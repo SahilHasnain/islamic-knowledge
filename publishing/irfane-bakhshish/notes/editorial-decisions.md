@@ -133,3 +133,46 @@ source.
    subject to printed-edition verification.
 4. The two kalams contained in `kalam-007.json` were split into
    `manuscript/kalam-007.md` and `manuscript/kalam-007-2.md`.
+
+## Kalam 008
+
+1. `kalam-008.json` contains one kalam, so all content remains in
+   `manuscript/kalam-008.md`.
+2. Clear OCR spacing, duplicated fragments, and glossary ordering were
+   corrected while preserving the complete verse and commentary sequence.
+3. Quranic and Arabic citation fragments were independently normalized where
+   the intended wording was clear; uncertain citations remain candidates for
+   verification against authoritative editions.
+
+## Kalam 009
+
+1. `kalam-009.json` contains one kalam, so all content remains in
+   `manuscript/kalam-009.md`.
+2. Clear OCR spacing and word errors were corrected, including `ذیشان`,
+   `قلمدان`, `پرارمان`, `لِلّٰہِ الحمد`, and the repeated/merged fragments in
+   the final verses.
+3. The source's doctrinal wording and commentary were preserved without
+   summarizing or weakening the author's claims.
+
+## Kalam 010
+
+1. `kalam-010.json` contains one kalam, so all content remains in
+   `manuscript/kalam-010.md`.
+2. Clear OCR spacing, merged words, and repeated glossary fragments were
+   corrected while preserving the complete sequence.
+3. The first title and several highly damaged poetic readings were normalized
+   from their immediate verse context; these remain candidates for comparison
+   against a printed edition.
+4. The source contains devotional and literary claims about Arabic, Persian,
+   and Quranic figures. Their wording and sequence were preserved rather than
+   summarized.
+
+## Kalam 011
+
+1. `kalam-011.json` contains one kalam, so all content remains in
+   `manuscript/kalam-011.md`.
+2. Commentary embedded inside verse blocks was separated into the appropriate
+   verse, glossary, and شرح sections.
+3. Clear OCR spacing, character, and repeated-fragment errors were corrected.
+   The highly damaged verse readings remain candidates for comparison against a
+   printed edition.

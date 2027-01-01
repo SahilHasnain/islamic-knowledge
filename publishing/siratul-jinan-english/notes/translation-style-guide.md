@@ -39,11 +39,14 @@
 - Determine poetic pronouns from the complete meaning and context, not from isolated Urdu words.
   Urdu honorific plural forms may refer to one revered person; retain the intended pronoun in
   the Roman Urdu transliteration.
-- Keep each manuscript file below 1,000 lines and split only at complete entry boundaries.
+- Keep one manuscript file per surah, containing the complete tafseer and all aayat entries for
+  that surah. Do not split a surah across multiple manuscript files; the one-surah/one-file rule
+  takes precedence over batch boundaries. There is no line-count limit for a surah manuscript.
 
 ## Session Workflow
 
-- Process four consecutive eligible surahs per session, following the database ordering rule.
+- Process eligible surahs in database order. A session may continue across multiple surahs, but
+  each surah must be completed in its own single manuscript file before moving to the next.
 - Extract each complete surah source before translation; never translate from previews or summaries.
 - Use one translation subagent per surah. Each translator writes only that surah's manuscript file.
 - After all four translations finish, use one independent review subagent per surah.

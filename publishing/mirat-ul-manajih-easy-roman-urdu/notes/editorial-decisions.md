@@ -9,4 +9,6 @@
 - The source uses varied spellings of honorifics; the Roman Urdu adaptation consistently preserves respectful honorifics and `ﷺ`.
 - No manuscript file is split within a hadith entry.
 - Subagents are the default workflow; complete extracted Markdown records remain the source of truth.
-- Each `next` or `continue` session processes 20 hadith as four verified sub-batches of 5. Complete source records are first extracted into Markdown and used as the translation source.
+- Each `next` or `continue` session processes 20 hadith through four parallel subagents, one per five-hadith sub-batch. Each subagent writes an isolated draft rather than editing the shared manuscript.
+- After all four subagents finish, the primary workflow verifies Arabic equality, metadata, marker counts and placement, source coverage, script hygiene, export-noise removal, and complete-hadith boundaries, then merges drafts into the manuscript in numerical order.
+- Complete source records are extracted into Markdown before the parallel translation work begins and are the only translation source.

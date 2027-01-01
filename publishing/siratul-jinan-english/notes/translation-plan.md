@@ -196,3 +196,40 @@ split at a complete entry boundary.
   As-Saff 61:9.
 - Next eligible surah, determined from the database's sorted eligible list: 82, Al-Infitar,
   19 aayaat.
+- Workflow rule updated: each surah's complete tafseer and all aayat entries must be kept in one
+  manuscript file, with no line-count limit. Batch boundaries must never split a surah across
+  files. The next production task is Surah 82, Al-Infitar, in a single manuscript file.
+- Surah 82, Al-Infitar, was completed in
+  `manuscript/32-surah-al-infitar/01-surah-al-infitar-english-01.md` (232 lines), with all 19
+  aayaat in one file. Tafseer IDs 54325–54328 are covered; all other aayaat are preserved as
+  standalone `tafseerId=null` translation-only entries. Independent review confirmed complete
+  source coverage, exact QuranDB Arabic and English Kanz-ul-Iman translations, metadata,
+  ordering, missing-tafseer handling, Prophet adab, and script hygiene.
+- Next eligible surah, determined from the database's sorted eligible list: 87, Al-A'la,
+  19 aayaat.
+- Surah 87, Al-A'la, was completed in
+  `manuscript/33-surah-al-ala/01-surah-al-ala-english-01.md` (399 lines), with all 19 aayaat
+  in one file. Tafseer IDs 54362–54373 are covered; 87:5, 87:11–13, and 87:17–19 are
+  preserved as standalone `tafseerId=null` translation-only entries. Independent review
+  confirmed complete source coverage, exact QuranDB Arabic and English Kanz-ul-Iman
+  translations, metadata, ordering, missing-tafseer handling, Prophet adab, and script
+  hygiene.
+- Next eligible surah, determined from the database's sorted eligible list: 96, Al-'Alaq,
+  19 aayaat.
+- Surah 96, Al-'Alaq, was completed in
+  `manuscript/34-surah-al-alaq/01-surah-al-alaq-english-01.md`, with all 19 aayaat in one
+  file. Tafseer IDs 54447–54455 cover aayaat 1, 3–4, 6, 9, 11, 13, 17, and 19; aayaat
+  2, 5, 7–8, 10, 12, 14–16, and 18 are preserved as standalone `tafseerId=null`
+  translation-only entries. Independent review confirmed complete source coverage, exact
+  QuranDB Arabic and English Kanz-ul-Iman translations, metadata, ordering,
+  missing-tafseer handling, Prophet adab, and script hygiene.
+- Next eligible surah, determined from the database's sorted eligible list: 73, Al-Muzzammil,
+  20 aayaat.
+- Surah 96, Al-'Alaq, was completed in
+  `manuscript/34-surah-al-alaq/01-surah-al-alaq-english-01.md` (220 lines), with all 19
+  aayaat in one file. Tafseer IDs 54447–54455 cover 96:1, 96:3–4, 96:6, 96:9, 96:11,
+  96:13, 96:17, and 96:19. Aayaat 96:2, 96:5, 96:7–8, 96:10, 96:12, 96:14–16, and
+  96:18 have no Sirat-ul-Jinan tafseer rows and are preserved as standalone
+  `tafseerId=null` translation-only entries. QuranDB verification confirmed exact Arabic,
+  English Kanz-ul-Iman translations, metadata, ordering, missing-tafseer handling, script
+  hygiene, Prophet adab, and `git diff --check`.

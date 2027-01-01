@@ -15,9 +15,9 @@ One session runs from the user's prompt through completion. Do not stop between
 batches after reporting progress. Target up to 30 source pages per session when
 practical, divided into three sequential batches of 10 pages. Complete and
 verify each 10-page batch before starting the next, and stop only when the full
-session work is complete or a genuine blocker requires clarification. This target does not override the manuscript file rule: keep
-appending complete pages to the current file, and start the next file only when
-adding the next complete page would exceed 1,000 lines.
+session work is complete or a genuine blocker requires clarification. This target does not
+require line-count-based file splitting: keep appending complete pages to the current file,
+and create another file only at a logical page or section boundary when useful.
 
 ## Batch Verification
 
@@ -45,9 +45,9 @@ reduce explanatory footnotes to citation-only lists.
 ## Manuscript File Rule
 
 Keep appending pages to the current manuscript file across batches and sessions.
-Only start the next file when the current file is close to 1,000 lines and the
-next complete page would exceed that limit. A completed batch is not a reason to
-create a new file.
+A completed batch is not a reason to create a new file. Create another file only at
+a logical page or section boundary when useful; never split content solely to meet
+a line count.
 
 ## Pilot
 

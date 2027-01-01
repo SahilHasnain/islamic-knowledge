@@ -37,6 +37,8 @@
 | 32    | Volume 1, Hadith 251-260 | Complete and verified in two sub-batches of five | `manuscript/01-jild-awwal/01-volume-1/06-mirat-ul-manajih-easy-roman-06.md` |
 | 33    | Volume 1, Hadith 261-270 | Complete and verified in two sub-batches of five | `manuscript/01-jild-awwal/01-volume-1/06-mirat-ul-manajih-easy-roman-06.md` |
 | 34    | Volume 1, Hadith 271-290 | Complete and verified in four sub-batches of five; Hadith 286-290 begin file 07 at a complete boundary | `manuscript/01-jild-awwal/01-volume-1/06-mirat-ul-manajih-easy-roman-06.md`; Hadith 286-290 in `manuscript/01-jild-awwal/01-volume-1/07-mirat-ul-manajih-easy-roman-07.md` |
+| 35    | Volume 1, Hadith 291-310 | Complete and verified in four parallel sub-batches of five; Hadith 291-310 in file 07 | `manuscript/01-jild-awwal/01-volume-1/07-mirat-ul-manajih-easy-roman-07.md` |
+| 36    | Volume 1, Hadith 311-330 | Complete and verified in four parallel sub-batches of five; Hadith 311-330 in file 07 | `manuscript/01-jild-awwal/01-volume-1/07-mirat-ul-manajih-easy-roman-07.md` |
 
 ## Batch 34 Verification Record
 
@@ -50,6 +52,28 @@
 - Existing `(shovel)` wording and `Hazrat Hawwa رضی اللہ عنہا` were preserved unchanged
 - Manuscript boundary: file 06 ends at Hadith 285; file 07 begins at Hadith 286
 - Manuscript line counts: file 06 is 939 lines; file 07 is under 1,000 lines
+
+## Batch 35 Verification Record
+
+- Source records: complete Hadith 291-310 extraction in `mirat-291-310-source.md`
+- Ordered range: 291-310; four parallel sub-batches of five
+- Reliable database docids in order: 4405, 4412, 4419, 4426, 4433, 4440, 4447, 4454, 4461, 4475, 4489, 4503, 4517, 4531, 4538, 4545, 4552, 4559, 4573, 4587
+- Arabic hadith fields: preserved exactly from `c9with_araab`
+- Translation and explanation fields: complete and adapted across all four sub-batches
+- Source translation markers: preserved in place as `**1**`, `**2**`, and so on
+- Export markers, tabs, Urdu prose, and Devanagari: none in the appended entries
+- Manuscript line count: file 07 is 451 lines
+
+## Batch 36 Verification Record
+
+- Source records: complete Hadith 311-330 extraction in `mirat-311-330-source.md`
+- Ordered range: 311-330; four parallel sub-batches of five
+- Reliable database docids in order: 4601, 4622, 4629, 4685, 4699, 4712, 1321, 1326, 1346, 1351, 1356, 1361, 1366, 1371, 1376, 1416, 1431, 1456, 1466, 1481
+- Arabic hadith fields: preserved exactly from `c9with_araab`
+- Translation and explanation fields: complete and adapted across all four sub-batches
+- Source translation markers: preserved in place as `**1**`, `**2**`, and so on
+- Export markers, tabs, Urdu prose, and Devanagari: none in the appended entries
+- Manuscript line count: file 07 is 765 lines
 
 ## Batch 33 Verification Record
 

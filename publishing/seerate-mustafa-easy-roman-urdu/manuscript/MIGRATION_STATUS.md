@@ -161,3 +161,43 @@ fragmentary sections may be merged into the nearest coherent narrative. Sections
 - Printed pages: 247–267
 - Boundary decisions: Sections 206–207, 211–214, and 222–225 merged
 - Status: Draft complete; narrative and source-content verification required
+
+## Latest completed range
+
+- Source sections: 226–245
+- PDF pages: 272–298
+- Printed pages: 268–294
+- Boundary decisions: Sections 232–235, 236–237, 238–240, and 241–245 merged
+- Status: Draft complete; narrative and source-content verification required
+
+## Latest completed range
+
+- Source sections: 246–265
+- PDF pages: 298–326
+- Printed pages: 294–322
+- Boundary decisions: Sections 246–250 and 251–255 merged; Sections 256–260 and 261–265 retained as connected entries
+- Status: Draft complete; narrative and source-content verification required
+
+## Latest completed range
+
+- Source sections: 266–285
+- PDF pages: 326–342
+- Printed pages: 322–338
+- Boundary decisions: Sections 269–270, 272–275, 276–280, 281–283, and 284–285 merged
+- Status: Draft complete; narrative and source-content verification required
+
+## Latest completed range
+
+- Source sections: 286–305
+- PDF pages: 343–363
+- Printed pages: 339–359
+- Boundary decisions: Sections 286–287, 291–293, 296–297, 298–299, and 301–305 merged
+- Status: Draft complete; narrative and source-content verification required
+
+## Latest completed range
+
+- Source sections: 306–325
+- PDF pages: 363–390
+- Printed pages: 359–386
+- Boundary decisions: Sections 308–310, 311–312, 316–318, and 319–320 merged
+- Status: Draft complete; narrative and source-content verification required

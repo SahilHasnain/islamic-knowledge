@@ -54,13 +54,12 @@ usage; do not leave difficult vocabulary unexplained and do not replace it with 
 
 ## Batch translation workflow
 
-### File size limit
+### File organization
 
-All newly created or substantially changed files should contain at most 1,000 lines.
-When a file would exceed this limit, split it at a logical boundary without splitting
-sentences, quotations, citations, or traceable transliteration entries. Existing files
-that already exceed 1,000 lines are grandfathered and do not need to be rewritten solely
-to satisfy this rule.
+There is no hard line-count limit for project files. Keep related content together
+and split files only for logical organization, practical readability, or an explicit
+project requirement. Never split sentences, quotations, citations, or traceable
+transliteration entries solely because of file length.
 
 When a book chapter is too large for a single batch file, split into sequential sub-batches. Each sub-batch should cover a logically self-contained portion of the narrative (e.g., "introduction through first major event", "second major event", "remaining story"). Always check the last sub-batch's end point before starting the next one to ensure continuity. Keep each batch focused and complete enough to verify independently. Never summarize the source. Always preserve the tone of the author.
 
@@ -78,7 +77,7 @@ and wording, and transliterate it into Roman Urdu. Keep that translation separat
 Easy tafseer adaptation. Preserve Arabic Quranic text, Arabic quotations, duas, honorifics,
 citations, and `ﷺ` exactly as required by the project rules. Do not fabricate Ayat 2:2, which
 has no Sirat-ul-Jinan tafseer row. Keep complete production entries together in one manuscript
-file until it reaches the 1,000-line limit, splitting only at entry boundaries.
+file, splitting only at logical entry boundaries when useful.
 
 When an aayat has no tafseer row, create a separate manuscript entry for that aayat. Include
 only its exact Arabic from the Quran table and its `translation.trans_type=2` translation.
@@ -104,19 +103,17 @@ Preserve Arabic hadith text exactly as stored in the database, including Arabic 
 duas, honorifics, citations, and `ﷺ`. Keep every translation marker in its source position as
 `**1**`, `**2**`, and so on. Remove only export noise such as `€`, `∞`, `¥`, `α`, stray tabs,
 and obvious spacing artifacts. Verify Arabic equality, marker counts, ordering, metadata,
-source coverage, Roman Urdu script hygiene, export-noise removal, and manuscript line limits
-after every sub-batch. Append complete hadith boundaries to the current manuscript file and
-create the next sequential file only when the next complete entry would exceed 1,000 lines.
+source coverage, Roman Urdu script hygiene, and export-noise removal after every sub-batch.
+Append complete hadith boundaries to the current manuscript file and create another file
+only at a logical boundary when useful.
 
 ### Manuscript File Splitting Rule
 
 For every book manuscript, continue appending complete page or entry boundaries
 to the current manuscript file across batches and sessions. Do not create a new
 manuscript file merely because a batch, session, or page range is complete.
-Create the next sequential file only when the current file is close to 1,000
-lines and adding the next complete page or entry would exceed the limit. Never
-split a page, paragraph, quotation, citation, or traceable entry solely to meet
-the line limit.
+Create another manuscript file only at a logical boundary when useful. Never split a
+page, paragraph, quotation, citation, or traceable entry solely to meet a line count.
 
 ### Bahar-e-Shariat Easy Roman Urdu workflow
 
@@ -169,8 +166,7 @@ citations, honorifics, and `ﷺ`. Quranic translations from the source must keep
 their wording and meaning in Roman script and must not be paraphrased. Validate
 page coverage, ordering, source metadata, Arabic preservation, and accidental
 Urdu or Devanagari before approval. Continue appending to the current manuscript
-file across sessions; create the next file only when adding the next complete
-page would exceed 1,000 lines.
+file across sessions; create another file only at a logical boundary when useful.
 
 Preserve quotation boundaries from the source. Use quotation marks wherever the
 author quotes a sect's belief, a person's statement, a book, a hadith, or another
@@ -205,9 +201,9 @@ example, quotation, reference, and fasl boundary.
   citations, and `ﷺ` exactly as required by the source and project notes.
 - Maintain adab for Huzoor ﷺ, Ambiya, Sahaba, Ahl-e-Bait, and scholars. Never use
   diminishing or irreverent wording.
-- Keep one Markdown file per baab, with fasls as headings inside the baab file. Keep
-  each batch below 1,000 lines and split only at a complete paragraph, quotation,
-  citation, or other logical boundary.
+- Keep one Markdown file per baab, with fasls as headings inside the baab file. Split
+  only at a complete paragraph, quotation, citation, or other logical boundary when
+  a split is useful.
 - Before writing a new batch, inspect the last completed source page and the next
   source page. Record the printed-page range in `MIGRATION_STATUS.md`.
 - After writing, compare the batch with the source JSON for coverage and ordering.

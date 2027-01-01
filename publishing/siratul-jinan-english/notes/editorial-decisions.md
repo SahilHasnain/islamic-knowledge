@@ -30,6 +30,13 @@ exact Arabic and the approved English Quran translation. Its metadata must expli
 
 Eligible surahs are processed by increasing number of aayaat, with surah number as the tie-breaker.
 
+## Manuscript File Rule
+
+Each surah's complete tafseer, Quran entries, metadata, quotations, and citations must be kept
+in one manuscript file. Do not create multiple manuscript files for a single surah or split a
+surah between batch files. Batch boundaries apply to the work process only, not to manuscript
+files. The project imposes no line-count limit on a surah manuscript.
+
 ## Poetry
 
 Poetry is not translated into English. It is transliterated into Roman Urdu, preserving the

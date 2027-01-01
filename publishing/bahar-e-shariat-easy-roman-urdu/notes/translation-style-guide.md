@@ -7,7 +7,7 @@
 - If the source wording is already simple and clear, retain it closely. Do not make it more casual, paraphrase it, or modernise it without a real readability need.
 - Do not summarize or merge separate source pages.
 - Keep one reader-facing manuscript entry for each SQLite source page.
-- Continue adding page entries to the same readable manuscript file until it approaches 1,000 lines. Do not start a new file merely because a batch or session is complete. Start the next sequential file only when the current file is close to 1,000 lines and adding the next complete page would exceed the limit; split only at a clean section or page boundary.
+- Continue adding page entries to the same readable manuscript file. Do not start a new file merely because a batch or session is complete. Split only at a clean section or page boundary when useful; there is no hard line-count limit.
 - A session may cover up to 30 source pages, but must be divided into three 10-page batches. Verify each batch for complete source coverage before proceeding.
 - Never translate from shortened previews or summaries. Read the complete source JSON records. Preserve every paragraph, quotation, citation, footnote, example, and named detail, then perform an internal source-content check before continuing. User manual verification is optional and tracked separately.
 - Translate the complete source faithfully. Do not summarize, shorten, omit, combine, or change the meaning. Preserve the author's sequence, emphasis, claims, quoted passages, explanations, examples, citations, and footnotes. Simplify wording only for readability, never the content.
