@@ -4324,7 +4324,7 @@ Fathe Makka ke baad Taajdare Do Aalam ﷺ ne Harame Ilaahi mein pehla darbare aa
 
 > “Ek Allah ke siwa koi mabood nahi. Us ka koi shareek nahi. Us ne apna wada sach kar dikhaya, apne bande ﷺ ki madad farmayi aur Kuffar ke tamam lashkaron ko tanha shikast di. Tamam fakhr ki baatein, purane khoonon ke badle aur Jahiliyyat ki rasmein mere pairon ke neeche hain. Sirf Kaabe ki tauliyat aur hujjaj ko paani pilana is se mustasna hai. Aye Quraish! Allah ne Jahiliyyat ka ghuroor aur khandanon par fakhr karna mita diya. Sab log Hazrat Adam علیہ السلام ki aulaad hain aur Hazrat Adam علیہ السلام mitti se banaye gaye hain.”
 
-Phir aap ﷺ ne Surah Hujuraat ki aayat ka mafhoom tilawat farmaya: “Aye logo! Hum ne tumhein ek mard aur ek aurat se paida kiya aur tumhein qabeelon aur khandanon mein is liye baanta ke tum ek doosre ko pehchano. Allah ke nazdeek tum mein sab se zyada izzat wala woh hai jo sab se zyada parhezgar hai. Beshak Allah Ta'ala sab kuch jaanne wala aur ba-khabar hai.” *(Surah Hujuraat: 13.)* Aap ﷺ ne yeh bhi irshad farmaya ke Allah Ta'ala ne sharab ki khareed-o-farokht ko haraam farmaya hai. *(Seerat Ibn Hisham, jild 2, safha 412; Bukhari.)*
+Phir aap ﷺ ne Surah Hujuraat ki aayat tilawat farmaya jiska mafhoom ye hai: “Aye logo! Hum ne tumhein ek mard aur ek aurat se paida kiya aur tumhein qabeelon aur khandanon mein is liye baanta ke tum ek doosre ko pehchano. Allah ke nazdeek tum mein sab se zyada izzat wala woh hai jo sab se zyada parhezgar hai. Beshak Allah Ta'ala sab kuch jaanne wala aur ba-khabar hai.” *(Surah Hujuraat: 13.)* Aap ﷺ ne yeh bhi irshad farmaya ke Allah Ta'ala ne sharab ki khareed-o-farokht ko haraam farmaya hai. *(Seerat Ibn Hisham, jild 2, safha 412; Bukhari.)*
 
 Is ke baad Aap ﷺ ne hazaron ke is majme par nigah daali. Quraish ke woh sardaar sar jhukaye aur larazte hue khade the jinhon ne raaston mein kaante bichhaye, patthar barsaye, qatl ke hamle kiye, aap ﷺ ko zakhmi kiya, bohtan aur galiyon se takleef di, aur aap ﷺ ke gale mein phanda dala tha. Un mein Hazrat Zainab رضی الله تعالی عنہا ko neza maar kar oont se giraane wale, Hazrat Hamza رضی الله تعالی عنہ ke qatil aur un ka jigar chabane wale bhi the. Hazrat Bilaal, Hazrat Suhaib, Hazrat Ammar, Hazrat Khabbab, Hazrat Khubaib aur Hazrat Zaid bin Dasina رضی الله تعالی عنہم jaise jaan-nisaron par zulm karne wale bhi isi majme mein maujood the.
 
@@ -4446,3 +4446,343 @@ Huzoor ﷺ ne Makka ka nazm-o-nasq chalane ke liye Hazrat Itaab bin Usaid رضی
 Fath ke baad Huzoor ﷺ ke Makka mein qiyam ki muddat ke bare mein riwayatein mukhtalif hain: Abu Daood mein 17 din, Tirmizi mein 18 din aur Imam Bukhari ki riwayat mein Hazrat Abdullah bin Abbas رضی الله تعالی عنہما se 19 din ka zikr hai. In riwayaton mein is tarah tatbeeq di gayi hai ke kisi riwayat mein Makka mein dakhil hone aur rawangi ke din shamil nahi, kisi mein sirf ek din shamil hai, aur Bukhari ki riwayat mein dono din shamil hain. *(Bukhari, jild 2, safha 615.)*
 
 Isi tarah Makka ki fatah ki tareekh mein bhi ikhtilaf hai: Imam Baihaqi ne 13 Ramazan, Imam Muslim ne 16 Ramazan, Imam Ahmad ne 18 Ramazan bataya; baaz riwayaton mein 17 aur 18 Ramazan bhi aaya hai. Muhammad bin Ishaq ne apne mashayikh ki ek jamaat se riwayat ki ke 8 Hijri mein 20 Ramazan ko Makka fatah hua. Allah Ta'ala hi behtar jaanta hai. *(Zurqani, jild 2, safha 299.)*
+
+
+## Junge Hunain aur Junge Autaas
+
+**Source metadata:**
+- `source_section_no`: 326–327
+- `source_section_title`: Junge Hunain; Junge Autaas
+- `source_pdf_pages`: 391–396
+- `source_printed_pages`: 387–392
+- `merged_sections`: Hunain ke baad Autaas ka waqia isi jang ke musalsal silsile mein pesh kiya gaya hai.
+
+Hunain Makka aur Taaif ke darmiyan ek maqam hai. Isay Ghazwa-e-Hawazin bhi kehte hain, kyunki yahan Bani Hawazin se muqabla hua. Fath-e-Makka ke baad aksar Arab Islam mein dakhil ho gaye, magar jung-ju qabeelay Hawazin aur Saqeef ne yeh samjha ke ab Musalman un ki taraf aayenge. Unhon ne apne qabail jama kiye. Hawazin ka sardar Maalik bin Auf tha aur mashhoor buzurg shair-o-bahadur Duraid bin Summah ko bhi mashir bana kar laya gaya. Auraton, bachon aur janwaron ko saath rakhne ka maqsad yeh tha ke sipahi bhaag na saken.
+
+Shawwal, 8 Hijri mein Huzoor ﷺ 12,000 ka lashkar le kar Hunain ki taraf rawana hue: 10,000 Muhajireen-o-Ansar aur doosre Sahaba the, jabke 2,000 naye Musalman Fath-e-Makka ke baad saath aaye. Lashkar ki kasrat dekh kar baaz zabanon par nikla: “Aaj hum par kaun ghalib aa sakta hai?” Is par Allah Ta'ala ne unhein apni kasrat par bharosa karne ka anjaam dikha diya.
+
+Hawazin aur Saqeef ke teer-andazon ne achanak teeron ki baarish ki aur talwaron ke saath toot pade. 2,000 naye Musalman aur Makka se aaye log bhaag nikle; phir Ansar-o-Muhajireen ke bhi qadam ukhad gaye. Huzoor Tajdare Do Aalam ﷺ ke gird chand jaan-nisaron ke siwa koi na raha, lekin aap ﷺ apne safed khachchar par pahad ki tarah sabit-qadam aage badhte rahe. Aap ﷺ ki zaban-e-mubarak par tha:
+
+> “Main Nabi hoon, yeh jhooth nahi; main Abdul Muttalib ka beta hoon.”
+
+Aap ﷺ ne dahni taraf pukara, “Ya Muaasharal Ansar!” aur baen taraf, “Ya ma'sharal Muhajireen!” Har taraf se jawab aaya: “Hum haazir hain, Ya Rasoolallah ﷺ!” Hazrat Abbas رضی الله تعالی عنہ ki buland aawaz se jab Ansar-o-Muhajireen ko pukara gaya to bhaagte hue log laut aaye. Kuchh ne bheed ki wajah se zirahen utaar kar ghodon se kood kar daud lagayi aur dushman par toot pade. Jung ka paasa palat gaya: Kuffar bhaage, kuchh qatl hue aur baqi giraftar kar liye gaye. Saqeef ke 70 bahadur ladte rahe, lekin un ka alambardar Usman bin Abdullah maara gaya to un ke qadam bhi ukhad gaye. Musalmanon ko badi fatah aur maal-e-ghanimat mila. *(Bukhari, jild 2, safha 621, Ghazwa-e-Taayif.)*
+
+Quran-e-Kareem ne Hunain ka sabaq bayan farmaya: tum apni kasrat par naaz kar rahe the, lekin woh tumhare kaam na aayi; zameen apni wusat ke bawajood tum par tang ho gayi aur tum peeth pher kar bhaage. Phir Allah Ta'ala ne apne Rasool ﷺ aur Musalmanon par apni taskeen nazil farmayi, aise lashkar bheje jo nazar nahi aate the aur Kuffar ko saza di.
+
+Hunain ke baad Kuffar kuchh Autaas mein jama hue aur kuchh Taaif ke qile mein chale gaye. Autaas ki taraf Huzoor ﷺ ne Hazrat Abu Aamir Ash'ari رضی الله تعالی عنہ ki qiyadat mein lashkar bheja. Duraid bin Assimma ka beta teer maar kar Hazrat Abu Aamir رضی الله تعالی عنہ ko zakhmi kar gaya. Hazrat Abu Moosa Ash'ari رضی الله تعالی عنہ ne qatil ka peecha kiya aur pukara, “Aye bhaagne wale! Kya tumhein sharm nahi aati?” Woh ruk gaya; dono mein talwar chali aur Hazrat Abu Moosa رضی الله تعالی عنہ ne use qatl kar diya.
+
+Hazrat Abu Aamir رضی الله تعالی عنہ ne Hazrat Abu Moosa رضی الله تعالی عنہ ko sipah-salar banaya aur wasiyyat ki ke Rasoolallah ﷺ ko salam kehna aur mere liye dua ki darkhwast karna. Phir un ki rooh parwaaz kar gayi. Jung ke baad Abu Moosa رضی الله تعالی عنہ Bargah-e-Risalat mein haazir hue. Huzoor ﷺ ne wuzu kiya, dono haath buland karke dua farmayi:
+
+> “Ya Allah! Abu Aamir رضی الله تعالی عنہ ko Qiyamat ke din bahut se logon se buland martaba ata farma.”
+
+Abu Moosa رضی الله تعالی عنہ ne apne liye bhi dua ki darkhwast ki. Huzoor ﷺ ne dua farmayi:
+
+> “Ya Allah! Abdullah bin Qais ke gunah bakhsh de aur use Qiyamat ke din izzat wali jagah mein dakhil farma.”
+
+*(Bukhari, jild 2, safha 619, Ghazwa-e-Autaas.)*
+
+Hazrat Abu Moosa رضی الله تعالی عنہ ne Duraid ke bete ko qatl karke Islami alam sambhala. Duraid budhape ki wajah se haudaj mein tha; Hazrat Rabiya bin Rafee'a رضی الله تعالی عنہ ne use usi ki talwar se qatl kiya. Kuffar ne hathyar daal diye. Qaidiyon mein Huzoor ﷺ ki razai behen Hazrat Sheema رضی الله تعالی عنہا bhi thin, jo Hazrat Halima Sa'diya رضی الله تعالی عنہا ki sahibzadi thin.
+
+Sheema رضی الله تعالی عنہا ne kaha, “Main tumhare Nabi ki behen hoon.” Jab unhein Bargah-e-Nubuwwat mein laya gaya to Huzoor ﷺ ne pehchan liya. Aap ﷺ ki aankhein muhabbat se nam ho gayin. Aap ﷺ ne chadar mubarak bichha kar unhein bithaya, kuchh oont aur bakriyan de kar farmaya, “Tum aazad ho. Agar chaho to mere ghar raho; agar apne ghar jana chaho to main tumhein wahan pahuncha deta hoon.” Unhon ne ghar lautna pasand kiya, to unhein nihayat izzat ke saath qabile tak pahuncha diya gaya. *(Tibrani, jild 3, safha 668.)*
+
+## Taayif ka Muhaasra, Taayif ki Masjid aur But-Shikani
+
+**Source metadata:**
+- `source_section_no`: 328–330
+- `source_section_title`: Taayif Ka Muhaasra; Taayif Ki Masjid; Junge Taayif Mein But Shikani
+- `source_pdf_pages`: 396–399
+- `source_printed_pages`: 392–395
+- `merged_sections`: Sections 329 ka masjid wala fragment Hunain ke baad Taayif ke musalsal waqiaat mein shamil hai.
+
+Hunain ke baad Huzoor ﷺ ne maal-e-ghanimat aur qaidi Maqaam-e-Ji'irrana mein jama kiye aur Taayif ki taraf rawana hue. Taayif mazboot shahar tha: charon taraf deewar, mazboot qila aur saal bhar ka rashan andar jama tha. Saqeef ke sardaar Urwah bin Masood Saqafi the, jo Abu Sufyan ke damaad the.
+
+Islami lashkar ne shahar ka muhaasra kiya, lekin qile se itni shiddat se teer barsaye gaye ke lashkar ko peechhe hatna pada. Muhaasra 18 din jari raha, magar Taayif fatah na hua. Huzoor ﷺ ne jung ke maahireen se mashwara farmaya. Hazrat Naufal bin Muawiya رضی الله تعالی عنہ ne arz kiya:
+
+> “Ya Rasoolallah ﷺ! Lomdi apne bil mein chali gayi hai. Koshish jari rakhenge to pakdi jayegi, aur chhor dein to koi andesha nahi.”
+
+Huzoor ﷺ ne muhaasra utha lene ka hukm diya. *(Zurqani, jild 3, safha 33.)* Is muhaasre mein kai Musalman zakhmi hue aur 12 Sahaba shahadat se sarfaraz hue: 7 Quraish, 4 Ansar aur 1 Bani Lais se. Zakhmiyon mein Hazrat Abu Bakr Siddiq رضی الله تعالی عنہ ke sahibzade Abdullah رضی الله تعالی عنہ bhi the. Un ka zakhm pehle theek ho gaya, lekin baad mein phir khul gaya aur Hazrat Abu Bakr رضی الله تعالی عنہ ke daur-e-khilafat mein isi se un ki wafat hui. *(Zurqani, jild 3, safha 30.)*
+
+Taayif ke muhaasre ke dauran Huzoor ﷺ ki do Azwaj-e-Mutahharat, Hazrat Umme Salmah aur Hazrat Zainab رضی الله تعالی عنہما, ke liye do khaime lagaye gaye the. Huzoor ﷺ dono khaimon ke darmiyan namazein ada farmate rahe. Baad mein jab Saqeef Islam laya to isi jagah masjid banayi gayi. Yeh masjid Hazrat Amr bin Umayya رضی الله تعالی عنہ ne tameer ki thi. *(Zurqani, jild 2, safha 31.)*
+
+Taayif ki taraf rawangi se pehle Huzoor ﷺ ne Hazrat Tufail bin Amr Dausi رضی الله تعالی عنہ ko lashkar ke saath bheja ke “Zul-Kafain” ke but-khane ko gira dein. Wahan Umar bin Hamama Dausi ka lakri ka but tha. Hazrat Tufail رضی الله تعالی عنہ ne but-khana munhadim karke but jala diya. Jalaate waqt unhon ne kaha:
+
+> “Aye Zul-Kafain! Main tera banda nahi. Meri paidaish teri paidaish se badi hai. Maine tere dil mein aag laga di hai.”
+
+Hazrat Tufail رضی الله تعالی عنہ chaar din mein wapas aaye aur but-khane se manjaniq bhi laaye. Yeh Islam ki pehli manjaniq thi, jo Taayif ke qile par lagayi gayi. Kuffar ne teer-andazi ke saath garam lohe ki salakhein phenki, is liye qila todne mein kamyabi na hui. *(Zurqani, jild 3, safha 31.)*
+
+Huzoor ﷺ ne Hazrat Ali رضی الله تعالی عنہ ko bhi Taayif ke aas-paas ke Saqeefi but-khane girane ke liye bheja. Hazrat Ali رضی الله تعالی عنہ ne wapas aa kar jab khidmat-e-aqdas mein haazri di to Huzoor ﷺ un se bahut khush hue aur der tak tanhai mein guftagu farmate rahe. Is par logon ko ta'ajjub hua. *(Madarij-un-Nubuwwah, jild 2, safha 318.)*
+
+Taayif se rawangi ke waqt Sahaba-e-Kiraam رضی الله تعالی عنہم ne arz ki, “Ya Rasoolallah ﷺ! Saqeef ke Kuffar ke liye halakat ki dua farmaiye.” Huzoor ﷺ ne bad-dua ke bajaye dua farmayi:
+
+> “Ya Allah! Saqeef ko hidayat de aur unhein mere paas pahuncha de.”
+
+*(Muslim, jild 2, safha 307.)*
+
+Yeh dua maqbool hui. Qabila-e-Saqeef ka wafd Madina pahuncha aur poora qabila Islam se musharraf ho gaya.
+
+## Maal-e-Ghanimat ki Taqseem aur Ansaariyo se Khitab
+
+**Source metadata:**
+- `source_section_no`: 331–332
+- `source_section_title`: Maale Ghanimat Ki Taqseem; Ansaariyo Se Khitab
+- `source_pdf_pages`: 399–401
+- `source_printed_pages`: 395–397
+- `merged_sections`: Sections 331 aur 332 ek hi waqie ke do pehlu—maal-e-ghanimat ki taqseem aur Ansaar ke jazbaat—hain, is liye ek entry mein shamil kiye gaye hain.
+
+Taif se muhasara uthne ke baad Huzoor ﷺ Zi'irraana tashreef laaye. Wahan ghanimat ka bahut bada zakheera jama tha: 24 hazar oont, 40 hazar se zyada bakriya, kai man chandi aur 6 hazar qaidi. Huzoor ﷺ ne Asaar-e-Jang ke rishtedaron ke aane ka intezar farmaya, lekin kai din tak koi na aaya. Phir aap ﷺ ne maal taqseem karne ka hukm diya. Makka aur us ke atraaf ke nau-Muslim sardaron ko badi badi ataayein milin—kisi ko 300 oont, kisi ko 200 aur kisi ko 100 oont—aur bakriya bhi nihayat sakhawat se taqseem ki gayin. *(Seerat Ibn-e-Hisham, jild 2, safha 488–489; Zurqani.)*
+
+Yeh zyada tar inaamaat Makka ke naye Musalman sardaron ko mile, to baaz naujawan Ansariyo ne dil-shikni ka izhar kiya: “Rasoolallah ﷺ Quraish ko itna ata farma rahe hain aur humara khayal nahi. Halanki hamari talwaro se khoon tapak raha hai.” *(Bukhari, jild 2, safha 620–621, Ghazwa-e-Taif.)*
+
+Huzoor ﷺ ne tamam Ansaar ko ek khaime mein jama karke farmaya, “Kya tum logon ne aisi baat kahi hai?” Unhon ne arz kiya, “Ya Rasoolallah ﷺ! Hamare sardaron mein se kisi ne nahi kaha; chand kam-umr ladkon ne kaha hai.”
+
+Aap ﷺ ne farmaya, “Kya yeh sach nahi ke tum pehle gumrah the aur Allah Ta'ala ne mere zariye tum mein ittihad paida kiya? Tum muflis the aur Allah Ta'ala ne mere zariye tumhein ghani kar diya.” Ansaar har jumle par arz karte, “Allah aur Rasool ka hum par bahut bada ehsan hai.”
+
+Aap ﷺ ne farmaya, “Aisa na kaho. Mujhe yeh jawab do: jab logon ne mujhe jhutlaya to tum ne meri tasdeeq ki; jab logon ne mujhe chhod diya to tum ne mujhe thikana diya; aur jab main be-sar-o-samani ki halat mein aaya to tum ne meri har tarah khidmat ki. Kya tumhein yeh pasand nahi ke doosre log maal-o-daulat lekar ghar jaayen aur tum Allah ke Nabi ﷺ ko lekar ghar jao? Khuda ki qasam! Tum jis cheez ko lekar jaoge woh un ke maal se kahin behtar hai.”
+
+Ansaar be-ikhtiyar pukar uthe, “Ya Rasoolallah ﷺ! Hum raazi hain. Humein sirf Allah Ta'ala ka Rasool ﷺ chahiye.” Bahut se Ansaar rote rote beqarar ho gaye aur un ki daadhiyaan aansuon se tar ho gayin. Aap ﷺ ne samjhaya ke Makka ke log abhi naye Musalman hain; unhein diya gaya maal un ke mustahiq hone ki wajah se nahi, balki un ke dilon mein Islam ki muhabbat mazboot karne ke liye hai. Phir farmaya, “Agar hijrat na hoti to main Ansaar mein se hota. Agar sab log ek waadi mein chalein aur Ansaar doosri waadi mein, to main Ansaar ki waadi mein jaaunga.” *(Bukhari, jild 2, safha 621.)*
+
+## Qaidiyo ki Rihayi
+
+**Source metadata:**
+- `source_section_no`: 333
+- `source_section_title`: Qaidiyo Ki Rihayi
+- `source_pdf_pages`: 402–403
+- `source_printed_pages`: 398–399
+
+Maal-e-ghanimat taqseem hone ke baad Bani Saad ke sardaar Zuhair Abu Sard chand logon ke saath Bargah-e-Risalat ﷺ mein haazir hue aur Asaar-e-Jang ki rihayi ki darkhwast ki. Zuhair ne arz kiya, “Aye Muhammad ﷺ! Aap ne hamare khandan ki aurat Haleema ka doodh piya hai. In qaid auraton mein aap ki razai phuphiyaan aur khaalaein hain. Agar Arab ka koi badshah hamare khandan ki kisi aurat ka doodh peeta to humein us se badi umeed hoti; aap se to aur bhi zyada tawaqqo hai. Meherbani karke in sab qaidiyo ko riha farma dijiye.”
+
+Zuhair ki baat se Huzoor ﷺ mutaassir hue aur farmaya, “Maine tumhara bahut intezar kiya, lekin tum der se aaye. Mere khandan ke hisse mein jo laundiyan aur ghulam aaye the, main un sab ko pehle hi aazad kar chuka hoon. Aam rihayi ke liye namaz ke waqt sab ke saamne apni darkhwast pesh karo.”
+
+Zuhr ke waqt unhon ne majme mein darkhwast rakhi. Huzoor ﷺ ne farmaya, “Mujhe apne khandan ke hisse par ikhtiyar hai, lekin main tamam Musalmano se sifarish karta hoon ke qaidiyo ko riha kar dein.” Ansaar, Muhajireen aur tamam Mujahideen ne arz kiya, “Ya Rasoolallah ﷺ! Hamara hissa bhi haazir hai; aap inhein aazad farma dein.” Is tarah 6 hazar Asaar-e-Jang riha kar diye gaye. *(Seerat Ibn-e-Hisham, jild 4, safha 488–489.)*
+
+Bukhari Shareef ki riwayat mein hai ke Huzoor ﷺ ne Hawazin ke wafd ka das din intezar farmaya. Un ke na aane par maal aur qaidiyo ko Mujahideen mein taqseem kar diya gaya. Baad mein Hawazin ka wafd Islam ka elan karke apna maal aur qaidi maangne aaya. Aap ﷺ ne farmaya, “Mujhe sachchi baat pasand hai. Main maal aur qaidi dono ek saath wapas nahi kar sakta; tum in dono mein se ek cheez chun lo.” Wafd ne qaidiyo ko chun liya.
+
+Aap ﷺ ne lashkar ke saamne khutba farmaya: “Yeh tumhare bhai taib ho kar aaye hain. Meri raaye hai ke in ke qaidi wapas kar diye jaayen. Tum mein jo khushi se raazi ho, apne hisse ke qaidi lauta de; aur jo apne qaidi ke badle doosre qaidi chahe, to Allah Ta'ala jo pehla maal mujhe ata farmayega, main us mein se us ka hissa doonga.”
+
+Tamam lashkar ne arz kiya, “Ya Rasoolallah ﷺ! Hum ne khushi se sab qaidi wapas kar diye.” Aap ﷺ ne farmaya ke har qabeela apne chaudhri ke zariye alag se ijazat ki tasdeeq kare, taake kisi ki raza-mandi chhupi na reh jaye. Har qabeela ke chaudhri ne haazir ho kar bataya ke un ke logon ne khushi se apne qaidi wapas kar diye hain. *(Bukhari, jild 1, safha 345.)*
+
+## Ghaib Daan Rasool ﷺ aur Umra-e-Zi'irraana
+
+**Source metadata:**
+- `source_section_no`: 334–335
+- `source_section_title`: Ghaib Daa'n Rasool ﷺ; Umra -e- Zi'irraana
+- `source_pdf_pages`: 404–405
+- `source_printed_pages`: 400–401
+- `merged_sections`: Sections 334 aur 335 ek hi silsile ki musalsal riwayat hain, is liye ek entry mein shamil kiye gaye hain.
+
+Huzoor ﷺ ne Hawazin ke wafd se poocha, “Maalik bin Auf kahan hain?” Unhon ne bataya ke woh Saqeef ke saath Taif mein hain. Aap ﷺ ne farmaya, “Maalik ko khabar do: agar woh Musalman ho kar mere paas aaye to main us ka sara maal wapas kar dunga aur is ke alawa 100 oont bhi ata karunga.”
+
+Maalik bin Auf ko yeh khabar mili to woh Musalman ho kar Bargah-e-Risalat ﷺ mein haazir hue. Huzoor ﷺ ne un ka poora maal wapas kar diya aur waade ke mutabiq 100 oont bhi ata farmaye. Aap ﷺ ke husn-e-akhlaq se mutaassir ho kar Maalik ne aap ﷺ ki mad'h mein qaseeda padha. Us ka matlab tha: “Tamam insanon mein Muhammad ﷺ jaisa na maine dekha na suna—woh sab se zyada waada poora karne wale aur sab se zyada maal ata farmane wale hain. Jab tum chaho, un se pooch lo; woh aane wale kal ki khabar bhi tumhein bata denge.” Huzoor ﷺ ne yeh naat sun kar khushi ka izhar farmaya, Maalik ke liye kalimate khair farmaye aur inaam mein ek hulla bhi ata kiya. *(Seerat Ibn-e-Hisham, jild 4, safha 491; Madarij-un-Nubuwwat, jild 2, safha 324.)*
+
+Is ke baad Nabi-e-Kareem ﷺ ne Zi'irraana hi se Umre ka irada farmaya. Ehraam bandh kar Makka-e-Mukarrama tashreef le gaye, Umrah ada farmaya aur phir Madina-e-Munawwara wapas tashreef laaye. Zul-Qa'dah, Sana 8 Hijri mein Madina mein dakhil hue.
+
+## Section 336 — Sanaa 8 Hijri Ke Mutafarriq Waaqiaat
+
+**Source metadata:** `source_section_no`: 336; `source_section_title`: Sanaa 8 Hijri Ke Mutafarriq Waaqiaat; `source_pdf_pages`: 405–407; `source_printed_pages`: 401–403.
+
+Sanaa 8 Hijri mein Rasoolallah ﷺ ke farzand Hazrat Ibrahim رضی الله تعالی عنہ, Hazrat Mariya Qibtiya رضی الله تعالی عنہا ke shikam se paida hue. Huzoor ﷺ ko un se bepanah muhabbat thi, lekin taqreeban dedh saal ki umr mein un ka wisal ho gaya.
+
+Jis din un ka wisal hua, suraj grahan laga. Arabon ka jahili aqeeda tha ke kisi azeem shakhs ke inteqal par suraj grahan lagta hai. Is ghalat khayal ko door karne ke liye Huzoor ﷺ ne khutba diya: “Chand aur suraj kisi ki maut-o-hayat ki wajah se grahan-zada nahi hote; Allah Ta'ala in ke zariye apne bandon ko khauf dilata hai.” Phir Aap ﷺ ne Namaz-e-Kusoof jama'at ke saath ada farmayi. *(Bukhari, jild 1, safha 142.)*
+
+Isi saal Huzoor Nabi-e-Akram ﷺ ki sahibzadi Hazrat Zainab رضی الله تعالی عنہا ka bhi wisal hua. Woh Hazrat Abul Aas bin Rabee'a رضی الله تعالی عنہ ki zawja thin. Unhon ne ek bete, Ali, aur ek beti, Umama, ko chhoda. Hazrat Fatima Zahra رضی الله تعالی عنہا ne Hazrat Ali Murtaza رضی الله تعالی عنہ ko wasiyyat ki thi ke un ke wisal ke baad Hazrat Umama رضی الله تعالی عنہا se nikah kar lein; Hazrat Ali رضی الله تعالی عنہ ne is wasiyyat par amal kiya.
+
+Isi saal Madina mein ghalla mehnga hua to Sahaba-e-Kiraam رضی الله تعالی عنہم ne arz ki: “Ya Rasoolallah ﷺ! Ghalla ka bhaaw muqarrar farma dijiye.” Huzoor ﷺ ne qeemat muqarrar karne se inkar farmaya aur irshad kiya ke bhaaw muqarrar karne wala, rozi tang aur kushada karne wala Allah Ta'ala hi hai. *(Madarij-un-Nubuwwah, jild 2, safha 325.)*
+
+Baaz muarrikheen ke nazdeek isi saal Masjid-e-Nabawi mein mimbar rakha gaya; baaz kehte hain ke yeh Sanaa 7 Hijri mein rakha gaya tha. Is se pehle Huzoor ﷺ ek sutoon se tek laga kar khutba farmate the. Mimbar ek Ansari aurat ne banwa kar rakhwaya tha. Hazrat Ameer Muawiya رضی الله تعالی عنہ ne use tabarrukan Shaam le jana chaha, lekin jab mimbar apni jagah se hataya gaya to din mein andhera chha gaya aur taare nazar aane lage. Hazrat Ameer Muawiya رضی الله تعالی عنہ sharminda hue, Sahaba رضی الله تعالی عنہم se maazirat ki aur mimbar ke neeche seedhiyan barha di taake pehle wali teen seedhiyon par Huzoor ﷺ aur Khulafa-e-Rashideen ke baad koi aur khateeb qadam na rakhe. Baad mein mimbar purana hone par Khulafa-e-Abbasiyya ne bhi us ki marammat karwayi.
+
+Isi saal Qabeela-e-Abdil Qais ka wafd haazir hua. Huzoor ﷺ ne un ka istiqbal farmaya aur dua ki: “Aye Allah! Abdil Qais ko bakhsh de.” Wafd sawariyon se utar kar daudta hua aaya aur Huzoor ﷺ ke muqaddas qadmon ko choomne laga; Aap ﷺ ne unhein mana nahi farmaya. *(Madarij-un-Nubuwwah, jild 2, safha 330.)*
+
+## Sections 337–340 — Chaudahwan Baab: Hijrat Ka Nawan Saal; Aayate Takhyeer Wa Eela
+
+**Source metadata:** `source_section_no`: 337–340; `source_section_title`: Chaudahwan Baab; Hijrat Ka Nawan Saal; Sanaa 9 Hijri; Aayate Takhyeer Wa Eela; `source_pdf_pages`: 408–415; `source_printed_pages`: 404–411; `merged_sections`: Sections 337–339 sirf baab, saal aur mukhtasar ta'aruf ke fragment hain; inhein Section 340 ke muttasil bayan ke saath pesh kiya gaya hai.
+
+Sanaa 9 Hijri ke waqiaat mein Aayate Takhyeer wa Eela ka waqia khaas ahmiyat rakhta hai. “Takhyeer” ka matlab hai ke shauhar apni biwi ko ikhtiyar de ke woh talaq le ya nikah mein rahe. “Eela” yeh hai ke shauhar qasam kha le ke ek muddat tak biwi se sohbat nahi karega.
+
+Ek martaba Huzoor ﷺ apni Azwaj-e-Mutahharat رضی الله تعالی عنہن se naraz hue aur ek mahine ka eela farmaya. Aap ﷺ ne qasam khai ke ek mahine tak un se mulaqat nahi farmayenge, phir Azwaj-e-Muqaddasa رضی الله تعالی عنہن ko talaq ka ikhtiyar bhi diya, lekin kisi ne juda hona pasand nahi kiya.
+
+Is narazgi ka sabab yeh tha ke Azwaj-e-Mutahharat رضی الله تعالی عنہن aksar bade aur maaldar gharanon se thin. Hazrat Umme Habiba رضی الله تعالی عنہا Hazrat Abu Sufyan رضی الله تعالی عنہ ki sahibzadi, Hazrat Juwairiya رضی الله تعالی عنہا Bani Mustaliq ke sardaar Haris bin Zirar ki beti, Hazrat Safiyya رضی الله تعالی عنہا Huyaiy bin Akhtab ki beti, Hazrat Aayisha رضی الله تعالی عنہا Hazrat Abu Bakr Siddiq رضی الله تعالی عنہ ki sahibzadi aur Hazrat Hafsa رضی الله تعالی عنہا Hazrat Umar Farooq رضی الله تعالی عنہ ki sahibzadi thin; Hazrat Zainab bint-e-Jahsh aur Hazrat Umme Salma رضی الله تعالی عنہما bhi Quraysh ke buland gharanon se thin. Is ke muqable mein Huzoor ﷺ ki zindagi nihayat saadah aur zaahidana thi. Kabhi do mahine tak Khana-e-Nubuwwat mein chulha na jalta; gharane ka guzara khajoor aur paani par hota. Huzoor ﷺ apne maal ka zyada hissa ghareebon aur zaruratmandon par kharch farmate aur Azwaj-e-Mutahharat رضی الله تعالی عنہن ko zarurat bhar dete. Is se kabhi un ki sabr-o-qana'at ka paimana bhar jata aur woh kharch barhane ki darkhwast kartin. Ek martaba sab ne mil kar isi tarah ka mutaliba kiya, jis se Huzoor ﷺ ko ranj hua aur Aap ﷺ ne ek mahine ka eela farmaya.
+
+Inhi dino Aap ﷺ ghode se gir pade aur mubarak pindli mein moch aa gayi. Takleef ki wajah se Aap ﷺ baala-khane par tashreef le gaye aur logon se milna-julna tark farmaya. Sahaba-e-Kiraam رضی الله تعالی عنہم ne ghalat andaza laga liya ke shayad Aap ﷺ ne apni Azwaj-e-Mutahharat رضی الله تعالی عنہن ko talaq de di hai. Yeh khabar phaili to Madina ghamzada ho gaya.
+
+Hazrat Umar Farooq رضی الله تعالی عنہ farmate hain ke mera ek Ansari padosi tha. Hum dono ne tay kiya tha ke ek din woh Bargahe Risalat mein haazir hoga aur doosre din main, phir ek doosre ko tamam waqiaat batayenge. Ek raat woh ghabraya hua mera darwaza peetne laga. Maine poocha, “Kya Ghassaniyon ne Madina par hamla kar diya?” Us ne kaha, “Is se bhi bada hadsa hua: Huzoor ﷺ ne apni tamam beewiyon ko talaq de di.”
+
+Hazrat Umar رضی الله تعالی عنہ foran Madina pahunche aur Masjid-e-Nabawi mein Fajr ada ki. Huzoor ﷺ namaz ke baad baala-khane par tanha tashreef le gaye. Hazrat Umar رضی الله تعالی عنہ apni sahibzadi Hazrat Hafsa رضی الله تعالی عنہا ke paas gaye; woh ro rahi thin. Unhon ne samjhaya ke tum Huzoor ﷺ ko takleef na diya karo, aur poocha ke kya talaq de di gayi hai. Hazrat Hafsa رضی الله تعالی عنہا ne kaha ke unhein ilm nahi, Aap ﷺ baala-khane par hain.
+
+Masjid mein Sahaba-e-Kiraam رضی الله تعالی عنہم mimbar ke paas gham se ro rahe the. Hazrat Umar رضی الله تعالی عنہ ne darban Rabaah se andar aane ki ijazat maangi. Pehli baar jawab na mila, dobara bhi na mila. Aakhir unhon ne kaha: “Mera naam le kar arz karo. Shayad Aap ﷺ samjhein ke main Hafsa ke liye sifarish karne aaya hoon. Allah ki qasam, agar Huzoor ﷺ hukm dein to main apni beti ki gardan uda doon.”
+
+Ijazat milne par Hazrat Umar رضی الله تعالی عنہ ne dekha ke Huzoor ﷺ ek sadi si charpai par aaram farma rahe hain aur jism-e-mubarak par baan ki chhap thi. Ek taraf thoda sa jau aur doosri taraf ek khaal latak rahi thi. Yeh saadgi dekh kar Hazrat Umar رضی الله تعالی عنہ ki aankhon mein aansu aa gaye. Unhon ne arz ki: “Ya Rasoolallah ﷺ! Qaisar-o-Kisra Allah ke dushman hote hue aish mein hain aur Aap ﷺ Allah ke azeem Rasool hote hue is haal mein?”
+
+Huzoor ﷺ ne farmaya: “Aye Umar! Kya tum is par raazi nahi ke un ke liye duniya ho aur hamare liye aakhirat?”
+
+Hazrat Umar رضی الله تعالی عنہ ne guftagu se Huzoor ﷺ ko khush karna chaha, yahan tak ke Aap ﷺ ke labon par muskurahat aa gayi. Phir unhon ne poocha, “Ya Rasoolallah ﷺ! Kya Aap ﷺ ne Azwaj-e-Mutahharat رضی الله تعالی عنہن ko talaq de di?” Aap ﷺ ne farmaya, “Nahi.” Hazrat Umar رضی الله تعالی عنہ ne khushi se takbeer kahi aur ijazat le kar Masjid mein Sahaba رضی الله تعالی عنہم ko yeh khabar di. Sab ke dilon ko sukoon mil gaya.
+
+Ek mahina poora hone par Huzoor ﷺ baala-khane se neeche tashreef laaye. Is ke baad Aayate Takhyeer nazil hui:
+
+“Aye Nabi! Apni beewiyon se farma dijiye: Agar tum duniya ki zindagi aur us ki aaraish chahti ho to aao, main tumhein kuchh maal de doon aur achhi tarah rukhsat kar doon. Aur agar tum Allah, us ke Rasool aur aakhirat ka ghar chahti ho to beshak Allah ne tumhari nekokaron ke liye bahut bada ajr tayyar kar rakha hai.” *(Surah Al-Ahzab: 28–29; Bukhari, Kitab-ut-Talaq.)*
+
+Is aayat mein Azwaj-e-Mutahharat رضی الله تعالی عنہن ko do raaste bataye gaye: duniya ki zeenat pasand ho to izzat ke saath judai aur maal diya jayega; Allah, Rasool ﷺ aur aakhirat pasand ho to Damane Rahmat se wabasta rehna hoga aur azeem ajr milega.
+
+Sab se pehle Huzoor ﷺ Hazrat Aayisha رضی الله تعالی عنہا ke paas tashreef le gaye aur farmaya ke jaldi jawab na dena, apne walidain se mashwara kar lena. Aap ﷺ ne aayat sunaayi to Hazrat Aayisha رضی الله تعالی عنہا ne foran arz ki: “Ya Rasoolallah ﷺ! Kya is maamle mein main apne walidain se mashwara karun? Main Allah, us ke Rasool aur aakhirat ke ghar ko chahti hoon.” *(Bukhari, jild 2, safha 792.)*
+
+Phir Huzoor ﷺ ne ek-ek kar ke tamam Azwaj-e-Mutahharat رضی الله تعالی عنہن ko yahi ikhtiyar diya. Sab ne Hazrat Aayisha رضی الله تعالی عنہا hi ki tarah jawab diya aur Allah, us ke Rasool ﷺ aur aakhirat ko duniya ki aaraish par tarjeeh di.
+
+## Section 341 — Ek Ghalat Fehmi Ka Izaala
+
+**Source metadata:** `source_section_no`: 341; `source_section_title`: Ek Ghalat
+Fehmi Ka Izaala; `source_pdf_pages`: 415; `source_printed_pages`: 411.
+
+Ahadees aur tafseer ki baaz riwayaton mein “Eela”, “Aayat-e-Takhyeer” aur
+Hazrat Aayisha aur Hazrat Hafsa رضی الله تعالی عنہما ka “Muzahira” alag alag
+waqiaat ki tarah bayan hota hai. Is se kam-ilm qari ko ghalat fehmi ho sakti hai
+ke Huzoor ﷺ aur Azwaj-e-Mutahharat رضی الله تعالی عنہن ke talluqat hamesha
+na-khushgawar aur jhagron se bhare hue the.
+
+Ahle-ilm ke nazdeek yeh teenon waqiaat ek hi silsile ki kadiyan hain aur ek hi
+waqt mein pesh aaye: Huzoor ﷺ ka Eela farmana, Azwaj-e-Mutahharat رضی الله
+تعالی عنہن se alag ho kar baalakhane par tanha qiyam farmana, Hazrat Aayisha aur
+Hazrat Hafsa رضی الله تعالی عنہما ka Muzahira karna, aur Aayat-e-Takhyeer ka
+nazil hona. Hazrat Abdullah bin Abbas رضی الله تعالی عنہما ki Bukhari Shareef ki
+mufassal riwayat is ki wazeh tasdeeq karti hai. *(Bukhari Shareef, Kitab-un-Nikah,
+Baab Mau'izaturrajul Ibnatuh li Haali Zaujiha.)*
+
+Is se yeh nahi samajhna chahiye ke Huzoor ﷺ aur Azwaj-e-Mutahharat رضی الله
+تعالی عنہن ke darmiyan muhabbat aur ulfat na thi. Aap ﷺ ki muqaddas zindagi ke
+be-shumar waqiaat un ke nihayat khushgawar, muhabbat-bhare talluqat ke gawah
+hain. Ahadees aur Seerat ki kitabon mein yeh waqiaat sitaron ki tarah chamakte
+aur muhabbat ke bagh mein bahar ke phoolon ki tarah mehakte hain.
+
+## Sections 342–343 — Aamilo Ka Taqarrur Aur Bani Tameem Ka Wafd
+
+**Source metadata:** `source_section_no`: 342–343; `source_section_title`:
+Aamilo Ka Taqarrur; Bani Tameem Ka Wafd; `source_pdf_pages`: 416–419;
+`source_printed_pages`: 412–415; `merged_sections`: Sections 342 aur 343 ko
+zakat collectors ki taqarruri aur un se muttasil Bani Tameem ke waqie ki wajah
+se ek entry mein milaya gaya hai.
+
+Muharram, 9 Hijri mein Huzoor ﷺ ne zakat aur sadaqaat jama karne ke liye
+mukhtalif qabail ki taraf amil aur muhassil rawana farmaye. Hazrat Uyaina bin
+Hasan رضی الله تعالی عنہ ko Bani Tameem, Hazrat Hazeed bin Hussain رضی الله
+تعالی عنہ ko Aslam aur Ghifaar, Hazrat Ubaad bin Bishr رضی الله تعالی عنہ ko
+Sulaim aur Muzaina, Hazrat Raafe'a bin Makees رضی الله تعالی عنہ ko Juhaina,
+Hazrat Amr bin Al-Aas رضی الله تعالی عنہ ko Bani Fazaara, Hazrat Zahhaak bin
+Sufyan رضی الله تعالی عنہ ko Bani Kilaab, Hazrat Bishr bin Sufyan رضی الله
+تعالی عنہ ko Bani Ka'b aur Hazrat Ibnullibatiya رضی الله تعالی عنہ ko Bani
+Zabyaan ki taraf muqarrar farmaya gaya. Hazrat Muhaajid bin Abu Umayya رضی
+الله تعالی عنہ Sanaa, Hazrat Ziyad bin Lubaid Ansari رضی الله تعالی عنہ
+Hazrmaut, Hazrat Adi bin Haatim رضی الله تعالی عنہ Qabeela-e-Tayy aur Bani
+As'ad, Hazrat Maalik bin Nuwairah رضی الله تعالی عنہ Bani Hanzala, Hazrat
+Zabarqan رضی الله تعالی عنہ Bani Saad ke ek hisse, Hazrat Qais bin Aasim رضی
+الله تعالی عنہ, Hazrat Ala bin Al-Hazrami رضی الله تعالی عنہ Bahreen aur Hazrat
+Ali رضی الله تعالی عنہ Najraan ki taraf rawana hue. Yeh umara zakat, sadaqaat aur
+jizya ki wasooli ke liye muqarrar kiye gaye the. *(Ibn Saad; Asahus Sair,
+safha 335.)*
+
+Isi mahine Hazrat Bishr bin Sufyan رضی الله تعالی عنہ Bani Khuza'a ki sadaqaat
+jama karne gaye. Sadaqaat jama ho chuki thi ke Bani Tameem ne hamla kar diya.
+Woh kisi tarah jaan bacha kar Madina aaye aur poora haal arz kiya. Huzoor ﷺ ne
+Hazrat Uyaina bin Hasan Fazaari رضی الله تعالی عنہ ko pachaas sawaron ke saath
+rawana farmaya. Unhon ne Bani Tameem ke sahra mein hamla karke gyarah mardon,
+ikkis auraton aur tees bachon ko giriftar kiya aur sab ko Madina le aaye.
+*(Zurqani, jild 3, safha 43.)*
+
+Is ke baad Bani Tameem ke bade sardaron ka wafd Madina aaya. Un ke raees-e-aazam
+Aqra bin Haabis, khateeb Ataarad aur shayar Zabarqan bin Badr bhi saath the.
+Woh Kashana-e-Nubuwwat ke paas pahunche aur buland aawaz se kehne lage, “Aap ne
+hamari auraton aur bachon ko kis jurm mein giriftar kar rakha hai?” Us waqt
+Huzoor ﷺ Hazrat Aayisha رضی الله تعالی عنہا ke hujre mein qailula farma rahe
+the. Hazrat Bilal aur Sahaba رضی الله تعالی عنہم ne unhein shor se roka, lekin
+woh na maane.
+
+Namaz-e-Zuhr ke liye Huzoor ﷺ tashreef laaye to Aqra ne arz kiya, “Humein baat
+karne ki ijazat dijiye. Hum jis ki madah karein use zeenat milti hai aur jis ki
+mazammat karein woh aib-daar ho jata hai.”
+
+Huzoor ﷺ ne farmaya, “Tum ghalat kehte ho. Yeh Allah Ta'ala hi ki shaan hai ke
+us ki madah zeenat hai aur us ki mazammat daagh. Tum apna maqsad batao.”
+
+Unhon ne kaha ke woh apne khateeb aur shayar ko laaye hain taake apne qabeelay
+aur buzurgon ke fazaail bayan karein aur aap apne mufakhar pesh karein. Huzoor
+ﷺ ne farmaya, “Mujhe is tarah ki mufakharat ka hukm nahi diya gaya. Main Allah
+ka Rasool hoon. Agar tum phir bhi yahi chahte ho to main tayyar hoon.”
+
+Ataarad ne apne qabeelay aur aaba-o-ajdaad ke fazaail par purjosh khutba diya.
+Huzoor ﷺ ne Ansar ke khateeb Hazrat Saabit bin Qais bin Shamaas رضی الله تعالی
+عنہ ko jawab dene ka hukm diya. Unhon ne itna fasih, baligh aur mo'assir khutba
+diya ke Bani Tameem dang reh gaye aur Ataarad sharminda hua. Phir Zabarqan ne
+qasida padha. Huzoor ﷺ ke ishare par Hazrat Hassan bin Saabit رضی الله تعالی
+عنہ ne foran aisa fasih qasida padha ke Bani Tameem ka shayar bhi lajawab ho gaya.
+
+Aqra bin Haabis ne kaha, “Khuda ki qasam! Muhammad ﷺ ko ghaib se aisi ta'eed
+aur nusrat mili hai ke har fazl-o-kamaal aap ﷺ par khatm hai. Aap ﷺ ke khateeb
+hamare khateeb se zyada fasih aur aap ﷺ ke shayar hamare shayar se badh kar hain.
+Insaf yahi hai ke hum in ke saamne sar tasleem kham karein.” Chunanche Bani
+Tameem ne Kalima padha aur Musalman ho gaye. Un ki darkhwast par Huzoor ﷺ ne
+un ke qaidi riha farma diye aur woh apne qabeelay mein laut gaye.
+
+Isi waqie ke bare mein Surah Hujuraat ki aayaat 4–5 ka mafhoom nazil hua:
+“Beshak jo log aap ko hujron ke bahar se pukarte hain, un mein aksar be-aql
+hain. Aur agar woh sabr karte, yahan tak ke aap khud un ke paas tashreef laate,
+to yeh un ke liye behtar hota. Allah bakhshne wala, meherban hai.”
+
+## Section 344 — Haatim Taayi Ki Beti Aur Beta Musalman
+
+**Source metadata:** `source_section_no`: 344; `source_section_title`: Haatim
+Taayi Ki Beti Aur Beta Musalman; `source_pdf_pages`: 419–421;
+`source_printed_pages`: 415–417.
+
+Rabi-ul-Awwal, 9 Hijri mein Huzoor ﷺ ne Hazrat Ali رضی الله تعالی عنہ ki
+sarparasti mein 150 sawar Qabeela-e-Tayy ki taraf rawana farmaye, taake un ke
+butkhane ko gira diya jaye. Lashkar ne Falas pahunch kar butkhana munhadim kiya,
+kuchh oont aur bakriyan qabze mein li aur chand auraton ko giriftar karke Madina
+le aaya. Un qaidiyon mein mashhoor sakhi Haatim Taayi ki beti bhi thin. Haatim
+Taayi ka beta Adi bin Haatim bhaag kar Shaam chala gaya tha.
+
+Darbar-e-Risalat mein pesh ho kar Haatim Taayi ki beti ne arz ki, “Ya
+Rasoolallah ﷺ! Main Haatim Taayi ki beti hoon. Mere walid ka inteqal ho chuka
+hai aur mera bhai Adi mujhe chhod kar bhaag gaya hai. Main kamzor aur mohtaj
+hoon; mujh par ehsan farmaiye, Allah aap par ehsan farmayega.”
+
+Huzoor ﷺ ne unhein riha farma diya aur safar ke liye ek oont bhi ata farmaya.
+Woh apne bhai Adi ke paas pahunchein aur unhein Huzoor ﷺ ke akhlaq aur karam ki
+tafseel batayi. Adi bin Haatim nihayat muta'assir hue aur baghair amaan talab
+kiye Madina haazir ho gaye.
+
+Huzoor Rahmatullil Aalameen ﷺ ne nihayat karam se un ka haath pakda aur farmaya,
+“Aye Adi! Tum kis cheez se bhaage? Kya La Ilaaha Illallah kehne se bhaage? Kya
+Allah ke siwa koi aur mabood hai?”
+
+Adi ne arz kiya, “Nahi.” Phir unhon ne Kalima padha aur Musalman ho gaye. Un ke
+Islam lane par Huzoor ﷺ ka chehra-e-anwar khushi se chamak utha aur aap ﷺ ne
+unhein khaas inayat se nawaza.
+
+Hazrat Adi bin Haatim رضی الله تعالی عنہ apne walid ki tarah bahut sakhi the.
+Ek shakhs ne un se sau dirham maange to woh naraz ho kar bole, “Tum ne sirf sau
+dirham hi maange? Tum nahi jaante ke main Haatim ka beta hoon. Khuda ki qasam!
+Main tumhein itni haqeer raqam nahi dunga.”
+
+Woh khilafat-e-Siddiq-e-Akbar رضی الله تعالی عنہ ke daur mein bhi Islam par
+pahaad ki tarah saabit-qadam rahe, jab kai qabail ne zakat rok di aur murtad ho
+gaye the. Unhon ne apni qaum ki zakat la kar Bargahe Khilafat mein pesh ki aur
+Iraq ki futuhaat aur doosre Islami jihadon mein mujahid ki haisiyat se shareek
+hue. 68 Hijri mein 120 saal ki umar mein wisal farmaya. Sihaah Sitta ki tamam
+kitabon mein un se riwayat ki hui ahadees mazkoor hain. *(Zurqani, jild 3,
+safha 53.)*
+
+## Section 345 — Ghazwa-e-Tabook
+
+**Source metadata:** `source_section_no`: 345; `source_section_title`: Ghazwa-e-
+Tabook; `source_pdf_pages`: 421; `source_printed_pages`: 417.
+
+Tabook Madina aur Shaam ke darmiyan ek maqam hai, jo Madina se chaudah manzil
+door hai. Baaz muarrikheen ke nazdeek Tabook ek qile ka naam hai aur baaz ke
+nazdeek ek chashme ka; mumkin hai yeh dono baatein durust hon.
+
+Yeh ghazwa sakht qaht ke zamane mein hua. Safar bahut lamba tha, hawa garm,
+sawariyan kam, khane-peene ki sakht takleef aur lashkar ki tadaad zyada thi.
+Musalmanon ko nihayat tangi aur tang-dasti ka samna karna pada. Isi wajah se is
+lashkar ko **Jaish-ul-Usrah**, yani tang-dasti ka lashkar, kaha gaya. Is ghazwe
+mein Munafiqeen ko bhi badi ruswai aur sharmindagi uthani padi, is liye ise
+**Ghazwa-e-Faaziha**, yani ruswa karne wala ghazwa, bhi kaha jata hai.
+
+Muarrikheen ka ittefaq hai ke Huzoor ﷺ Rajab, 9 Hijri ke Jumerat ko is ghazwe
+ke liye rawana hue. *(Zurqani, jild 3, safha 63.)*

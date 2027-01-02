@@ -176,3 +176,26 @@ source.
 3. Clear OCR spacing, character, and repeated-fragment errors were corrected.
    The highly damaged verse readings remain candidates for comparison against a
    printed edition.
+
+## Kalam 012
+
+1. `kalam-012.json` contains one kalam, so all content remains in
+   `manuscript/kalam-012.md`.
+2. OCR-merged glossary and commentary fragments were separated and formatted
+   under their relevant verses.
+3. Clear spacing and character errors were corrected while preserving the
+   devotional claims and sequence of the source.
+
+## Kalam 013
+
+1. `kalam-013.json` contains one kalam, so all content remains in
+   `manuscript/kalam-013.md`.
+2. OCR spacing, merged words, duplicated fragments, and obvious character
+   errors were corrected while preserving the complete verse, glossary, and
+   commentary sequence.
+3. The readings of the third, fifth, sixth, and final verses were substantially
+   damaged in OCR. They were normalized from the immediate commentary and
+   grammatical context; these readings should be compared with a printed
+   edition before final publication.
+4. The source's explanation of صنعتِ لف و نشرِ مرتب was retained in full and
+   formatted as a separate commentary paragraph.

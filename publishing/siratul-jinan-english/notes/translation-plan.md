@@ -225,6 +225,22 @@ split at a complete entry boundary.
   missing-tafseer handling, Prophet adab, and script hygiene.
 - Next eligible surah, determined from the database's sorted eligible list: 73, Al-Muzzammil,
   20 aayaat.
+- Surah 73, Al-Muzzammil, was completed in
+  `manuscript/35-surah-al-muzzammil/01-surah-al-muzzammil-english-01.md`. Tafseer IDs
+  54211–54221 are covered; 73:2–4, 73:7, 73:13–14, 73:16, and 73:18–19 are preserved as
+  standalone `tafseerId=null` translation-only entries. Independent review removed an
+  embedded Word-export block, corrected honorifics, and confirmed all 20 aayaat, QuranDB
+  text, metadata, source coverage, Prophet adab, and script hygiene. A subsequent
+  standard-English audit replaced non-standard wording such as “chador,” “Sayyid al-Mursaleen,”
+  and “Hafiz” in the English prose while preserving Arabic quotations.
+- Surah 90, Al-Balad, was completed in
+  `manuscript/36-surah-al-balad/01-surah-al-balad-english-01.md` (201 lines), with all 20
+  aayaat in one file. Tafseer IDs 54405–54411 are covered; 90:2, 90:4, 90:6–7, 90:9–10,
+  90:12–16, 90:18, and 90:20 are preserved as standalone `tafseerId=null` translation-only
+  entries. Independent review restored an omitted closing supplication and corrected
+  malformed mixed-script wording in Ayat 17; all QuranDB, metadata, ordering, source
+  coverage, Prophet-adab, and script-hygiene checks passed.
+- All surahs in the current eligibility plan (up to 20 aayaat) are now complete.
 - Surah 96, Al-'Alaq, was completed in
   `manuscript/34-surah-al-alaq/01-surah-al-alaq-english-01.md` (220 lines), with all 19
   aayaat in one file. Tafseer IDs 54447–54455 cover 96:1, 96:3–4, 96:6, 96:9, 96:11,

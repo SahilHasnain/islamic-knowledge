@@ -15,3 +15,5 @@ This register tracks completed work in the one-file-per-kalam manuscript.
 | 009 | `manuscript/kalam-009.md` | Complete | One source kalam; blocks and order checked |
 | 010 | `manuscript/kalam-010.md` | Complete | One source kalam; blocks and order checked |
 | 011 | `manuscript/kalam-011.md` | Complete | One source kalam; blocks and order checked |
+| 012 | `manuscript/kalam-012.md` | Complete | One source kalam; blocks and order checked |
+| 013 | `manuscript/kalam-013.md` | Complete | One source kalam; OCR-damaged readings normalized and noted |

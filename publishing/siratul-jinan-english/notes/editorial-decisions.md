@@ -13,6 +13,17 @@ or literal Roman Urdu projects.
 - Use QuranDB's English Kanz-ul-Iman translation, identified by `language_code='en'` and
   `trans_type='3'`. The English Kanz-ul-Irfan row (`trans_type='8'`) is not the source for this
   project.
+- Quranic Arabic preservation is mandatory throughout the manuscript, including Quranic phrases
+  quoted inside tafseer explanations, lessons, reports, and citations. Do not write such phrases
+  in Roman Urdu, transliteration, or English in place of the Arabic. Copy the exact Arabic from
+  QuranDB/source and keep its English translation separate. Reviewers must explicitly check
+  embedded Quranic quotations before approval.
+- Arabic honorific preservation is mandatory for every Prophet, the Noble Prophet ﷺ, Companion,
+  member of the Ahl al-Bayt, saint, and scholar. Preserve the exact source honorific in Arabic,
+  including masculine, feminine, dual, and plural forms (for example `عَلَیْهِ السَّلَامُ`,
+  `رَضِیَ اللّٰهُ تَعَالٰی عَنْهُ`, and `رَحْمَۃُ اللّٰہِ تَعَالٰی عَلَیْہِ`). Never replace
+  these honorifics with “peace be upon him,” “may Allah be pleased with him,” “may Allah have
+  mercy on him,” Roman Urdu, or another English equivalent.
 
 ## Narrative Voice
 
